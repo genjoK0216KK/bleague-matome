@@ -1,0 +1,125 @@
+{
+  "id": "89f8221ed7789349858c",
+  "article_path": "article-results-one-next-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "ff91c957fc42540bc4d336ea1d562d1df239ffc9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3e5611485f6bb6c2b5042895bdf9f3630029296fd86641dc202a7a4a85fe312f",
+  "last_observed_blob_sha": "ff91c957fc42540bc4d336ea1d562d1df239ffc9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/89f8221ed7789349858c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/89f8221ed7789349858c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-28T20:19:43.933553+00:00",
+  "creation_event_id": "8a9e0762769924d33c3c",
+  "event_blob_sha": "ff91c957fc42540bc4d336ea1d562d1df239ffc9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/89f8221ed7789349858c/thumbnail.png",
+  "image_sha256": "4f41e53e95d3cb1b7bcf94ea829c199340769b1d1dc84cef7f75bd7808e68e40",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ff91c957fc42540bc4d336ea1d562d1df239ffc9",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.29",
+      "B.ONE・B.NEXT",
+      "今季平均EFF・リーグ別",
+      "登録選手の",
+      "ベスト5",
+      "試合前データ／出場確定ではありません",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/89f8221ed7789349858c/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+        "role": "本文の根拠。指定blob SHAを生成前後に照合。HTMLのcanonicalはarticle-games-20261129.htmlだが対象は指定の作業ID。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/89f8221ed7789349858c/source.txt",
+        "role": "本文の根拠。今季平均EFFによる登録選手のリーグ別選出。試合結果未確定・出場確定ではないという留保を確認。"
+      },
+      {
+        "type": "appearance_reference_only",
+        "url": "https://www.rebnise.jp/team/players/detail/id=19494?PlayerID=51000628",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026110704/files/user/roster/725/2026-27/51000628_01.jpg",
+        "publisher": "鹿児島レブナイズ公式",
+        "role": "選手の容姿のみ。公式写真を実際にview_imageで確認。外部ページの成績は画像の本文根拠として使用していない。写真自体は成果物に使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した黒×ライム、太い日本語文字、インク・ブラシ表現の参照。参照画像の名前・成績・日付を持ち越していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケビン・ラーセン",
+        "name_en": "Kevin Larsen",
+        "selection": "ランダム",
+        "selection_reason": "複数選手の比較記事で一人の主役に絞れないため、本文に名前がある20選手から選出。",
+        "selection_method": "Python random.Random('89f8221ed7789349858c').choice による再現可能な擬似乱数選択。",
+        "selection_pool": [
+          "レイナルド・ガルシア",
+          "アンソニー・ゲインズ・ジュニア",
+          "タッカー・ヘイモンド",
+          "ユージーン・フェルプス",
+          "ジョーダン・フェイゾン",
+          "山本 愛哉",
+          "保岡 龍斗",
+          "ジョーダン・ハミルトン",
+          "ケビン・ラーセン",
+          "グレゴリー・エチェニケ",
+          "山根 響",
+          "山口 力也",
+          "ジョーダン・ジャイルズ",
+          "サム・ティミンズ",
+          "ハイデン・コヴァル",
+          "新本 風河",
+          "髙木 慎哉",
+          "イブラヒム・ディアビ",
+          "ジャマル・ポップラー",
+          "マイク・エドワーズ"
+        ],
+        "official_profile": "https://www.rebnise.jp/team/players/detail/id=19494?PlayerID=51000628",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026110704/files/user/roster/725/2026-27/51000628_01.jpg",
+        "viewed_reference": true,
+        "observed_features": "剃った頭、縦長で丸みのある頭部と額、濃い眉、幅のある鼻、口ひげから顎下までつながる黒いひげ、広い肩幅。",
+        "visual_check": "生成画像の頭部・眉・鼻・ひげ・体格を公式資料と目視比較した。手描きイラストであり、写真の貼り付けではない。",
+        "depiction": "ボールを両手で保持して切り返す一般的なプレーのイメージ。実際の試合場面、当日の出場、個人成績を示すものではない。",
+        "image_text_policy": "選手名・背番号・個人成績・出場や活躍の断定を画像に記載していない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: One finished Japanese basketball editorial thumbnail for バスケまとめ. Make exactly ONE landscape image, approximately 16:9, 1792x1024 or 1920x1080, at least 1000 pixels wide. Opaque background.\n\nPrimary request: A polished, highly legible Japanese sports thumbnail about the November 29 pregame, season-average EFF selection of registered players, separately for B.ONE and B.NEXT. This is NOT a completed-game result. Use only the exact text below, and no individual player names, statistics, jersey numbers, results or claims of participation.\n\nVisual guidance already inspected in this conversation:\n- Approved black/lime thumbnail: nearly black #151A18, vivid lime #CCF43B, warm ivory, coarse ink and energetic dry-brush textures, confident huge Japanese typography, few elements. Copy only this general graphic treatment, NOT its text, athlete, date, number, or shooting pose.\n- Official Kevin Larsen profile photo: https://bleague.bl.kuroco-img.app/v=2026110704/files/user/roster/725/2026-27/51000628_01.jpg. Use the viewed portrait only as a likeness reference. Do not paste or reproduce the photo.\nSubject: Draw exactly one REAL athlete, Kevin Larsen (ケビン・ラーセン). His likeness is essential: shaved/bald head, medium brown skin, tall oval head and forehead, dark defined eyebrows and eyes, broad nose, thick dark full beard connecting to moustache and extending below the chin, powerful broad shoulders and substantial athletic build. Preserve these distinct traits from the official photo. Render as expressive hand-drawn ink/brush illustration with flat ivory and charcoal shading, a little natural skin tone. Not photographic, not a generic fictional athlete.\nAction/composition: On the right 42 percent, Kevin is making an energetic low-post pivot while securely gripping one orange basketball with both hands near his waist/chest. Dynamic torso rotation, knees bent, body cropped deliberately around mid-thigh at the bottom. Face visible in a three-quarter angle, unobstructed by the ball. Hands anatomically sound, fingers gripping the ball clearly. Keep the head, ball, hands, and all text fully within frame. No other people, no arena scoreboard, no identifiable match moment. This is a generic basketball illustration, not a recreation of an actual play.\nClothing: plain sleeveless black basketball jersey with subtle ivory edge accents and plain shorts. Absolutely no logos, sponsor text, team badges, name, or numbers.\nBackground: near-black editorial negative space, one broad diagonal lime brush sweep behind the athlete and restrained ink flecks. Left 58 percent reserved for clean typography; no illustration obscures text. At least 5 percent safety margin. Strong hierarchy readable at thumbnail size.\n\nText (verbatim, no other text):\n\"バスケまとめ\"\n\"2026.11.29\"\n\"B.ONE・B.NEXT\"\n\"今季平均EFF・リーグ別\"\n\"登録選手の\"\n\"ベスト5\"\n\"試合前データ／出場確定ではありません\"\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nTypography layout: small ivory publication label and date at top-left. League label under that. Medium ivory line 今季平均EFF・リーグ別. Main headline 登録選手の in thick ivory Japanese gothic, then enormous lime ベスト5 as the visual anchor, a rough lime underline. The qualifier 試合前データ／出場確定ではありません must be easily readable on a clean dark strip under the main headline, not tiny decorative text. Bottom-left visible footer イラスト（AI生成）　イメージ in ivory. Leave ample breathing room.\nConstraints: Do not claim any individual's appearance, activity, score or selection. No player name in the image. No official photos, logos, trademarks on uniforms, league logos, or photorealistic rendering. Only plain typeset league names. Do not import any numbers or claims from references. The words イラスト（AI生成） and イメージ are mandatory.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built_in",
+      "use_case": "illustration-story",
+      "generations": 1,
+      "revisions": 0,
+      "original_png": "/Users/genjo/.codex/generated_images/01a223d0-4f5e-7420-b630-5c6632c7db8d/exec-286e9d0e-5712-4f65-96ca-53a7093dd7fb.png",
+      "final_png": "generated.png",
+      "postprocessing": "なし。内蔵画像生成のPNGをバイト同一でコピー。",
+      "inspected": true,
+      "inspection_notes": {
+        "text_and_numbers": "表示された全文と2026.11.29・ベスト5を固定原稿と照合。選手名・個人成績は無し。",
+        "source_qualifiers": "『今季平均EFF・リーグ別』『試合前データ／出場確定ではありません』を画像で確認。",
+        "likeness_or_no_named_person": "実在のケビン・ラーセン選手を公式写真と目視比較。剃った頭、眉、鼻、黒いひげ、肩幅を確認。",
+        "layout": "約16:9。見出し、注記、顔、両手、ボールの見切れや文字への重なり無し。両手の握りと指の形を確認。下部の腿は意図したトリミング。ロゴ・スポンサー・公式写真無し。",
+        "ai_label": "『イラスト（AI生成）』『イメージ』を画像で読取確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-28T20:22:13.351186+00:00",
+  "publication_approved": false
+}
