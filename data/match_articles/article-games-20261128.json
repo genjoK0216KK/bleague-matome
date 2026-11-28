@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "status": "pending",
+  "status": "ready",
   "article_key": "article-results-one-next-20261128",
   "games": [
     {
@@ -10089,10 +10089,10 @@
       "competition": "B1",
       "starts_at": "2026-11-28T08:05:00+00:00",
       "ended": true,
-      "fixed": false,
+      "fixed": true,
       "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507401",
       "convention": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦",
-      "status": "unconfirmed",
+      "status": "final",
       "home": "八王子",
       "home_full": "東京八王子ビートレインズ",
       "home_id": "749",
@@ -11110,8 +11110,7 @@
           "TS": 0.398936170212766,
           "USG": 10.567797080535048
         }
-      ],
-      "record_source": "https://b-league.s3.amazonaws.com/web_json/v2_genius_contexts/507401/98.json"
+      ]
     },
     {
       "game_id": "507937",
@@ -15593,7 +15592,7 @@
     "aggregation": "game_total",
     "leagues": {
       "B1": {
-        "error": "全試合の公式記録確定待ち"
+        "error": "出場選手の公式ポジションが未確認"
       },
       "BN": {
         "error": "出場選手の公式ポジションが未確認"
@@ -15601,6 +15600,123 @@
     }
   },
   "fantasy_hand": {
-    "error": "全試合の公式記録確定待ち"
+    "star1": {
+      "total": 376,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "アンソニー・クレモンズ",
+          "team": "越谷",
+          "league": "B1",
+          "eff": 26,
+          "rare": 1,
+          "points": 52
+        },
+        {
+          "slot": "SG",
+          "name": "マシュー・ライト",
+          "team": "埼玉",
+          "league": "B1",
+          "eff": 27,
+          "rare": 1,
+          "points": 54
+        },
+        {
+          "slot": "SF",
+          "name": "ジャスティン・マッツ",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 47,
+          "rare": 1,
+          "points": 94
+        },
+        {
+          "slot": "PF",
+          "name": "ブレイク・プレストン",
+          "team": "岐阜",
+          "league": "B1",
+          "eff": 44,
+          "rare": 1,
+          "points": 88
+        },
+        {
+          "slot": "C",
+          "name": "ケビン・ラーセン",
+          "team": "鹿児島",
+          "league": "B1",
+          "eff": 44,
+          "rare": 1,
+          "points": 88
+        }
+      ]
+    },
+    "best": {
+      "total": 451,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "アンソニー・クレモンズ",
+          "team": "越谷",
+          "league": "B1",
+          "eff": 26,
+          "rare": 3,
+          "points": 59
+        },
+        {
+          "slot": "SG",
+          "name": "マシュー・ライト",
+          "team": "埼玉",
+          "league": "B1",
+          "eff": 27,
+          "rare": 3,
+          "points": 62
+        },
+        {
+          "slot": "SF",
+          "name": "ジャスティン・マッツ",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 47,
+          "rare": 5,
+          "points": 141
+        },
+        {
+          "slot": "PF",
+          "name": "ブレイク・プレストン",
+          "team": "岐阜",
+          "league": "B1",
+          "eff": 44,
+          "rare": 3,
+          "points": 101
+        },
+        {
+          "slot": "C",
+          "name": "ケビン・ラーセン",
+          "team": "鹿児島",
+          "league": "B1",
+          "eff": 44,
+          "rare": 1,
+          "points": 88
+        }
+      ]
+    },
+    "uncarded": [
+      "アイラ・ブラウン（福島）",
+      "マム シェッハ イブラヒマ・ディオップ（福島）",
+      "ホアン チウシー（山形）",
+      "今野 海輝（静岡）",
+      "ファイ パプ月瑠（香川）",
+      "松本 礼太（香川）",
+      "ユージーン・フェルプス（奈良）",
+      "ジャック・クラーク（福岡）",
+      "田村 晋（越谷）",
+      "權藤 隼斗（東京U）",
+      "デモンテ・フラニガン（岐阜）",
+      "タレン・サリバン（八王子）",
+      "佐藤 凰臥（三重）",
+      "ジェヴォニー・スコット（三重）"
+    ],
+    "cards_retrieved_at": "2026-11-22T00:04:30+09:00",
+    "cards_source": "https://api-card.bleaguepark.jp/jpbl/js_master/cards_json/2026"
   }
 }
