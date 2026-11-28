@@ -1,0 +1,140 @@
+{
+  "id": "026152e7733a00049ca3",
+  "article_path": "article-games-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "328dea8570528a45a7a40947cb3f4a867490481f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4875e694426ab4166194fcfa612733afe5d8b94fbc893dd671999502e73c1012",
+  "last_observed_blob_sha": "328dea8570528a45a7a40947cb3f4a867490481f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/026152e7733a00049ca3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/026152e7733a00049ca3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-28T15:02:13.293697+00:00",
+  "creation_event_id": "6b32649d3f6fb3a24a85",
+  "event_blob_sha": "328dea8570528a45a7a40947cb3f4a867490481f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/026152e7733a00049ca3/thumbnail.png",
+  "image_sha256": "de06d32a1a581160e9c224d15ba5b8da84c29936dca845e7ab5191f2f1faee97",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "328dea8570528a45a7a40947cb3f4a867490481f",
+    "text_lines": [
+      "バスケまとめ",
+      "11/29",
+      "試合予定",
+      "B.ONE・B.NEXT",
+      "公式記録確定待ち",
+      "2026.11.29 00:00 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/026152e7733a00049ca3/source.html",
+        "source_blob_sha": "328dea8570528a45a7a40947cb3f4a867490481f",
+        "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+        "notes": "固定HTMLのGit blob形式SHA-1をgitコマンドなしで計算し一致を確認。外部記事を本文根拠に使用していない。"
+      },
+      {
+        "role": "本文の根拠（固定テキスト）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/026152e7733a00049ca3/source.txt",
+        "notes": "11/29のB.ONE・B.NEXT試合予定、00:00 JST時点の試合前表示、全試合の公式記録確定待ちを確認。成績・ベスト5・出場実績は描写していない。"
+      },
+      {
+        "role": "容姿と在籍選手の参照のみ",
+        "url": "https://wolga.jp/team/players/",
+        "notes": "本文登場チーム「湘南」の公式選手一覧12名を確認。記事の結果・日程・成績の根拠には使用していない。"
+      },
+      {
+        "role": "容姿の参照のみ",
+        "url": "https://wolga.jp/team/players/detail/id=59992?PlayerID=5100000076",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026110117/files/user/roster/2728/2026-27/5100000076_01.jpg",
+        "notes": "公式プロフィールの顔写真を実際に見て確認。写真は容姿参照のみで、完成画像に貼り付けていない。"
+      },
+      {
+        "role": "承認済みスタイル",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "notes": "view_imageで実見。黒×ライム、太い見出し、インクとブラシの表現を参照。サンプルの選手・数値は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "重冨 周希",
+        "team": "ウォルガ湘南（固定本文の表記：湘南）",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名の記載がなく主役を絞れないため、本文に登場するチームの現役選手から選定。",
+        "selection_method": "Python random.Random(int(source_blob_sha, 16))を使用。固定本文の記載順の24チームからchoiceで湘南を選択し、同じ乱数系列で公式ロスター記載順の12名から重冨周希（index 10）を選択。",
+        "selection_team_population": [
+          "徳島",
+          "新潟",
+          "福島",
+          "山形",
+          "岩手",
+          "青森",
+          "立川",
+          "鹿児島",
+          "八王子",
+          "東京Z",
+          "静岡",
+          "福井",
+          "香川",
+          "奈良",
+          "熊本",
+          "愛媛",
+          "埼玉",
+          "東京U",
+          "岡山",
+          "FE名古屋",
+          "三重",
+          "品川",
+          "山口",
+          "湘南"
+        ],
+        "selection_player_population": [
+          "福留 ウィリアム",
+          "中野 広大",
+          "坂本 亮雅",
+          "神田 壮一郎",
+          "ライアン・ローガン",
+          "石井 智大",
+          "伊藤 良太",
+          "イブラヒム・ディアビ",
+          "ハイデン・コヴァル",
+          "ジャック・アンドリュー",
+          "重冨 周希",
+          "髙木 慎哉"
+        ],
+        "profile_url": "https://wolga.jp/team/players/detail/id=59992?PlayerID=5100000076",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026110117/files/user/roster/2728/2026-27/5100000076_01.jpg",
+        "observed_features": "黒い短めのウェーブ髪で中央に分け目。額が見える。幅のある卵形の輪郭と丸みのある顎、細めの目、比較的まっすぐな眉、広めの鼻と厚めの唇、ひげなし。コンパクトで肩幅のある体格。",
+        "depiction": "公式容姿を参照したドリブルのプレーイラスト1人。実際の試合場面の再現ではない。画像内に選手名・背番号・成績・出場・活躍の記載なし。",
+        "visual_review": "修正後の実画像で髪型・輪郭・目鼻・口元・ひげなしを公式写真と照合。頭髪・顔・両手・ボールの見切れなし。手の形を目視確認。ロゴ・スポンサー文字・公式写真の貼付なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION (built-in image_gen.imagegen):\nUse case: illustration-story.\nCreate ONE finished Japanese editorial basketball thumbnail, landscape 16:9, at least 1600 pixels wide, PNG, opaque background.\n\nVisual reference roles: The previously viewed approved B-culver-black-lime-v3.png is a STYLE reference only: near-black #151A18, vivid lime #CCF43B, warm ivory typography, hand-inked brush strokes, drybrush texture and bold Japanese lettering. Do not copy any names, statistics, scores or dates from that reference. The just-viewed official portrait of Shuki Shigetomi (重冨周希) from https://wolga.jp/team/players/detail/id=59992?PlayerID=5100000076 is an IDENTITY reference only. Draw an original illustration; do not paste or reproduce the photograph.\n\nSubject: Exactly one real player, Shuki Shigetomi, an adult Japanese male guard, shown in a powerful low driving dribble with one hand on the top/side of the ball, torso inclined forward, knees bent, looking forward toward the left. His identifiable features from the official portrait: medium short black hair with a wavy center part, visible central forehead and loosely curled lifted strands at top and sides, fuller oval face and rounded squared chin, straight medium-thick dark brows, narrow dark eyes, broad straight nose, full lips, clean-shaven face with NO beard or mustache, compact sturdy athletic build. Retain these features faithfully in expressive ink illustration. His face should be large and clear, three-quarter view rather than profile. Skin depicted in warm ivory with black ink hatching. Plain sleeveless black-and-ivory basketball kit with restrained lime edge highlights. NO team or league emblems, sponsors, names, numbers or other writing on clothing. Basketball orange, clearly controlled by the player's hand.\n\nComposition: Text on the left roughly 53% of canvas; energetic dribbling figure on the right roughly 47%, visible from head to knees. Give the face, both hands and the entire basketball comfortable margins. Keep anatomy coherent with five fingers on each visible hand; one ball and two arms only. Use an original dynamic dribble pose, not the upright shooting pose of the approved sample. Lime diagonal drybrush swash behind the player; mostly clean black field behind the text, sparse splatter only. No realistic arena, other people, logos, scoreboards, rankings or trophies.\n\nPrint ONLY the following exact text, with clean typesetting and correct Japanese glyphs:\nSmall upper-left masthead: 「バスケまとめ」\nLarge date on left: 「11/29」\nLargest bold Japanese headline beneath date: 「試合予定」\nMedium subheading below: 「B.ONE・B.NEXT」\nDistinct readable status line beneath subheading: 「公式記録確定待ち」\nSmall but legible source-time line below: 「2026.11.29 00:00 JST時点」\nBottom left footer with generous safe padding: 「イラスト（AI生成）」\nFooter immediately following or beneath it: 「イメージ」\n\nContent boundary: The fixed article snapshot dated 2026-11-29 00:00 JST lists scheduled games in B.ONE and B.NEXT; same-day EFF and other results are pending official confirmation. There is no named featured player in the article. Shigetomi was randomly selected from a team appearing in the fixed article solely as an illustrative subject. The image must not imply he played, scored, excelled or was selected for an actual best five on that date. Do not print the player's name or any personal statistic. This is a generic basketball illustration, NOT a reconstruction of an actual game moment. Include the exact AI and image labels. No photorealism and no official photographs or logos in the output. Keep every text line, face, hands and ball fully within the frame.\n\nONE CORRECTION (built-in image_gen.imagegen):\nEdit the first reference image, the generated black-and-lime Japanese basketball thumbnail. The second reference image is the official portrait of the depicted real player, Shuki Shigetomi; use it ONLY to refine identity, never paste photo pixels.\n\nMake one targeted correction: the entire hairstyle must fit comfortably inside the image. Reduce the illustrated hair's overly large volume to match the official portrait's medium-short wavy center-part hair and move/scale the player's head and upper body enough to leave at least 45 pixels of clean background above the highest hair strand. Refine the eyebrows to the portrait's less heavy, less sharply angled eyebrows, and the face to its fuller oval cheeks and rounded squared chin. Keep him clearly clean shaven, with his narrow eyes, broad straight nose and fuller lips. Preserve the energetic driving-dribble pose, the visible hands and complete ball, and his compact athletic build. Maintain hand-drawn ink and hatching; not photorealistic.\n\nKeep everything else unchanged: canvas size 1672x941, near-black #151A18 and lime #CCF43B palette, left text hierarchy, original dribbling scene, plain logo-free and number-free uniform, orange basketball, sparse brush texture. ALL existing text must remain exactly:\nバスケまとめ\n11/29\n試合予定\nB.ONE・B.NEXT\n公式記録確定待ち\n2026.11.29 00:00 JST時点\nイラスト（AI生成）\nイメージ\n\nNo added names, logos, scores, statistics, players or new text. This is a generic imagined play illustration, not a reconstruction or a claim of actual participation. Ensure hair, face, hands, basketball and text all have safe margins.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "api_or_cli_used": false,
+      "qa_basis": "内蔵画像生成の最終表示画像を実見し、各項目を確認。保存元ファイルのPNGヘッダーと寸法、指定保存先へのバイト一致も確認。",
+      "correction_reason": "初稿の頭髪上端の見切れを解消し、髪のボリューム・眉・輪郭を公式プロフィールへ近づけた。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-28T15:08:34.205160+00:00",
+  "publication_approved": false
+}
