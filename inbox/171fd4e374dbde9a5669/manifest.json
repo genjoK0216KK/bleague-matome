@@ -1,0 +1,117 @@
+{
+  "id": "171fd4e374dbde9a5669",
+  "article_path": "article-daily-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "242a01a90cf0933d495a9aeaaf589a1c30651c14",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7c74b89e7cc1342db9e5be1ea86527b29d63fb30b02066f27a58c25f5b9f7927",
+  "last_observed_blob_sha": "242a01a90cf0933d495a9aeaaf589a1c30651c14",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/171fd4e374dbde9a5669/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/171fd4e374dbde9a5669/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-28T23:21:32.655173+00:00",
+  "creation_event_id": "a49462f683fc8ac9bf3f",
+  "event_blob_sha": "242a01a90cf0933d495a9aeaaf589a1c30651c14",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/171fd4e374dbde9a5669/thumbnail.png",
+  "image_sha256": "5a5b01baed619d8b229c380f1293f40eb496f3f916cc050b9f2c515dfbae00dd",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "242a01a90cf0933d495a9aeaaf589a1c30651c14",
+    "text_lines": [
+      "バスケまとめ",
+      "B.LEAGUE ONE",
+      "11/29",
+      "第2戦を",
+      "予測",
+      "第1戦データから独自分析",
+      "試合前予測",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/171fd4e374dbde9a5669/source.html",
+        "role": "本文の根拠・固定版HTML",
+        "article_url": "https://basuke-matome.jp/article-daily-20261129.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/171fd4e374dbde9a5669/source.txt",
+        "role": "本文の根拠・固定版文章"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順のみ"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照のみ・目視確認済み"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "Nathan Laszewski",
+        "official_japanese_name": "ネイサン・ラシェフスキー",
+        "selection": "ランダム",
+        "selection_reason": "複数チームの第2戦予測が主題で、記事の主役となる1選手には絞れないため、本文に名前が出ている4選手から等確率で抽選。",
+        "random_method": "Python secrets.randbelow(4)、選択インデックス1（0始まり）",
+        "candidates": [
+          "ソロモン・ヤング",
+          "Nathan Laszewski",
+          "Patrick Gardner",
+          "澤邉圭太"
+        ],
+        "official_sources": [
+          {
+            "url": "https://trains.co.jp/news/detail/id=18972",
+            "role": "東京八王子ビートレインズ公式契約発表。本人名と掲載写真の対応確認のみ。記事本文の根拠には使用しない。"
+          },
+          {
+            "url": "https://trains.bl.kuroco-img.app/files/user/2026.7.16NathanLaszewskift.png?v=1783930153",
+            "role": "公式プロフィール写真。ダウンロード後view_imageで目視し、容姿の参照にのみ使用。"
+          },
+          {
+            "url": "https://trains.bl.kuroco-img.app/files/user/2026.7.16NathanLaszewski.png?v=1783929946",
+            "role": "公式契約発表画像。view_imageで本人の顔と体格を確認。写真の貼付け・転載はせず、ロゴ・スポンサーは描かない。"
+          },
+          {
+            "url": "https://www.bleague.jp/en/roster_detail/?PlayerID=51000633",
+            "role": "B.LEAGUE公式の本人表記の照合のみ。成績等は画像に使用しない。"
+          }
+        ],
+        "observed_appearance": "短い暗褐色の髪、短いサイドと横へ上げたトップ、長めで角張った卵形の輪郭、はっきりした顎、直線的な鼻・眉、茶色の目、薄い口ひげと顎・輪郭の短いひげ、長い首と長身の体格。",
+        "depicted_action": "ボールを両手で持ち、体をひねってパスを構える一般的なプレーのイメージ。",
+        "source_qualification": "固定原稿ではインジュアリーリスト掲載、当日の出場は未確認。描写は特定試合の再現でも出場予告でもない。選手名・背番号・成績・活躍・復帰・出場を示す文字は画像に入れず、『イラスト（AI生成）』『イメージ』を明記。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, preferably 1536 x 864 or larger. PNG, opaque background.\nIt is for a preview article dated 2026-11-29 discussing the second games of several B.LEAGUE ONE matchups, based on the first games. All editorial text must be exactly the approved text below. No other facts or scores.\n\nVisual direction: approved black-lime ink-brush sports cover style. Deep charcoal #151A18 background, vivid lime #CCF43B brushstrokes, warm ivory bold typography. Rough hand-drawn ink and dry-brush illustration, flat graphic shading, subtle paper grain. Strong hierarchy, few elements, mobile-legible Japanese. Non-photorealistic illustration only. Do not reproduce any earlier reference headline or player.\n\nSubject: one real professional basketball player, Nathan Laszewski (ネイサン・ラシェフスキー), selected randomly among names in the article. Make him recognizably Nathan, based on the official Tokyo Hachioji Bee Trains profile portrait viewed in context: light skin, short dark-brown hair with short sides and thick top swept up and toward the side, slightly angular long oval face, defined square jaw and rounded chin, straight prominent nose, dark fairly straight eyebrows, brown eyes, thin light mustache and close-cropped stubble mainly on the chin and jaw, long neck, very tall athletic broad-shouldered physique. This is a drawn likeness of this actual player, not an invented basketball player.\nAction: energetic waist-to-thigh-up three-quarter figure on the right, torso turned diagonally, knees flexed implied below frame, eyes looking to the left as he protects an orange basketball in BOTH hands near chest/waist and prepares to pivot and pass. Show both forearms and coherent natural fingers around the ball; no extra hands, no fragmented limbs. Keep face unobstructed and sufficiently large to read its defining features. Plain ivory sleeveless jersey and shorts with dark ink shadows, no badges, no logos, no numbers, no lettering. No real arena, no spectators, no opponent. Dynamic lime diagonal brush arcs behind him.\nThis is a general imagined basketball movement, NOT a reconstruction of an actual game or a claim that this player appeared or will appear on 11/29. He is mentioned on the injury list in the fixed source, so never put his name, stats, performance, comeback, availability or victory language on the image.\n\nLayout: typography occupies left 55-58%; athlete right 42-45%; keep 5% safe margins for all text, head, hands and ball. Do not collide hands or ball with the text. Main heading very large but breathe. The athlete may naturally be cropped at the lower thighs only. Dark empty space behind type.\nRender ONLY these exact text strings, in clear bold Japanese with careful character shapes:\nTop-left small brand: 「バスケまとめ」\nSmall category line: 「B.LEAGUE ONE」\nLarge date accent: 「11/29」\nMain heading on two lines: 「第2戦を」 / 「予測」\nSmaller subheading below: 「第1戦データから独自分析」\nSmall but clearly readable label: 「試合前予測」\nFooter across lower-left, clearly readable: 「イラスト（AI生成）　イメージ」\nDo not print the Japanese quote brackets.\nThe word 「予測」 must be a primary large headline so viewers understand this is a prediction, not a confirmed result. Footer must remain fully visible. Do not add win/loss results, percentages, player name, jersey numbers, league logo, team logo, sponsor marks, ball branding, photographic cutouts, watermark, or any invented text.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。1回生成、修正0回。API・CLI生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "生成PNGを実際に目視。全8項目の文字列は正しく可読。11/29と第2戦、前日の第1戦を使う独自分析は固定原稿に一致。点数・勝敗・選手名は不使用。",
+      "source_qualifiers": "大きな『予測』と『試合前予測』、下部の『イメージ』を目視。確定結果・当日出場・特定プレーの再現を示す表現なし。",
+      "likeness_or_no_named_person": "公式写真と生成画像を目視比較。短いサイドと横へ上げた髪、眉・鼻、長めの輪郭、顎、口ひげと短い顎ひげの特徴を確認。ランダム選出の実在選手1人をイラスト化。",
+      "layout": "1672×941px、約16:9。顔・両手・ボール・全ての文字は見切れず、手指の形と腕のつながりに明らかな破綻なし。腰以下の自然な画面端トリミング。黒とライム、太い日本語、ブラシ表現。写真貼付け・チーム/リーグ/スポンサーロゴなし。",
+      "ai_label": "画面下の『イラスト（AI生成）　イメージ』を目視確認。"
+    },
+    "output": {
+      "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/171fd4e374dbde9a5669/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941
+    },
+    "revision_count": 0,
+    "notes": [
+      "手順書記載の白地参照A-faison-ivory-v3.pngは指定ディレクトリに存在せず、実在する承認済み黒ライム参照のみを使用。",
+      "公開、外部送信、git操作、thumbnail_queue.py ready は実行しない。"
+    ]
+  },
+  "prepared_at": "2026-11-28T23:24:08.532458+00:00",
+  "publication_approved": false
+}
