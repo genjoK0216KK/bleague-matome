@@ -1,0 +1,99 @@
+{
+  "id": "ddce3ac500c7c682f01e",
+  "article_path": "article-results-one-next-20261128.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261128.html",
+  "source_commit": "",
+  "source_blob_sha": "31f8faeda4735b9dc7f023f3a9f1494ba1e916c4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "62c863d7ea5e96ab26a395b8a5380f2fea75ecb38422c14350baf139d3a9df80",
+  "last_observed_blob_sha": "31f8faeda4735b9dc7f023f3a9f1494ba1e916c4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-28T23:08:00.783197+00:00",
+  "creation_event_id": "62129a0ea7c31088f7ca",
+  "event_blob_sha": "31f8faeda4735b9dc7f023f3a9f1494ba1e916c4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ddce3ac500c7c682f01e/thumbnail.png",
+  "image_sha256": "a4c7e0eebe10e50b9c674d9c8592079f4f43f3eaa7402e8ef27ae1c32043f7fb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "31f8faeda4735b9dc7f023f3a9f1494ba1e916c4",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.28",
+      "試合結果",
+      "当日のEFF",
+      "B.ONE / B.NEXT",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/source.html",
+        "role": "本文根拠・固定HTML",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261128.html",
+        "used_for": "記事名、試合日、B.ONE/B.NEXT、当日EFFのリーグ別・ポジション別TOP3、本文登場選手。blob SHAをファイルから計算し指定値との一致を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/source.txt",
+        "role": "本文根拠・固定文章",
+        "used_for": "見出しと原稿の照合。試合日2026.11.28、当日の公式EFFによる部門別順位であり今季平均・予想ではないことを確認。個人成績、カード点、当日の起用位置を画像で断定しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照",
+        "used_for": "view_imageで実見。黒×ライム、太い日本語見出し、手描きインク・ブラシ。参照の選手名・成績は不使用。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46901",
+        "image_url": "https://www.bleague.jp/files/user/roster/1363/2026-27/46901_03.png",
+        "role": "B.LEAGUE公式・容姿参照のみ",
+        "used_for": "公式プロフィールに指定された写真を取得してview_imageで実見。記事本文の根拠や成績には使用せず、写真・ロゴの貼付けもしない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブレイク・プレストン",
+        "name_en": "Blake Preston",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手を扱う集計記事で単独の主役を絞らず、固定HTMLの順位表・カード表のstrong要素にある重複除去した26選手からsecrets.choiceで1人選出。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/selection.json",
+        "source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=46901",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/1363/2026-27/46901_03.png",
+        "inspected_local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ddce3ac500c7c682f01e/person-reference-blake-preston.png",
+        "observed_features": "短く整えた茶色の髪・短い側頭部、縦長の卵形の輪郭、通った鼻、明るい目、薄い口ひげと顎・輪郭の短いひげ。修正後のイラストで髪型・輪郭・ひげ・目鼻を写真と見比べた。",
+        "image_treatment": "本人を描いたインク・ブラシのプレー姿。一般的なボール保持・ピボットのイメージで、実際の試合場面の再現ではない。氏名・背番号・成績・出場や活躍に関する文言は画像に載せず、無地のユニフォームとした。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story\nCreate exactly ONE finished Japanese editorial basketball article thumbnail, a NEW artwork, landscape 16:9, ideally 1792x1008 or 1536x864, PNG. Match the approved black-and-lime ink/brush visual language already inspected in this conversation: deep ink black #151A18, electric lime #CCF43B, warm ivory, a single orange basketball, bold Japanese sans-serif typography, expressive hand-drawn brush and crosshatching, few elements and strong readability.\n\nARTICLE CONTENT — use only these fixed facts: article title \"11/28 試合結果・当日のEFF\"; game date 2026.11.28; the article summarizes B.ONE and B.NEXT results and that day's EFF rankings by league and official registered position. This is not a season-average ranking or a forecast.\nSUBJECT — one real basketball player only: Blake Preston (ブレイク・プレストン). He was selected RANDOMLY from the manuscript's named players, not as the article's featured star. The official B.LEAGUE profile portrait was visually inspected: short dark-brown hair with close sides and slightly longer neat top swept sideways; fair skin; long oval face with defined angular jaw; straight prominent nose; light eyes; medium thick brown eyebrows; short brown beard/stubble along chin and jaw connected to a neat thin moustache; long neck and broad powerful shoulders, tall athletic build. Closely preserve those actual facial features, recognizable as Blake Preston, never a fictional substitute. Interpret the already viewed official portrait only for his likeness; do not paste any photograph or replicate its pose. He must be entirely a hand-drawn expressive ink illustration, not photorealistic.\nPOSE/COMPOSITION — place the athlete on the LEFT 44 percent, face clearly visible in three-quarter view, eyes focused to the right, knees bent and torso rotating in an athletic pivot, gripping an orange basketball with both hands at waist/chest height, elbows and fingers anatomically clear. Crop deliberately around mid-thigh, keep entire head, hands and ball comfortably inside the canvas. Plain ivory basketball jersey and dark shorts with simple trim, no letters, no jersey number, no team or league logos, no sponsors. Put a broad diagonal lime brush behind him. This is an invented generic basketball motion, explicitly an image illustration, NOT a reconstruction of any actual game or a decisive play.\nOn the RIGHT 53 percent create an exceptionally bold clean typography stack with generous spacing, no overlap with the face/ball/hands. Top small brand and date, then huge ivory title \"試合結果\", then very large lime \"当日のEFF\", then medium ivory \"B.ONE / B.NEXT\", then smaller but clearly legible ivory \"リーグ別・ポジション別TOP3\". Black background behind the type. The lower footer spans a clean calm black strip with safe margins.\nEXACT TEXT TO RENDER, no other words or numbers:\nバスケまとめ\n2026.11.28\n試合結果\n当日のEFF\nB.ONE / B.NEXT\nリーグ別・ポジション別TOP3\nイラスト（AI生成）　イメージ\nRender Japanese text perfectly and completely, especially the footer. Footer must be readable, about 26px or larger on a 1536px-wide image. Keep all text at least 5 percent from the outer edges. No player name anywhere in the image, no personal statistics, no score, no claims about his appearance or performance in this game, no star badges or rank number attached to the athlete. The phrase TOP3 refers only to the article's league-and-position rankings. Do not import any name, statistic, score, date, or jersey from the style reference. Do not use photographs, official logos, watermarks, cards, extra people, a realistic arena, or photorealism. Finish as polished restrained sports editorial ink artwork.",
+      "revision": "Edit the FIRST image, the finished black/lime Japanese basketball thumbnail. The SECOND image is the official B.LEAGUE portrait of the actual athlete Blake Preston, and is strictly a LIKENESS REFERENCE, never a photo to paste into the artwork.\nMake one targeted correction: replace only the illustrated athlete's hair and facial likeness with a faithful hand-drawn depiction of Blake Preston based closely on the second image. The first illustration currently has too much wavy hair volume, too dense a beard, overly heavy brows, and a different, older angular face.\nMatch the reference's short neatly side-swept brown hair with close sides and low volume, longer oval face, more slender cheeks, visible ears, straight nose, lighter eyebrows, light eyes, close-cropped subtle brown chin/jaw stubble and a narrow neat moustache. Keep him an adult athlete, with his real facial proportions and youthful appearance. Keep the three-quarter rightward view but make it recognizably the same real person as image 2. Do not use the first image's invented face. Do not copy sponsors, logos, jersey number 32, black kit, or photography from the portrait.\nPRESERVE everything else from image 1: exact canvas dimensions and 16:9 landscape; powerful two-handed ball-holding pivot pose; correct arms and fingers; orange ball; completely blank ivory jersey and dark shorts; left athlete/right headline composition; black #151A18 and lime #CCF43B brush style, fully drawn ink/crosshatch medium; every existing Japanese text glyph, date, typography, color and placement. Keep all text fully legible:\nバスケまとめ\n2026.11.28\n試合結果\n当日のEFF\nB.ONE / B.NEXT\nリーグ別・ポジション別TOP3\nイラスト（AI生成）　イメージ\nNo player name, player stats, game score, logo, extra person or extra text. This is a generic imagined playing motion and not a reconstruction of the actual game. Return exactly one polished finished thumbnail."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 2,
+      "revision_count": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a2246d-5b93-7a23-a62e-64df1dc53db5/exec-4654a49d-ad5d-4a07-8bdd-f3e59f5ef91d.png",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2246d-5b93-7a23-a62e-64df1dc53db5/exec-cc3efa67-bd16-4dc4-bb22-b553567f0b7f.png",
+      "revision_reason": "初稿の髪の量・濃いひげ・輪郭を公式写真へ寄せる修正を1回実施。",
+      "visual_inspection": "修正版を実際に表示して全テキスト・日付・TOP3の限定、本人の顔の特徴、両手と指、見切れ、文字と人物の分離、イラスト（AI生成）とイメージの注記を確認。個人名・個人成績・ロゴなし。",
+      "delivery": "PNGは検品合格後に指定フォルダへ複製。ready・git・公開・外部送信は実行しない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-28T23:14:37.136200+00:00",
+  "publication_approved": false
+}

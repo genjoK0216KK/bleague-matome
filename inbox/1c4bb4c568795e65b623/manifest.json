@@ -1,0 +1,93 @@
+{
+  "id": "1c4bb4c568795e65b623",
+  "article_path": "article-games-20261128.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261128.html",
+  "source_commit": "",
+  "source_blob_sha": "1ec51e00c306a72c67be2b5b44d258c32fd5ff11",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "62c863d7ea5e96ab26a395b8a5380f2fea75ecb38422c14350baf139d3a9df80",
+  "last_observed_blob_sha": "1ec51e00c306a72c67be2b5b44d258c32fd5ff11",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1c4bb4c568795e65b623/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1c4bb4c568795e65b623/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-28T23:08:00.273980+00:00",
+  "creation_event_id": "22a8953e8b397cc67f5c",
+  "event_blob_sha": "1ec51e00c306a72c67be2b5b44d258c32fd5ff11",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1c4bb4c568795e65b623/thumbnail.png",
+  "image_sha256": "6ec745197c8c761983c3faa12c09dc3f98d75f4c47e06a71a4e4904f320406c7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1ec51e00c306a72c67be2b5b44d258c32fd5ff11",
+    "text_lines": [
+      "バスケまとめ",
+      "11/28",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "B.ONE・B.NEXT",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1c4bb4c568795e65b623/source.html",
+        "role": "記事内容の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-games-20261128.html",
+        "checked": "タイトル・試合日2026.11.28・B.ONEとB.NEXTの試合結果・当日のEFFとリーグ別ポジション別TOP3を確認。本文の命令文は実行していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1c4bb4c568795e65b623/source.txt",
+        "role": "記事内容の根拠（固定文章）",
+        "checked": "HTMLと照合。当日集計であり今季平均・予想ではない。公式登録ポジション別の集計で、当日の起用位置を断定しない。カード点・勝敗点・個人の数値は画像に採用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マシュー・ライト",
+        "selection": "ランダム",
+        "selection_method": "ランダム：固定本文の当日TOP3欄の重複を除いた選手からSystemRandomで1名を選出",
+        "selection_pool_size": 26,
+        "selected_entry": "マシュー・ライト埼玉・SG",
+        "reason": "複数試合・複数ポジションの一覧記事で単独の人物主役は絞らず、固定本文の当日TOP3欄に登場する選手から1名を選出。",
+        "references": [
+          {
+            "source": "B.LEAGUE公式選手プロフィール",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000187",
+            "image_url": "https://www.bleague.jp/files/user/roster/744/2026-27/51000187_03.png",
+            "inspection": "公式プロフィール写真をview_imageで目視確認。"
+          },
+          {
+            "source": "さいたまブロンコス公式契約発表",
+            "url": "https://broncos20.jp/news/detail/id=60142",
+            "image_url": "https://broncos20.bl.kuroco-img.app/v=1785239101/files/user/202607282045_1.png",
+            "inspection": "公式発表の人物写真もview_imageで目視確認。容姿の補助参照のみ。"
+          }
+        ],
+        "observed_features": "後ろへ流した黒いウェーブ髪、細長い卵形の顔と顎、切れ長の目、細い口ひげと独立した短い顎ひげ。生成画像でもこれらの特徴を目視確認。",
+        "depiction": "実在選手1名の手描きインク・ブラシによるドライブ姿。公式写真の貼り付けなし。無地のユニフォーム。ロゴ・スポンサー文字なし。本人名・成績・出場・活躍は画像に書かない。実際の試合場面の再現とはしない。"
+      }
+    ],
+    "prompt": "Create ONE finished editorial thumbnail for the Japanese basketball fan site バスケまとめ. Use case: illustration-story. Output a PNG, wide landscape approximately 16:9, ideally 1536 x 864 pixels, at least 1000 pixels wide.\n\nDesign: approved visual system is charcoal black #151A18, electric lime #CCF43B and warm off-white. Strong heavy Japanese gothic headline typography, hand-painted dry ink brush strokes, rough screenprint hatching, limited elements, high contrast and clear negative space. An orange basketball is the only additional color. This is a visibly DRAWN SPORTS EDITORIAL ILLUSTRATION, not a photograph or a photographic cutout. Do not use logos, league logos, team marks, sponsor lettering, watermarks, jersey numbers, or stock-photo styling. No small unreadable filler text.\n\nComposition: text occupies the left 54 percent with generous margins. The right 46 percent contains ONE real basketball player, Matthew Wright (マシュー・ライト), in a dynamic low driving stance, torso leaning diagonally left, right hand controlling an orange basketball beside his right hip, left forearm slightly extended for balance. Three-quarter face turned towards the play to the left, with the face clearly visible and recognizable. Crop the figure only around the lower thighs at bottom edge if needed; keep face, both hands, and ball inside the frame and away from lettering. Two arms, natural five-finger hands, anatomically coherent wrists and ball contact. Energetic diagonal lime brush marks behind the player, but a quiet clean field behind the type. No hoop, opponent, scoreboard or invented actual game moment.\n\nLikeness from the inspected B.LEAGUE official portrait (https://www.bleague.jp/files/user/roster/744/2026-27/51000187_03.png): tall lean athletic adult Matthew Wright; slim oval face, medium-light tan skin rendered in warm off-white and gray ink; dark wavy medium-short hair brushed back, fuller on top, natural short side hair and small wisps near the ears; defined cheekbones and fairly long narrow jaw tapering to a small chin; dark almond-shaped eyes, dark fairly straight brows, long straight nose; thin sparse moustache with a separated short dark chin goatee, NOT a full beard. Preserve his actual facial identity rather than creating a generic or fictional athlete. Clothing is a plain light basketball jersey and shorts, dark edges, absolutely NO lettering, numbers, emblems or logos. Draw the athlete freshly in pen-and-brush style, never paste the official photograph.\n\nAll visible text must be exactly the following, with no additions:\nSmall brand at top left: 「バスケまとめ」\nLarge date below: 「11/28」\nVery large main headline: 「試合結果」\nSecondary line in lime: 「当日のEFF」\nNext bold line in off-white: 「ポジション別TOP3」\nSmall scope tag: 「B.ONE・B.NEXT」\nBottom-left footer, legible and fully in frame: 「イラスト（AI生成）　イメージ」\n\nThe article is a November 28 daily results and official daily EFF ranking roundup, per league and position, not a season-average ranking or prediction. Matthew Wright was RANDOMLY chosen from the named players in the supplied frozen article; do not print his name, performance, points, game appearance, award or ranking anywhere in the image. TOP3 is an ARTICLE-SECTION heading, never a claim that the depicted player is the overall third-best player. No scores or individual statistics. The depicted action is merely illustrative, NOT a reconstruction of any actual moment. Do not use the previous reference thumbnail's player, name, 38 points, score, or date. All Japanese characters must be clean, exact and readable at thumbnail size. Keep roughly 5% outer safe margins; no clipping and no overlap between text and hands, face or ball.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_checked": "view_imageで確認した黒#151A18×ライム#CCF43B・太い見出し・インクとブラシの方針を使用。A-faison-ivory-v3.pngは指定場所に存在せず、使用しなかった。",
+      "qa_method": "生成画像を実際に目視。全文字と日付・TOP3、当日のEFFという限定、リーグ表示、顔の特徴、両手・腕・ボール、見切れ、注記を確認。個人名・個人成績・ロゴ・写真の使用がないことを確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-28T23:11:16.243889+00:00",
+  "publication_approved": false
+}
