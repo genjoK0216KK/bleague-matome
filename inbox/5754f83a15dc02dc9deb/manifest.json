@@ -1,0 +1,118 @@
+{
+  "id": "5754f83a15dc02dc9deb",
+  "article_path": "article-games-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "55731fd7b4e075f5c3676e007a2f42e1dfa524a7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c07a12a32e53bb8b01f9a12e167bd3a6300c91085991a4da9be0c4a22dcda7d2",
+  "last_observed_blob_sha": "55731fd7b4e075f5c3676e007a2f42e1dfa524a7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T10:08:02.028928+00:00",
+  "creation_event_id": "3a7f3ca28f4a03cb8802",
+  "event_blob_sha": "55731fd7b4e075f5c3676e007a2f42e1dfa524a7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5754f83a15dc02dc9deb/thumbnail.png",
+  "image_sha256": "b5b9c2853cc5904acc46f11b39363bf8f3c367df54bafe9c850eb2efcf99951c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "55731fd7b4e075f5c3676e007a2f42e1dfa524a7",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.29",
+      "試合結果",
+      "当日のEFF",
+      "一部公式記録は確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/source.html",
+        "role": "本文・見出し・日付・留保の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+        "git_blob_sha": "55731fd7b4e075f5c3676e007a2f42e1dfa524a7"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/source.txt",
+        "role": "本文の根拠（固定TXT）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで実見した承認済みスタイル参照。選手名・成績・日付は転用していない。"
+      },
+      {
+        "note": "本文の根拠は固定HTMLとTXTのみ。外部資料は実在選手の同定・容姿確認だけに使用。原稿は19:05 JST時点の試合状態で、岡山対FE名古屋は公式記録未確定、B.ONEのEFFと最高の手札は確定待ち。一部公式記録は確定待ち、と表示し、全試合確定を示唆していない。"
+      }
+    ],
+    "person_reference": {
+      "name": "神田 壮一郎",
+      "selection": "ランダム",
+      "selection_method": "本文の順位表に名前がある選手を重複除外し、secrets.choiceで1人を等確率抽選。記事は複数試合・複数部門の集計で、単一の主役選手を指定していないため。",
+      "candidate_pool": [
+        "坂本 亮雅",
+        "下田平 翔",
+        "山根 響",
+        "佐脇 考哉",
+        "神田 壮一郎",
+        "髙木 慎哉",
+        "中嶋 正尭",
+        "ジョーダン・ジャイルズ",
+        "サム・ティミンズ",
+        "ジェイコブ・コナー",
+        "ベルナルド・ダ・シルバ",
+        "ハイデン・コヴァル",
+        "マイク・エドワーズ"
+      ],
+      "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000380",
+      "official_photo_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/51000380_03.png",
+      "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/person-reference.png",
+      "official_photo_visually_inspected": true,
+      "observed_features": "短い黒髪、軽い分け目と控えめなうねり、耳周りの短い髪、卵形の輪郭、自然な眉、細めの目、口幅とあご先の小さなひげ。修正版で公式写真と照合した。",
+      "depiction": "実在する神田壮一郎選手のドリブル姿を手描きのインク画として表現。実際の試合場面を再現したものではない。",
+      "restrictions_checked": "画像に選手名・背番号・個人成績・出場や活躍の記述なし。チーム・リーグ・スポンサーのロゴなし。公式写真の貼付なし。イラスト（AI生成）とイメージの表示あり。"
+    },
+    "prompt": {
+      "initial": "Use case: illustration-story\nAsset type: Japanese basketball news article thumbnail, exactly ONE finished landscape PNG, 1792x1024 or 1920x1080, approximately 16:9, at least 1000 pixels wide.\n\nCreate a new, original thumbnail following the approved black-and-lime reference image already shown in this conversation. Use its visual language only: near-black #151A18 background, lime #CCF43B sweeping dry-brush ink, warm ivory bold Japanese typography, orange basketball, spare high-contrast editorial design. Do not copy the reference's player, name, stats, score, or date. Hand-drawn pen, ink and rough brush illustration, never photorealistic.\n\nSubject: Exactly one REAL player, Soichiro Kanda / 神田壮一郎, whose official B.LEAGUE profile photo has been visually provided in this conversation. Use that photo ONLY as a likeness guide; recreate him entirely as an ink illustration. His identifying features: young Japanese man, tall lean athletic build, broad shoulders, short dense black hair with wavy textured top loosely parted near the middle, close sides, oval face tapering to defined chin, straight thick eyebrows, narrow dark eyes, straight nose, broad natural mouth, small distinct black chin goatee below the lower lip, clean cheeks and no full beard. Retain his facial identity, not a generic athlete. His official likeness reference is https://www.bleague.jp/files/user/roster/2728/2026-27/51000380_03.png . No photograph may be pasted into the art.\n\nScene and composition: On the RIGHT half show Kanda in an energetic low driving dribble, torso leaning diagonally forward, three-quarter face clearly visible, eyes focused forward. A basketball is directly under his lowered right hand at about waist or upper thigh height; his other arm balances the movement with a relaxed open hand. Show his head, torso, arms, hands, and upper legs; only the legs below mid-thigh may naturally run beyond the bottom edge. Keep face, hands and ball entirely visible with generous margins. Plausible human anatomy, two arms, two hands, five fingers per hand. Use a plain sleeveless basketball jersey in ivory/black ink with a subtle lime edge; no name, no jersey number, no symbols, no team, league, sponsor, or clothing logos. A forceful diagonal lime brush stroke behind him gives movement. No other people, no stadium details, no scoreboards, no trophy, no photographic objects.\n\nOn the LEFT half, use a clear, oversized Japanese text block. Plenty of negative space. Keep all typography inside 5% safe margins. This is a general daily results / EFF roundup, NOT a player spotlight.\nRender exactly the following strings, with no extra text:\nTop left, modest white masthead: 「バスケまとめ」\nBelow it, clear medium date: 「2026.11.29」\nMain headline in huge ivory Japanese heavy gothic: 「試合結果」\nSecond headline in huge lime heavy gothic, on one line: 「当日のEFF」\nBelow the headline, a small but plainly legible ivory qualifier: 「一部公式記録は確定待ち」\nAt the bottom, inside a clean quiet safe margin: 「イラスト（AI生成）」 and 「イメージ」\n\nSource scope: the frozen article is titled 11/29 試合結果・当日のEFF. It is a roundup of several games and position-based stats. It contains some pending official records. Do not say all games are final, do not invent scores, do not add rankings, do not add a player's name or individual statistics. The player was randomly selected from names appearing in the frozen article, so the pose is a conceptual illustration, not a depiction or claim of an actual game moment, participation, achievement, decisive basket, or specific play. The exact labels イラスト（AI生成） and イメージ must be legible.\n\nQuality: beautiful crisp readable Japanese, careful strokes for 結果 / 当日 / 公式記録 / 確定待ち, bold composition, minimal elements, human likeness rather than photo realism. No logos. No copied official photo. No unlisted text.",
+      "correction": "Edit the FIRST attached image, the black/lime Japanese basketball thumbnail, once. The SECOND attached image is the official photo of the SAME real player, Soichiro Kanda (神田壮一郎), for identity reference only. Never paste the photograph into the output.\n\nMake only the following linked subject corrections while preserving the excellent black/ivory/lime hand-drawn ink style and all existing Japanese text EXACTLY:\n1. Correct the player's likeness to the SECOND image. His actual haircut is SHORT black hair, compact top with a modest loose off-center part, very short neat sides above the ears; NOT the large floppy waves and long hanging locks of the first image. Reduce hair height and volume substantially. Match his relatively soft oval face, broad mouth, natural straight eyebrows and small chin goatee. Preserve narrow dark eyes, clean cheeks, and no full beard. Do not exaggerate thick eyebrows or give him an angry superhero face. Athletic focused expression is fine. Draw him as a recognizable ink portrait of the official reference.\n2. Scale the entire player-and-ball illustration down to fit fully within the RIGHT half, with at least 45 px of clear space above the top of his hair, at least 45 px below the entire orange basketball, and at least 45 px to the right of his balancing hand. His lower legs may crop at the image edge, but head, both hands, and entire round ball must not be clipped or tangent to any edge. Keep the dynamic low driving dribble pose. Keep two anatomically plausible arms and five fingers on each hand.\n3. Preserve every existing text line in full and keep it clear of the player: バスケまとめ / 2026.11.29 / 試合結果 / 当日のEFF / 一部公式記録は確定待ち / イラスト（AI生成） / イメージ. Typography must remain large and readable, unchanged wording, no new text, no names, no individual scores or stats. Keep the exact AI disclosure.\nThe official photo is ONLY an identity guide. Do not add the photo's logos, letters, jersey number, or red uniform; keep the existing plain ivory/black illustrated uniform without any branding. No team or league logo. Conceptual illustration, not an actual game reconstruction. Keep approximately 16:9 landscape dimensions and at least 1000 pixels width. Produce exactly one corrected PNG.",
+      "correction_referenced_image_paths": [
+        "/Users/genjo/.codex/generated_images/01a226c6-a679-7433-a57e-831f94cc1871/exec-d6a4ae0b-26ed-43d7-9118-ba74bd79e294.png",
+        "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5754f83a15dc02dc9deb/person-reference.png"
+      ]
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a226c6-a679-7433-a57e-831f94cc1871/exec-e4a7bf06-82aa-4693-8f12-9633eaf618a5.png",
+      "output_dimensions": [
+        1672,
+        941
+      ],
+      "postprocessing": "なし。合格した生成PNGをそのままコピー。",
+      "qa_observations": {
+        "text_and_numbers": "最終画像を実見し7つの表示文字列を照合。日付2026.11.29、見出し試合結果・当日のEFFが固定原稿と一致。個人成績や追加の数値なし。",
+        "source_qualifiers": "最終画像に一部公式記録は確定待ちと明記され、固定原稿の留保を保持。イメージの表示で実際の場面の再現と断定していない。",
+        "likeness_or_no_named_person": "無名の架空選手扱いではなく、選出した神田壮一郎の公式写真と髪型・輪郭・眉・目・口・あごひげを目視比較。修正後の短髪と顔の特徴を確認。",
+        "layout": "最終画像を実見。見出し・注記に欠けや重なりなし。顔・頭髪・両手・ボール全体が画面内。両手の形と腕のつながりを確認。脚のみ意図的に下端でトリミング。1672x941、約16:9。",
+        "ai_label": "最終画像下部のイラスト（AI生成）とイメージを実見。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T10:11:36.238459+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,119 @@
+{
+  "id": "553bd1c75b95ebcaffb6",
+  "article_path": "article-results-one-next-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "4b9a709542d21f79fa07f7dd5f35a34e64d4d8cc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c07a12a32e53bb8b01f9a12e167bd3a6300c91085991a4da9be0c4a22dcda7d2",
+  "last_observed_blob_sha": "4b9a709542d21f79fa07f7dd5f35a34e64d4d8cc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/553bd1c75b95ebcaffb6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/553bd1c75b95ebcaffb6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T10:08:02.522614+00:00",
+  "creation_event_id": "63957074de95bb4d0d2c",
+  "event_blob_sha": "4b9a709542d21f79fa07f7dd5f35a34e64d4d8cc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/553bd1c75b95ebcaffb6/thumbnail.png",
+  "image_sha256": "01332b65067bdcbfea5dfb62416766297150cd95641bf9c989c02a4c05dfb689",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4b9a709542d21f79fa07f7dd5f35a34e64d4d8cc",
+    "text_lines": [
+      "バスケまとめ",
+      "11/29",
+      "試合結果",
+      "当日のEFF",
+      "一部記録は確定待ち",
+      "19:05時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/553bd1c75b95ebcaffb6/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+        "use": "記事内容・見出し・日付・留保の根拠。指定固定版のみ。",
+        "source_blob_sha": "4b9a709542d21f79fa07f7dd5f35a34e64d4d8cc"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/553bd1c75b95ebcaffb6/source.txt",
+        "use": "HTMLと照合した本文の根拠。各試合状態は2026-11-29 19:05 JST時点。B.ONE当日EFFと最高の手札は公式記録確定待ち、岡山対FE名古屋は開始・公式記録未確定。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで目視確認。黒×ライム、太い見出し、インクとブラシのスタイルだけを参照。過去記事の選手名・数値は不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイコブ・コナー",
+        "romanized_name": "Jacob Conner",
+        "selection": "ランダム",
+        "selection_reason": "記事は複数試合・複数選手の順位表で、単独の主役に絞れないため、本文に名前がある重複除去済み13選手から1人を無作為選出。",
+        "random_selection": {
+          "method": "本文に登場する重複除去済み13選手からsecrets.randbelowで1人をランダム選択",
+          "candidates": [
+            "坂本 亮雅",
+            "下田平 翔",
+            "山根 響",
+            "佐脇 考哉",
+            "神田 壮一郎",
+            "髙木 慎哉",
+            "中嶋 正尭",
+            "ジョーダン・ジャイルズ",
+            "サム・ティミンズ",
+            "ジェイコブ・コナー",
+            "ベルナルド・ダ・シルバ",
+            "ハイデン・コヴァル",
+            "マイク・エドワーズ"
+          ],
+          "selected_index": 9,
+          "selected_player": "ジェイコブ・コナー"
+        },
+        "official_profile_url": "https://veertien-basketball.jp/team/players/detail/id=60086?PlayerID=51000677",
+        "official_league_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000677",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026110420/files/user/roster/2726/2026-27/51000677_01.jpg",
+        "photo_inspected": true,
+        "inspection_method": "クラブ公式選手ページに掲載された本人写真を取得し、view_imageで目視確認。",
+        "observed_features": "短い濃茶の髪、白いヘッドバンド、濃い眉、明るい青灰色の目、まっすぐな鼻、口ひげから顎につながる整った短いフルビアード、面長で角のある顎、長い手足。",
+        "depiction": "本人の特徴を残した手描きインクのプレーイメージ。無地ユニフォーム・無地ヘッドバンド。公式写真の貼り付けなし。特定試合の実際の場面の再現ではない。",
+        "text_restriction_check": "名前・背番号・個人成績・出場や活躍の主張は画像に入れていない。外部資料は人物の実在と容姿確認だけに使用し、記事本文の根拠には使用していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: バスケまとめの日本語記事サムネイル。完成画像を1枚だけ生成。\nCanvas: 横長16:9、1792×1024前後または1920×1080以上のPNG。高解像度、文字の可読性を最優先。全面不透明。\nDesign: 背景は黒 #151A18。鮮烈なライム #CCF43B とアイボリー。手描きインク、荒いドライブラシ、限定色のスポーツ誌の表紙風。太い日本語ゴシック、少数の大きい要素。見てきた承認作例 B-culver-black-lime-v3 は配色・インク画・タイポの参考のみ。作例の選手・ポーズ・名前・数字は流用しない。\nComposition: 左55%に見出し。右45%に実在選手1人がボールを運びながら前進するダイナミックな3/4ビュー。顔と両手とボールは完全に画面内。頭・手・ボールを文字に重ねない。人物は膝上で自然にフレーミング。背後に斜めのライムの大きなブラシストローク。コートの細部、観客、スコアボード、ゴールは描かない。\nPerson: 必ず実在するバスケットボール選手 Jacob Conner（ジェイコブ・コナー）本人の識別可能な手描きイラストを描く。公式クラブプロフィール写真を目視済み。写真は容姿の参照だけで、画像内への貼付・写真風への再現は不可。人物像は、若い成人男性、長身で手足が長くスリムな筋肉質、明るい肌、短くやや波打つ濃い茶色の髪、頭頂は少し立っており、幅のある無地の白いヘッドバンド、明るい青灰色の目、濃い直線気味の眉、まっすぐな鼻、面長で角のある顎、口ひげと顎から側面につながる濃い短い整ったフルビアード、髪とひげは黒茶。耳がやや目立つ。写真での顔の特徴を維持し、架空の別選手にしない。\nAction: ドライブ中に胸下でボールを両手で保持して体をひねる、一般的なプレーのイメージ。ひじを自然に曲げ、各手は自然な5本指、ボールの両側をつかむ。特定試合の決定的場面の再現ではない。顔は見える3/4向き。写真そっくりの質感ではなく大胆な黒線とアイボリーの陰影、手描きのハッチング。\nClothing: 無地の濃色ユニフォーム、白い縁取り、小さくオレンジのアクセントは可。胸やヘッドバンドに文字・番号・チームロゴ・リーグロゴ・メーカーやスポンサーのマークを一切入れない。ボールは人物が持つオレンジ色の小道具で、無地。\nText, render EXACTLY these strings, with no additional words/numbers:\n1. 左上、小さめに「バスケまとめ」\n2. 左上〜中段、大きなライムの数字「11/29」\n3. 左中央、最も太く大きいアイボリーの日本語「試合結果」\n4. その下、十分大きく「当日のEFF」\n5. 左下、読みやすい細めの文字「一部記録は確定待ち」\n6. その下、やや小さく「19:05時点」\n7. 画面下端から十分離したフッターに「イラスト（AI生成）」\n8. その右に「イメージ」\nContent constraints: 本文固定版の見出し・時点と留保だけを使う。全試合終了・全記録確定とは表現しない。選手は複数比較の記事からランダム選出されたイメージ役なので、選手名、背番号、個人成績、活躍、出場、勝利を文字で一切述べない。試合スコアも載せない。本文に未確定の公式記録があるので留保は必須。\nLayout constraints: 文字はすべて誤字なく、字欠けなし、日本語が自然に正しく判読できる。四辺に安全余白5%、最下部ラベルも画面内に収める。見出しと人物が干渉しない。AI生成表記は小さすぎず明瞭に。全体は力強く洗練された編集デザイン。",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "original_output_path": "/Users/genjo/.codex/generated_images/01a226c9-e90f-75c2-b7aa-8954fc433dea/exec-a8d4c159-6b87-42c0-810c-8e8f71b0ae9c.png",
+      "saved_output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/553bd1c75b95ebcaffb6/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "01332b65067bdcbfea5dfb62416766297150cd95641bf9c989c02a4c05dfb689",
+      "visual_inspection": "内蔵画像生成ツールの実出力画像を目視確認。",
+      "qa_observations": {
+        "text_and_numbers": "全8テキスト、11/29、19:05、EFFを目視で照合。選手名・個人成績・試合スコアの追加なし。",
+        "source_qualifiers": "一部記録は確定待ち、19:05時点の表記を実画像で確認。全試合・全記録確定の断定なし。イメージ表記あり。",
+        "likeness_or_no_named_person": "選出した実在選手の白いヘッドバンド、髪、目鼻、輪郭、濃い口ひげ・顎ひげが公式写真の特徴に対応。架空の別人ではなく本人を参照したイラスト。",
+        "layout": "横長約16:9。太い日本語見出しと人物が干渉しない。文字・顔・両手・ボールの見切れなし。両手の指とボール保持に明らかな破綻なし。下半身は意図したフレーミング。チーム・リーグ・メーカー・スポンサーのロゴや文字なし。",
+        "ai_label": "イラスト（AI生成）とイメージが下部に明瞭に表示。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T10:14:27.082860+00:00",
+  "publication_approved": false
+}
