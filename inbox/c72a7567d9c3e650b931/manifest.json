@@ -1,0 +1,104 @@
+{
+  "id": "c72a7567d9c3e650b931",
+  "article_path": "article-games-20261130.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261130.html",
+  "source_commit": "",
+  "source_blob_sha": "e2b6043bddb8ab7cfa87ca19e3de8892f37feb7a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fc4ea69e2ef54260b39385099e627f7c226ba0d6be0ff8dbc3ac35be351595ee",
+  "last_observed_blob_sha": "e2b6043bddb8ab7cfa87ca19e3de8892f37feb7a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c72a7567d9c3e650b931/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c72a7567d9c3e650b931/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T17:39:51.994403+00:00",
+  "creation_event_id": "c057816517ad1614c960",
+  "event_blob_sha": "e2b6043bddb8ab7cfa87ca19e3de8892f37feb7a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c72a7567d9c3e650b931/thumbnail.png",
+  "image_sha256": "92e18c6d2c06e0b24a5421c5aaf29b82a60ab1680da526b0c2e4b15a19cccc3a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e2b6043bddb8ab7cfa87ca19e3de8892f37feb7a",
+    "text_lines": [
+      "バスケまとめ",
+      "11/30 試合予定",
+      "岡山",
+      "vs FE名古屋",
+      "B.ONE｜12:35 開始予定",
+      "公式記録の確定待ち",
+      "2026.11.30 02:39 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261130.html",
+        "source_blob_sha": "e2b6043bddb8ab7cfa87ca19e3de8892f37feb7a"
+      },
+      {
+        "role": "article_content_only",
+        "path": "source.txt",
+        "as_of": "2026-11-30 02:39 JST",
+        "qualifiers": "試合前。全試合の公式記録確定待ち。ベスト5・TOP3・出場・成績の確定を主張しない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png"
+      },
+      {
+        "role": "current_roster_for_random_person_only",
+        "url": "https://tryhoop.com/team/players/"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "url": "https://tryhoop.com/team/players/detail/id=47406?PlayerID=8522"
+      },
+      {
+        "role": "official_portrait_viewed_not_embedded",
+        "url": "https://tryhoop.com/files/rcms_conv_webp/files/user/sow_cherif_hp_main.png_1789350699.webp?v=1789352071"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ソウ シェリフ（Cherif Sow）",
+        "team": "トライフープ岡山",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名・個人の主役がないため、本文の掲載チームの現役選手から選択。",
+        "selection_method": "Python random.Random('c72a7567d9c3e650b931')。本文順の ['岡山','FE名古屋'] から choice で岡山を抽選し、公式選手一覧の掲載順14名から randrange(14)=6（0始まり）を抽選。",
+        "roster_candidates_in_order": [
+          "内山 晴輝",
+          "レイナルド・ガルシア",
+          "佐野 悠星",
+          "秋山 熙",
+          "笠井 康平",
+          "若狭 功希",
+          "ソウ シェリフ",
+          "フォファナ ママドゥ",
+          "向井 祐介",
+          "横川 俊樹",
+          "キャメロン・ジャクソン",
+          "中村 瑞稀",
+          "ジョシュ・スコット",
+          "横山 悠人"
+        ],
+        "reference_source": "https://tryhoop.com/team/players/detail/id=47406?PlayerID=8522",
+        "reference_image": "https://tryhoop.com/files/rcms_conv_webp/files/user/sow_cherif_hp_main.png_1789350699.webp?v=1789352071",
+        "appearance_observed": "公式写真をview_imageで確認。非常に短い黒髪、高く丸い額、縦長の輪郭、やや伏し目がちな目、幅のある鼻、厚めの唇、短い口ひげ・顎ひげ、長い首と引き締まった腕。生成画像でも顔・髪型・ひげ・体格の特徴を目視照合。",
+        "image_usage": "写真の貼り付けなし。無地の青いユニフォームでボールを構えて切り込む手描きのイメージ。実際の対戦の場面再現ではない。選手名・成績・出場・活躍の文字表記なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 2048 x 1152 pixels, about 16:9.\n\nArticle copy must be limited to these verified frozen-source facts: November 30, 2026; B.ONE scheduled matchup Okayama versus FE Nagoya; 12:35 planned start; pregame as of 2026-11-30 02:39 JST; official records and resulting rankings remain unconfirmed. Do not invent scores, rankings, a best five, appearances, performance, or a decisive moment.\n\nArt direction: approved \"バスケまとめ\" visual language: near-black #151A18 background, electric lime #CCF43B brush accents, warm ivory extra-bold Japanese typography; expressive hand-drawn ink contours, visible dry-brush texture and sparse paint spatter, high contrast, only a few strong visual elements. This is visibly an editorial illustration, not photography or a photoreal rendering. Keep the face readable and not crushed into black shadow. Do not reuse any names, statistics or dates from previous style images.\n\nOnly one human: the REAL active basketball player Cherif Sow (ソウ シェリフ), selected randomly from the official Tryhoop Okayama roster, strictly as an illustrative model. His official portrait was inspected: https://tryhoop.com/team/players/detail/id=47406?PlayerID=8522 ; portrait https://tryhoop.com/files/rcms_conv_webp/files/user/sow_cherif_hp_main.png_1789350699.webp?v=1789352071 .\nPreserve the observed likeness: very close-cropped nearly shaved black hair, high rounded forehead, elongated oval face narrowing at the jaw, slightly hooded almond eyes, broad flat-tipped nose, full lips, short sparse mustache, short dark chin beard along the lower chin, dark brown skin, long neck, lean muscular arms and tall slender athletic build. This must be a drawn likeness of this specific real player, never a generic invented athlete. Use the photo only to understand appearance; never paste the photo or reuse its pose.\n\nComposition: left 56 percent is spacious, dominant typography. Right 44 percent is a large dynamic three-quarter illustration of Sow pivoting into a drive, torso turning left, both hands securely gathering a single orange basketball at waist/chest level, looking into the play to the left. Show the head, both hands, ball and torso clearly. Angle the body and use a diagonal lime brush sweep behind him for motion. Dark royal-blue plain basketball jersey, restrained orange edging, no lettering, number, logos or sponsors. No other players, no opponent, no scoreboard, no venue-specific scene, no hoop required. This is an imagined generic basketball movement, NOT a reconstruction of the featured game and NOT a claim that he plays on this date. Natural coherent anatomy, five fingers per hand, no merged or duplicated limbs. Keep the entire ball, face and hands inside frame, with at least 5 percent safe margin around all text.\n\nRender ONLY the following exact text, with clear Japanese glyphs:\nTop-left small brand: \"バスケまとめ\"\nNext line medium: \"11/30 試合予定\"\nMain left headline in TWO large lines: \"岡山\" then \"vs FE名古屋\"\nBelow headline: \"B.ONE｜12:35 開始予定\"\nProminent lime strip with dark lettering: \"公式記録の確定待ち\"\nSmall but readable line beneath: \"2026.11.30 02:39 JST時点\"\nBottom-left readable label: \"イラスト（AI生成）\"\nNext to that label: \"イメージ\"\n\nNo player name anywhere. No performance claims, attendance claims, scores, extra statistics or text. Do not write \"成績をもとにしたイメージ\", since this is a random-player image without confirmed results. Do not add a team logo, league logo, sponsor logo, photo, official mark, watermark, or any other typography. Output one polished complete thumbnail.",
+    "generator": "内蔵 image_gen.imagegen / 初回生成1回 / 修正0回 / PNGをそのままコピー。API・CLI生成・外部送信・ready実行なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T17:42:57.531622+00:00",
+  "publication_approved": false
+}
