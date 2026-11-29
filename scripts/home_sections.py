@@ -419,12 +419,16 @@ def past_and_eff_c(root, rows, now):
 # ------------------------------------------------------------- まとめ
 
 def home(root, articles, news, matome, x_list_url='', now=None, variant=None):
+    # 11/29 検索対策：どの並びでもトップの先頭に h1 を1つだけ置く（チャッピー検品の指摘）
+    return HOME_H1 + _home_body(root, articles, news, matome, x_list_url, now, variant)
+
+
+def _home_body(root, articles, news, matome, x_list_url='', now=None, variant=None):
     now = now or datetime.now(preview_data.JST)
     variant = variant or HOME_VARIANT
     if variant == 'C':
         rows = browse_ui.summaries(root, now)
-        # 11/29 検索対策：トップに h1 が無かったので、サイト名と探される言葉の h1 を先頭に置く
-        return (HOME_H1 + today_block_c(root, articles, now, rows) + recent_articles_c(articles, now)
+        return (today_block_c(root, articles, now, rows) + recent_articles_c(articles, now)
                 + past_and_eff_c(root, rows, now) + updates_feed(news, matome, x_list_url))
     if variant in OWN_NAMES:
         rows = browse_ui.summaries(root, now)
