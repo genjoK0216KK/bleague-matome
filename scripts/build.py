@@ -960,7 +960,8 @@ def write_sitemap():
     pages = site_pages()
     today = datetime.now(JST).strftime("%Y-%m-%d")
     urls = "\n".join(
-        f"  <url><loc>{SITE_URL}{p}</loc><lastmod>{today}</lastmod></url>"
+        # 11/29 トップは canonical と同じ「/」で載せる（グーちゃん検品 GOO-137）
+        f"  <url><loc>{SITE_URL}{'' if p == 'index.html' else p}</loc><lastmod>{today}</lastmod></url>"
         for p in pages
     )
     content = (
