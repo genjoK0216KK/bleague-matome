@@ -183,6 +183,7 @@ def updates_feed(news, matome, x_list_url=''):
 #   'B'       : 今日のバスケまとめ → 編集部の記事 → 実績EFFは1行リンク → 公式更新 → 試合
 #   'C'       : 今日のバスケまとめ（最新記事の見出し・要点・読むリンク → 試合1行 → 取得失敗1行＋詳細展開）
 #               → 最近の記事 → 前日以前の試合・実績EFF（折りたたみ）→ 公式更新
+HOME_H1 = '<h1 class="home-h1">バスケまとめ｜Bリーグの試合結果・速報・移籍情報</h1>'
 HOME_VARIANT = 'C'  # 10/22 04:10 本人承認「公開して」により案Cを公開（旧の並びは 'current' で再現可）
 OWN_NAMES = {'A': 'バスケ深掘り', 'B': '編集部の記事'}
 WEEKDAYS = '月火水木金土日'
@@ -422,7 +423,8 @@ def home(root, articles, news, matome, x_list_url='', now=None, variant=None):
     variant = variant or HOME_VARIANT
     if variant == 'C':
         rows = browse_ui.summaries(root, now)
-        return (today_block_c(root, articles, now, rows) + recent_articles_c(articles, now)
+        # 11/29 検索対策：トップに h1 が無かったので、サイト名と探される言葉の h1 を先頭に置く
+        return (HOME_H1 + today_block_c(root, articles, now, rows) + recent_articles_c(articles, now)
                 + past_and_eff_c(root, rows, now) + updates_feed(news, matome, x_list_url))
     if variant in OWN_NAMES:
         rows = browse_ui.summaries(root, now)
