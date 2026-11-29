@@ -1,0 +1,79 @@
+{
+  "id": "0b4862e1246717d8234a",
+  "article_path": "article-results-one-next-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "1698c030911a4a95618f88bd1b3e52d72fc92994",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "938957fb6087c5b50534298306071444f8d5c2a3ec0a16b631e2b0c141177ee8",
+  "last_observed_blob_sha": "1698c030911a4a95618f88bd1b3e52d72fc92994",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b4862e1246717d8234a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b4862e1246717d8234a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T12:03:17.665768+00:00",
+  "creation_event_id": "70a507a80582995feac9",
+  "event_blob_sha": "1698c030911a4a95618f88bd1b3e52d72fc92994",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0b4862e1246717d8234a/thumbnail.png",
+  "image_sha256": "73b41d9038c8140fbacfb14668576e6e89e88a53696cae28cb8679e58d0d4a97",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1698c030911a4a95618f88bd1b3e52d72fc92994",
+    "text_lines": [
+      "バスケまとめ",
+      "11/29　B.ONE / B.NEXT",
+      "試合結果",
+      "当日のEFF TOP3",
+      "リーグ別・ポジション別",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b4862e1246717d8234a/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261129.html",
+        "source_blob_sha": "1698c030911a4a95618f88bd1b3e52d72fc92994",
+        "usage": "本文の根拠。2026年11月29日の試合結果と当日の公式EFF・リーグ別／ポジション別TOP3。公開記事の本文は参照せず、固定原稿のみ使用。保存直前にもSHA一致を確認。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b4862e1246717d8234a/source.txt",
+        "usage": "本文の根拠と注記の確認。B.PREMIERはこの日試合なし。TOP3は今季平均・予想ではなく当日の公式EFF。画像に個人成績・順位・カード点数を載せない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い日本語見出し、インク／ブラシの作風のみ参照。旧選手・日付・得点・試合スコアは引き継がない。"
+      },
+      {
+        "type": "official_person_profile",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=45951",
+        "image_url": "https://www.bleague.jp/files/user/roster/2487/2026-27/45951_03.png",
+        "usage": "下田平翔の本人確認と容姿参照のみ。公式写真をダウンロードしview_imageで実見。公式ページ上の成績は画像本文の根拠に使用しない。写真そのものは成果物へ貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "下田平 翔",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=45951",
+        "official_image": "https://www.bleague.jp/files/user/roster/2487/2026-27/45951_03.png",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・選手を並列に扱う総括記事で単独の主役を絞れないため、本文の成績表に名前が出る選手を優先して抽選。",
+        "selection_method": "source.htmlのstrong要素から出現順で重複除去した27選手を候補とし、Python random.Random('0b4862e1246717d8234a').choice(candidates)で選出（0始まり15番目）。",
+        "observed_features": "栗色のやや長いセンターパートと波打つ前髪、滑らかな卵形の輪郭、先が丸い顎、まっすぐな眉、横長の目、まっすぐで先の丸い鼻、ひげなし、厚めの唇と笑顔、がっしりした肩。",
+        "illustration": "1名。公式写真と照合した顔・髪を手描きのインク表現に変換。無地のアイボリーのユニフォームとオレンジの縁取りでドリブルするイメージ。選手名・背番号・個人成績・出場／活躍の記述なし。チーム／リーグロゴ、スポンサー文字、公式写真の貼り付けなし。実試合の場面再現ではない。"
+      }
+    ],
+    "prompt": "Use case: style-transfer, identity-preserve.\nEdit the supplied approved basketball thumbnail template (reference image 1) into exactly ONE finished thumbnail for a different article. Output a landscape PNG, 1920x1080 or an equivalent approximately 16:9 resolution with width at least 1000 pixels. This is a new article version of the supplied style template; replace ALL old text and its player. Reference image 2 is the official portrait of real professional basketball player Sho Shimodaira (下田平 翔), ONLY for facial identity and body proportions. Do not paste or reproduce the photograph.\nKeep the visual language of image 1: near-black #151A18 background, acid-lime #CCF43B dry-brush swooshes, warm ivory type, expressive hand-drawn ink strokes, striking Japanese sports editorial composition, few elements. All illustration, never photorealistic.\n\nSubject: ONE real person, Sho Shimodaira, as a recognizable drawn athlete. Preserve the observed official portrait likeness: young adult Japanese man, thick medium-length chestnut brown hair with a center part and soft wavy curtain fringe, exposed center of forehead, sides reaching upper ears, broad smooth oval face tapering to a softly rounded chin, straight dark eyebrows, narrow almond-shaped brown eyes, straight nose with a rounded tip, clean-shaven, medium-full lips, strong athletic shoulders. Do not invent a different face, buzz cut, beard or tattoos.\nDraw him on the RIGHT 44% of the canvas in an energetic low dribbling drive, chest angled three-quarter towards the viewer, knees bent, torso leaning forward; one hand controls one orange basketball at hip/knee height with anatomically natural spread fingers, the other arm balances. Keep the face large and clear and both hands entirely visible. Use a plain ivory basketball jersey and shorts with slim orange trim, absolutely no writing, numbers, logo, sponsor marks or league marks. Bold ink shading and warm ivory brush highlights, restrained natural warmth in face, chestnut hair. Keep limbs coherent. Cropping at lower thighs is acceptable; do not crop face or hands. Abstract lime diagonal movement brush behind him, no other people, no photographic arena and no real match reconstruction.\n\nLEFT 56% is clear, high-contrast, strong Japanese typography. Keep at least 65px outer safe margin at 1920px width. Exact text only, with correct Japanese characters:\nSmall brand at upper left: 「バスケまとめ」\nDate/league strip: 「11/29　B.ONE / B.NEXT」\nLargest bold ivory headline: 「試合結果」\nSecond strong lime headline: 「当日のEFF TOP3」\nSmaller ivory qualifier directly below: 「リーグ別・ポジション別」\nAt bottom left, readable ivory caption, clear of all brush/noise: 「イラスト（AI生成）　イメージ」\nNo other text. Do NOT draw quotation brackets. All text must be easy to read at thumbnail size. Give 試合結果 the largest text hierarchy. Use crisp heavy Japanese gothic with some brush energy, NOT distorted or broken letterforms. The qualifier must visibly apply to TOP3. Footer should be at least 28px at requested size.\n\nEditorial constraints: the article is a daily collection of results and official EFF rankings, not a report focused on this player. This player was randomly selected from names in the frozen article; do NOT write his name, personal stats, appearances, awards or performance, and do NOT suggest this is an actual documented scene from 11/29. The image is illustrative. Do not carry over any content from the approved reference, particularly its old date, player name, 38 points or game score. Do not add fantasy-card points, team logos, league logos, watermarks or any extra badges. Only one orange ball as the player's prop. Produce one clean, polished finished thumbnail.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 initial generation, 0 correction generations; approved style template edit plus official portrait as likeness reference; no API/CLI fallback",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T12:11:36.883693+00:00",
+  "publication_approved": false
+}

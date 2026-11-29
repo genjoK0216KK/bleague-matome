@@ -1,0 +1,95 @@
+{
+  "id": "58d86e0fff5fc9b7492c",
+  "article_path": "article-games-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "fd58df11f4e0578a4963f41668b90d954480c5ac",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "938957fb6087c5b50534298306071444f8d5c2a3ec0a16b631e2b0c141177ee8",
+  "last_observed_blob_sha": "fd58df11f4e0578a4963f41668b90d954480c5ac",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/58d86e0fff5fc9b7492c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/58d86e0fff5fc9b7492c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T12:03:17.141653+00:00",
+  "creation_event_id": "bb4cf9c7a8db3eb46141",
+  "event_blob_sha": "fd58df11f4e0578a4963f41668b90d954480c5ac",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/58d86e0fff5fc9b7492c/thumbnail.png",
+  "image_sha256": "ed40c090d36053672fe9e79906430cfc41be11d04cef29e4c2b94b8a70a88a7e",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "fd58df11f4e0578a4963f41668b90d954480c5ac",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.29",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/58d86e0fff5fc9b7492c/source.html",
+        "role": "固定原稿・本文内容の根拠",
+        "article_url": "https://basuke-matome.jp/article-games-20261129.html",
+        "used_for": [
+          "記事名",
+          "試合日2026.11.29",
+          "当日のEFF・ポジション別TOP3",
+          "選手名の抽選母集団"
+        ],
+        "verification": "保存直前にHTMLのGit blob形式SHA-1を標準ライブラリで再計算し指定値と一致。git操作なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/58d86e0fff5fc9b7492c/source.txt",
+        "role": "固定原稿・本文内容の根拠",
+        "used_for": [
+          "見出しの意味と日付の照合",
+          "留保の確認"
+        ],
+        "qualifiers_preserved": "当日・公式EFF・リーグ別ポジション別の集計。今季平均や予想ではない。個人の成績、出場、活躍、勝敗、最高の手札の点数は画像に記載していない。実試合場面ではなくイメージと明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品手順"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照",
+        "verification": "view_imageで実画像を確認。黒・ライム・太い日本語・手描きのインクとブラシのみ参照。他記事の選手・日付・成績は転用していない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=30441",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/30441_03.png",
+        "role": "公式プロフィール写真による容姿確認のみ",
+        "verification": "公式HTML内のkvPlayer3Srcから画像URLを確認し、写真をダウンロードしてview_imageで実確認。画像内の記事情報には使用せず、公式写真を貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "髙木 慎哉",
+        "selection": "ランダム",
+        "selection_reason": "複数試合と複数選手を同じ形式で扱う日次結果記事で、本文の主役を1人に絞れないため。",
+        "selection_method": "固定HTMLのsection#game-eff内のstrong要素から登場順に重複除去した27名を母集団に、Python random.Random('58d86e0fff5fc9b7492c').choiceで選出。",
+        "reference_source": "B.LEAGUE公式 髙木慎哉 選手プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=30441",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/30441_03.png",
+        "observed_likeness": "中央付近で分けた長めの暗褐色の前髪、短く整えたサイド、ひげなし、卵形から顎へ絞られる輪郭、太い眉、切れ長の目、通った鼻を公式写真と生成画像で照合。",
+        "depiction": "1人のドリブル姿。白系無地のユニフォームと黒い半袖インナー。顔の特徴を寄せた手描きイラスト。実際の11/29のプレーを再現したとは表現していない。",
+        "text_restriction": "選手名・背番号・チーム名・個人成績・出場や活躍の主張なし。注記は「イラスト（AI生成）」「イメージ」。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story / editorial sports thumbnail.\nCreate exactly ONE finished original Japanese basketball article thumbnail, landscape 16:9, 1792x1024 or wider 16:9 if supported, at least 1000 pixels wide. Opaque background.\nArticle facts allowed for text ONLY: fixed article dated 2026.11.29, daily game results and that day's official EFF, position-by-position TOP3. This is a roundup with no single featured player.\n\nSubject: the REAL Japanese professional basketball player Shinya Takagi (髙木慎哉), selected at random from players named in this roundup. Draw him as a strongly hand-drawn ink illustration, not a fictional or generic athlete. Likeness observations from his current B.LEAGUE official portrait (https://www.bleague.jp/roster_detail/?PlayerID=30441 and official portrait https://www.bleague.jp/files/user/roster/2728/2026-27/30441_03.png): young Japanese adult man, athletic muscular but lean guard, clean-shaven, smooth oval face tapering to a defined angular jaw and relatively small rounded chin, straight thick eyebrows, dark almond-shaped eyes, a straight medium nose and well-defined gently smiling lips. Distinctive dark brown nearly black straight hair, longer top with a middle/near-middle part, swept curtain fringe with warm brown tips falling to the temples, short neat sides, both ears visible. Preserve those identity cues in the illustrated face; do not replace him with a spiky-haired, bearded, or Western player. Let his face be clearly readable, front three-quarter view, focused natural expression.\nAction: a fresh dynamic low driving dribble pose, torso leaning forward and slightly towards the viewer, one hand naturally contacting the top/side of an orange basketball at hip/knee level, the other arm naturally bent for balance. Frame from head through upper legs. Keep his complete head, both hands, and the entire ball inside the canvas. Anatomically sound two arms, two hands with five digits each. A plain light/ivory basketball kit and black short-sleeve undershirt; no logos, numbers, letters, sponsors or badges anywhere on clothing. This is an imagined editorial illustration, not a recreation or assertion of an actual play from 11/29. Draw exactly one person.\n\nVisual style: premium bold Japanese sports editorial, coarse expressive black ink strokes, visible hand-painted brush edges, limited monochrome portrait, rough hatching, dramatic lime brush accents, generous negative space, very few elements. Approved visual direction is black #151A18 and acid lime #CCF43B with warm ivory type; only the ball is orange. No photograph textures or photorealism, no photographic cutout, no anime style. Background dark charcoal with one broad diagonal lime brush swoosh behind the player. Figure dominates right 44%; typography occupies left 54%, never obscured by figure or brush. Composition should feel fast and energetic. Clear safe margin at least 5% on all sides for typography.\n\nRender EXACT text, carefully with correct Japanese glyphs:\nTop left small masthead: \"バスケまとめ\"\nBelow masthead small date: \"2026.11.29\"\nLeft center enormous heavy condensed Japanese headline in warm ivory: \"試合結果\"\nNext line very large bold lime headline: \"当日のEFF\"\nBelow, smaller but clearly readable ivory: \"ポジション別TOP3\"\nBottom left on clean dark area, fully legible: \"イラスト（AI生成）\"\nBeside that note: \"イメージ\"\n\nOnly those seven text strings may appear. No athlete name, team name, jersey number, personal statistic, game score, winner claim or performance claim. Do not carry over names, scores or text from any other thumbnail. No team/league logos, no official photos, no watermark. Make Japanese text crisp and correctly spelled, each line fully inside the canvas. The date is November 29, 2026.\n\nSINGLE ALLOWED REVISION\nEdit this existing basketball thumbnail for a single layout correction. Keep its visual design, exact seven Japanese text strings, black #151A18 / lime #CCF43B / ivory palette, orange ball, expressive ink illustration, and the same real player Shinya Takagi's facial identity and distinctive center-parted dark brown curtain hair. No new information or objects. Opaque landscape approx 16:9, at least 1000 pixels wide.\n\nOnly correct cropping and edge clearance: reduce the illustrated player and ball together to about 84% of their current size, and reposition the entire figure within the right half so that the complete top of his hair has at least 55 px clear dark background above it, his rightmost elbow has at least 55 px of background to the right edge, and both entire hands and the whole basketball have at least 45 px clearance from all edges. A natural intentional lower-thigh crop at the bottom is acceptable; do NOT crop head, arms, hands, elbows or ball. Preserve the same forward driving-dribble pose and anatomically correct hands. Keep the athlete separate from the headline and subheading.\n\nGive the typography 45 px or more of left margin and the footer 40 px or more of bottom margin, and otherwise preserve the typesetting hierarchy and all words verbatim:\n\"バスケまとめ\"\n\"2026.11.29\"\n\"試合結果\"\n\"当日のEFF\"\n\"ポジション別TOP3\"\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nNo extra words. No player name, jersey numbers, scores, personal stats, logos, sponsors, photorealism or photo cutouts. Do not change the wording or misrender the Japanese glyphs. Deliver exactly one revised image.",
+    "generator": "OpenAI built-in image_gen.imagegen only; 1 initial generation + 1 layout correction. Final source: /Users/genjo/.codex/generated_images/01a22730-2b12-7110-a3e2-fdf1523dd9f8/exec-55e2cd49-6e5f-435f-96cb-c3ea44b169d0.png. Saved without image processing as generated.png; PNG 1671x941; SHA-256 ed40c090d36053672fe9e79906430cfc41be11d04cef29e4c2b94b8a70a88a7e. Initial image rejected for head/elbow cropping; final image visually inspected and passed.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T12:08:26.653013+00:00",
+  "publication_approved": false
+}
