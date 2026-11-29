@@ -18,9 +18,6 @@ class GamesLine(unittest.TestCase):
         self.assertNotIn('試合の詳細', html)
 
 
-if __name__ == '__main__':
-    unittest.main()
-
 
 class HomeH1(unittest.TestCase):
     """11/29 検索対策：トップの h1 はちょうど1つ（GOO-137）。"""
@@ -41,3 +38,7 @@ class HomeH1(unittest.TestCase):
         import inspect
         src = inspect.getsource(home_sections._home_body)
         self.assertNotIn('<h1', src)
+
+
+if __name__ == '__main__':
+    unittest.main()
