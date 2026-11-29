@@ -1,0 +1,130 @@
+{
+  "id": "41562ef0e649a5cdab51",
+  "article_path": "article-results-one-next-20261130.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261130.html",
+  "source_commit": "",
+  "source_blob_sha": "26509cc3f14dbd40e91e322db5e4364fd751a834",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "557bf919f8cfbffe80cd6d43ee288171aaeea8ff31b58979adebc654d1be6404",
+  "last_observed_blob_sha": "26509cc3f14dbd40e91e322db5e4364fd751a834",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/41562ef0e649a5cdab51/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/41562ef0e649a5cdab51/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T20:43:30.471882+00:00",
+  "creation_event_id": "07c73b50d37595a03b80",
+  "event_blob_sha": "26509cc3f14dbd40e91e322db5e4364fd751a834",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/41562ef0e649a5cdab51/thumbnail.png",
+  "image_sha256": "00b0cf5066e674b0f37511cc22d58363dff014106f8cceb86a6c756d00231587",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "26509cc3f14dbd40e91e322db5e4364fd751a834",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.30｜B.ONE",
+      "今季平均EFFで選ぶ",
+      "登録選手の",
+      "ベスト5",
+      "試合前の選出／出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/41562ef0e649a5cdab51/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261130.html",
+        "used_for": "本文の根拠。対象日2026-11-30、B.ONE、試合前の登録選手を今季平均EFFで選ぶベスト5。出場確定を示す選出ではなく、当日の公式記録は確定待ち。本文内容の追加根拠に外部ページは使用しない。",
+        "blob_sha_verified": true
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/41562ef0e649a5cdab51/source.txt",
+        "used_for": "固定HTMLと照合した本文。画像の見出しと留保の根拠。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "used_for": "生成・目視検品・承認済みの作風。人物のランダム選出、注記、ready非実行は今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true,
+        "used_for": "黒#151A18×ライム#CCF43B、太い日本語見出し、インク・ブラシのイラスト。選手名・成績・日付は転用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.fightingeagles.jp/team/players/detail/id=17168?PlayerID=51000500",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026113004/files/user/roster/717/2026-27/51000500_01.jpg",
+        "used_for": "フランシス・ロペスの容姿のみ。公式写真を貼り付けず、人物をイラスト化。外部の成績・試合情報は画像に使用していない。",
+        "visually_inspected": true
+      },
+      {
+        "type": "workflow_context",
+        "url": "https://app.notion.com/p/3fea07aafd1281bba76cd2e781ec5953",
+        "used_for": "制作担当・承認済み作風の案件文脈のみ。記事本文の根拠には使用していない。外部への追記・送信は行っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "フランシス・ロペス",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する10選手からPython secrets.choiceで1人を抽選。出力はフランシス・ロペス。本文は複数選手の同等の比較であり単独の主役を選定しない。",
+        "candidate_pool": [
+          "レイナルド・ガルシア",
+          "保岡 龍斗",
+          "フランシス・ロペス",
+          "ジョシュ・スコット",
+          "キャメロン・ジャクソン",
+          "平松 克樹",
+          "杉本 天昇",
+          "フォファナ ママドゥ",
+          "トレス・ティンクル",
+          "マックス・フィードラー"
+        ],
+        "reference_url": "https://www.fightingeagles.jp/team/players/detail/id=17168?PlayerID=51000500",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026113004/files/user/roster/717/2026-27/51000500_01.jpg",
+        "reference_local_path": "/tmp/41562ef0e649a5cdab51-francis-lopez-official.jpg",
+        "observed_features": "細かい黒い縮れ毛と額へ落ちる毛束、太い眉、横長の目、幅のある鼻、厚めの唇、広めの輪郭、薄いひげ。修正で太すぎる毛束を細かくし、口元と輪郭を公式写真に寄せた。",
+        "depiction": "両手でボールを保持して前へ切り込むプレーのイメージ。実際の試合場面の再現ではない。画像に氏名・背番号・個人成績・出場や活躍の断定はない。ユニフォームはロゴ・スポンサー・番号のない架空の無地デザイン。",
+        "likeness_visually_checked": true
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1792x1024 or preferably 1920x1080 / 1536x864. PNG, opaque background. This is a NEW original illustration, not a photo composite.\n\nApproved visual direction: the black-and-lime basketball poster previously viewed in this conversation. Charcoal black #151A18 background, explosive but controlled lime #CCF43B dry-brush diagonal strokes, warm ivory thick Japanese headline, bold hand-drawn ink and expressive crosshatching. Few elements, powerful hierarchy, excellent legibility at thumbnail size. Do not carry over any name, date, point total or score from the reference.\n\nArticle scope: 2026-11-30 B.ONE, a pregame selection of registered players using season-average EFF. It is NOT a completed game report and does not guarantee participation. Do not add any game result, score, individual statistic, predicted win or performance claim.\n\nComposition: left approximately 60% devoted to generous, clearly separated typography, right approximately 40% an energetic recognizable ink illustration of the REAL basketball player Francis Lopez (フランシス・ロペス), randomly selected from the ten players named in the fixed article. Do not print his name anywhere. Use the official FE Nagoya portrait viewed in the conversation solely to inform likeness. Visual features: young adult Filipino man with medium brown skin, broad angular jaw and slightly elongated face, thick dark eyebrows, dark almond-shaped eyes, broad nose, full lips, very light moustache and sparse chin/jaw stubble. Distinctive thick black hair in a voluminous rounded crown of loose short-to-medium twisted coils, with irregular strands falling over the forehead. Preserve these distinguishing features, not a generic or invented player. Strong athletic shoulders and arms. Keep face readable with ivory highlights and visible facial anatomy, not lost in black shadow.\nPose: dynamic three-quarter forward drive, torso angled and knees bent, gathering a single orange basketball in BOTH hands around waist level. Face looking forward toward the left, focused expression. Show from head to upper thighs, with both elbows, hands and the complete ball comfortably inside frame; intentional crop below upper thighs only. Plain unbranded dark navy basketball jersey with narrow ivory edge trim, no jersey name or number. Express movement through a sweeping lime brush arc behind him. The drawing is an imagined basketball action, NOT a reconstruction of any actual match. No additional people. No photographic material.\n\nRender the following Japanese text EXACTLY, no other text:\n1. Small top-left masthead: \"バスケまとめ\"\n2. Top-left date/category below it: \"2026.11.30｜B.ONE\"\n3. Clear medium-sized line above headline: \"今季平均EFFで選ぶ\"\n4. Large ivory headline line: \"登録選手の\"\n5. Extremely large lime headline line: \"ベスト5\"\n6. Clearly legible qualification below headline: \"試合前の選出／出場確定ではありません\"\n7. Bottom-left label, readable with generous contrast and padding: \"イラスト（AI生成）｜イメージ\"\n\nTypography: heavy Japanese Gothic lettering with subtle brushed edges, never distorted or missing characters. Main headline dominates. Qualification and AI label must remain clearly readable, around 32–40 pixels at 1536px wide. Leave at least 4% outer safe margins. No overlap between player/ball and lettering, no clipped text, face, fingers or ball. Correct human anatomy and natural five-finger hands gripping the ball.\nAvoid logos of any kind (club, league, sponsor, equipment), watermarks, official photos, photo-realism, scoreboards, statistics, player names, jersey numbers, frames, extra UI, extra captions.\n\nONE PERMITTED REVISION\nUse case: identity-preserve.\nEdit reference image 1, the black/lime Japanese basketball thumbnail, exactly once. Reference image 2 is the OFFICIAL portrait of the real player Francis Lopez, for face and hair likeness ONLY. Do not paste the official photo or copy its jersey design, sponsors, insignia, name or number.\n\nKeep the thumbnail's same 16:9 landscape shape and at least 1672px width, its black #151A18 / lime #CCF43B / ivory palette, hand-drawn ink and brush technique, energetic ball-gathering drive pose, plain navy jersey with no branding, and the entire exact text unchanged:\n\"バスケまとめ\"\n\"2026.11.30｜B.ONE\"\n\"今季平均EFFで選ぶ\"\n\"登録選手の\"\n\"ベスト5\"\n\"試合前の選出／出場確定ではありません\"\n\"イラスト（AI生成）｜イメージ\"\n\nMake ONLY these corrections:\n1. Correct the illustrated player's hair and facial likeness to the official second reference. His hair is a compact rounded crown of dense fine, fuzzy short natural black coils with thinner irregular short strands falling over the forehead, NOT the long thick rope-like twists/dreadlocks in image 1. Face has a broader, slightly longer and straighter jaw shape; dark thick mostly straight eyebrows and slightly narrower eyes; a broader flatter nose and full lips; only faint sparse facial stubble, no distinct dark moustache or outlined beard. Keep the same focused expression with lips closer together, and the 3/4 view and body pose. Render all these features as original expressive ink illustration, emphatically not photorealistic.\n2. Improve safe margins: head and hair must be completely inside frame with at least 45px of blank background above. Move and scale the entire player slightly smaller if necessary, keeping both arms and hands and the entire basketball visible. Give all typography at least 35px padding from outer edges while keeping current legibility, order and strong hierarchy. Do not lose or truncate any glyph. The lower thigh crop can remain deliberate.\nPreserve natural human anatomy and both hands' five fingers gripping the ball. No additional people, text, logos, scores, individual stats or player names. This remains an imagined basketball action with the AI and image labels, not a depiction of a particular real game.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_calls": 1,
+      "revision_calls": 1,
+      "final_images": 1,
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a2290c-6fbd-79e3-ad7a-bfe7a6a2b4ec/exec-56e20694-6698-4636-bb84-138e725acc0f.png",
+      "saved_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/41562ef0e649a5cdab51/generated.png",
+      "size_px": [
+        1672,
+        941
+      ],
+      "format": "PNG",
+      "transparent_background": false,
+      "qa_method": "生成された最終画像を実際に表示し、固定本文と公式プロフィール写真に照合。文字・数値、試合前と出場未確定の留保、人物の特徴、頭部・手・ボール・文字の収まり、AI生成とイメージ表記を目視確認。",
+      "qa_notes": {
+        "text_and_numbers": "2026.11.30、B.ONE、今季平均EFF、登録選手、ベスト5を確認。個人成績・試合結果の追加なし。",
+        "source_qualifiers": "試合前の選出／出場確定ではありません、およびイメージ表記を確認。",
+        "likeness_or_no_named_person": "描写した人物は実在のフランシス・ロペス1人。公式写真の髪型・眉・目鼻・唇・輪郭を確認し、画像中に氏名なし。",
+        "layout": "約16:9。全ての文字、頭髪、両肘・両手・ボールは画内に収まる。手指の重複や不自然な欠損なし。下端の太腿は意図したトリミング。チーム・リーグ・スポンサーのロゴなし。",
+        "ai_label": "イラスト（AI生成）とイメージの表記が十分なコントラストで判読できる。"
+      },
+      "ready_executed": false,
+      "published": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T20:47:00.744788+00:00",
+  "publication_approved": false
+}
