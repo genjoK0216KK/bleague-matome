@@ -1,0 +1,117 @@
+{
+  "id": "7c208c50cc929a180832",
+  "article_path": "article-daily-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "beb8bf139bc89b6f5e4413ad80115edff2158dee",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "91281b0a607e539826f121a236da5d88d3e45b3629f6a9ccab4552affdbbe666",
+  "last_observed_blob_sha": "beb8bf139bc89b6f5e4413ad80115edff2158dee",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c208c50cc929a180832/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c208c50cc929a180832/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T03:23:53.917979+00:00",
+  "creation_event_id": "edadd391dc3851b7f548",
+  "event_blob_sha": "beb8bf139bc89b6f5e4413ad80115edff2158dee",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7c208c50cc929a180832/thumbnail.png",
+  "image_sha256": "bd78fe54ed4ebdbd0804c33e261b3944d9ccf8241abb7ccbf49958f73cafa905",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "beb8bf139bc89b6f5e4413ad80115edff2158dee",
+    "text_lines": [
+      "バスケまとめ",
+      "B.LEAGUE ONE｜11/29",
+      "第2戦を",
+      "予測",
+      "第1戦から読む9カード",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c208c50cc929a180832/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261129.html",
+        "usage": "本文・見出し・日付・数値・留保の根拠。外部記事本文は根拠として使用しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c208c50cc929a180832/source.txt",
+        "usage": "11/29の10試合中9試合が第2戦。第1戦データをもとにした試合前予測・独自分析であることを確認。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い日本語見出し、手描きインク・ブラシのスタイルのみ参照。選手・成績・名前・日付・構図は持ち越していない。"
+      },
+      {
+        "type": "official_likeness_only",
+        "url": "https://firebonds.jp/roster/players/detail/id=15894?PlayerID=51000505",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026112313/files/user/roster/711/2026-27/51000505_01.jpg",
+        "usage": "福島ファイヤーボンズ公式プロフィール写真をダウンロードしてview_imageで実見。容姿のみの参照。公式写真自体・ユニフォーム上の文字・ロゴは成果物に使用しない。"
+      }
+    ],
+    "person_reference": {
+      "name": "パトリック・ガードナー（Patrick Gardner）",
+      "selection": "ランダム",
+      "reason": "複数カードの試合前予測で、単独の選手を本文の主役に絞れないため、本文に名前がある選手5人からPython secrets.choiceで無作為抽選。",
+      "candidate_pool": [
+        "ソロモン・ヤング",
+        "Nathan Laszewski",
+        "Patrick Gardner",
+        "澤邉圭太",
+        "Nelson Phillips"
+      ],
+      "official_profile_url": "https://firebonds.jp/roster/players/detail/id=15894?PlayerID=51000505",
+      "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026112313/files/user/roster/711/2026-27/51000505_01.jpg",
+      "viewed_reference_path": "/private/tmp/7c208c50-gardner-official.jpg",
+      "observed_features": "短く密な濃色のカールと前髪、縦長で角のある輪郭、濃い眉、深い目元、まっすぐな鼻、薄い口ひげと短い顎・輪郭のひげ、長身の体格。",
+      "depiction": "ボールを両手で抱え体をひねるプレーのイメージ。試合場面の再現ではない。",
+      "qualifiers": "固定原稿ではインジュアリーリスト掲載選手。出場・復帰・活躍を示さず、画像内に選手名・個人成績・背番号・チーム名を入れない。注記は『イラスト（AI生成）』『イメージ』。"
+    },
+    "prompt": {
+      "initial": "Use case: illustration-story.\nAsset type: one finished editorial thumbnail for the Japanese basketball site バスケまとめ.\nCreate ONE landscape PNG, 2048x1152 pixels, exact 16:9, opaque background.\n\nUse the already-viewed black-and-lime approved example only as STYLE reference: deep near-black #151A18, vivid lime #CCF43B, warm ivory text, expressive hand-drawn ink and dry-brush strokes, minimal bold elements and extraordinary thumbnail legibility. Do NOT carry over its player, name, date, statistics, pose, or other wording.\n\nARTICLE SCOPE: Fixed source article is a pregame prediction of the nine 11/29 second-game matchups based on their first games. It is NOT a report of 11/29 results. There are ten games total on that date but nine second-game cards, so do not say nine total games. Include only the exact text below; no results, no individual name, no individual numbers or achievements.\n\nSUBJECT: Exactly one REAL basketball player, Patrick Gardner, illustrated from the official Fukushima Firebonds profile portrait already viewed in this conversation. That photo is a likeness reference only: do not paste it, trace its clothing graphics, or render a photograph. Match his thick dark wavy/curly hair with full forward fringe, long oval angular face, straight prominent nose, dark eyebrows and deep-set eyes, light moustache and short dark chin/jaw stubble, tall athletic broad-shouldered physique. Do not draw a generic invented player or the player from the style example.\nThe player was chosen randomly from the article's named people. He is mentioned in its injury-list section; therefore his presence MUST read as a conceptual basketball illustration, with no claim of participation, recovery, victory or actual specific play.\n\nCOMPOSITION: Use an energetic three-quarter view of Gardner on the right 45% of the canvas, leaning and pivoting with an orange basketball securely held by BOTH hands near his right hip/rib area, elbows bent, torso twisting and gaze directed toward the left. Show head, shoulders, arms, both anatomically clear hands, torso and upper legs. This is a generic imagined playing pose, not a recreation of any game. Keep his whole head and both hands and ball inside the canvas; purposeful lower-thigh crop is okay. Plain ivory and dark unbranded sleeveless basketball jersey and shorts, absolutely NO names, numbers, team crests, league marks, manufacturer marks, sponsor text or tattoos invented from nowhere. Player in expressive black-and-ivory brush illustration, subtle warm skin undertones optional, visibly drawn and never photographic. Dynamic lime angular brush sweep behind him, a few restrained ink flecks, no other people, no crowd, no scoreboard, no hoop required.\n\nTYPOGRAPHY/LAYOUT: Left 53% a clean spacious text block. All text at least 4% inset from edges. Small title at top-left, medium league/date line below. Enormous Japanese heavy gothic headline in two lines, first line ivory, second lime; retain Japanese kanji accurately. Subtitle medium ivory. Small but clearly readable footer at bottom-left on solid dark area; do not obscure it with paint or player. Avoid overlapping face, hands, text, or ball. High contrast and restrained hierarchy.\n\nRender EXACTLY these lines and no other text:\nバスケまとめ\nB.LEAGUE ONE｜11/29\n第2戦を\n予測\n第1戦から読む9カード\nイラスト（AI生成）　イメージ\n\nDo not add '成績をもとにしたイメージ' because this randomly chosen player's statistics are not being depicted. Footer must retain the literal text イラスト（AI生成） and イメージ. No official logos or official photo pixels. Professional bold ink-brush editorial design, readable at small display sizes.",
+      "revision_1": "Edit the first image, an existing finished black-and-lime Japanese basketball thumbnail. The second image is the OFFICIAL PORTRAIT of Patrick Gardner and is a LIKENESS REFERENCE ONLY. Do not paste or reproduce photographic pixels, branding, jersey text, numbers, or logos.\n\nMake ONLY these two targeted corrections:\n1) Make the player's head accurately resemble Patrick Gardner in the second image: his hair is a compact mass of short dark curls with a forehead fringe, NOT the first image's huge long tousled mane. Match the long oval/angular face, straight long nose, dark eyebrows and eyes. His moustache and chin/jaw stubble are sparse and short, NOT a thick connected full beard. Preserve an earnest focused expression, but retain the specific face from the official portrait, interpreted as expressive hand-drawn ink/brush illustration, never photographic.\n2) Reframe the player slightly smaller or lower so that his entire hair silhouette is comfortably inside the canvas with about 35 pixels of empty dark margin above the highest hair at this output scale. Keep both hands and the basketball completely inside the right edge. Lower thigh cropping remains okay.\n\nPRESERVE everything else: all six exact text lines, their wording, hierarchy, placement, legibility, date and numeric characters; the non-photographic black/ivory ink-brush rendering; the orange ball held by two hands at his side; the pivoting pose; blank unbranded jersey; black #151A18 and lime #CCF43B palette, large diagonal lime brush sweeps. Do not add people or text or numbers.\n\nThe exact text remains:\nバスケまとめ\nB.LEAGUE ONE｜11/29\n第2戦を\n予測\n第1戦から読む9カード\nイラスト（AI生成）　イメージ\n\nThe illustration is purely conceptual and does not claim actual participation by this randomly chosen player or depict any real specific match. No player name, no individual performance or injury/recovery claim, no logos. One opaque landscape PNG, approximately 16:9, ideally 2048x1152."
+    },
+    "generator": "内蔵 image_gen.imagegen のみ。初回生成1回、修正1回。外部画像生成API・CLI・新規課金なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "inspection": "初回・修正後とも生成画像を実見。修正後画像を最終採用。",
+      "text_and_numbers": "見出し『第2戦を』『予測』、日付11/29、『第1戦から読む9カード』を目視確認。9は当日の全試合数ではなく第2戦カード数。選手個人成績・氏名の記載なし。",
+      "source_qualifiers": "『予測』が大きく明記され、試合結果の断定なし。『イメージ』で実際の出場・場面の再現ではないことを示す。",
+      "likeness_or_no_named_person": "公式写真と修正後の顔を比較。密な短い黒髪と前髪、縦長の顔、眉と目鼻、薄い口ひげ・短い顎ひげを確認。実在選手1人のイラスト。公式写真やロゴの貼付なし。",
+      "layout": "文字の欠け・重なりなし。頭頂は画面内に収まり、顔・両手・ボールは見切れていない。両手の指の形・腕のつながりに目視上の不自然な増殖なし。下腿を省いた意図的な構図。黒とライムの高コントラスト。",
+      "ai_label": "左下の『イラスト（AI生成）』と『イメージ』を目視確認。",
+      "revision_count": 1,
+      "first_candidate_issues": [
+        "頭髪の上端が画面外にかかっていた",
+        "髪のボリューム・ひげの濃さが公式写真より大きかった"
+      ],
+      "revision_result": "頭全体を画面内に収め、髪型をコンパクトにし、ひげを短く薄く修正。"
+    },
+    "artifact": {
+      "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c208c50cc929a180832/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": "約16:9",
+      "sha256": "bd78fe54ed4ebdbd0804c33e261b3944d9ccf8241abb7ccbf49958f73cafa905",
+      "generated_original_path": "/Users/genjo/.codex/generated_images/01a22554-a559-7433-aabd-06167aa8172e/exec-507db28c-f0b7-4fe3-973d-6aba82c602b4.png"
+    },
+    "boundaries": {
+      "ready_executed": false,
+      "git_executed": false,
+      "published": false,
+      "externally_sent": false
+    },
+    "note": "白地の承認済み参照A-faison-ivory-v3.pngは指定場所に存在しなかったため、実見できた黒×ライムの承認済み参照のみ使用。"
+  },
+  "prepared_at": "2026-11-29T03:27:26.397442+00:00",
+  "publication_approved": false
+}
