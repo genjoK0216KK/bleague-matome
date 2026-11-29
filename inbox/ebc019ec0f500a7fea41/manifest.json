@@ -1,0 +1,109 @@
+{
+  "id": "ebc019ec0f500a7fea41",
+  "article_path": "article-daily-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "44e98ecd639961ea44cfc32969f78c0e0c66db71",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "30c3486711d6e02f0c10142d5b5fe13b4eaab8671d8b7173ff249c0a44b6480f",
+  "last_observed_blob_sha": "44e98ecd639961ea44cfc32969f78c0e0c66db71",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ebc019ec0f500a7fea41/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ebc019ec0f500a7fea41/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-29T10:18:48.133944+00:00",
+  "creation_event_id": "95556caf8c6c360dcac4",
+  "event_blob_sha": "44e98ecd639961ea44cfc32969f78c0e0c66db71",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ebc019ec0f500a7fea41/thumbnail.png",
+  "image_sha256": "4c88265e6c16cbc65b18c18e67e6cacaf7fbb6f2f391eb1044ed9bb1a6bcd2f1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "44e98ecd639961ea44cfc32969f78c0e0c66db71",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.29｜B.LEAGUE ONE",
+      "9試合の",
+      "予測を検証",
+      "前日勝者の連勝は5試合",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ebc019ec0f500a7fea41/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261129.html",
+        "role": "本文の根拠。blob SHAをバイト列から計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ebc019ec0f500a7fea41/source.txt",
+        "role": "本文の根拠。11/29の第2戦9試合の予測と結果を検証し、第1戦の勝者が連勝したのは9試合中5試合。岡山対名古屋は結果未確定で検証対象外。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://veltex.co.jp/team/players/detail/id=52057?PlayerID=51000688",
+        "image_url": "https://veltex.bl.kuroco-img.app/files/user/team/players/ID_01_21.png?v=1789526389",
+        "role": "ソロモン・ヤング本人の容姿確認にのみ使用。公式写真の貼付け・転載はしない。試合本文やサムネの数値の根拠には使用しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認。黒×ライム、太い日本語見出し、手描きインク・ブラシの参照。参照画像の人物・成績・日付は転用しない。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "role": "最新の依頼文による実在選手必須・ランダム選定・ready禁止の上書きを優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ソロモン・ヤング",
+        "english_name": "Solomon Young",
+        "selection": "ランダム",
+        "reason": "記事は複数カードを検証し、特定の選手を中心に扱う構成ではないため、本文に登場する全5選手からsecrets.choiceで1回抽選。",
+        "candidate_pool": [
+          "ソロモン・ヤング",
+          "Nathan Laszewski",
+          "Patrick Gardner",
+          "澤邉圭太",
+          "Nelson Phillips"
+        ],
+        "official_profile": "https://veltex.co.jp/team/players/detail/id=52057?PlayerID=51000688",
+        "official_image": "https://veltex.bl.kuroco-img.app/files/user/team/players/ID_01_21.png?v=1789526389",
+        "appearance_verified": true,
+        "observed_features": "短く密な巻き毛と短く刈った側頭部、広い額、細めの目と控えめな眉、丸みのある広い鼻、輪郭のしっかりした顎、薄い口ひげと短い顎・頬のひげ。公式肖像をview_imageで実見し、生成画像と比較。",
+        "rendering": "プレー姿の手描きイラスト。ボールを持って踏み込む構図。実際の試合場面の再現ではない。名前・個人成績・出場・活躍の記載なし。ロゴ・スポンサー・背番号なし。",
+        "source_qualifier": "固定原稿には当日の出場は未確認とある。出場や活躍を断定せず、画像内はイラスト（AI生成）・イメージと明記。",
+        "revision": "初回は眉と顎ひげが強かったため1回だけ修正。修正版で公式肖像に近い眉・目・輪郭・薄いひげを確認。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, wide 16:9, 1792x1024 or 1920x1080 preferred, minimum width 1000px, opaque PNG. This is a NEW original illustration.\n\nART DIRECTION: Match the approved black/lime basketball thumbnail that was viewed in this conversation: near-black #151A18 background, electric lime #CCF43B, warm ivory typography, energetic hand-drawn ink contours and dry-brush texture, a few large graphic elements, premium sports editorial poster. Use a fresh composition, NOT the same overhead shooting pose. The earlier style thumbnail is a visual style reference only: do NOT copy its player's face, player name, date, points, score, or captions.\n\nSUBJECT: ONE real professional basketball player, Solomon Young (ソロモン・ヤング), whose official current club portrait was just inspected at https://veltex.bl.kuroco-img.app/files/user/team/players/ID_01_21.png?v=1789526389 . Use the observed portrait only to guide facial likeness; do not paste a photograph or reproduce photographic texture. Draw a recognizable hand-inked illustration of this specific player, not an invented athlete: strong broad athletic neck and shoulders, medium-dark brown skin translated into warm gray/ivory ink tones, oval-to-rectangular face with broad rounded jaw, short dense tightly curled textured black hair with slightly irregular top silhouette and faded sides, high forehead, narrow almond eyes, gently arched brows, broad rounded nose, full lips, very short light mustache and fine jawline/chin stubble (not a heavy full beard), visible ears. Athletic powerful build.\nOn the RIGHT 43 percent, show Young in a dynamic three-quarter driving stance, leaning forward and stepping diagonally toward the viewer, holding an orange basketball near his right hip with his right hand visibly cupping its side and his other arm bent naturally for balance. Three-quarter body down to knees; face fully visible and large enough to recognize. Hands anatomically coherent, no duplicated limbs or fingers. Wear a plain ivory and charcoal basketball uniform, no logos, no sponsor lettering, no player name, and no number. A diagonal lime brush stroke behind the body creates momentum without crossing the text. No other human figures.\n\nLEFT 54 percent: clean typographic area with generous space and clear contrast. All Japanese text must be accurately typeset as crisp heavy Japanese gothic lettering, aligned left, never overlapping the player's face, arms, ball, or brush marks. The headline is the most dominant element. Safe outer margins at least 60px. No text or hands cropped.\n\nRender exactly these visible strings and no other text:\nTop small brand: 「バスケまとめ」\nSmall line below: 「2026.11.29｜B.LEAGUE ONE」\nLarge headline, two lines:\n「9試合の」\n「予測を検証」\nLower supporting line: 「前日勝者の連勝は5試合」\nBottom clearly readable annotation: 「イラスト（AI生成）　イメージ」\n\nMake the numeral 9 and parts of the headline lime, the rest warm ivory; supporting line on a simple lime dry-brush underline or narrow contrasting band. All text must remain readable at thumbnail size. Keep the bottom AI annotation away from the player and fully legible, with at least 40px bottom padding.\n\nEDITORIAL CONSTRAINTS: The ONLY article facts used are the supplied fixed article: 11/29 second games, nine games examined, first-game winners won again in five of those nine. Do not add scores, statistics, claims about any named player, a winner, a prediction outcome for this illustrated player, or an assertion that he played that day. The player was randomly selected from names in the article; his appearance here is a generic basketball illustration, NOT a reconstruction of an actual play or game. The fixed article says his participation that day was unconfirmed. Do not print his name. No arena signage, team or league logos, photographs, photorealism, watermarks, realistic scoreboards, extra captions, or other text. Preserve both the AI-generated illustration label and the word イメージ.",
+      "revision": "Edit the FIRST reference image (the already generated basketball thumbnail). The SECOND reference image is the official portrait of the real basketball player Solomon Young, used ONLY as facial likeness reference, never pasted or photographed into the result. Output exactly one landscape 16:9 PNG at least 1000px wide.\n\nMake one focused correction to improve the player's facial likeness to the official portrait. Preserve the first image's black #151A18 / lime #CCF43B palette, brush illustration style, driving pose, plain uniform, basketball, typography, and ALL text verbatim. Draw the actual facial proportions visible in the second reference: softer sparse brows rather than heavily angled brows, relaxed narrow almond eyes and eyelids, higher forehead, broad rounded jaw, full but closed neutral lips, broad nose, prominent ears, short tightly curled black top hair with closely faded sides. The official portrait has very fine short mustache and delicate jawline stubble, NOT the thick black pointed goatee in the current illustration. Remove that thick chin beard, use very fine stubble. Keep the three-quarter action pose and naturally focused expression without caricature. Maintain hand-drawn ink and brush rendering, no photographic skin texture.\n\nAlso make the entire player-and-ball group slightly smaller and move it about 40px left so that the hair and the hand on the far right are comfortably inset at least 35px from the top and right image edges. Keep all five fingers anatomically coherent, within frame. Keep the player behind/away from headline letters and do not obscure any typography. Lower body may remain an intentional three-quarter crop.\n\nText stays exactly:\nバスケまとめ\n2026.11.29｜B.LEAGUE ONE\n9試合の\n予測を検証\n前日勝者の連勝は5試合\nイラスト（AI生成）　イメージ\n\nNo new text, no player name, no jersey number, no team logos, no league logo, no sponsor marks, no photographs. This is an illustrative image, not an actual game reconstruction. The person is randomly selected from names in the fixed article, and his game participation is unconfirmed."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "format": "PNG",
+      "final_sha256": "4c88265e6c16cbc65b18c18e67e6cacaf7fbb6f2f391eb1044ed9bb1a6bcd2f1",
+      "visual_qa": "修正後の画像を実見して全文字・9試合と5試合・本文の留保・公式肖像との特徴・顔と手とボールの見切れ・両手の形・文字配置・AI表記を確認。下半身のみ意図的な構図上のトリミング。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-29T10:22:34.972672+00:00",
+  "publication_approved": false
+}
