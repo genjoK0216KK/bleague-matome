@@ -1,0 +1,110 @@
+{
+  "id": "63c972c17b7d962d1933",
+  "article_path": "article-daily-20261130.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261130.html",
+  "source_commit": "",
+  "source_blob_sha": "22b7e0b374ca177ff37e446c13df2ae96dec0be8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "58e690db4c2cf92005383a4998ddeaa5681aa234e5069ac98029b335f73cce35",
+  "last_observed_blob_sha": "22b7e0b374ca177ff37e446c13df2ae96dec0be8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-30T10:20:02.061902+00:00",
+  "creation_event_id": "29fc2872d588f394fdf8",
+  "event_blob_sha": "22b7e0b374ca177ff37e446c13df2ae96dec0be8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/63c972c17b7d962d1933/thumbnail.png",
+  "image_sha256": "f5fc4beab5446bcc0295c7a89025fd2187f262f54a684c57f8c1794726f75acc",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "22b7e0b374ca177ff37e446c13df2ae96dec0be8",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.30",
+      "岡山",
+      "15連勝",
+      "岡山 72–63 FE名古屋",
+      "試合前予測を検証",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/source.html",
+        "usage": "本文の根拠。表題・リード・【検証】岡山が72-63で勝利、15連勝に・試合前予測と試合後検証の区別を確認。固定HTMLのblob SHAをローカルで計算して指定値との一致を確認。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/source.txt",
+        "usage": "固定文章を全読。画像の岡山・15連勝・72–63・FE名古屋・日付・試合前予測の検証を照合。画像に個人成績や試合前の平均値を掲載しない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=33100",
+        "image_url": "https://www.bleague.jp/files/user/roster/1639/2026-27/33100_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/references/garcia-official-2026.png",
+        "usage": "選手本人の公式プロフィール写真をview_imageで実見。容姿のみの根拠であり、本文・試合結果の根拠には使用しない。写真の貼り付けは行わない。"
+      },
+      {
+        "type": "appearance_only_secondary",
+        "url": "https://ballooners.jp/team/member/player02",
+        "image_url": "https://ballooners.bl.kuroco-img.app/v=1729476880/files/user/player-lp/images/player02/img_mv_01.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/references/garcia-official-saga.png",
+        "usage": "旧所属クラブの公式写真も実見。最終の容姿指定は2026-27の公式プロフィールを優先し、旧写真のひげの染色・旧ユニフォームは引き継がない。"
+      },
+      {
+        "type": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒×ライム、太い日本語見出し、手描きインク・ブラシのテイストのみ参照。参照元の記事情報は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "レイナルド・ガルシア",
+        "selection": "本文の主役",
+        "selection_reason": "岡山の主力比較で突出した選手として扱われ、予測では攻撃の起点として指名され、試合後の個人成績検証でも繰り返し取り上げられているため、本文中で中心的な選手として選定。",
+        "official_source": "https://www.bleague.jp/roster_detail/?PlayerID=33100",
+        "official_image": "https://www.bleague.jp/files/user/roster/1639/2026-27/33100_03.png",
+        "observed_features": "短い黒髪、サイドの刈り込み、濃い肌色、額と目鼻の輪郭、口ひげ、胸元まで届く長く濃い黒ひげ、筋肉質の体格、上腕のタトゥー。",
+        "depiction": "1人のドライブ姿のイラスト。青地にオレンジの縁取りの無地ユニフォーム。ロゴ・スポンサー文字・背番号なし。特定の実際のプレーの再現ではなくイメージ。",
+        "visual_qa": "最終生成画像を公式写真と照合。短い髪、長いひげ、目鼻と輪郭、体格の特徴を確認。人物名や個人成績は画像に載せていない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story\nAsset type: Japanese basketball news article thumbnail, one finished PNG, landscape 16:9, ideally 1920x1080, minimum width 1000px.\nCreate a NEW editorial illustration for バスケまとめ, matching the approved black-and-lime hand-inked reference previously viewed in this conversation. The previous thumbnail is STYLE ONLY. Do not carry over its player, name, statistics or date.\nVisual identity reference: the most recently viewed official B.LEAGUE 2026-27 portrait is Reynaldo Garcia (レイナルド・ガルシア). Draw ONLY this real athlete as the hero; use his current short closely cropped black hair, closely tapered sides, dark brown skin, broad forehead, strong nose, deep-set eyes, very distinctive dense long black beard tapering to his upper chest, moustache, muscular compact guard build, and tattooed upper arms. Use the current portrait likeness rather than the older portrait's colored beard. Reference photo is for facial identity only: do not paste any photo, do not replicate any official logo, sponsorship text, wordmark or photograph.\nScene: a stylized conceptual basketball driving pose, Garcia leaning forward in motion with a low right-hand dribble, three-quarter face clearly visible, left arm naturally bent for balance. One person only, one orange basketball as his prop. Both hands anatomically coherent, no extra fingers or limbs. Upper body, hands and ball fully visible; intentional crop at mid-thigh allowed. Plain royal-blue basketball uniform with modest orange trim, no number, lettering, logo, sponsor or team crest. This is an imagined illustration, not a reconstruction of a specific play.\nStyle: bold expressive hand-drawn black ink, ivory crosshatching and dry-brush strokes; clearly an illustration, no photorealism, no glossy 3D. Charcoal background #151A18, electric lime #CCF43B, warm ivory lettering, limited royal blue and basketball orange.\nComposition: Garcia occupies the LEFT 42% of the canvas, angled diagonally toward the right, with lime motion-brush accents behind him. On the RIGHT 54% place an exceptionally bold, spacious Japanese typographic block. Keep all text and the face clear, with 5% safe margins. No crowd, no other people, no scoreboard, no court details competing with typography.\nText must be exactly these strings, with no extra words or player names:\nTop-right small masthead: \"バスケまとめ\"\nUnder masthead small date: \"2026.11.30\"\nRight main heading: \"岡山\"\nRight enormous lime headline: \"15連勝\"\nUnder main headline a smaller but clearly readable line: \"岡山 72–63 FE名古屋\"\nUnder score, compact subtitle: \"試合前予測を検証\"\nAt the bottom, legible ivory footer on clean dark background: \"イラスト（AI生成）｜イメージ\"\nThe giant 15 must visually dominate, with 連勝 in thick Japanese type. All Japanese characters and numbers must be rendered correctly. Main heading and score must never overlap the player.\nEditorial facts are provided exclusively from the fixed local article: Okayama defeated FE Nagoya 72 to 63 on 2026.11.30, extending its winning streak to 15; article reviews the pre-game prediction. Do not add individual player statistics, claims that this exact pose happened, old pre-game records, average EFF values or an invented decisive shot.\nDeliver one polished complete image, no alternate panels, no frames, no explanatory text outside the image.",
+      "revision": "Edit the provided thumbnail with ONE targeted correction: fix unsafe cropping by adding breathing room around the existing content. Preserve the existing player's likeness, dynamic dribbling pose, all EXACT Japanese text and numbers, all colors, ink illustration style, hierarchy and general composition. Do not add or remove any text.\nKeep the SAME 16:9 landscape canvas at least 1600px wide. Zoom the entire designed content out slightly (about 9%) and recenter it inside the same dark #151A18 canvas, extending the dark background and lime brushwork naturally to the edges. Crucially reconstruct the few clipped pixels of the dribbling right hand and ball on the far left so ALL FIVE right-hand fingertips and the entire orange basketball are safely visible; give the ball and hand at least 35px space from the left edge. Leave at least 30px clear dark/brush background above the player's hair and 40px to the right of the headline and the masthead. The head, both hands, and basketball must be fully within the image, with natural anatomy. Intentional crop through lower thighs at the bottom is fine.\nIdentity remains real Reynaldo Garcia: very short cropped black hair (keep it close cropped, not a tall hairstyle), dark skin, distinctive very long thick black beard, moustache, muscular build, tattooed arms, plain blue jersey with orange trim and no logos or text. Do NOT alter the facial structure.\nPreserve these text strings exactly, with comfortable margins:\nバスケまとめ\n2026.11.30\n岡山\n15連勝\n岡山 72–63 FE名古屋\n試合前予測を検証\nイラスト（AI生成）｜イメージ\nDo not change the score, names, date, winning streak, label or subtitle. One finished PNG only."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "revision_count": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a22bf7-fd2e-74f1-8ada-a92b4bec47a0/exec-c58217e8-8eeb-426e-8fb3-a7b9f53cc830.png",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a22bf7-fd2e-74f1-8ada-a92b4bec47a0/exec-e97bae4d-8ccd-466f-8e12-2a2d893b2f0b.png",
+      "final_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63c972c17b7d962d1933/generated.png",
+      "review_method": "内蔵生成ツールが表示した最終画像を実際に目視して検品。画像編集・生成はすべて内蔵画像生成のみ。採用PNGはバイトを変更せずコピー。",
+      "revision_reason": "初稿で左端の指先とボールに見切れがあったため、1回だけ修正して余白を確保。",
+      "qa_observations": {
+        "text_and_numbers": "最終画像の全文字を読み取り、2026.11.30、岡山、15連勝、岡山 72–63 FE名古屋、試合前予測を検証を固定原稿と照合。誤字・別記事の数値の混入なし。",
+        "source_qualifiers": "試合後の結果と試合前予測の検証という記事の位置づけを保持。試合前平均や出場状況の留保を削って個人成績として表示していない。イメージ表記があり、実際の場面の再現だと断定しない。",
+        "likeness_or_no_named_person": "実在するガルシア選手の公式写真を実見してから描画し、最終の髪・ひげ・顔立ちを照合。架空の選手や未確認の他選手は描かれていない。",
+        "layout": "黒×ライム・手描きイラスト・横長。最終画像で顔、両手、ボール、全文字が収まり、左右の指の形と数、人物と見出しの分離を確認。下部の脚は意図した太もも位置のトリミング。",
+        "ai_label": "最終画像の下部に『イラスト（AI生成）｜イメージ』が判読できる。写真風ではなく、チーム・リーグ・スポンサーのロゴや文字なし。"
+      },
+      "notes": [
+        "手順書指定のA-faison-ivory-v3.pngは指定場所に存在しなかった。存在し、実見できたB-culver-black-lime-v3.pngを承認済みスタイルとして使用。",
+        "今回の最新依頼は外部送信を禁止しているため、記録は指定のローカルbrief.jsonに保存。Notion更新・ready実行・公開・git操作は行わない。"
+      ]
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-30T10:23:55.300356+00:00",
+  "publication_approved": false
+}
