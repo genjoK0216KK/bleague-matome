@@ -1,0 +1,112 @@
+{
+  "id": "3fd5cab3b65e832b292d",
+  "article_path": "article-results-one-next-20261130.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261130.html",
+  "source_commit": "",
+  "source_blob_sha": "2be3de0f93f64cba521080dace1edbd05fe4691d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "13ada2b96cb5140a7b71e4402401d7e390ec56b0e646f59469a0c4033bfbc1c8",
+  "last_observed_blob_sha": "2be3de0f93f64cba521080dace1edbd05fe4691d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3fd5cab3b65e832b292d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3fd5cab3b65e832b292d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-30T10:08:53.135207+00:00",
+  "creation_event_id": "2dd64ab8eb5607f3fdf5",
+  "event_blob_sha": "2be3de0f93f64cba521080dace1edbd05fe4691d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3fd5cab3b65e832b292d/thumbnail.png",
+  "image_sha256": "1877f88039acbf2a50ae98b11396e22950f2503e4ed29a75e70a18bed0c61575",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2be3de0f93f64cba521080dace1edbd05fe4691d",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.11.30｜B.ONE",
+      "試合結果",
+      "岡山 72–63 FE名古屋",
+      "当日のEFF",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3fd5cab3b65e832b292d/source.html",
+        "role": "記事内容の根拠：固定HTML。試合日、B.ONE、岡山72–63 FE名古屋、当日のEFF。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3fd5cab3b65e832b292d/source.txt",
+        "role": "記事内容の根拠：固定文章。固定HTMLと併読。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品手順。本文の根拠には不使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル。view_imageで確認。参照画像の氏名・成績・日付は不使用。"
+      },
+      {
+        "url": "https://tryhoop.com/team/players/detail/id=47405?PlayerID=25275&Year=2024",
+        "role": "公式人物プロフィール。容姿確認のみ。記事内容の根拠には不使用。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026082906/files/user/roster/1639/2026-27/25275_01.jpg",
+        "role": "公式プロフィール掲載の2026-27写真。ローカルに読み込み目視確認し、修正時に容姿参照として使用。写真の貼付・転載なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "向井 祐介",
+        "selection": "ランダム",
+        "selection_reason": "試合結果と複数選手のポジション別EFFを扱い、単独の主役がいないため本文に名前が出る選手から無作為に1人選択。",
+        "selection_method": "固定HTMLに名前が出る12選手からPython secrets.choiceで1人選択。選出記録はperson-selection.json。",
+        "source": "https://tryhoop.com/team/players/detail/id=47405?PlayerID=25275&Year=2024",
+        "image_source": "https://bleague.bl.kuroco-img.app/v=2026082906/files/user/roster/1639/2026-27/25275_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3fd5cab3b65e832b292d/person-reference-mukai.jpg",
+        "observed_features": "短い黒髪、卵形のやや長い輪郭、切れ長の目、まっすぐな鼻、薄い口ひげと中央の独立したあごひげ、目立つ耳。",
+        "depiction": "青い無地のユニフォームで低い姿勢でボールを運ぶプレーイラスト。実際の試合場面の再現ではない。画像に選手名、背番号、個人成績、出場・活躍の主張は入れていない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story\nAsset type: one editorial basketball article thumbnail, landscape PNG, approximately 16:9, preferably 1792x1024 or 1920x1080, width above 1000 pixels.\nCreate ONE finished Japanese thumbnail in the approved black-and-lime hand-painted sports editorial style visible in the conversation: near-black #151A18 background, electric lime #CCF43B brush swashes, warm off-white thick Japanese Gothic lettering, limited orange ball accent, rough ink hatching and energetic dry-brush texture, uncluttered, clearly an illustration and never photorealistic.\n\nContent facts, ONLY these may inform text: fixed article dated 2026.11.30, B.ONE final result Okayama 72, FE Nagoya 63; article also covers that day's EFF. Do not add any player statistics, predictions, rankings or claims.\nText, reproduce verbatim and nothing else:\n\"バスケまとめ\"\n\"2026.11.30｜B.ONE\"\n\"試合結果\"\n\"岡山 72–63 FE名古屋\"\n\"当日のEFF\"\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nComposition: Make a fresh dynamic driving pose, not the overhead shooting pose of the style example. Left 58 percent is the typography, right 42 percent is one real athlete drawn from mid-thigh upward, leaning forward in a low basketball drive, torso turned in three-quarter view, orange basketball controlled at waist height by a naturally posed hand; second arm bent naturally for balance. Keep face, both hands and entire ball clearly visible, with no tangencies to letters. Strong human silhouette, a diagonal lime brush stroke behind the player, large quiet black areas. Main headline 試合結果 should dominate in lime, the score row beneath it in bold readable white. 当日のEFF is a smaller supporting line. Brand/date top left. Both attribution labels on a clear bottom strip, high contrast and readable with at least 45px bottom and side margins. Do not use an arena scoreboard or documentary scene.\n\nThe athlete MUST be the real Yusuke Mukai (向井 祐介), not a fictional generic basketball player. He was randomly selected from the names in the supplied article. His name must NOT appear anywhere in the image. Do not display his jersey number or personal statistics. Identity appearance reference has been visually inspected: the official Tryhoop Okayama profile photograph at https://bleague.bl.kuroco-img.app/v=2026082906/files/user/roster/1639/2026-27/25275_01.jpg . Faithfully translate these facial features into hand-drawn ink: Japanese man in his mid-thirties; athletic compact muscular guard physique, short straight black hair with tapered sides, slightly fuller top brushed up and across to his right, visible forehead; oval longish face, softly squared jaw, prominent ears, straight dark eyebrows, narrow dark brown almond eyes, medium straight nose, a thin dark moustache and a small separate dark goatee centered on the chin, no full beard. Preserve these recognizable features, with face light enough to read clearly. Plain blue sleeveless basketball jersey with restrained gold edging and no lettering or numbers; ink-rendered skin and clothing, not a pasted photo.\nThe player is an illustrative imagined action, not a reconstruction of this game or a specific play, and the neutral label イメージ must make that clear. Team score is article content, not his personal contribution.\nNo team/league/sponsor logos, no crests, no signatures, no watermark, no official photographic pixels, no extra person, no extra text, no copied player name/score/date from the approved style sample. Anatomically plausible hands, five fingers per hand where visible, no extra limbs. Render all Japanese glyphs cleanly and exactly.\n",
+      "correction": "Edit target: first image, the generated black/lime Japanese basketball thumbnail. Supporting identity reference only: second image, the official photograph of real player Yusuke Mukai (向井 祐介). Do not paste any photographic pixels.\nMake exactly ONE local correction to the athlete's facial likeness and hair while preserving the existing ink illustration style, whole composition, pose, hands, ball, blue/gold plain jersey, black/lime background, and ALL existing Japanese text, score, date, labels and positions unchanged.\nThe current drawing has hair that is too tall and too much beard along the jaw. Redraw the illustrated head to match the actual man in the official reference: shorter straight black hair, low compact volume on top swept to his right, close sides, oval slightly longer slim face and softly squared chin, straight dark eyebrows, small narrow almond eyes with less heavy eyelids, his natural straight nose, thin moustache immediately above upper lip, and only a small separate neat patch of dark goatee at the center of chin. Cheeks and jawline are clean shaven, no continuous beard, no broad beard underneath the jaw. Keep the ears prominent and realistic. Preserve his age and identity, avoid a generic tough comic hero face. Maintain an active concentrated expression and the same three-quarter face angle, enough light on the face to recognize his features. Entire hair silhouette stays inside canvas with a little breathing room. Clearly hand-drawn ink/brush art, never photorealistic. No logos, no name, no number, no new text, no extra elements. All typography and the result 岡山72–63 FE名古屋 must remain unchanged.\n"
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a22bf1-810a-7c13-9e54-099e72de4171/exec-05badf35-4d4e-4d8f-96df-dc7491ab9dba.png",
+      "api_or_cli_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "修正後の実画像で全7行を目視。2026.11.30、B.ONE、岡山72–63 FE名古屋、当日のEFFは固定原稿と一致。選手名・個人成績なし。",
+      "source_qualifiers": "結果の範囲をB.ONEと明記。当日のEFFとして扱い、今季平均・予想やカード合計点への置換なし。個人の順位・EFF値・カード点を掲載しないため、それらの算式やボーナス注記を省いても内容の意味を変えない。イメージの注記を目視確認。",
+      "likeness_or_no_named_person": "公式写真を目視し、初稿の髪とひげを1回修正。最終画像の短い黒髪、目鼻、細めの輪郭、薄い口ひげと独立した中央のあごひげを照合。実在選手1人のイラスト。写真貼付、ロゴ、スポンサー表記なし。",
+      "layout": "1672×941、約16:9。主見出し、日付、チーム名、スコア、注記の見切れなし。顔・両手・ボールを確認し、指や腕の明らかな破綻なし。足元の省略は意図した構図。",
+      "ai_label": "イラスト（AI生成）とイメージの両方が下部のライム帯に高コントラストで表示されている。"
+    },
+    "image": {
+      "filename": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1877f88039acbf2a50ae98b11396e22950f2503e4ed29a75e70a18bed0c61575"
+    },
+    "workflow": {
+      "ready_executed": false,
+      "published": false,
+      "external_delivery": false,
+      "source_blob_rechecked": true,
+      "style_reference_note": "黒×ライムB-v3を採用。A-faison-ivory-v3.pngは指定フォルダに存在せず、白地案は不使用。"
+    }
+  },
+  "prepared_at": "2026-11-30T10:17:45.828411+00:00",
+  "publication_approved": false
+}
