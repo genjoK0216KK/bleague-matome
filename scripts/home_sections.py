@@ -183,6 +183,7 @@ def updates_feed(news, matome, x_list_url=''):
 #   'B'       : 今日のバスケまとめ → 編集部の記事 → 実績EFFは1行リンク → 公式更新 → 試合
 #   'C'       : 今日のバスケまとめ（最新記事の見出し・要点・読むリンク → 試合1行 → 取得失敗1行＋詳細展開）
 #               → 最近の記事 → 前日以前の試合・実績EFF（折りたたみ）→ 公式更新
+HOME_H1 = '<h1 class="home-h1">バスケまとめ｜Bリーグの試合結果・速報・移籍情報</h1>'
 HOME_VARIANT = 'C'  # 10/22 04:10 本人承認「公開して」により案Cを公開（旧の並びは 'current' で再現可）
 OWN_NAMES = {'A': 'バスケ深掘り', 'B': '編集部の記事'}
 WEEKDAYS = '月火水木金土日'
@@ -418,6 +419,11 @@ def past_and_eff_c(root, rows, now):
 # ------------------------------------------------------------- まとめ
 
 def home(root, articles, news, matome, x_list_url='', now=None, variant=None):
+    # 11/29 検索対策：どの並びでもトップの先頭に h1 を1つだけ置く（チャッピー検品の指摘）
+    return HOME_H1 + _home_body(root, articles, news, matome, x_list_url, now, variant)
+
+
+def _home_body(root, articles, news, matome, x_list_url='', now=None, variant=None):
     now = now or datetime.now(preview_data.JST)
     variant = variant or HOME_VARIANT
     if variant == 'C':
