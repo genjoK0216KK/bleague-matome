@@ -1,0 +1,97 @@
+{
+  "id": "4c38988df609e2c842c5",
+  "article_path": "article-jpn-qatar-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-jpn-qatar-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "4a71801e05428a0f5d776832ab08caa6b0135142",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "07169326dc9b7688c664430c7f35b2b21c8c92982578c3b3667f115105ebdb2a",
+  "last_observed_blob_sha": "4a71801e05428a0f5d776832ab08caa6b0135142",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c38988df609e2c842c5/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c38988df609e2c842c5/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-30T08:52:28.774318+00:00",
+  "creation_event_id": "943707069c7f8bf5d497",
+  "event_blob_sha": "4a71801e05428a0f5d776832ab08caa6b0135142",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4c38988df609e2c842c5/thumbnail.png",
+  "image_sha256": "f0ac05eded8fcb32c820dc7a4415dbdde3d4cb350eef8687940383a496bc364c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4a71801e05428a0f5d776832ab08caa6b0135142",
+    "text_lines": [
+      "バスケまとめ｜日本代表",
+      "W杯2027",
+      "出場決定",
+      "日本 84–73 カタール",
+      "ホーキンソン",
+      "27得点・16リバウンド",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c38988df609e2c842c5/source.html",
+        "role": "記事内容の根拠・固定HTML。指定のblob SHAと一致を確認。",
+        "article_url": "https://basuke-matome.jp/article-jpn-qatar-20261129.html",
+        "claims": [
+          "日本はカタールに84-73で勝利",
+          "W杯2027本大会出場決定",
+          "ジョシュ・ホーキンソンは27得点16リバウンド"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c38988df609e2c842c5/source.txt",
+        "role": "記事内容の根拠・固定文章。見出しと数値を照合。"
+      },
+      {
+        "url": "https://www.sunrockers.jp/team/players/detail/id=16565?PlayerID=12598",
+        "role": "容姿の確認のみ。外部ページの成績・記事情報は画像文言へ使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済み配色・インク／ブラシ表現の参照。実際にview_imageで確認。過去の選手名・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョシュ・ホーキンソン",
+        "selection": "本文の主役",
+        "selection_reason": "記事タイトル・個別小見出しに登場し、27得点16リバウンドがともにチーム最多と明記されているため。",
+        "reference_source": "東京サンロッカーズ公式 選手プロフィール",
+        "reference_url": "https://www.sunrockers.jp/team/players/detail/id=16565?PlayerID=12598",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1790213801/files/user/26-27_SEASON/player/%238_Josh%20Hawkinson.jpg",
+        "reference_viewed": true,
+        "observed_features": "短い茶褐色の髪、刈り上げた側面、横に流して上げた前髪、長めの輪郭、しっかりした顎、太い眉、通った鼻筋、顎中心の薄いひげを目視で確認し、イラストへ反映。",
+        "depiction": "1人がボールを両手で確保するプレーのイメージ。実際の試合の特定場面の再現ではない。公式写真の貼り付け・ロゴ・スポンサー表記なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, preferably 2048x1152, minimum width 1000 px. Fully composed raster illustration with all lettering included.\n\nVisual references already inspected in this conversation:\n- Approved B-culver-black-lime-v3.png: STYLE REFERENCE ONLY. Use its deep charcoal #151A18, acid lime #CCF43B, warm ivory, very bold Japanese headlines, rough hand-inked brush marks, energetic sparse composition. Do not copy its player, name, stats, or date.\n- Official Tokyo Sunrockers portrait of Josh Hawkinson: FACE/IDENTITY REFERENCE ONLY. Draw an entirely new hand-inked illustration, never paste or reproduce a photo, and do not copy the purple uniform, sponsors or logos.\n\nSubject: the real basketball player JOSH HAWKINSON (ジョシュ・ホーキンソン), one player only, not an invented athlete. Match the viewed portrait: fair skin, short dark-brown hair with close faded sides and a side-swept brushed-back voluminous top, prominent forehead, long oval face, strong broad jaw and rounded chin, thick dark relatively straight eyebrows, slightly hooded eyes, long straight substantial nose with rounded tip, thin upper lip and fuller lower lip, very light short stubble mostly around chin and upper lip, no full beard. Tall broad-shouldered strong basketball build. Clearly recognizable identity conveyed in expressive black-and-ivory ink lines, no photographic rendering.\nDynamic action on the RIGHT 43% of the image: three-quarter upper-body view with torso twisting after gathering a rebound, both arms bent and both hands naturally gripping a single orange basketball at upper-chest/shoulder height to the right of the player's head. Face fully visible and large enough to recognize, focused determined expression. Natural anatomy, exactly two arms, clear correct fingers. Plain unbranded white basketball jersey with a little red edge trim, no lettering and no number. No additional players, no crowd figures. Keep head, both hands and entire basketball inside the frame; lower torso may naturally run off bottom. Motion comes from twisting pose and broad lime brush strokes behind him, not a static portrait or a repeated overhead shooting pose.\n\nLEFT 57%: strong readable clean Japanese headline typography; a short top identifier, huge two-line main headline, medium-size score, then a smaller two-line player stat. Flat dark uncluttered backdrop behind text, generous margins 5%, no text collision with the illustration. Lime hero lettering, ivory supporting type, high contrast. Hand-painted/ink sports magazine graphic, not 3D, not photorealistic, not a screenshot.\n\nUse EXACT visible text below, with no invented copy:\nTop small: 「バスケまとめ｜日本代表」\nMain line 1: 「W杯2027」\nMain line 2 largest: 「出場決定」\nScore: 「日本 84–73 カタール」\nPlayer line: 「ホーキンソン」\nStats line: 「27得点・16リバウンド」\nFooter legible: 「イラスト（AI生成）」\nFooter next to it or below: 「成績をもとにしたイメージ」\n\nEditorial grounding: These text claims come ONLY from the supplied fixed source.html and source.txt: Japan beat Qatar 84-73 and qualified for World Cup 2027; Hawkinson led with 27 points and 16 rebounds. The drawing is a conceptual action illustration based on those stats, NOT a reconstruction of a documented moment, specific decisive basket, arena, or actual photo. No trophy, medal, winner podium, FIBA/league/team logos, national emblems, sponsor lettering, watermarks, official photographs, extra statistics or dates. Do not include any claims about future unannounced games. Prioritize exact Japanese text, recognizable illustrated identity and spacious balanced composition.\n\nONE ALLOWED REVISION\nEdit this existing basketball thumbnail with ONE narrowly scoped layout correction. Keep the same 16:9 landscape dimensions, all Japanese wording and numbers, colors, typography, brush texture, real player Josh Hawkinson's face/identity, clothing, ball, pose, and general composition. Do not change, add, remove or misspell any visible text.\n\nCorrection: the player currently reaches the top edge and his far/right hand reaches the right edge. Reduce the entire player-and-ball illustration by approximately 13 percent and move it into the right-side illustration area with a little inward adjustment. Keep natural bottom cropping of the lower torso, but leave clear dark/lime background margins of at least 45 pixels ABOVE all hair and at least 60 pixels to the RIGHT of the complete ball and every fingertip. Keep BOTH hands and ALL visible fingers fully inside the image. No text overlap. Preserve the recognizable side-swept short brown hair, close sides, long face, strong jaw, thick eyebrows, prominent straight nose and light chin stubble. Keep basketball grip anatomically correct. The same single illustrated person only. No logos or photorealism.\n\nKeep EXACTLY these lines:\nバスケまとめ｜日本代表\nW杯2027\n出場決定\n日本 84–73 カタール\nホーキンソン\n27得点・16リバウンド\nイラスト（AI生成）\n成績をもとにしたイメージ\nNo other changes. Output exactly one image.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初回は頭頂部と右手が画面端に近かったため、人物とボールを縮小し、上・右の余白を確保。",
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a22ba7-d484-7823-b204-375a6a1f57e6/exec-1e1f9163-b0ba-43c9-bdf2-7dcc964b4666.png",
+      "final_dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "format": "PNG",
+      "qa_method": "修正後に表示された実画像を目視。文字・数字・元原稿の留保・本人の特徴・頭と手とボールの見切れ・手の形・AI生成注記を確認。",
+      "operations_note": "白地の参照A-faison-ivory-v3.pngは指定場所に存在せず、確認できた黒×ライムの承認済みB参照を採用。",
+      "published": false,
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-11-30T08:56:20.191403+00:00",
+  "publication_approved": false
+}
