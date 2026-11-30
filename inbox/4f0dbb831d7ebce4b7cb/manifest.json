@@ -1,0 +1,111 @@
+{
+  "id": "4f0dbb831d7ebce4b7cb",
+  "article_path": "article-analysis-nagasaki-20261130.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-nagasaki-20261130.html",
+  "source_commit": "",
+  "source_blob_sha": "319591a907143cb9f8776f7501bc9f7a5bc0eb82",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "48488b121eff3e523fcd14e30bbe4f39f06a5307d5381479e55cfe7e226712ec",
+  "last_observed_blob_sha": "319591a907143cb9f8776f7501bc9f7a5bc0eb82",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4f0dbb831d7ebce4b7cb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4f0dbb831d7ebce4b7cb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-11-30T03:15:11.888268+00:00",
+  "creation_event_id": "11cb275fd4d1517aa0d9",
+  "event_blob_sha": "319591a907143cb9f8776f7501bc9f7a5bc0eb82",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4f0dbb831d7ebce4b7cb/thumbnail.png",
+  "image_sha256": "01d359bca88d09398bc196cef8e2b073560abbd95565b21b154e375c2582ca18",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "319591a907143cb9f8776f7501bc9f7a5bc0eb82",
+    "text_lines": [
+      "長崎ヴェルカ",
+      "直近5試合｜1勝4敗",
+      "フリースローで",
+      "38点差",
+      "5試合合計：長崎42点／相手80点",
+      "対象：11/6〜11/17",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4f0dbb831d7ebce4b7cb/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-nagasaki-20261130.html",
+        "role": "固定本文の根拠。見出し、直近5試合、1勝4敗、11/6〜11/17、フリースロー長崎42点・相手80点・差38点を確認。外部ページの成績は本文の根拠に使用していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4f0dbb831d7ebce4b7cb/source.txt",
+        "role": "固定本文の文章を照合。"
+      },
+      {
+        "type": "style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済み黒×ライム、太い日本語見出し、インク・ブラシの表現のみ参照。選手・日付・数値は持ち越していない。"
+      },
+      {
+        "type": "workflow",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "role": "依頼本文の最新指定を優先。白地案A-faison-ivory-v3.pngは指定場所に存在せず、閲覧可能な承認済み黒×ライム案を使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "熊谷航",
+        "selection": "ランダム",
+        "selection_reason": "記事は長崎のチーム分析で、特定選手が主役ではないため。本文に登場する5選手から選択。",
+        "selection_method": {
+          "algorithm": "Python random.Random(task_id).choice(candidates)",
+          "seed": "4f0dbb831d7ebce4b7cb",
+          "candidates": [
+            "リーヴァイ・ランドルフ",
+            "ジャレル・ブラントリー",
+            "馬場雄大",
+            "アキル・ミッチェル",
+            "熊谷航"
+          ]
+        },
+        "source": "長崎ヴェルカ公式 選手プロフィール",
+        "url": "https://www.velca.jp/team/players/detail/id=47621?PlayerID=19957",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026113012/files/user/roster/2488/2026-27/19957_01.jpg",
+        "reference_local_path": "/private/tmp/basuke-4f0dbb831d7e-kumagai-reference.jpg",
+        "reference_verified_visually": true,
+        "appearance": "黒の直毛、額にかかる横流しの前髪、耳周りの短い髪、ひげなし、頬に幅のある卵形の輪郭、やや細い目、まっすぐな鼻、控えめな口元を確認。生成画像で特徴を照合。",
+        "depiction": "ドライブ中のプレーイメージ。特定の試合場面を再現したものではない。画像に氏名・個人成績・出場や活躍の説明を入れていない。公式写真の貼付、チーム・リーグ・スポンサーロゴなし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese editorial basketball thumbnail, landscape 16:9, preferably 1920x1080 PNG. This is an original illustration, not a photograph.\nArt direction: approved black-and-lime Japanese basketball editorial style: near-black #151A18 background, vivid lime #CCF43B sweeping dry-brush strokes and sparse ink flecks, ivory bold Japanese typography, hand-drawn expressive ink contour and crosshatching. Few elements, strong contrast, legibility at thumbnail size, generous margins. The previously viewed approved black/lime example is a style reference only; do NOT carry over its player, date, team, text, scoring, or shooting composition.\nSubject: exactly one REAL basketball player, Ko Kumagai (熊谷航), selected randomly from the five players named in the supplied article. Draw him recognizably from the official Nagasaki Velca portrait that has been visually inspected: Japanese man, compact athletic guard, straight black hair with a rounded full top and side-swept fringe crossing his forehead, sides close around the ears, clean shaven, oval face with broad cheek area and softly squared chin, narrow almond-shaped dark eyes, straight brows, straight medium nose, small closed neutral lips. The face must remain clearly visible, carefully drawn with ivory/gray ink shading and individual features; no heavy black shadow obscuring his eyes. He is not the curly-haired person in the style example.\nPose/composition: right 42 percent contains an energetic low dribbling drive, three-quarter front view, bent knees and leaning torso, gaze forward, the basketball controlled beside his right hip by his right hand. His other arm bends naturally for balance. Use convincing human anatomy, two arms only, natural five-finger hands and a fully visible orange basketball. Show head to knees within the frame, lower legs may simply be outside a deliberate bottom crop. Do not crop head, hands, or ball. Dark navy and ivory unbranded basketball kit, with NO names, NO numbers, NO team logos, NO sponsors, NO league symbols. Orange ball is a prop in the player's action.\nThe left 58 percent is an uncluttered typography area, with no player overlapping text. Clearly group every statistic as TEAM free-throw totals, not player statistics. No extra text beyond the following exact Japanese text:\nTop team heading: \"長崎ヴェルカ\"\nSmall kicker below it: \"直近5試合｜1勝4敗\"\nMain headline line 1: \"フリースローで\"\nMain headline line 2, largest, lime brush numbers with ivory suffix: \"38点差\"\nSupporting line: \"5試合合計：長崎42点／相手80点\"\nSmall period qualifier: \"対象：11/6〜11/17\"\nBottom left readable annotation: \"イラスト（AI生成）\"\nNext to it: \"イメージ\"\nAll text must be exact Japanese, clean and readable, fully inside a 5% safe margin. Do not label the player with his name or describe his scoring, participation or performance.\nEditorial meaning: Nagasaki's five-game team analysis, November 6 through November 17. Team free throws scored 42 points versus opponents' 80 points, difference 38 points; team record 1 win and 4 losses. These are five-game totals, NOT one game's score and NOT the drawn player's performance. No league ranking or season-total claim. This is an illustrative basketball action, NOT a recreation of an actual event, particular play, free-throw miss, or deciding shot.\nDo not paste a photo, do not make photorealistic faces or textures, do not depict fictional players, no additional human silhouettes, no watermark or brandmark. Keep the AI-generated illustration annotation readable.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generations": 1,
+      "corrections": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "01d359bca88d09398bc196cef8e2b073560abbd95565b21b154e375c2582ca18",
+      "api_or_paid_cli_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "method": "内蔵画像生成の表示と生成PNGのview_imageを実際に見て確認。画像ヘッダと固定HTMLのblob SHAも再照合。",
+      "text_and_numbers": "長崎ヴェルカ、直近5試合、1勝4敗、フリースローで38点差、5試合合計の長崎42点／相手80点、11/6〜11/17が読み取れ、固定原稿と一致。",
+      "source_qualifiers": "5試合合計と対象期間を明記し、1試合の点差・個人成績・シーズン全体の成績として表現していない。順位比較は載せておらず、対戦相手・日程未調整の順位を断定していない。イメージ注記あり。",
+      "likeness_or_no_named_person": "実在の熊谷航を公式プロフィールと視覚照合。直毛の横流し前髪、目鼻、ひげのない顔が反映。ランダム選択につき画像内に氏名や個人成績なし。",
+      "layout": "約16:9（1672×941）。文字と人物が干渉せず全文が収まる。頭部、両手、ボールが画内にあり、手指と腕の形に不自然な増減なし。下半身は構図上の意図的なクロップ。背景は少数のブラシ表現。ロゴ・写真貼付なし。",
+      "ai_label": "左下の「イラスト（AI生成）」「イメージ」を目視確認。"
+    }
+  },
+  "prepared_at": "2026-11-30T03:18:52.103689+00:00",
+  "publication_approved": false
+}
