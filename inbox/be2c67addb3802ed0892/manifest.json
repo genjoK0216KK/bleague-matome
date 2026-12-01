@@ -1,0 +1,103 @@
+{
+  "id": "be2c67addb3802ed0892",
+  "article_path": "article-games-20261202.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261202.html",
+  "source_commit": "",
+  "source_blob_sha": "2c970e4c7ea9110434a5e5419f3eec0f45aee608",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0fb8473153660f00aacc84a7dd3aa91c9f0b631fe123a267e5dfc14f9d2ecd71",
+  "last_observed_blob_sha": "2c970e4c7ea9110434a5e5419f3eec0f45aee608",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be2c67addb3802ed0892/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be2c67addb3802ed0892/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-01T21:07:09.123486+00:00",
+  "creation_event_id": "db01a1072c6655175ae9",
+  "event_blob_sha": "2c970e4c7ea9110434a5e5419f3eec0f45aee608",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/be2c67addb3802ed0892/thumbnail.png",
+  "image_sha256": "de67ace7987c1cdbb21d9315d67ed91ffa1b5b38cffbf92fa6c0ab22584aaaed",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2c970e4c7ea9110434a5e5419f3eec0f45aee608",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.02",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "資料取得 2026-12-02 06:01 JST",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be2c67addb3802ed0892/source.html",
+        "role": "本文の唯一の根拠（固定HTML）。12/02試合なし、対象3リーグ、資料取得日時。blob SHAをローカル計算で照合済み。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be2c67addb3802ed0892/source.txt",
+        "role": "本文の唯一の根拠（固定文章）。HTMLと日付・要点・注記が一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール。今回の本人指示で人物選定とready未実行を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイルをview_imageで確認。配色・インク表現のみ参照。旧選手名・旧成績・旧日付は使用せず。"
+      },
+      {
+        "url": "https://www.utsunomiyabrex.com/team/players/",
+        "role": "現役選手の選定候補の確認のみ。記事内容の根拠としては使用せず。"
+      },
+      {
+        "url": "https://www.utsunomiyabrex.com/player_lp/hayate_arakawa/",
+        "role": "選定選手の本人確認・公式プロフィール。記事内容の根拠としては使用せず。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120204/files/user/roster/703/2026-27/30458_01.jpg",
+        "role": "公式選手一覧に掲載の荒川颯プロフィール写真。ダウンロード後view_imageで容姿を確認。写真の貼り込みはせず、容姿の参照のみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "荒川颯",
+        "team": "宇都宮ブレックス",
+        "selection": "ランダム",
+        "reason": "固定本文に選手名もチーム名もないため、B.LEAGUE現役選手から選定。",
+        "selection_method": "公式選手一覧の15名を掲載順で候補とし、Python random.Random('be2c67addb3802ed0892').randrange(15) によりインデックス11を選定。作業IDをseedとする再現可能な擬似ランダム選定。",
+        "candidate_pool": [
+          "田臥勇太",
+          "トレイ・ケル",
+          "比江島慎",
+          "小川敦也",
+          "遠藤祐亮",
+          "竹内公輔",
+          "高島紳司",
+          "渡邉裕規",
+          "星川開聖",
+          "鵤誠司",
+          "オーティス・フレイジャー",
+          "荒川颯",
+          "市岡ショーン",
+          "ギャビン・エドワーズ",
+          "アイザック・フォトゥ"
+        ],
+        "official_profile": "https://www.utsunomiyabrex.com/player_lp/hayate_arakawa/",
+        "official_portrait": "https://bleague.bl.kuroco-img.app/v=2026120204/files/user/roster/703/2026-27/30458_01.jpg",
+        "observed_features": "黒いヘッドバンド、中央で分けた耳付近までの黒い髪、ひげのない輪郭、濃い眉、切れ長の目、直線的な鼻筋、顎の形、肩・腕の体格を公式写真で確認。",
+        "depiction": "ドリブル動作のイラスト（イメージ）。特定の実試合の再現ではない。画像に氏名・成績・出場・活躍の記載はない。ユニフォーム・ヘッドバンドは無地でロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: illustration-story\nAsset type: ONE finished Japanese basketball news thumbnail, landscape 16:9, 1600×900 or higher. Generate one image only.\nPrimary request: create an original hand-drawn editorial sports illustration with bold Japanese typography in the approved black-and-lime visual style. Article fact: on 2026-12-02 no games for B.PREMIER, B.ONE and B.NEXT, as recorded in the fixed manuscript at 06:01 JST. Do not infer any player performance, participation, result, or actual match scene.\n\nStyle/medium: strong ink-and-brush drawing, deliberate black hatching, rough dry-brush lime streaks, simplified expressive but anatomically credible contours, high contrast, very clearly an illustration; NOT photorealistic. Charcoal black #151A18 background, electric lime #CCF43B, ivory white type and skin shading, orange basketball as one restrained accent. Few elements, generous negative space. Use only this palette and the approved aesthetic; do not copy the example player's face, name, stats, dates, or layout.\n\nSubject: exactly one REAL current basketball player, Hayate Arakawa / 荒川颯, as an imaginative illustration of a basketball move. He was selected randomly, not featured in the article. His appearance is based on the official 2026–27 roster portrait just inspected: Japanese man, youthful clean-shaven face, oval face with a defined slightly squared chin, straight medium-width nose, dark almond-shaped eyes, straight dark eyebrows, natural lips, smooth cheeks without a beard. Dark brown/black straight hair parted in the center, thick ear-length curtains swept to either side of the forehead, shorter at sides/back, plain black headband across upper forehead. Athletic compact muscular shoulders and arms. Preserve these identifying facial/hair features and show his face clearly in three-quarter view. Do not invent a generic fictional player. Plain sleeveless dark uniform with a narrow lime or ivory trim and plain shorts; absolutely no logos, sponsors, numbers, team name, player name or text anywhere on the uniform or headband.\nComposition: dynamic dribbling drive on LEFT 43% of canvas, leaning forward, one hand over an orange basketball near hip/knee height, the other arm naturally balanced; visible upper legs, torso, face, both hands and the entire ball. His body can be cropped naturally at the lower thighs but his head, fingers and ball must remain comfortably within the canvas. This is a designed generic motion illustration, not a depiction of a real game. A few diagonal brush strokes behind the player; no opponent, hoop, arena, scoreboard, photo, or competition markings.\nRIGHT 54%: strong clean typographic area. Huge bold ivory Japanese headline 試合なし, with one lime brush underline. Date above, league names below. Keep all text straight, crisp, correctly spelled, and readable at thumbnail size. Keep 50px safe margins. No overlaps between text and face/hands. No decorative extra text.\nText (verbatim, render each exactly once):\nTop-left small masthead: \"バスケまとめ\"\nRight date, prominent lime: \"2026.12.02\"\nRight primary headline, very large bold Japanese sans-serif: \"試合なし\"\nRight secondary line, white: \"B.PREMIER・B.ONE・B.NEXT\"\nBottom source qualifier, smaller but legible white: \"資料取得 2026-12-02 06:01 JST\"\nBottom disclosure, white and clearly readable: \"イラスト（AI生成）\"\nBeside the disclosure: \"イメージ\"\nOnly the seven text strings above should appear. Do not write the athlete's name, statistics, score, game appearance, achievement, or any unrelated numbers. The disclosures must be preserved.\nConstraints: no league/team/sponsor logos; no official photo pixels or photo collage; no photographic rendering. Hands must have plausible five-finger anatomy and connect to arms naturally. Finish as one full-bleed 16:9 raster image.\n\nONE PERMITTED CORRECTION — LAYOUT:\nEdit this existing thumbnail only to repair LAYOUT / safe margins. Preserve the charcoal-black #151A18 and lime #CCF43B ink-and-brush illustration, Hayate Arakawa's recognizable clean-shaven face and center-parted curtain hair with plain black headband, pose, plain unbranded uniform, orange basketball, all seven exact text strings and their hierarchy.\n\nThe current player crown is clipped at the top and the headline is too near the right edge. Scale the player down about 12%, move him slightly right and down, and complete his crown of hair so the ENTIRE head has at least 50 pixels of black breathing room above it. Fit his left elbow, both hands and complete ball inside the canvas with at least 35 pixels clearance. Natural lower-thigh cropping at bottom is fine. Make both hands anatomically plausible with five fingers each, properly attached; no extra or missing limbs. Keep face visible and well lit in the illustrated shading.\nReduce the large date and headline enough that EVERY glyph has a minimum of 55 pixels from the right edge. Keep the entire league-name line and disclosure/qualifier lines within at least 50-pixel safe margins on every side. Preserve generous space between player and text. Maintain the landscape 16:9 aspect ratio and resolution above 1600 pixels wide.\nText must remain exactly:\nバスケまとめ\n2026.12.02\n試合なし\nB.PREMIER・B.ONE・B.NEXT\n資料取得 2026-12-02 06:01 JST\nイラスト（AI生成）\nイメージ\nNo added words, numbers, names, logos or statistics. The scene is only an imaginative illustration of dribbling, not a game reconstruction. Keep every other design decision unchanged. Output ONE revised finished image.",
+    "generator": "内蔵 image_gen / image_gen__imagegen。初回生成1回＋余白修正1回。API・CLI画像生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-01T21:10:47.957963+00:00",
+  "publication_approved": false
+}
