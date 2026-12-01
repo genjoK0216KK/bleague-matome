@@ -1,0 +1,98 @@
+{
+  "id": "e737431464e0c813cb4f",
+  "article_path": "article-games-20261201.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261201.html",
+  "source_commit": "",
+  "source_blob_sha": "e083415c62e2a4d615cf04687cb0e2e9e56be301",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "25abc958b03a8fbfadc164195af64f2efcf479989bdbf13aee7d7a033d1b4e9e",
+  "last_observed_blob_sha": "e083415c62e2a4d615cf04687cb0e2e9e56be301",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e737431464e0c813cb4f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e737431464e0c813cb4f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-01T02:20:55.275159+00:00",
+  "creation_event_id": "805c665191a5882f2f8a",
+  "event_blob_sha": "190be4b45779e8ca70024fe4bd1dd0d7536f9718",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e737431464e0c813cb4f/thumbnail.png",
+  "image_sha256": "f29de6eb7a8f655dd87afe9006f5f81ad7c2e6d692945a6845ba13fb8d1eaf3f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e083415c62e2a4d615cf04687cb0e2e9e56be301",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.01",
+      "12/01",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "12/01 11:14 JST 取得時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e737431464e0c813cb4f/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261201.html",
+        "verified_blob_sha": "e083415c62e2a4d615cf04687cb0e2e9e56be301",
+        "facts": "2026年12月1日はB.PREMIER・B.ONE・B.NEXTの試合なし。資料取得は2026-12-01 11:14 JST。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e737431464e0c813cb4f/source.txt",
+        "facts": "固定HTMLと一致する本文を確認。本文に選手名・チーム名なし。"
+      },
+      {
+        "role": "approved_style_viewed",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "黒#151A18×ライム#CCF43B、太い日本語見出し、手描きインクとブラシ。参照元の人物・名前・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "比江島慎",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名・チーム名がないため、B.LEAGUE現役選手から選択。本文の主役としては扱わない。",
+        "selection_method": "Python secrets.choiceで、公式資料から2026-27現役を確認した候補2名（富樫勇樹、比江島慎）から1名を抽選。結果：比江島慎。",
+        "reference_source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/index.html?PlayerID=8589",
+        "official_portrait_url": "https://www.bleague.jp/files/user/roster/703/2026-27/8589_03.png",
+        "official_portrait_local": "/tmp/basuke-e737431464e0c813cb4f/hiejima-official.png",
+        "current_roster_evidence": "公式プロフィールのクラブ所属履歴に2026-27 宇都宮を確認。",
+        "portrait_viewed": true,
+        "observed_features": "黒く波打つ前髪、柔らかな縦長の卵形の輪郭、細めの目、広い口、あご先の短いひげ。修正版で公式写真と比較し、イラストとして特徴を確認。",
+        "usage": "容姿の参照のみ。写真の貼付けなし。実試合の再現ではないドリブル姿。画像内に選手名・成績・出場・活躍の主張なし。ロゴ・スポンサー文字・背番号なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Create ONE finished Japanese basketball editorial thumbnail, 2048 x 1152 pixels, exact 16:9, opaque PNG. Use case: illustration-story / editorial thumbnail for バスケまとめ.\n\nArticle facts, and the ONLY factual claims allowed in the artwork: the frozen article for 2026-12-01 says there are no games on that date in B.PREMIER, B.ONE and B.NEXT; information was retrieved at 11:14 JST on that date. There are no named players or teams in the article. The picture is a generic basketball-playing illustration, not a depiction of a real match or of anything happening on that date.\n\nStyle: match the approved black/lime Japanese sports editorial aesthetic viewed in context: near-black #151A18, vivid lime #CCF43B, warm ivory white, energetic coarse hand-ink outlines, dry-brush streaks, screenprinted paper texture, strong graphic contrast and a few broad gestural strokes. Never photorealistic, no pasted photograph. Keep the design striking and simple, minimal elements. No logos, sponsor names, insignia, watermarks, jersey text or jersey numbers.\n\nSubject: ONE real player, Makoto Hiejima (比江島慎), selected randomly only to illustrate basketball. Do NOT put his name or achievements anywhere in the artwork. His official B.LEAGUE 2026-27 portrait has been visually checked: adult Japanese male, lean athletic build, softly elongated oval face tapering to a relatively narrow chin, full thick black wavy tousled hair with forward fringe across forehead and shorter sides, visible ears, dark gently angled eyebrows, slightly narrow almond eyes, medium straight nose, broad natural mouth, distinctive short dark triangular goatee directly below lower lip and on the tip of the chin, otherwise essentially clean cheeks and upper lip. Make the illustrated face recognizably like this real player rather than generic. Render the face with clearly readable ink contours and ivory midtones, not a dark silhouette.\nPose: dynamic low forward drive with a basketball, torso leaning diagonally forward, bent knees, three-quarter nearly frontal face looking in the direction of movement. His right hand controls ONE orange ball at about knee height; left arm balances naturally, a single coherent left hand, realistic five-finger anatomy. Figure located mainly in the right 42% with generous room around head, hand and the entire ball. Show head, torso, arms and bent knees; any lower-leg crop intentional. Plain unmarked ivory and charcoal basketball kit, subtle lime trim. The face must be large enough to recognize. No other people, no arena crowd, no scoreboard, no actual match recreation.\n\nComposition: left 57% for huge bold Japanese typography, right 43% for the drawing. Sweeping lime brush diagonals behind the player, restrained speckles. Safe margin of at least 5% on every edge for all lettering. Clear separation between text and person/ball. Main headline is very large, well-spaced, legible at thumbnail size, white and lime. Footer is smaller but fully legible and high contrast.\n\nRender exactly these text strings, and no other words or digits:\nTop-left small masthead: 「バスケまとめ」\nBelow it small year line: 「2026.12.01」\nLeft upper-middle large date: 「12/01」\nLeft middle very large main headline: 「試合なし」\nLeft below headline, one legible line: 「B.PREMIER・B.ONE・B.NEXT」\nLeft lower caption: 「12/01 11:14 JST 取得時点」\nBottom-left label, sufficiently large and completely readable: 「イラスト（AI生成）」\nBeside that label, separated by comfortable space: 「イメージ」\n\nThe labels are essential. Preserve every Japanese glyph, the Latin letters, periods and slash exactly. Do not add player names, statistics, scores, claims of participation or performance, or the phrase 成績をもとにしたイメージ. This is an imagined pose of a real athlete, not an event illustration. Generate only this one composition.",
+      "correction": "Edit the FIRST image, the black-and-lime Japanese basketball thumbnail. This is the one permitted correction pass. The SECOND image is the official portrait of real player Makoto Hiejima, only a visual reference for identity. Never paste or reproduce the photograph; keep a hand-drawn ink illustration.\n\nKeep the exact black #151A18 / lime #CCF43B / ivory style, all eight text strings and their meanings, one real player, dynamic dribble pose, plain logo-free / sponsor-free / text-free / number-free kit, and orange ball. Keep 16:9 composition at 2048 x 1152. No new words, names, statistics, people, objects, logos or photo elements.\n\nFix the framing: slightly reduce the entire illustrated player and ball, and reposition inward in the right part of the frame. The COMPLETE outline of the hair at the top and the COMPLETE basketball at the bottom must be inside the canvas with at least 5% frame-height breathing room. Both hands must be completely inside and anatomically coherent (five fingers each). Do not cut the basketball at all. Lower-leg or knee cropping may remain an intentional sports illustration crop. Nothing may overlap the lettering. Keep every letter fully inside the image with a clean safe margin.\nFix only the likeness within the existing illustration: use the second reference portrait's softer elongated oval face with fuller cheeks, smaller gently narrowed eyes, realistic ordinary facial proportions, slightly rounded nose tip, broad mouth, naturally wavy black forward fringe and distinctive small short dark chin goatee. Avoid a generic sharp-jawed manga hero face or exaggerated angular eyes. Draw recognizable Makoto Hiejima based on the official reference, still unmistakably hand-drawn. No name in the image.\n\nPreserve the text VERBATIM:\nバスケまとめ\n2026.12.01\n12/01\n試合なし\nB.PREMIER・B.ONE・B.NEXT\n12/01 11:14 JST 取得時点\nイラスト（AI生成）\nイメージ\n\nThe article states no games, and the player is only an illustration; do not add anything implying he played on that day. One corrected final thumbnail only.",
+      "correction_reference_images": [
+        "/Users/genjo/.codex/generated_images/01a22f6a-a642-7fd3-8795-50be88ee8278/exec-43589169-803b-48c3-869f-f65a296f9967.png",
+        "/tmp/basuke-e737431464e0c813cb4f/hiejima-official.png"
+      ]
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "correction_count": 1,
+      "final_image_width": 1672,
+      "final_image_height": 941,
+      "format": "PNG",
+      "final_sha256": "f29de6eb7a8f655dd87afe9006f5f81ad7c2e6d692945a6845ba13fb8d1eaf3f",
+      "initial_review": "文字・数値・留保・AI表記を確認。頭髪とボールが画面端に接しておりレイアウト不合格。1回の修正を実施。",
+      "final_visual_review": "内蔵生成結果およびview_imageで最終画像を目視。日付・試合なし・対象3リーグ・11:14 JST取得時点が固定原稿と一致。公式容姿の特徴を確認。髪・両手・ボール全体が画面内に収まり、文字の見切れ・重なりなし。脚下部は意図的なトリミング。イラスト（AI生成）とイメージが明瞭。ロゴ・公式写真貼付け・名前・個人成績なし。",
+      "delivery": "generated.pngとbrief.jsonのローカル保存のみ。ready、git、公開、外部送信、定期設定変更は未実施。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-01T02:28:20.301381+00:00",
+  "publication_approved": false
+}
