@@ -1,0 +1,109 @@
+{
+  "id": "886b96de755732bd8e73",
+  "article_path": "article-daily-20261201.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261201.html",
+  "source_commit": "",
+  "source_blob_sha": "44cb8567aaa5d110a04e4e22bece08338d344ec5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a1264b8defc91b433b4f0159a805a360c568b9660e769e49bd69f5a9d4ee8675",
+  "last_observed_blob_sha": "44cb8567aaa5d110a04e4e22bece08338d344ec5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/886b96de755732bd8e73/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/886b96de755732bd8e73/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-01T11:03:52.228654+00:00",
+  "creation_event_id": "8bbeebd8d5d6d870f647",
+  "event_blob_sha": "44cb8567aaa5d110a04e4e22bece08338d344ec5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/886b96de755732bd8e73/thumbnail.png",
+  "image_sha256": "ad9169038b47638c8cc26bb9de78e7ff1d998cc83203cc9c9acf092d4cda16cd",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "44cb8567aaa5d110a04e4e22bece08338d344ec5",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.01",
+      "12/4 対戦へ",
+      "名古屋D",
+      "vs 長崎",
+      "得点と失点で比較",
+      "試合前の独自比較",
+      "11/30終了時点の平均を比較",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/886b96de755732bd8e73/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261201.html",
+        "usage": "本文の根拠。記事本文のみを使用し、関連記事・メタデータの旧画像は根拠にしない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/886b96de755732bd8e73/source.txt",
+        "usage": "本文の根拠。12/4の名古屋D対長崎、11/30終了時点のチーム平均得点・平均失点の試合前独自比較。予測はシーズン平均のみで選手状態を含まないため、画像には勝敗予測・個人成績・出場情報を載せない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒×ライム、太い和文見出し、手描きインク・ブラシ表現のみを参照。人物・名前・成績は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アイザイア・マーフィー",
+        "team": "名古屋ダイヤモンドドルフィンズ",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、主題の対戦2チームの公式現役名簿から各1名を抽選。",
+        "selection_method": "Python random.Random('886b96de755732bd8e73')。名古屋D、長崎の順に、それぞれ公式名簿の掲載順13名からchoice。名古屋Dは4番目を選出。",
+        "roster_url": "https://www.bleague.jp/club_detail/?TeamID=729&tab=2",
+        "profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=32995",
+        "portrait_url": "https://www.bleague.jp/files/user/roster/729/2026-27/32995_03.png",
+        "appearance_reference": "公式画像をダウンロードしてview_imageで確認。短く刈った黒髪、短い口ひげとあごひげ、細長い輪郭、目鼻、左腕のタトゥーを参照。修正時は公式画像を容姿参照として直接指定し、写真の貼付・ロゴ転用を禁止。",
+        "image_role": "赤の無地ユニフォームでボールを扱う選手。名前・背番号・個人成績・出場表現なし。"
+      },
+      {
+        "name": "プラット聖也",
+        "team": "長崎ヴェルカ",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、主題の対戦2チームの公式現役名簿から各1名を抽選。",
+        "selection_method": "上記と同じ乱数生成器の2回目のchoice。長崎公式名簿の掲載順13名中8番目を選出。",
+        "roster_url": "https://www.velca.jp/team/players/",
+        "profile_url": "https://www.velca.jp/team/players/detail/id=50913?PlayerID=55000981",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026120120/files/user/roster/2488/2026-27/55000981_01.jpg",
+        "appearance_reference": "公式画像をダウンロードしてview_imageで確認。短いサイドと分けて立ち上げた黒髪、若い面長の輪郭、直線的な眉、目鼻、ひげなしを参照。修正時は公式画像を容姿参照として直接指定し、写真の貼付・ロゴ転用を禁止。",
+        "image_role": "紺の無地ユニフォームで守備姿勢の選手。名前・背番号・個人成績・出場表現なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, at least 1600 pixels wide (preferred 1792x1024 or 1920x1080), opaque PNG. Use case: illustration-story / editorial thumbnail.\n\nApproved style: a dark almost-black #151A18 ground, bright acid-lime #CCF43B brush slashes, warm ivory text and skin highlights, expressive hand-drawn black ink contours, dry-brush and screenprint grain. A limited palette and very bold Japanese typography, like a polished hand-inked sports magazine cover. Clearly an illustration, never a photograph, never photorealistic. Generous safe margins. Very few elements.\n\nSource meaning: a PRE-GAME independent comparison of Nagoya Diamond Dolphins and Nagasaki Velca for their December 4 matchup, based only on team scoring/conceding averages as of November 30. Do not invent scores, records, performance claims or predictions. This is an imagined encounter, not a depiction of an actual game moment.\n\nLayout: left 48% is a beautifully typeset clear headline block; right 52% is a dynamic one-on-one action illustration with TWO specific real basketball players, each recognizable from the following officially verified appearance. Faces, hands and the ball must be fully visible and clear. A few diagonal lime brush strokes connect the players. Avoid busy arenas or spectators. Keep body silhouettes separate and anatomically sound.\n\nPlayer one, Isaiah Murphy, on the left of the illustration area, driving forward in a low athletic stance with an orange basketball naturally held under one hand at hip height. Appearance from B.LEAGUE official 2026-27 profile portrait: tan/light-brown skin, close-cropped black hair with short textured top and faded sides, slightly high temples, thick black eyebrows, dark deep-set eyes, prominent cheekbones, a lean elongated face, modest moustache connected around the mouth to a short neat goatee and jaw stubble, athletic slender muscular build, black/gray tattoo coverage on his LEFT arm. Render an intense focused expression while preserving those traits. Plain red basketball singlet with black edging and red shorts, absolutely NO symbols, sponsor marks, team logos, lettering, player names or jersey numbers.\nPlayer two, Sena Platt, on the far right facing Murphy in a low defensive stance, one open hand raised and the other lowered, with natural separate fingers. Appearance from Nagasaki Velca official roster portrait: youthful 17-year-old Japanese male, fair skin, thick straight dark hair with short sides and a voluminous parted/brushed-up top, thick straight eyebrows, dark eyes, an oval to angular elongated face, straight nose, defined but youthful jaw, no beard or moustache, athletic build. He is slightly shorter than Murphy. Plain deep navy basketball singlet and shorts with simple ivory neck edging, absolutely NO symbols, sponsor marks, team logos, lettering, player names or jersey numbers. Keep the face unobscured.\n\nThese players were randomly selected from the teams' current official rosters solely as visual subjects; their names must NOT appear in any image text, and the image must NOT imply that their participation, performance, outcome, or an actual scene is confirmed. No third player.\n\nRender ONLY these exact Japanese text lines, with no additions:\nSmall top-left masthead: \"バスケまとめ\"\nSmall publication date: \"2026.12.01\"\nCompact lime tag: \"12/4 対戦へ\"\nMain headline in enormous heavy ivory Japanese type, two lines: \"名古屋D\" then \"vs 長崎\"\nBold lime supporting headline: \"得点と失点で比較\"\nClearly readable qualifier: \"試合前の独自比較\"\nSmaller source qualifier: \"11/30終了時点の平均を比較\"\nBottom footer with strong contrast and generous margin: \"イラスト（AI生成）｜イメージ\"\n\nKeep all Japanese characters exact and legible, not hidden by brush textures. All text belongs to a separate clear region, never over the faces. The bottom disclaimer must be readable. No B.LEAGUE logo, no team logo, no sponsor text, no pasted official photos, no watermark, no numeric statistics or final score. This is a newly drawn illustration based on appearance, not a photo collage.\n\nONE CORRECTION PROMPT\nEdit image 1, the generated basketball thumbnail. This is the ONLY correction pass. Keep the existing excellent black/lime ink illustration style, ALL text, exact wording, typography, dates, colors, relative headline layout and the two-player one-on-one composition.\n\nReference roles:\nImage 1: edit target, entire existing thumbnail.\nImage 2: official portrait of Isaiah Murphy, reference ONLY for identity, face and hair, NOT for copying photographic pixels, jersey graphics, logos or numbers.\nImage 3: official portrait of Sena Platt, reference ONLY for identity, face and hair, NOT for copying photographic pixels, jersey graphics, logos or numbers.\n\nPrimary correction: make both illustrated athletes faithfully resemble their corresponding official portraits. Match each reference's actual face proportions, eye shape, nose, jaw, ears, facial hair and especially haircut.\n- Red uniform = Isaiah Murphy (image 2): reduce the hair to the actual very close-cropped short black buzz/crew haircut with faded sides. NO tall curly top. Match the narrower long face, relaxed actual brow/eye proportions, modest thin moustache and short goatee/stubble from photo. He is 28. The left-arm tattoo is present but do not invent exaggerated dense motifs. Preserve recognizable likeness while using hand-drawn ink, not photographic rendering.\n- Navy uniform = Sena Platt (image 3): face must match his youthful oval/elongated shape, actual dark straight eyes and natural nose/mouth. NO generic anime hero face. Match the actual compact straight dark hairstyle with short sides and short parted/brushed-up top; reduce the excessive flowing manga hair. He is 17 and clean-shaven. Do not age him up. Again render as a hand-drawn portrait in the existing ink style.\n\nSecondary framing correction: subtly reduce/reposition the player illustration to fit the lowered hand of the red player completely within the canvas, with visible fingertips and at least 20px of bottom clearance. Keep all fingers anatomically correct and natural. Preserve the ball and both faces without clipping, keep the defender's raised hand and low hand clear. Legs may be intentionally cropped below the knees.\n\nDo NOT add any text, names, jersey numbers, sponsor graphics, team logos or league logos. Do NOT paste any part of the official photos into the thumbnail. Continue using plain red and plain navy uniforms. Preserve exactly all existing Japanese text including:\nバスケまとめ\n2026.12.01\n12/4 対戦へ\n名古屋D\nvs 長崎\n得点と失点で比較\n試合前の独自比較\n11/30終了時点の平均を比較\nイラスト（AI生成）｜イメージ\n\nOutput ONE finished opaque PNG in the same approximately 16:9 aspect ratio, width at least 1600 pixels. This is an imagined pre-game illustration; never add an actual-game, player-participation or performance claim.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "correction_passes": 1,
+      "final_output_origin": "/Users/genjo/.codex/generated_images/01a23146-7bc6-79f3-adcd-49beb264d13a/exec-2d3f1095-d818-4f3e-b71c-8c448bcc15f4.png",
+      "reference_images_for_correction": [
+        "/Users/genjo/.codex/generated_images/01a23146-7bc6-79f3-adcd-49beb264d13a/exec-07caba3b-2484-40ed-9110-f2a85970ec3f.png",
+        "/tmp/basuke-886b96de-references/murphy.png",
+        "/tmp/basuke-886b96de-references/platt.jpg"
+      ],
+      "qa_evidence": {
+        "text_and_numbers": "最終画像を目視。全見出し・2026.12.01・12/4・11/30の文字と数値を固定原稿に照合。スコア・個人成績の追加なし。",
+        "source_qualifiers": "『試合前の独自比較』『11/30終了時点の平均を比較』『イメージ』を目視。実際の試合再現・出場確定・予測結果確定という表現なし。",
+        "likeness_or_no_named_person": "最終画像の2人を、それぞれ実際に確認した公式プロフィール写真と見比べ、髪型・顔の輪郭・目鼻・ひげを確認。実在選手2名、ランダム選出、画像に選手名なし。",
+        "layout": "最終画像を目視。顔・ボール・両者の手指・全テキストを確認。下げた手の指も画面内。足は意図した構図上のトリミング。手指の重大な破綻、ロゴ、スポンサー、写真の貼付なし。",
+        "ai_label": "最終画像下部の『イラスト（AI生成）｜イメージ』が読めることを目視確認。"
+      },
+      "external_delivery": false,
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-01T11:08:29.405203+00:00",
+  "publication_approved": false
+}
