@@ -1,0 +1,122 @@
+{
+  "id": "63dcd7ac5e904c076750",
+  "article_path": "article-games-20261203.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261203.html",
+  "source_commit": "",
+  "source_blob_sha": "4dd41a47865e610fdf78406f9db65cf39e7f2361",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d508882e002b49c8e24fd848be84720b03379633f7359177ad69958bb563d53a",
+  "last_observed_blob_sha": "4dd41a47865e610fdf78406f9db65cf39e7f2361",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63dcd7ac5e904c076750/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63dcd7ac5e904c076750/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-02T17:36:59.465971+00:00",
+  "creation_event_id": "1c82d45a32407dfd6e21",
+  "event_blob_sha": "4dd41a47865e610fdf78406f9db65cf39e7f2361",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/63dcd7ac5e904c076750/thumbnail.png",
+  "image_sha256": "877512eed1c85cc88f65fbeb2e56571609bf6104dc32073a13ded3d73d941f5d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4dd41a47865e610fdf78406f9db65cf39e7f2361",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.03",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "12/03 02:31 JST 取得時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63dcd7ac5e904c076750/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261203.html",
+        "facts": "2026-12-03はB.PREMIER・B.ONE・B.NEXTの試合なし。原稿の資料取得は2026-12-03 02:31 JST。ライブ記事は本文根拠に使用していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/63dcd7ac5e904c076750/source.txt"
+      },
+      {
+        "role": "current_player_selection_only",
+        "url": "https://chibajets.jp/team/players/",
+        "note": "クラブ公式の現役15選手一覧を確認。本文に選手名・チーム名がないためB.LEAGUE現役選手の候補集合として使用。"
+      },
+      {
+        "role": "likeness_only",
+        "url": "https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120220/files/user/roster/704/2026-27/51000643_01.jpg",
+        "note": "公式プロフィール写真をローカルに取得しview_imageで目視確認。写真の貼り込みなし。成績は記事や画像の根拠に使用していない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで確認。黒・ライムの配色とインク・ブラシの表現を参照。選手名・成績・日付は転用していない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Documents/Codex/2026-10-25/claude-2026-10-25/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "note": "手順書にあるautomation側のA画像は存在せず、同名の原制作フォルダの画像をview_imageで確認。今回の採用配色はBの黒×ライム。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "english_name": "Brandon Randolph",
+        "selection": "ランダム",
+        "selection_reason": "本文は試合なしの案内で選手名・個別チーム名がないため、指定優先順の3番目であるB.LEAGUE現役選手から選択。",
+        "selection_method": "公式千葉ジェッツ選手一覧の15選手を候補とし、Python random.SystemRandom().choiceを1回実行。",
+        "candidate_pool": [
+          "渡邊 雄太",
+          "富樫 勇樹",
+          "田代 直希",
+          "瀬川 琉久",
+          "菅野 ブルース",
+          "ブランドン・ランドルフ",
+          "金近 廉",
+          "深水 虎太郎",
+          "佐藤 巧",
+          "ネイト・ウィリアムズ",
+          "ウィリアムス ニカ",
+          "マット・コステロ",
+          "荒尾 岳",
+          "菅原 佳依",
+          "原 修太"
+        ],
+        "reference_url": "https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120220/files/user/roster/704/2026-27/51000643_01.jpg",
+        "visual_reference_checked": true,
+        "observed_features": "後方へ編み込んだ黒いコーンロウ、細長い輪郭、頬骨、目鼻、厚めの唇、細い口ひげと顎先のひげ、細身で長い腕、左上腕のタトゥーをイラスト表現で参照。",
+        "depiction": "無地ユニフォームでボールを扱うドライブのイメージ。実際の試合・当日の出場や練習を再現したものではない。",
+        "image_text_restrictions": "本人名・チーム名・背番号・成績・出場・活躍の断定は記載しない。注記はイラスト（AI生成）とイメージ。",
+        "qa_observation": "公式写真で見た編み込み、輪郭、目鼻、口ひげと顎ひげを最終画像で照合。写真ではなくインク画。ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1536x864 pixels, opaque PNG. New original artwork for バスケまとめ. Carefully typeset the exact Japanese copy below.\n\nARTICLE FACTS (the only news content): The frozen local article is dated 2026-12-03, headline \"12/03 試合なし\". It states there are no games this day for B.PREMIER, B.ONE and B.NEXT, information retrieved 2026-12-03 at 02:31 JST. Do not infer cancellations, injuries, rest, results, performance, or future games.\n\nSTYLE: Follow the already viewed approved black-and-lime sample visually: near-black #151A18 background, electric lime #CCF43B broad dry-brush strokes, warm ivory typography, coarse screenprint grain, hand-drawn black ink hatching, dynamic sports editorial illustration. A confident minimal design with huge bold Japanese headline. Absolutely not photography, not photorealistic, not a photo collage. Use only a few large elements, no logos, no badges, no watermarks.\n\nSUBJECT AND LIKENESS: Depict one real current B.LEAGUE basketball player, Brandon Randolph (ブランドン・ランドルフ), randomly selected for illustrative imagery because the article names no players or clubs. Do NOT write his name or team or stats anywhere in the image. His official current profile portrait was visually checked at https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643, image https://bleague.bl.kuroco-img.app/v=2026120220/files/user/roster/704/2026-27/51000643_01.jpg. Match its observed facial traits in an original ink drawing: slim tall athletic adult Black man, warm medium-dark brown skin, elongated oval face, high forehead, tight dark cornrow braids pulled straight back from the front with clear scalp partings, closely trimmed temples, defined cheekbones, straight medium-width nose, full lips, slim neatly trimmed moustache, distinctive small pointed black chin goatee, no large full beard. His left upper arm bears dark tattoos, rendered as understated nonverbal ink pattern. Do not substitute a fictional generic player or the players shown in the style samples. Do not paste or copy the official photograph. Clothing: plain warm-ivory basketball jersey and shorts with minimal charcoal edging, no team/league/sponsor logos, no words, no jersey numbers.\n\nCOMPOSITION: Change from the sample's right-side jump-shot layout. Put the player on the LEFT 40 percent of the frame, in an energetic low driving stance, seen from upper thighs up, torso leaning toward the right, three-quarter face clearly visible looking ahead. One orange basketball is controlled by his visible right hand near his waist; his other arm is bent naturally for balance. Show anatomically correct elbows, wrists and hands, five fingers each, natural grip, single ball completely inside the frame. Keep head, hands and ball comfortably away from edges and text. Behind him place one bold diagonal lime brush sweep and minimal ink motion marks. The right 56 percent is clean negative space for the headline. The pose is an illustrative basketball movement only, NOT a reconstruction of any actual game, specific play, appearance or practice that day. No court scene, arena, other people, opponent, scoreboard, hoop or narrative cues.\n\nEXACT TEXT, and no other text:\n\"バスケまとめ\" — small brand title, upper right text area.\n\"2026.12.03\" — bold date under brand title.\n\"試合なし\" — extremely large, warm ivory Japanese bold gothic headline across right center, clear and immediately readable.\n\"B.PREMIER・B.ONE・B.NEXT\" — a single readable smaller line below headline, in lime.\n\"12/03 02:31 JST 取得時点\" — small but clearly legible line under the league line, preserving the information cutoff.\n\"イラスト（AI生成）\" — footer near bottom left on uninterrupted dark strip.\n\"イメージ\" — footer immediately following the AI label, visibly separated.\n\nKeep all text exact, no misformed or missing glyphs. All text has at least 5 percent outer margins, no cropping or overlapping the player. Header, headline, league line and retrieval-time line form a calm ordered right-side text column. Footer at least 28px equivalent in the 1536px artwork. Make the hero illustration and large headline visually balanced. Do not carry over カルバー, フェイゾン, scores, points or any old date from the style references.\n\nONE PERMITTED CORRECTION PROMPT\nUse case: precise-object-edit. Make ONE corrective edit of the attached generated Japanese thumbnail. Keep the same landscape 1672x941 near-16:9 PNG format, same black #151A18 and lime #CCF43B ink/brush style, same real-player Brandon Randolph illustration and its facial likeness, same orange ball, plain unbranded uniform, typography and EVERY exact word. The only change is to fix cramped margins and clipping: pull the layout back / make the entire player and typography grouping about 88 percent of its current size and reposition it so the entire headline \"試合なし\", the top of the player's hair, his leftmost elbow, both hands, the full ball, and all footer text are safely inside the canvas with 60-70 pixels of clear margin at the nearest edge. In particular the final \"し\" must have ample dark space to its right and its entire stroke visible. Keep the player on left and text on right, but reduce the giant headline slightly to fit. Extend the dark textured background and existing lime brush pattern to fill the enlarged edge space, no frame or white borders. Lower body may end naturally at the bottom of the artwork, but head/arms/hands/ball and every glyph must be fully contained. Make the headline remain the main focal text, stronger than the date.\nKeep exact text:\nバスケまとめ\n2026.12.03\n試合なし\nB.PREMIER・B.ONE・B.NEXT\n12/03 02:31 JST 取得時点\nイラスト（AI生成）\nイメージ\nNo extra text, no player names, team names, scores, logos, sponsors, jersey numbers or new objects. Do not alter the fingers or facial features. This is generic illustrative basketball motion, not an actual game scene.",
+    "generator": {
+      "mode": "built-in",
+      "tool": "image_gen.imagegen",
+      "transparent_background": false,
+      "generation_calls": 2,
+      "correction_count": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a237d4-c0f1-7d61-9b03-bdfb77dac8cf/exec-3be73462-129d-4d19-90f1-198024b87ac7.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "first_candidate_result": "見出し右端、頭上、左肘の余白不足により不採用。1回の修正で全体の収まりを調整。",
+      "final_visual_inspection": "生成結果を目視し、手の指・腕・ボールの接続、人物の特徴、全7文字列、リーグ名、日付と取得時刻、見切れと余白、AI生成・イメージ注記を確認。画像生成結果とローカルPNGはBase64バイト列で一致。",
+      "content_limit": "ニュース内容は固定source.html/source.txtだけに基づく。外部資料は現役選手の選択と容姿参照だけ。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-02T17:40:57.370507+00:00",
+  "publication_approved": false
+}
