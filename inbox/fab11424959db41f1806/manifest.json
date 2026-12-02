@@ -1,0 +1,106 @@
+{
+  "id": "fab11424959db41f1806",
+  "article_path": "article-daily-20261203.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261203.html",
+  "source_commit": "",
+  "source_blob_sha": "5b553c61c97d02e5461184e28285e34784710409",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "56dc32aaa72c448dceca9a13f8c11d7063a79805813dc15034ad095963840a67",
+  "last_observed_blob_sha": "5b553c61c97d02e5461184e28285e34784710409",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab11424959db41f1806/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab11424959db41f1806/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-02T23:13:58.614556+00:00",
+  "creation_event_id": "5aac66cc898c2124c0f1",
+  "event_blob_sha": "5b553c61c97d02e5461184e28285e34784710409",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fab11424959db41f1806/thumbnail.png",
+  "image_sha256": "9d0a2231ec584d37716801bc7306153903df99dc3e5b415423b6e7587d4ba73d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5b553c61c97d02e5461184e28285e34784710409",
+    "text_lines": [
+      "バスケまとめ",
+      "試合前・独自予測",
+      "長崎、",
+      "首位に挑む",
+      "12/4 名古屋D vs 長崎",
+      "当日の出場は未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261203.html",
+        "role": "本文内容の根拠。記事は試合前・独自予測であり、当日の出場は未確認。"
+      },
+      {
+        "type": "fixed_article",
+        "path": "source.txt",
+        "role": "本文内容の根拠。外部ページの成績・日程等は見出しに使用していない。"
+      },
+      {
+        "type": "style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "目視した承認済みスタイル。文字・成績・人物は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "齋藤拓実",
+        "team": "名古屋ダイヤモンドドルフィンズ",
+        "selection": "ランダム",
+        "selection_method": "本文登場の名古屋D選手2名（齋藤拓実・スコット・エサトン）からsecrets.choiceで無作為抽出。",
+        "source": "https://nagoya-dolphins.jp/team/players/detail/id=14611?PlayerID=14301",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120211/files/user/roster/729/2026-27/14301_01.jpg",
+        "local_reference": "references/saito-official.jpg",
+        "observed_features": "黒いストレートの前髪、細身の卵形の輪郭、細めの目、真っすぐな鼻、ひげなし。",
+        "role": "容姿のみの参照。公式写真の貼付・ロゴ使用なし。"
+      },
+      {
+        "name": "森川正明",
+        "team": "長崎ヴェルカ",
+        "selection": "ランダム",
+        "selection_method": "対戦両チームから1人ずつ描く方針により、本文に登場する長崎選手の候補1名から選出。",
+        "source": "https://www.velca.jp/team/players/detail/id=46477?PlayerID=9405",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120308/files/user/roster/2488/2026-27/9405_01.jpg",
+        "local_reference": "references/morikawa-official.jpg",
+        "observed_features": "短く立ち上げた明るい茶・金色の毛先と暗い根元、縦長で角のある輪郭、はっきりした鼻と顎、薄い口ひげ・顎ひげ。",
+        "role": "容姿のみの参照。公式写真の貼付・ロゴ使用なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, a new original illustration. Landscape 16:9, preferably 1792 x 1008 pixels, at least 1000 pixels wide. Opaque PNG.\n\nReference roles: The previously viewed approved black-and-lime Culver thumbnail is ONLY a visual style reference (ink, palette, typography), never reuse its player, name, scores, dates, or shot pose. The two previously viewed official portrait photographs are ONLY likeness references: black straight fringe and red jersey = Takumi Saito (齋藤拓実); short highlighted brown/blond spiky hair and navy jersey = Masaaki Morikawa (森川正明). Do not paste any photography into the image. Use the faces and hairstyles as observed in these references, redraw them entirely as an expressive hand-inked sports illustration.\n\nContent: a PRE-GAME independently analyzed preview of December 4 Nagoya Diamond Dolphins versus Nagasaki Velca. The supplied fixed article says Nagasaki challenges the western conference leader. No final score, no outcome claim, no individual statistics, no player names anywhere. These players were selected from players named in the article; their appearance in the upcoming game is unconfirmed.\n\nDesign: dark charcoal #151A18 background, bright lime #CCF43B brush sweeps, warm off-white type, gritty restrained hand-painted ink and brush textures. Bold Japanese gothic headline, few elements, compelling at thumbnail size. Top left small brand text, then a clear lime pre-game label. Left approximately 49% is clean typographic negative space. Right approximately 51% features the TWO recognizable real athletes in a dynamic generic one-on-one basketball illustration, not a reconstruction or prediction of any specific real game moment. Morikawa is the taller athlete, wearing a plain navy sleeveless basketball kit, leaning forward with a basketball held securely near his right hip preparing a drive, focused face clearly visible in three-quarter view. Saito is the shorter/slimmer athlete in a plain red sleeveless kit, a low balanced defensive stance beside and slightly behind him, attentive face clearly visible, hands in natural defensive positions. Both bodies read as moving, with realistic anatomy and separate readable arms. Keep faces unobstructed and ball inside the frame; avoid overly complex hand overlaps. Frame from knees upward deliberately; all heads and hands fully inside safe margins. The orange basketball is a prop belonging to the player. This is a stylized conceptual matchup illustration, never a photo, never an actual game highlight.\n\nLikeness detail: Saito has straight black rounded fringe, slim youthful oval face, narrow dark eyes, straight brows, straight nose, no beard. Morikawa has short textured hair with dark sides/roots and highlighted light-brown/blond tips, longer angular face, defined jaw, straighter prominent nose, dark brows, faint small upper-lip/chin stubble as in the reference. Preserve these distinctions and the taller build of Morikawa.\n\nExact visible text only, spelled precisely:\nTop left brand: 「バスケまとめ」\nSmall but very clear label: 「試合前・独自予測」\nLarge headline first line: 「長崎、」\nLarge headline second line, lime: 「首位に挑む」\nMatchup subhead: 「12/4 名古屋D vs 長崎」\nLower-left qualifier, clearly legible: 「当日の出場は未確認」\nFooter on solid dark area, comfortably legible: 「イラスト（AI生成）｜イメージ」\n\nDo NOT print the Japanese quotation marks. Matchup/date refers to the preview, not confirmation that the depicted athletes will play. Do not add scores, ranking numbers, stats, player names, slogans, badges, watermarks, league logos, club logos, sponsors, jersey numbers, or lettering on the uniforms. No crowd signage. Keep at least 55px safe margins for text on a 1792px-wide canvas. Footer must be intact and correctly spelled. Create exactly one cohesive finished thumbnail.",
+      "revision": "Edit image 1, the generated black-and-lime Japanese basketball thumbnail. Image 1 is the ONLY edit target. Images 2 and 3 are ONLY official likeness references, never photo inserts: image 2 = Takumi Saito in red, image 3 = Masaaki Morikawa in navy.\n\nKeep the successful illustration style, background palette, text content, text positioning, visual hierarchy, generic one-on-one action, and plain unbranded uniforms. Make just these quality corrections:\n1. Improve Morikawa's likeness to image 3. His hair should be SHORT textured highlighted light-brown/blond tips with close dark sides and dark roots, significantly less long/fluffy/spiky than in image 1. Preserve the longer narrow angular face and subtle expression. His upper-lip and chin facial hair is very faint: replace the current heavy dark mustache and dark goatee with subtle sparse stubble, almost clean-shaven, as in image 3. His real facial proportions should follow the reference portrait, without making it photorealistic.\n2. Maintain Saito's likeness to image 2: straight black rounded fringe, slim oval youthful face, straight brows/nose, no beard.\n3. Slightly reduce/reposition the ENTIRE two-athlete illustration within the right side so there is at least 40 pixels of dark or lime background above all hair and 40 pixels to the right of every hand/elbow/ball at this canvas size. All heads and hands must be fully inside the canvas; only the lower legs may be deliberately cropped at the bottom. Keep fingers anatomically natural, cleanly readable, and consistent. Do not add people.\nMaintain wide approximately 16:9, width at least 1000 pixels. One final PNG only.\nPreserve all existing Japanese text exactly:\nバスケまとめ\n試合前・独自予測\n長崎、\n首位に挑む\n12/4 名古屋D vs 長崎\n当日の出場は未確認\nイラスト（AI生成）｜イメージ\nNo player names, statistics, additional numbers, jersey lettering, sponsors, league/club logos, or photographic elements. The basketball scene is a conceptual illustration, not a depiction of an actual game event."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "status": "passed_visual_qa",
+      "attempts": 2,
+      "revisions": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a23909-45fe-7693-90fd-5bee6bb5d32d/exec-97f47271-6f97-4207-8502-90f0f4292197.png",
+      "qa_evidence": {
+        "text_and_numbers": "修正後画像を目視。見出し・12/4・名古屋D vs 長崎は固定原稿と一致。個人名・個人成績・出場の断定なし。",
+        "source_qualifiers": "修正後画像の「試合前・独自予測」「当日の出場は未確認」「イメージ」を目視。結果の再現・勝敗の断定なし。",
+        "likeness_or_no_named_person": "公式プロフィール写真を両名とも目視して比較。齋藤は黒い前髪・細い輪郭・ひげなし、森川は短い明るい毛先・暗い根元・縦長の顔・薄いひげを確認。実在の2選手を手描きイラストで表現し、写真貼付なし。",
+        "layout": "約16:9。全見出し・顔・手・ボールが画面内。頭上・右端に余白。下肢の下端のみ意図したトリミング。見える手と指に明白な破綻なし。ユニフォームに文字・ロゴなし。",
+        "ai_label": "修正後画像の下部「イラスト（AI生成）｜イメージ」を目視確認。"
+      },
+      "output_file": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9d0a2231ec584d37716801bc7306153903df99dc3e5b415423b6e7587d4ba73d"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-02T23:17:43.210929+00:00",
+  "publication_approved": false
+}
