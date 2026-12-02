@@ -43,12 +43,13 @@ REDO_MAX = 3
 # 古い記事（START より前・日付の無い記事）のサムネ（本人 12/03「サムネ作れるなら作っといて」）。
 # ChatGPT の枠を使いすぎないよう、1日（日本時間）に OLD_PER_DAY 本まで依頼を積む。新しい日付の記事から順に。
 # data/thumbs/config.json の old_per_day で変えられる（0 で新しく積むのが止まる）。
-# すでに積んだ依頼まで全部止めるときは、Mac mini の生成側 thumbnail_queue.py の OLD_PER_DAY_MAX を 0 にする
+# 全部止めるときは両側を0にする：ここの old_per_day と、Mac mini の生成側 thumbnail_queue.py の OLD_PER_DAY_MAX
 # （生成側も1日5本までしか受け取らない。受け取らなかった依頼は台帳に残り、戻せば続きから作る）。
 # 台帳の old の行は消さない・書き換えない（1日の本数はその行の recorded_at で数える）。生成に失敗した依頼は
 # 生成側で pending のまま残り、次の回にやり直す。
 # 対象は、record() の本来の流れ（ARTICLE に合い、日付が START 以後）に入らない記事すべて。日付の後ろに連番が付いた
 # 記事（article-daily-20261013-2.html など）は ARTICLE に合わないので、日付が START 以後でもこちらで扱う。
+# 並びは名前の日付の新しい順なので、START 以後の連番付き記事が先に来る（日付の無い記事は最後）。
 # これらの記事には記事ジョブが作った仮の絵（thumb-*.svg）が出ている。自動サムネ（AI画像）が届けば thumb_auto が置き換える。
 # 依頼を積むのは環境変数 THUMB_OLD_REQUESTS=1 の時だけ（update.yml の site-update の列だけ。同時に別の工程が
 # 古い台帳から積んで5本を超えないように）。同じ日の内容は毎回同じになる（記録時刻はその日の0時）。
