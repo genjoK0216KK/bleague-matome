@@ -24,6 +24,7 @@ import hashlib
 import json
 import re
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 from pathlib import Path
 
 try:
@@ -32,10 +33,17 @@ except ImportError:
     import thumb_auto
 
 REQUESTS = 'data/thumbs/requests.json'
+JST = ZoneInfo('Asia/Tokyo')
 START = '20261025'                      # 生成側 thumbnail_queue.py の START と同じ（それより前の記事は対象外）
 ARTICLE = re.compile(r'article-[A-Za-z0-9_-]*?(\d{8})\.html')
 REDO = re.compile(r'article-daily-\d{8}\.html')
 REDO_MAX = 3
+# 古い記事（START より前・日付の無い記事）のサムネ（本人 12/03「サムネ作れるなら作っといて」）。
+# ChatGPT の枠を使いすぎないよう、1日（日本時間）に OLD_PER_DAY 本まで依頼を積む。新しい日付の記事から順に。
+# data/thumbs/config.json の old_per_day で変えられる（0 で止まる）。
+OLD = re.compile(r'article-[A-Za-z0-9_-]+\.html')
+OLD_DATE = re.compile(r'article-[A-Za-z0-9_-]*?(\d{8})(?:-\d+)?\.html')
+OLD_PER_DAY = 5
 # 試合の記事（日付記事とその旧URL）。見出しに加えて「その日の全試合の結果と当日TOP3が揃った」時に1回作り直す
 # （11/4：19:54の「確定待ち」の画像が、全試合確定・EFF表の掲載後も残った。見出しは途中から変わらないため）。
 GAME_DAY = re.compile(r'article-(?:games|results-one-next)-(\d{8})\.html')
@@ -148,9 +156,61 @@ def record(root, now=None):
         if rewritten and old.get('revision', 0) < REDO_MAX:
             events[article.name] = _entry(article, raw, 'requested', stamp, date, old.get('revision', 0) + 1)
             result['requested'].append(article.name)
-    if result['requested'] or changed:
+    old = old_articles(root, data, now)
+    result['old'] = old
+    if result['requested'] or changed or old:
         thumb_auto.save_json(target, data)
     return result
+
+
+def _jst_day(stamp):
+    try:
+        moment = datetime.fromisoformat(stamp)
+    except (TypeError, ValueError):
+        return ''
+    return moment.astimezone(JST).strftime('%Y%m%d') if moment.tzinfo else ''
+
+
+def old_articles(root, data, now=None):
+    """古い記事（START より前・日付の無い記事）で、画像も依頼も無いものを、1日 OLD_PER_DAY 本まで依頼に積む。
+    data（台帳）を書き換えて、積んだ記事の名前を返す（保存は呼び出し側）。"""
+    root = Path(root)
+    moment = now or datetime.now(timezone.utc)
+    config = thumb_auto.load_json(root / thumb_auto.CONFIG, {})
+    per_day = config.get('old_per_day', OLD_PER_DAY) if isinstance(config, dict) else OLD_PER_DAY
+    if type(per_day) is not int or per_day <= 0:
+        return []
+    events = data.setdefault('events', {})
+    today = moment.astimezone(JST).strftime('%Y%m%d')
+    room = per_day - sum(1 for e in events.values()
+                         if isinstance(e, dict) and e.get('old') is True and _jst_day(e.get('recorded_at')) == today)
+    if room <= 0:
+        return []
+    entries = thumb_auto.registry(root)['entries']
+    todo = []
+    for article in Path(root).glob('article-*.html'):
+        name = article.name
+        if not OLD.fullmatch(name) or name in events:
+            continue
+        m = ARTICLE.fullmatch(name)
+        if m and m[1] >= START:
+            continue                      # 新しい記事は record() の本来の流れで扱う
+        entry = entries.get(name)
+        if entry and not entry.get('retired'):
+            continue                      # もう画像がある
+        if 'http-equiv="refresh"' in article.read_text(encoding='utf-8', errors='replace')[:4000]:
+            continue                      # 転送だけのページ
+        d = OLD_DATE.fullmatch(name)
+        todo.append((d[1] if d else '', name, article))
+    todo.sort(key=lambda t: (t[0], t[1]), reverse=True)       # 日付の新しい順、日付の無い記事は最後
+    stamp = moment.isoformat()
+    added = []
+    for date, name, article in todo[:room]:
+        entry = _entry(article, article.read_bytes(), 'requested', stamp, date or today)
+        entry['old'] = True
+        events[name] = entry
+        added.append(name)
+    return added
 
 
 def backfill(root, now=None):

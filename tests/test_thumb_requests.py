@@ -241,5 +241,62 @@ class Record(unittest.TestCase):
         self.assertLess(main.index('write_sitemap()'), main.index('thumb_requests.record(ROOT)'))
 
 
+class OldArticles(unittest.TestCase):
+    """古い記事（START より前・日付の無い記事）を1日 OLD_PER_DAY 本まで積む（本人 12/03）。"""
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(); self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        (self.root / 'data/thumbs').mkdir(parents=True)
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True}))
+        for name in ('article-daily-20261025.html', 'article-daily-20261020.html', 'article-daily-20261013-2.html',
+                     'article-stats-20261024.html', 'article-kawamura.html', 'article-preview-506464.html',
+                     'article-daily-20260804.html'):
+            (self.root / name).write_text(page(name))
+        (self.root / 'article-moved.html').write_text('<meta http-equiv="refresh" content="0;url=/">')
+        tr.init(self.root, T0)
+
+    def ledger(self):
+        return json.loads((self.root / tr.REQUESTS).read_text())['events']
+
+    def test_adds_up_to_five_per_day_newest_first(self):
+        r = tr.record(self.root, T0)
+        self.assertEqual(r['old'], ['article-stats-20261024.html', 'article-daily-20261020.html',
+                                    'article-daily-20261013-2.html', 'article-daily-20260804.html',
+                                    'article-preview-506464.html'])
+        e = self.ledger()['article-stats-20261024.html']
+        self.assertEqual((e['status'], e['old'], e['target_date']), ('requested', True, '20261024'))
+        self.assertEqual(e['event_id'], tr.event_id('article-stats-20261024.html'))
+        self.assertNotIn('article-daily-20261025.html', r['old'])         # 新しい記事は対象外（基準のまま）
+
+    def test_same_day_adds_nothing_more_next_day_continues(self):
+        tr.record(self.root, T0)
+        self.assertEqual(tr.record(self.root, T0.replace(hour=10))['old'], [])     # 日本時間で同じ日
+        nxt = tr.record(self.root, T0.replace(day=28))['old']
+        self.assertEqual(nxt, ['article-kawamura.html'])                 # 残りは1本。転送だけのページは積まない
+        self.assertEqual(tr.record(self.root, T0.replace(day=29))['old'], [])
+
+    def test_articles_with_image_are_skipped(self):
+        ta.save_json(self.root / ta.REGISTRY, {'entries': {'article-stats-20261024.html': {'id': 'a'}}})
+        self.assertNotIn('article-stats-20261024.html', tr.record(self.root, T0)['old'])
+
+    def test_per_day_from_config_and_zero_stops(self):
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True, 'old_per_day': 2}))
+        self.assertEqual(len(tr.record(self.root, T0)['old']), 2)
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True, 'old_per_day': 0}))
+        self.assertEqual(tr.record(self.root, T0.replace(day=28))['old'], [])
+
+    def test_disabled_adds_nothing(self):
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': False}))
+        self.assertNotIn('old', tr.record(self.root, T0))
+        self.assertTrue(all(e['status'] == 'baseline' for e in self.ledger().values()))
+
+    def test_old_requests_are_never_redone(self):
+        tr.record(self.root, T0)
+        (self.root / 'article-daily-20261020.html').write_text(page('書き換え', title='別'))
+        r = tr.record(self.root, T0.replace(day=28))
+        self.assertNotIn('article-daily-20261020.html', r['requested'])
+        self.assertEqual(self.ledger()['article-daily-20261020.html'].get('revision'), None)
+
+
 if __name__ == '__main__':
     unittest.main()
