@@ -42,7 +42,11 @@ REDO = re.compile(r'article-daily-\d{8}\.html')
 REDO_MAX = 3
 # 古い記事（START より前・日付の無い記事）のサムネ（本人 12/03「サムネ作れるなら作っといて」）。
 # ChatGPT の枠を使いすぎないよう、1日（日本時間）に OLD_PER_DAY 本まで依頼を積む。新しい日付の記事から順に。
-# data/thumbs/config.json の old_per_day で変えられる（0 で止まる）。
+# data/thumbs/config.json の old_per_day で変えられる（0 で新しく積むのが止まる）。
+# すでに積んだ依頼まで全部止めるときは、Mac mini の生成側 thumbnail_queue.py の OLD_PER_DAY_MAX を 0 にする
+# （生成側も1日5本までしか受け取らない。受け取らなかった依頼は台帳に残り、戻せば続きから作る）。
+# 台帳の old の行は消さない・書き換えない（1日の本数はその行の recorded_at で数える）。生成に失敗した依頼は
+# 生成側で pending のまま残り、次の回にやり直す。
 # 対象は、record() の本来の流れ（ARTICLE に合い、日付が START 以後）に入らない記事すべて。日付の後ろに連番が付いた
 # 記事（article-daily-20261013-2.html など）は ARTICLE に合わないので、日付が START 以後でもこちらで扱う。
 # これらの記事には記事ジョブが作った仮の絵（thumb-*.svg）が出ている。自動サムネ（AI画像）が届けば thumb_auto が置き換える。
@@ -204,6 +208,8 @@ def old_articles(root, data, now=None):
         return []
     root = Path(root)
     moment = now or datetime.now(timezone.utc)
+    if moment.tzinfo is None:
+        moment = moment.replace(tzinfo=timezone.utc)      # tz の無い時刻は UTC とみなす（数え漏れで毎回積まないため）
     config = thumb_auto.load_json(root / thumb_auto.CONFIG, {})
     per_day = config.get('old_per_day', OLD_PER_DAY) if isinstance(config, dict) else OLD_PER_DAY
     if type(per_day) is not int or per_day <= 0:

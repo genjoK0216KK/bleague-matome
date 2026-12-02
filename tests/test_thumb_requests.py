@@ -312,6 +312,11 @@ class OldArticles(unittest.TestCase):
         (self.root / 'article-daily-20261113-2.html').write_text(page('連番'))
         self.assertEqual(tr.record(self.root, T0)['old'][0], 'article-daily-20261113-2.html')
 
+    def test_naive_now_is_treated_as_utc_and_still_counts(self):
+        naive = T0.replace(tzinfo=None) if T0.tzinfo else T0
+        self.assertEqual(len(tr.record(self.root, naive)['old']), 5)
+        self.assertEqual(tr.record(self.root, naive)['old'], [])
+
     def test_refresh_is_judged_by_the_real_attribute(self):
         self.assertTrue(tr._is_refresh('<meta http-equiv="refresh" content="0;url=/">'))
         self.assertTrue(tr._is_refresh("<META HTTP-EQUIV = ' Refresh ' content='0'>"))
