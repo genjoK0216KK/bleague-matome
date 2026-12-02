@@ -24,6 +24,7 @@ import hashlib
 import json
 import os
 import re
+from html.parser import HTMLParser
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 from pathlib import Path
@@ -51,7 +52,6 @@ OLD = re.compile(r'article-[A-Za-z0-9_-]+\.html')
 OLD_DATE = re.compile(r'article-[A-Za-z0-9_-]*?(\d{8})(?:-\d+)?\.html')
 OLD_PER_DAY = 5
 OLD_ENV = 'THUMB_OLD_REQUESTS'
-REFRESH = re.compile(r'''<meta\b[^>]*http-equiv\s*=\s*["']?\s*refresh''', re.I)
 # 試合の記事（日付記事とその旧URL）。見出しに加えて「その日の全試合の結果と当日TOP3が揃った」時に1回作り直す
 # （11/4：19:54の「確定待ち」の画像が、全試合確定・EFF表の掲載後も残った。見出しは途中から変わらないため）。
 GAME_DAY = re.compile(r'article-(?:games|results-one-next)-(\d{8})\.html')
@@ -179,6 +179,24 @@ def _jst_day(stamp):
     return moment.astimezone(JST).strftime('%Y%m%d') if moment.tzinfo else ''
 
 
+class _RefreshFinder(HTMLParser):
+    """<meta http-equiv="refresh"> を、属性の値そのもので探す（data-http-equiv や refresh-extra は転送ではない）。"""
+    found = False
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'meta' and any(k == 'http-equiv' and (v or '').strip().lower() == 'refresh' for k, v in attrs):
+            self.found = True
+
+    handle_startendtag = handle_starttag
+
+
+def _is_refresh(html):
+    finder = _RefreshFinder(convert_charrefs=True)
+    finder.feed(html)
+    finder.close()
+    return finder.found
+
+
 def old_articles(root, data, now=None):
     """古い記事（START より前・日付の無い記事）で、画像も依頼も無いものを、1日 OLD_PER_DAY 本まで依頼に積む。
     data（台帳）を書き換えて、積んだ記事の名前を返す（保存は呼び出し側）。"""
@@ -208,7 +226,7 @@ def old_articles(root, data, now=None):
         entry = entries.get(name)
         if entry and not entry.get('retired'):
             continue                      # もう画像がある
-        if REFRESH.search(article.read_text(encoding='utf-8', errors='replace')[:8000]):
+        if _is_refresh(article.read_text(encoding='utf-8', errors='replace')):
             continue                      # 転送だけのページ
         d = OLD_DATE.fullmatch(name)
         todo.append((d[1] if d else '', name, article))

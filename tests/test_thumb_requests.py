@@ -312,6 +312,23 @@ class OldArticles(unittest.TestCase):
         (self.root / 'article-daily-20261113-2.html').write_text(page('連番'))
         self.assertEqual(tr.record(self.root, T0)['old'][0], 'article-daily-20261113-2.html')
 
+    def test_refresh_is_judged_by_the_real_attribute(self):
+        self.assertTrue(tr._is_refresh('<meta http-equiv="refresh" content="0;url=/">'))
+        self.assertTrue(tr._is_refresh("<META HTTP-EQUIV = ' Refresh ' content='0'>"))
+        self.assertTrue(tr._is_refresh('x' * 20000 + '<meta http-equiv="refresh" content="0;url=/">'))   # 後ろの方でも見る
+        self.assertFalse(tr._is_refresh('<meta data-http-equiv="refresh" content="0">'))
+        self.assertFalse(tr._is_refresh('<meta http-equiv="refresh-extra" content="0">'))
+        self.assertFalse(tr._is_refresh('<p>http-equiv="refresh" と書いた本文</p>'))
+
+    def test_fake_refresh_pages_are_still_requested(self):
+        (self.root / 'article-fake-20261001.html').write_text(
+            '<html><head><meta data-http-equiv="refresh" content="0"><meta http-equiv="refresh-extra" content="0"></head>'
+            + page('article-fake-20261001.html')[len('<html>'):])
+        r = tr.record(self.root, T0)
+        self.assertIn('article-fake-20261001.html', r['old'])
+        self.assertNotIn('article-moved.html', r['old'])
+        self.assertNotIn('article-moved2.html', r['old'])
+
     def test_old_requests_are_never_redone(self):
         tr.record(self.root, T0)
         (self.root / 'article-daily-20261020.html').write_text(page('書き換え', title='別'))
