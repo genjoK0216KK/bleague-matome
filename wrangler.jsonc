@@ -1,0 +1,15 @@
+{
+  // バスケまとめ：Cloudflare Workers（静的ファイル）で公開する設定（2026-12-03 本人「クラウドフレアに移せるなら移したい」）
+  // ただしいカード（11/12）と同じやり方。
+  // html_handling=none … article-xxx.html を /article-xxx に転送せず、今のURLのまま出す
+  // worker.js は、ファイルが無いURL（「/」や .html なし）のときだけ動く
+  "name": "basuke-matome",
+  "main": "worker.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": ".",
+    "binding": "ASSETS",
+    "html_handling": "none",
+    "not_found_handling": "none"
+  }
+}
