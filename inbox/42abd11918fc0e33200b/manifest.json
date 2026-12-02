@@ -1,0 +1,111 @@
+{
+  "id": "42abd11918fc0e33200b",
+  "article_path": "article-analysis-sanen-20261202.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-sanen-20261202.html",
+  "source_commit": "",
+  "source_blob_sha": "8d034f18fe7e7bbf11e63e283585f5c747d596a5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "16fde8b8fcfec3606b8841c56174daf683329ae91d717d3be6d93047fe1df838",
+  "last_observed_blob_sha": "8d034f18fe7e7bbf11e63e283585f5c747d596a5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42abd11918fc0e33200b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42abd11918fc0e33200b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-02T03:14:14.495318+00:00",
+  "creation_event_id": "9648f450df88ba2d33d6",
+  "event_blob_sha": "8d034f18fe7e7bbf11e63e283585f5c747d596a5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/42abd11918fc0e33200b/thumbnail.png",
+  "image_sha256": "375e6cb033c968b89e4e9180e10aee5690fdc2444905166ade1fb5872eb37332",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8d034f18fe7e7bbf11e63e283585f5c747d596a5",
+    "text_lines": [
+      "バスケまとめ",
+      "三遠ネオフェニックス",
+      "3Pで稼ぐ",
+      "ペイント守備に課題",
+      "直近5試合 3勝2敗",
+      "対象：2026/11/8〜11/18",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42abd11918fc0e33200b/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-sanen-20261202.html",
+        "source_blob_sha": "8d034f18fe7e7bbf11e63e283585f5c747d596a5",
+        "use": "記事内容・チーム名・集計範囲・成績の根拠。HTMLを実読し、Gitコマンドを使わずblob SHAを照合。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42abd11918fc0e33200b/source.txt",
+        "use": "文章の照合。本文根拠は固定HTMLと固定TXTの2ファイルのみ。",
+        "evidence": [
+          "三遠ネオフェニックスは、直近5試合を3勝2敗で終えました。",
+          "対象は11月8日のA東京戦から、11月18日の仙台戦までの5試合です。",
+          "本数の多さが得点につながりました。",
+          "一方で、ペイント内の守備には課題が残りました。"
+        ],
+        "qualifiers": "2026年11月8日〜18日のチーム直近5試合。画像に順位・他チーム比較・未調整の優劣は載せない。次戦の出場予測や特定の試合場面の再現はしない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイク・ヴァン・タバーゲン",
+        "name_en": "Jake Van Tubbergen",
+        "selection": "ランダム",
+        "selection_reason": "本文は三遠ネオフェニックスのチーム分析で、特定選手が主役と絞れないため。",
+        "selection_pool": [
+          "ジェイク・ヴァン・タバーゲン",
+          "テレンス・デイビス",
+          "佐々木隆成",
+          "ジョシュ・ハレルソン"
+        ],
+        "selection_method": "本文に登場する4選手からMath.randomによる等確率抽選を1回実行。選出後の引き直しなし。",
+        "references": [
+          {
+            "type": "official_team_profile",
+            "url": "https://www.neophoenix.jp/team/players/detail/id=25287?PlayerID=51000655",
+            "image_url": "https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_2.jpg",
+            "visually_inspected": true,
+            "use": "容姿のみ。公式掲載写真をダウンロードしview_imageで実見。"
+          },
+          {
+            "type": "official_team_signing_announcement",
+            "url": "https://www.neophoenix.jp/news/detail/id=25106",
+            "image_url": "https://neophoenix.bl.kuroco-img.app/v=1782357264/files/user/2025-26_2_Jake.jpg",
+            "visually_inspected": true,
+            "use": "顔・髪型・体格の補助参照のみ。記事本文の成績根拠には用いない。"
+          }
+        ],
+        "observed_features": "短く無造作な濃茶髪と額にかかる前髪、短いサイド、縦長で角のある輪郭、通った鼻、まっすぐな眉、薄い口ひげと短いあごひげ、長身で引き締まった体格。",
+        "depiction": "両手でボールを保持しながら切り込むプレー姿のインク・ブラシ画。写真の貼り付けなし。実際の試合の再現ではないイメージ。",
+        "restrictions_checked": "画像に選手名・個人成績・出場・活躍の断定なし。チーム／リーグロゴ、スポンサー文字、背番号なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail. Landscape 16:9, 2048 x 1152 pixels, opaque PNG. It is for an independent article analyzing San-en NeoPhoenix as a TEAM across five games. All wording and figures below are supplied and must be rendered exactly.\n\nArt direction: the approved reference image B-culver-black-lime-v3.png has been visually inspected in this conversation. Use its charcoal black #151A18 background, electric lime #CCF43B brush swashes, warm off-white massive Japanese headlines, rough hand-drawn ink and dry-brush sports illustration, very limited elements and strong hierarchy. Create a new composition and new player; do not reuse the reference player's face, name, scores, date, or 38-point typography.\n\nLayout: left 57% contains clean, highly legible Japanese text; right 43% contains ONE real basketball player in a dynamic diagonal three-quarter driving pose, leaning forward with a basketball securely gathered in both hands around waist/chest level as he changes direction. Visible face, both forearms, wrists, hands, and entire ball, with natural basketball anatomy. Knee-up framing is fine. The ball is a prop held by the player, not a separate graphic. Leave safe margins around text, face, hands and ball. Keep the illustration out of the text area. A single large lime brush arc behind the player suggests movement. Sparse flecks, no crowd, no other people.\n\nPlayer identity: JAKE VAN TUBBERGEN, ジェイク・ヴァン・タバーゲン. This is a real person chosen RANDOMLY from the four players named in the article, because the article's subject is the team. His current San-en official profile photograph and official signing announcement photograph have been visually inspected. Depict recognizable observed features: tall lean athletic light-skinned man, short tousled dark-brown hair with uneven fringe over the forehead and shorter sides, angular oblong face with defined jaw, straight prominent narrow nose, strong straight brows, subtly deep-set eyes, thin short moustache and a small short goatee/chin beard with lightly stubbled jaw, ears visible. His face must remain clearly readable in ink lines and off-white highlights, not a black silhouette. Preserve these features in an expressive illustrated playing pose. Do not paste or trace any official photograph. Dress him in a plain off-white basketball sleeveless jersey with black edging, plain matching shorts, with NO logos, sponsor lettering, team symbols, jersey numbers, or player name. This is a hand-drawn illustration, not a photograph or photorealistic rendering.\n\nText (verbatim; these are the ONLY visible words/numbers):\nTop small masthead: \"バスケまとめ\"\nTeam title: \"三遠ネオフェニックス\"\nLargest bold lime headline: \"3Pで稼ぐ\"\nSecond bold off-white headline: \"ペイント守備に課題\"\nSmaller result line: \"直近5試合 3勝2敗\"\nDate qualifier directly below the result: \"対象：2026/11/8〜11/18\"\nBottom readable footer: \"イラスト（AI生成）｜イメージ\"\n\nThe result is explicitly the TEAM'S five-game record; keep it grouped with the team title and dates. Do not add individual stats or a player name anywhere. This is a generic imagined basketball movement, not a recreation of an actual game moment or a claim of individual achievement. No arena identifiers, opponent, scoreboard, trophy, winning shot, match-specific scene, league/team logos, brand marks or watermarks. Do not add any other text. The AI label and イメージ must be clearly readable and fully inside the canvas.\n\nSINGLE ALLOWED CORRECTION PROMPT\nEdit the supplied basketball thumbnail once. Keep the same 16:9 canvas and resolution, every Japanese headline, all figures, date qualifier, footer AI label, palette, ball, pose and overall composition.\n\nMake only these targeted corrections to the player on the right:\n1. Reduce and reposition the entire player illustration and his ball together enough to provide at least 45 pixels of clear background ABOVE every hair strand and at least 40 pixels to the RIGHT of the fingertips and ball. Full head/hair, both hands and whole ball must be within the canvas. Cropping the shorts at the bottom remains acceptable. Do not move or alter any typography.\n2. Refine Jake Van Tubbergen's hair to match the official portraits already inspected: SHORT tousled dark-brown hair, shorter neat sides, slightly uneven forehead fringe, lower top volume (not a tall fluffy hairstyle). Maintain his recognizable angular oblong face, narrow straight nose, straight brows, light thin moustache and small short chin/goatee beard. The official team profile is a likeness reference only, never copied into the output.\nKeep the dynamic two-hand gather/drive pose and anatomically natural hands, ink and dry-brush illustrated medium, no photorealism. Plain unbranded jersey/shorts. Exactly one real player, no added person, no logos or numbers.\n\nKeep every visible text string unchanged and readable:\nバスケまとめ\n三遠ネオフェニックス\n3Pで稼ぐ\nペイント守備に課題\n直近5試合 3勝2敗\n対象：2026/11/8〜11/18\nイラスト（AI生成）｜イメージ\n\nDo not add the player name, individual stats, or any new text. This remains a generic AI-generated imagined playing scene for a team analysis, not a recreation of a real game moment.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a234be-e206-7633-9241-28f60351d1fd/exec-323ba0d5-0b30-4089-b947-e96770173a97.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "375e6cb033c968b89e4e9180e10aee5690fdc2444905166ade1fb5872eb37332",
+      "approved_style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_visually_inspected": true,
+      "qa_observation": "修正後PNGをローカルファイルから画像表示して実見。見出し・数字・期間・AI表示を確認。公式写真で見た顔の特徴をイラストで確認。頭髪・両手・ボールが画面内に収まり、手指と腕に明らかな破綻がなく、文字との重なりなし。膝下は意図したフレーミング。初稿の頭部余白を1回だけ修正。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-02T03:18:51.152407+00:00",
+  "publication_approved": false
+}
