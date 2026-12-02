@@ -22,6 +22,7 @@
 """
 import hashlib
 import json
+import os
 import re
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
@@ -41,9 +42,16 @@ REDO_MAX = 3
 # 古い記事（START より前・日付の無い記事）のサムネ（本人 12/03「サムネ作れるなら作っといて」）。
 # ChatGPT の枠を使いすぎないよう、1日（日本時間）に OLD_PER_DAY 本まで依頼を積む。新しい日付の記事から順に。
 # data/thumbs/config.json の old_per_day で変えられる（0 で止まる）。
+# 対象は、record() の本来の流れ（ARTICLE に合い、日付が START 以後）に入らない記事すべて。日付の後ろに連番が付いた
+# 記事（article-daily-20261013-2.html など）は ARTICLE に合わないので、日付が START 以後でもこちらで扱う。
+# これらの記事には記事ジョブが作った仮の絵（thumb-*.svg）が出ている。自動サムネ（AI画像）が届けば thumb_auto が置き換える。
+# 依頼を積むのは環境変数 THUMB_OLD_REQUESTS=1 の時だけ（update.yml の site-update の列だけ。同時に別の工程が
+# 古い台帳から積んで5本を超えないように）。同じ日の内容は毎回同じになる（記録時刻はその日の0時）。
 OLD = re.compile(r'article-[A-Za-z0-9_-]+\.html')
 OLD_DATE = re.compile(r'article-[A-Za-z0-9_-]*?(\d{8})(?:-\d+)?\.html')
 OLD_PER_DAY = 5
+OLD_ENV = 'THUMB_OLD_REQUESTS'
+REFRESH = re.compile(r'''<meta\b[^>]*http-equiv\s*=\s*["']?\s*refresh''', re.I)
 # 試合の記事（日付記事とその旧URL）。見出しに加えて「その日の全試合の結果と当日TOP3が揃った」時に1回作り直す
 # （11/4：19:54の「確定待ち」の画像が、全試合確定・EFF表の掲載後も残った。見出しは途中から変わらないため）。
 GAME_DAY = re.compile(r'article-(?:games|results-one-next)-(\d{8})\.html')
@@ -174,6 +182,8 @@ def _jst_day(stamp):
 def old_articles(root, data, now=None):
     """古い記事（START より前・日付の無い記事）で、画像も依頼も無いものを、1日 OLD_PER_DAY 本まで依頼に積む。
     data（台帳）を書き換えて、積んだ記事の名前を返す（保存は呼び出し側）。"""
+    if os.environ.get(OLD_ENV) != '1':
+        return []
     root = Path(root)
     moment = now or datetime.now(timezone.utc)
     config = thumb_auto.load_json(root / thumb_auto.CONFIG, {})
@@ -198,12 +208,12 @@ def old_articles(root, data, now=None):
         entry = entries.get(name)
         if entry and not entry.get('retired'):
             continue                      # もう画像がある
-        if 'http-equiv="refresh"' in article.read_text(encoding='utf-8', errors='replace')[:4000]:
+        if REFRESH.search(article.read_text(encoding='utf-8', errors='replace')[:8000]):
             continue                      # 転送だけのページ
         d = OLD_DATE.fullmatch(name)
         todo.append((d[1] if d else '', name, article))
     todo.sort(key=lambda t: (t[0], t[1]), reverse=True)       # 日付の新しい順、日付の無い記事は最後
-    stamp = moment.isoformat()
+    stamp = datetime.strptime(today, '%Y%m%d').replace(tzinfo=JST).isoformat()     # その日の0時（毎回同じ内容）
     added = []
     for date, name, article in todo[:room]:
         entry = _entry(article, article.read_bytes(), 'requested', stamp, date or today)

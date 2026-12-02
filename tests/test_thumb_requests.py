@@ -1,8 +1,10 @@
 """記事を作った時に1回だけサムネの依頼を積む（MINI-8、本人 10/26「サムネは記事を作成する時のみ。巡回は必要ない」）。
 例外：毎日の記事は、本文が書き換わった時に作り直しを積む（本人 10/30「C」、1記事 REDO_MAX 回まで）。"""
 import json
+import os
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -253,7 +255,9 @@ class OldArticles(unittest.TestCase):
                      'article-daily-20260804.html'):
             (self.root / name).write_text(page(name))
         (self.root / 'article-moved.html').write_text('<meta http-equiv="refresh" content="0;url=/">')
+        (self.root / 'article-moved2.html').write_text("<html><head><META HTTP-EQUIV = 'Refresh' content='0;url=/'>")
         tr.init(self.root, T0)
+        env = mock.patch.dict(os.environ, {tr.OLD_ENV: '1'}); env.start(); self.addCleanup(env.stop)
 
     def ledger(self):
         return json.loads((self.root / tr.REQUESTS).read_text())['events']
@@ -289,6 +293,24 @@ class OldArticles(unittest.TestCase):
         (self.root / ta.CONFIG).write_text(json.dumps({'enabled': False}))
         self.assertNotIn('old', tr.record(self.root, T0))
         self.assertTrue(all(e['status'] == 'baseline' for e in self.ledger().values()))
+
+    def test_only_when_env_is_set(self):
+        with mock.patch.dict(os.environ, {tr.OLD_ENV: ''}):
+            self.assertEqual(tr.record(self.root, T0)['old'], [])
+        self.assertEqual(len(tr.record(self.root, T0)['old']), 5)
+
+    def test_same_day_content_is_identical(self):
+        tr.record(self.root, T0)
+        first = (self.root / tr.REQUESTS).read_text()
+        (self.root / tr.REQUESTS).unlink(); tr.init(self.root, T0)
+        tr.record(self.root, T0.replace(hour=10))          # 同じ日の別の時刻に、古い台帳から積んでも同じ中身
+        self.assertEqual((self.root / tr.REQUESTS).read_text().split('"baseline_at"')[1].split('"events"')[1],
+                         first.split('"baseline_at"')[1].split('"events"')[1])
+        self.assertEqual(self.ledger()['article-stats-20261024.html']['recorded_at'], '2026-10-27T00:00:00+09:00')
+
+    def test_numbered_name_after_start_is_handled_here(self):
+        (self.root / 'article-daily-20261113-2.html').write_text(page('連番'))
+        self.assertEqual(tr.record(self.root, T0)['old'][0], 'article-daily-20261113-2.html')
 
     def test_old_requests_are_never_redone(self):
         tr.record(self.root, T0)

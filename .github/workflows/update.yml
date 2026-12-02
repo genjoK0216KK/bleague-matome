@@ -88,6 +88,8 @@ jobs:
           python scripts/thumb_auto.py import --inbox "$RUNNER_TEMP/thumb-inbox/inbox"
 
       - name: HTMLを生成
+        env:
+          THUMB_OLD_REQUESTS: '1'   # 古い記事のサムネ依頼（1日5本まで）はこの列だけで積む（thumb_requests.old_articles）
         run: python scripts/build.py
 
       - name: 差分があればコミット
