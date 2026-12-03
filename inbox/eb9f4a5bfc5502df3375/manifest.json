@@ -1,0 +1,136 @@
+{
+  "id": "eb9f4a5bfc5502df3375",
+  "article_path": "article-games-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "73048dcd08e415a1aa704ad7fbe508ee42121fb4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7ba44289cb578923eed1f1d24e261cc82f323f77afb8fe9fb51de657675ccb11",
+  "last_observed_blob_sha": "73048dcd08e415a1aa704ad7fbe508ee42121fb4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb9f4a5bfc5502df3375/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb9f4a5bfc5502df3375/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-03T15:11:53.033463+00:00",
+  "creation_event_id": "916833501a53de777114",
+  "event_blob_sha": "73048dcd08e415a1aa704ad7fbe508ee42121fb4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/eb9f4a5bfc5502df3375/thumbnail.png",
+  "image_sha256": "f2d0262736ca43660670b92d8a473ee44d3e1ad1968a9dc9b2c23b3523a2dd41",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "73048dcd08e415a1aa704ad7fbe508ee42121fb4",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.04",
+      "試合前｜今季平均EFF",
+      "登録選手の",
+      "ベスト5",
+      "B.PREMIER／B.NEXT 各リーグ別",
+      "出場確定ではありません",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb9f4a5bfc5502df3375/source.html",
+        "role": "固定版本文・唯一の記事内容根拠（source.txtと同内容）",
+        "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+        "evidence": [
+          "対象日：2026-12-04",
+          "試合前 ／ 今季平均 EFF",
+          "出場予定選手（登録選手）のベスト5",
+          "対象試合の現在登録選手を、資料取得時点の今季平均EFFで選びます。対象試合の実績ランキングとは別集計です。",
+          "リーグ間は比較しません。",
+          "出場確定を示す選出ではありません。",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "application": "試合前の今季平均EFFに基づく各リーグ別選出として表現。当日結果、個人成績、選手名、出場・活躍の断定を掲載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb9f4a5bfc5502df3375/source.txt",
+        "role": "固定版本文の照合。HTMLと併せて読了。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照。view_imageで実見。配色・画風のみ使用し、選手・文字・成績・日付・構図は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ザック・オーガスト",
+        "selection": "ランダム",
+        "selection_reason": "複数リーグの選手を同等に扱う試合前の一覧記事で、単独の主役を特定できないため。",
+        "selection_method": "固定HTML本文のstrong要素にある20名を掲載順に候補として、Python random.Random('eb9f4a5bfc5502df3375').choice(candidate_pool)で再現可能な抽選を1回実施。",
+        "candidate_pool": [
+          "岡田 侑大",
+          "ブライアン・アンゴラ",
+          "ナシール・リトル",
+          "ラクラン・オルブリッチ",
+          "ニック・ケイ",
+          "齋藤 拓実",
+          "トレイ・ケル",
+          "キヨンテ・ジョンソン",
+          "ザック・オーガスト",
+          "マイク・コッツァー",
+          "新本 風河",
+          "髙木 慎哉",
+          "イブラヒム・ディアビ",
+          "ジャマル・ポップラー",
+          "ハイデン・コヴァル",
+          "重冨 周希",
+          "石井 智大",
+          "神田 壮一郎",
+          "ジェイコブ・コナー",
+          "ジャック・アンドリュー"
+        ],
+        "reference_sources": [
+          {
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000312",
+            "publisher": "B.LEAGUE公式",
+            "purpose": "実在選手・公式プロフィールの確認のみ。外部の成績を画像の内容根拠には使用していない。"
+          },
+          {
+            "url": "https://shigalakes.com/team/players/detail/id=21342?PlayerID=51000312&Year=2024",
+            "publisher": "滋賀レイクス公式",
+            "purpose": "本人名のある公式プロフィールに掲載された写真の特定"
+          },
+          {
+            "url": "https://bleague.bl.kuroco-img.app/v=2026111219/files/user/roster/698/2026-27/51000312_01.jpg",
+            "publisher": "B.LEAGUE公式画像CDN（滋賀レイクス公式プロフィールに掲載）",
+            "purpose": "容姿参照のみ。ダウンロード後view_imageで実見し、内蔵画像生成へ参照として指定。写真の貼付・合成なし。"
+          }
+        ],
+        "visually_observed_features": "後方へ流した黒いコーンロウ、短いサイド、縦長の輪郭、濃い眉、目鼻、口元、顎と輪郭に沿うひげ、頬の薄いひげ、筋肉質の体格、腕のタトゥー、左前腕の黒いスリーブ。",
+        "depiction": "ボールを両手で確保して振り向くプレー姿の手描きインクイラスト。実際の試合場面の再現ではない。人物は1名。氏名・個人成績・背番号・チーム名を画像内に記載せず、出場や活躍を断定しない。",
+        "likeness_check": "公式写真と完成画像を実見して、髪型・輪郭・ひげ・眉と目鼻の特徴を確認。ロゴ、スポンサー文字、公式写真の使用なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, PNG. This is a brand-new composition, not a photo edit.\nInput reference 1: approved black/lime thumbnail, STYLE ONLY: hand-drawn ink, dry brush, high contrast, heavy Japanese headline and limited elements. Do not carry over its player, text, statistics, date or pose.\nInput reference 2: official portrait of the real basketball player Zach Auguste, LIKENESS ONLY. Redraw him entirely as an obvious editorial ink illustration, never paste any pixels or reproduce the official photograph. He is the ONLY person in the artwork.\nCanvas: deep charcoal #151A18, electric lime #CCF43B, warm ivory. A few broad lime dry-brush sweeps and small ink flecks. Strong elegant sports-editorial design, not a photo, not glossy 3D, not anime.\nComposition: LEFT 46% a large expressive illustration of Zach Auguste turning with a basketball secured in both hands near his upper chest after a generic rebound; powerful diagonal torso rotation, three-quarter face clearly visible, elbows and hands stay inside the canvas. This is an invented generic basketball movement, NOT a recreation of any actual match or decisive play. Ball is a natural orange prop held by the player. No court, crowd, opposing player, rim, scoreboard or scene-specific evidence is necessary. RIGHT 50% bold readable Japanese typography, well-separated from arms and ball. Leave 5% safe margins; footer across bottom, clear of illustration.\nLikeness from reference 2: tall muscular man, close neat black cornrow braids swept backward, short sides, longer oval face, strong brow and almond-shaped eyes, straight broad-tipped nose, full lips, neat dark beard along jaw and pointed chin with light mustache and relatively sparse cheeks. Faithfully retain these distinctive features. Render skin in warm ivory and charcoal crosshatching with a small amount of natural warm tone. Visible tattoo textures rendered as loose ink shading, no readable lettering. Plain ivory/charcoal basketball jersey, neutral trim; plain black left forearm sleeve may appear. Absolutely NO team logos, league logos, sponsors, jersey words, numbers, name, badges or brand marks.\nText EXACTLY as follows, each once:\nTop small: \"バスケまとめ\"\nDate chip: \"2026.12.04\"\nSmall clear kicker above headline: \"試合前｜今季平均EFF\"\nMain large headline across two lines: \"登録選手の\" / \"ベスト5\"\nBelow headline medium: \"B.PREMIER／B.NEXT 各リーグ別\"\nQualification directly below, high contrast and clearly readable: \"出場確定ではありません\"\nBottom footer: \"イラスト（AI生成）\" followed separately by \"イメージ\"\nThe main headline is huge and unmistakable. Use bold Japanese gothic lettering, warm ivory for 登録選手の and lime for ベスト5. No other text.\nFactual constraints: the fixed article concerns pregame selections among registered players for 2026-12-04, using season-average EFF separately for B.PREMIER and B.NEXT. Actual game results are not yet confirmed in the fixed source. Do not imply the pictured player belongs to the best five, is guaranteed to play, has a particular result, or achieved a statistic. The player was randomly chosen from names in the article and must remain unnamed in the artwork. Do not add individual statistics or scores. Do not add 成績をもとにしたイメージ; use the requested イメージ label. No official imagery or logos in the finished composition. Ensure plausible anatomy, two arms, natural hands and finger articulation, clean Japanese glyphs, no clipped text.",
+    "generator": {
+      "tool": "image_gen",
+      "mode": "built_in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a23c76-45ad-7aa1-b5a1-db2663342e46/exec-74db5c95-39e6-49eb-996c-52b7c42ec6c0.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb9f4a5bfc5502df3375/generated.png",
+      "sha256": "f2d0262736ca43660670b92d8a473ee44d3e1ad1968a9dc9b2c23b3523a2dd41",
+      "visual_qa": "完成画像を表示して実見。全テキストと日付・数字、今季平均EFFと試合前・各リーグ別・出場非確定の留保、公式写真に基づく本人の特徴、両手と指・腕の形、見出しと注記の可読性、主要部の見切れ、イラスト（AI生成）とイメージ表記を確認。構図上の胴体・肘の端部トリミング以外に重要箇所の欠落なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-03T15:15:07.771455+00:00",
+  "publication_approved": false
+}
