@@ -1,0 +1,152 @@
+{
+  "id": "37bf0650e84e91a0bd4d",
+  "article_path": "article-daily-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "0bf9716135b9f7fa1469815d85a2f70d846f4be4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6e08b3fd5ab5afce6a2fc2c66136deb617651b5ebdb4efc94098fa9e2ffb7b40",
+  "last_observed_blob_sha": "0bf9716135b9f7fa1469815d85a2f70d846f4be4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37bf0650e84e91a0bd4d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37bf0650e84e91a0bd4d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-03T23:14:25.697566+00:00",
+  "creation_event_id": "5f4873252decda0196db",
+  "event_blob_sha": "0bf9716135b9f7fa1469815d85a2f70d846f4be4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/37bf0650e84e91a0bd4d/thumbnail.png",
+  "image_sha256": "5328b7a93a9bc5b34ddf3a1fe9bd92c430283b1183765ce064585f079441f9fe",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0bf9716135b9f7fa1469815d85a2f70d846f4be4",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.04",
+      "三河 vs 宇都宮",
+      "試合前予測",
+      "鍵は宇都宮の3P",
+      "シーズン平均に基づく独自分析",
+      "当日の出場は未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37bf0650e84e91a0bd4d/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261204.html",
+        "use": "本文内容・日付・対戦・見出し・留保の根拠。指定blob SHAを独立計算して一致確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37bf0650e84e91a0bd4d/source.txt",
+        "use": "本文内容の根拠。三河対宇都宮の試合前予測、宇都宮の3Pが鍵、シーズン平均のみ、当日の出場未確認。個人の名前・個人成績は本文にない。"
+      },
+      {
+        "type": "operation_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。実在選手のランダム選択は今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒×ライム、太い日本語文字、インク・ブラシ。名前・数値・人物は流用しない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "use": "view_imageで確認した承認済みのイラスト表現の参考。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.utsunomiyabrex.com/team/roster/",
+        "use": "人物の現役所属およびランダム選択候補のみ。記事本文の根拠には不使用。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://go-seahorses.jp/team/players/",
+        "use": "人物の現役所属およびランダム選択候補のみ。契約発表より現行選手一覧を優先。記事本文の根拠には不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "荒川颯",
+        "team": "宇都宮ブレックス",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、本文に出てくる両チームの現行公式ロスターから1名ずつ抽選。",
+        "selection_method": "Python random.Random('37bf0650e84e91a0bd4d')。宇都宮公式ロスター表示順の15名からchoiceし、続いて三河公式ロスター表示順の13名からchoice。初回の三河契約発表リストは現行ロスターと異なったため、現行ロスターを採用して同一seedで再計算。",
+        "selection_pool": [
+          "田臥勇太",
+          "トレイ・ケル",
+          "比江島慎",
+          "小川敦也",
+          "遠藤祐亮",
+          "竹内公輔",
+          "高島紳司",
+          "渡邉裕規",
+          "星川開聖",
+          "鵤誠司",
+          "オーティス・フレイジャー",
+          "荒川颯",
+          "市岡ショーン",
+          "ギャビン・エドワーズ",
+          "アイザック・フォトゥ"
+        ],
+        "reference_source": "宇都宮ブレックス公式プロフィール",
+        "reference_url": "https://www.utsunomiyabrex.com/player_lp/hayate_arakawa_base/?PlayerID=30458",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026112816/files/user/roster/703/2026-27/30458_01.jpg",
+        "appearance_review": "公式写真をダウンロードしてview_imageで目視確認。黒いヘッドバンド、中央で分けた髪、細い卵型の輪郭、ひげのない顔、目鼻をイラストへ反映。",
+        "depiction": "前方でドリブルする人物。紺色に黄色の縁取りの無地ユニフォーム。名前・背番号・個人成績は画像に入れない。出場確定や実際のプレーを意味しない。"
+      },
+      {
+        "name": "角野亮伍",
+        "team": "シーホース三河",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、本文に出てくる両チームの現行公式ロスターから1名ずつ抽選。",
+        "selection_method": "上記と同じ乱数器の2回目のchoice。三河の現行公式ロスター13名を表示順に入力。",
+        "selection_pool": [
+          "トーマス・ケネディ",
+          "長野誠史",
+          "久保田義章",
+          "須田侑太郎",
+          "角野亮伍",
+          "西田優大",
+          "小阪彰久",
+          "矢作拓真",
+          "石井講祐",
+          "アーロン・ホワイト",
+          "平良彰吾",
+          "ショーン・オマラ",
+          "ダバンテ・ガードナー"
+        ],
+        "reference_source": "シーホース三河公式プロフィール",
+        "reference_url": "https://go-seahorses.jp/team/players/detail/id=17208?PlayerID=32982",
+        "official_photo_url": "https://go-seahorses.bl.kuroco-img.app/v=1789089098/files/user/team/player/2026-27/18_blue.jpg",
+        "appearance_review": "公式写真をダウンロードしてview_imageで目視確認。短い黒髪、短い側頭部、上げた前髪、頬・顎の輪郭、細い目、口元と顎先のひげをイラストへ反映。",
+        "depiction": "右後方で守備姿勢を取る人物。青色の無地ユニフォーム。名前・背番号・個人成績は画像に入れない。両者の実際の対戦場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. This is a new original hand-drawn illustration, not a photograph.\n\nSTYLE: Follow the approved black-and-lime basketball thumbnail style visible in context: near-black #151A18 background, acid-lime #CCF43B broad dry-brush slashes, off-white bold Japanese typography, expressive black ink outlines and sparse rough brush shading, few elements. Use original drawing throughout. Do not carry over the names, numbers, scores, dates, or people from the style examples.\n\nCONTENT AND QUALIFIERS: The fixed article is a PRE-GAME independent prediction of Mikawa vs Utsunomiya on December 4, 2026, based on season averages. It discusses Utsunomiya's three-point shooting as a key. It does NOT establish anyone's participation on the day. No score or winner has been determined. The two real players below are randomly selected visual subjects from the two official current rosters, NOT article-featured players. Do not print their names, individual achievements, individual statistics, or jersey numbers. Show an imagined basketball action scene, NOT a reconstruction of an actual game.\n\nSUBJECTS: Draw exactly TWO real adult professional players, recognizable from their official profile references inspected in this conversation:\n1. Hayate Arakawa / 荒川颯 of Utsunomiya. Face: clean-shaven slim elongated oval face, straight eyebrows, clear almond-shaped dark eyes, relatively straight narrow nose, medium dark hair parted down the middle with curtains framing both sides, plain black athletic forehead headband. Lean athletic build. Plain deep navy basketball uniform with thin yellow piping, totally blank with NO logos, sponsor writing, number or name.\n2. Ryogo Sumino / 角野亮伍 of Mikawa. Face: short black side-parted hair brushed up and back, short closely trimmed sides, somewhat broader face and jaw, straight eyebrows, narrow dark eyes, faint moustache and distinctive small chin goatee. Taller strong athletic build. Plain royal-blue basketball uniform with dark trim, totally blank with NO logos, sponsor writing, number or name.\nOfficial appearance references: https://www.utsunomiyabrex.com/player_lp/hayate_arakawa_base/?PlayerID=30458 and https://go-seahorses.jp/team/players/detail/id=17208?PlayerID=32982 .\nUse the inspected appearance characteristics; do not copy or paste any official photograph or any uniform graphic.\n\nCOMPOSITION: Dramatic dynamic one-on-one action vignette on the right half, clearly drawn in ink, visible from heads to thighs. Arakawa in front is leaning forward in a low controlled right-handed dribble drive with an orange basketball at waist/hip height; Sumino faces him in a defensive stance from the right rear, one arm open sideways. Both faces are clear in three-quarter view, neither face hidden or merged. Keep both heads, hands, and the basketball fully inside the frame. Every arm and hand anatomically plausible, two arms each and five fingers per visible hand. Faces remain distinctly those of the two referenced players. Directional lime brush strokes behind, no crowd, no scoreboard, no stadium-specific features. Ball is only a player's prop. Strong separation between navy and royal-blue uniforms, skin drawn with cream/gray ink shading, not photographic. Leave a calm dark text zone in the left 52%, with clear separation from bodies.\n\nTEXT: Render ONLY the following exact Japanese text, accurately spelled and readable. Keep all text within generous 5% safe margins. Bold Japanese gothic display type. No text over faces, no other text or logos.\nSmall upper left: \"バスケまとめ\"\nDate next to/under this: \"2026.12.04\"\nPrimary headline, large off-white: \"三河 vs 宇都宮\"\nLargest lime headline beneath: \"試合前予測\"\nSupporting bold white line: \"鍵は宇都宮の3P\"\nSmall but comfortably readable qualifier near lower left: \"シーズン平均に基づく独自分析\"\nNext qualifier line: \"当日の出場は未確認\"\nBottom-left footer, clear white: \"イラスト（AI生成）｜イメージ\"\n\nNo player names, no jersey numerals, no score, no outcome claim, no claimed actual matchup between these individuals. No team logos, league logos, sponsors, brand icons, watermarks or official photo fragments. Preserve the AI disclosure precisely. High-impact editorial poster, good thumbnail readability and clean hierarchy.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a23e30-0c0a-71f3-8c60-e83c3f44b039/exec-4cee508e-aac7-4cf9-a937-98b6f5ed96f4.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5328b7a93a9bc5b34ddf3a1fe9bd92c430283b1183765ce064585f079441f9fe",
+      "qa_method": "生成結果と保存元PNGを実際に表示して目視検品。固定HTML/TXTとの照合。文字・日付は正しく、個人名・個人成績なし。試合前予測・シーズン平均・当日出場未確認・イメージの留保あり。2名の参照容姿を反映。顔・手・ボールおよび全テキストの見切れなし。下半身は意図したトリミング。ロゴ・スポンサーなし。AI表記あり。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-03T23:17:36.568356+00:00",
+  "publication_approved": false
+}
