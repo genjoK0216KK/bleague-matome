@@ -1,0 +1,18 @@
+# GitHub Pages（Jekyll）で公開しないもの。サイトの表示には使っていない作業用のファイル。
+# 2026-12-03 検品 GOO-194「予備側も公開成果物を絞る」「.assetsignore と同じ範囲にする」。
+# Cloudflare 側は .assetsignore で同じものを外している（.で始まるもの・_で始まるものは Jekyll が最初から出さない）。
+# CNAME は GitHub Pages のドメイン設定に要るので外さない。
+exclude:
+  - data
+  - docs
+  - mac
+  - samples
+  - scripts
+  - tests
+  - node_modules
+  - __pycache__
+  - "*.md"
+  - "*.py"
+  - "*.pyc"
+  - wrangler.jsonc
+  - worker.js
