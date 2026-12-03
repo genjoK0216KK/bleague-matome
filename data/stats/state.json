@@ -1,5 +1,12 @@
 {
- "pending": {},
+ "pending": {
+  "506612": "2026-12-04",
+  "506613": "2026-12-04",
+  "506614": "2026-12-04",
+  "506615": "2026-12-04",
+  "506616": "2026-12-04",
+  "506617": "2026-12-04"
+ },
  "published": [
   "2026-10-12",
   "2026-10-17",
@@ -27,16 +34,6 @@
   "2026-11-18"
  ],
  "days": {
-  "2026-11-26": {
-   "state": "no_games",
-   "games_total": 0,
-   "games_ready": 0,
-   "players": null,
-   "holds": [],
-   "excluded": [],
-   "content_as_of": "2026-11-27 21:16 JST",
-   "source": "data/match_articles/article-games-20261126.json"
-  },
   "2026-11-27": {
    "state": "no_games",
    "games_total": 0,
@@ -104,8 +101,67 @@
    "players": null,
    "holds": [],
    "excluded": [],
-   "content_as_of": "2026-12-03 19:07 JST",
+   "content_as_of": "2026-12-04 00:06 JST",
    "source": "data/match_articles/article-games-20261203.json"
+  },
+  "2026-12-04": {
+   "state": "held",
+   "games_total": 6,
+   "games_ready": 0,
+   "players": null,
+   "holds": [
+    {
+     "key": "506612",
+     "home": "横浜BC",
+     "away": "島根",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506613",
+     "home": "三遠",
+     "away": "北海道",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506614",
+     "home": "三河",
+     "away": "宇都宮",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506615",
+     "home": "名古屋D",
+     "away": "長崎",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506616",
+     "home": "滋賀",
+     "away": "A東京",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506617",
+     "home": "佐賀",
+     "away": "富山",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    }
+   ],
+   "excluded": [],
+   "content_as_of": "2026-12-04 00:06 JST",
+   "source": "data/match_articles/article-games-20261204.json"
   }
  },
  "definition": {
