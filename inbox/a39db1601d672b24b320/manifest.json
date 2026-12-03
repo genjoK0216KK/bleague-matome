@@ -1,0 +1,85 @@
+{
+  "id": "a39db1601d672b24b320",
+  "article_path": "article-analysis-toyama-20261203.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-toyama-20261203.html",
+  "source_commit": "",
+  "source_blob_sha": "1a9564fa2e870f2e2e88c082990ce0bfa9529a9c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d6f181e13056a2719a740c1248eaaac7ef35b6396fa9e4b868c05a67b9dd5e2a",
+  "last_observed_blob_sha": "1a9564fa2e870f2e2e88c082990ce0bfa9529a9c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a39db1601d672b24b320/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a39db1601d672b24b320/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-03T03:14:15.364764+00:00",
+  "creation_event_id": "9b10803ef54a5ef58325",
+  "event_blob_sha": "1a9564fa2e870f2e2e88c082990ce0bfa9529a9c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a39db1601d672b24b320/thumbnail.png",
+  "image_sha256": "73196b2d3d152dddaa6d83a47856b925785662308f1261a76b0695066cd0cbbf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1a9564fa2e870f2e2e88c082990ce0bfa9529a9c",
+    "text_lines": [
+      "バスケまとめ",
+      "富山グラウジーズ",
+      "直近5試合",
+      "1勝4敗",
+      "相手のFT試投",
+      "26チーム最多",
+      "対象：11/7〜11/16｜各チーム直近5試合比較",
+      "相手の強さ・日程の違いは未調整",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a39db1601d672b24b320/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-toyama-20261203.html",
+        "use": "本文根拠。タイトル・対象期間・勝敗・相手FT試投の順位・比較条件。ファイルのblob SHAを照合済み。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a39db1601d672b24b320/source.txt",
+        "use": "本文根拠。source.htmlと照合。対象11/7〜11/16の5試合、1勝4敗、相手FT試投は26チーム最多。相手の強さ・日程の違いは未調整。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで実見。黒×ライム、手描きインク、太い見出しの参考のみ。参照内の選手・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブライアン・アンゴラ",
+        "romanized_name": "Braian Angola",
+        "selection": "ランダム",
+        "selection_reason": "チーム全体の分析が主題で特定選手を主役に絞れないため、固定原稿に登場する4選手からPython secrets.choiceで1回選択。",
+        "candidate_pool": [
+          "ブライアン・アンゴラ",
+          "ダラル・ウィリス ジュニア",
+          "アミール・シムズ",
+          "野﨑由之"
+        ],
+        "official_profile_url": "https://grouses.jp/team/players/detail/id=24443?PlayerID=51000682",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026120311/files/user/roster/696/2026-27/51000682_01.jpg",
+        "reference_local_path": "/tmp/a39db1601d672b24b320-reference/braian-angola-official.jpg",
+        "reference_viewed": true,
+        "observed_features": "頭頂から後方へ編んだ黒いコーンロウ、耳の後ろと首元に短い編み髪。面長の輪郭、高めの額、細めの目、鼻筋、口ひげと顎・頬をつなぐ短いひげ。長身で引き締まった体形、左腕の広いタトゥー。",
+        "use_limit": "容姿確認のみ。公式写真をサムネへ貼らず、ロゴ・スポンサー・背番号・名前を描かない。個人成績や出場の文字なし。特定試合の再現ではなくイメージ。",
+        "illustration_checked": "生成画像を目視。編み髪・額・目鼻・短い口ひげと顎ひげ・左腕のタトゥーを公式写真の特徴と比較した。人物名・個人成績・出場の文字なし。ロゴや写真の貼り付けなし。"
+      }
+    ],
+    "prompt": "Create exactly ONE finished Japanese basketball editorial thumbnail, landscape 1920x1080 pixels (16:9), PNG, opaque background.\nUse case: illustration-story / sports editorial thumbnail for バスケまとめ.\n\nStyle: the approved black-and-lime ink illustration look: near-black #151A18 background, electric lime #CCF43B broad diagonal dry-brush swashes, warm ivory Japanese heavy Gothic typography, sparse lively ink splatter. Clearly HAND-DRAWN pen-and-brush illustration with hatching, rough ink edges and poster-like limited colors. Never photographic or photorealistic. Very few elements, excellent hierarchy and readable Japanese.\n\nSubject: ONE real professional basketball player, Braian Angola (ブライアン・アンゴラ), rendered as an original hand-drawn illustration. His appearance was visually verified from Toyama Grouses official profile photograph https://bleague.bl.kuroco-img.app/v=2026120311/files/user/roster/696/2026-27/51000682_01.jpg .\nPreserve these observed features: tall lean muscular build, medium-dark brown skin, slender oval face, high forehead, dark almond eyes, straight moderate-width nose, medium full lips, short neatly connected full beard around jaw and chin and short moustache. Distinct tight black cornrows run back over the scalp and end in short thin hanging braids behind ears and at neck. NOT an afro, NOT shaved hair, NOT long loose dreadlocks. Left arm has extensive dark tattoos visible in the official portrait; interpret tattoos with abstract ink hatching rather than exact designs. Plain sleeveless dark-and-ivory basketball uniform with a small red trim, absolutely NO logos, NO sponsor text, NO player name, NO jersey number.\nPose: original energetic low dribbling drive, three-quarter view with face visible, knees flexed and torso angled forward, one anatomically correct hand touching the top of an orange basketball during a dribble, other hand naturally balanced. Use only this real player. All head, hands and ball inside safe bounds; lower legs may be deliberately cropped below knees. Clear hand anatomy, no duplicate limbs. This is a generic imagined sporting action, NOT a reconstruction of any actual game or scoring play. No opponent, hoop, scoreboard or crowd.\n\nLayout: reserve left approximately 60% for typography, right approximately 40% for the player. Player face large and legible with separate breathing space from text. Lime paint stroke sweeps behind the figure. Keep typography flat and sharp, not stretched or bent. Top-left small site wordmark in plain type; team title below; clear large main score-like record; subordinate factual headline below it. Bottom full-width dark footer for qualifiers and AI label. At least 50px safe margins, no clipped text.\n\nTEXT TO RENDER VERBATIM (only these text lines; no other wording):\n\"バスケまとめ\"\n\"富山グラウジーズ\"\n\"直近5試合\"\n\"1勝4敗\"\n\"相手のFT試投\"\n\"26チーム最多\"\n\"対象：11/7〜11/16｜各チーム直近5試合比較\"\n\"相手の強さ・日程の違いは未調整\"\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nTypography hierarchy: 富山グラウジーズ bold ivory approx 68px; 直近5試合 approx 50px ivory; 1勝4敗 the dominant huge lime element approx 160px; 相手のFT試投 and 26チーム最多 ivory approx 70px (最多 can be lime). Footer qualifiers 29-32px minimum and clear; AI label + イメージ 30px minimum. No personal statistics or player name anywhere.\nAll numerical statements refer ONLY to the TEAM analysis: Toyama's 5 games from Nov 7 to Nov 16, 1 win and 4 losses. Opponents' free throw ATTEMPTS allowed are most among all 26 teams in their respective latest 5 games, without adjustment for strength of opponents or schedule. The text must not turn FT attempts into made free throws or season-wide rankings, nor attribute team shortcomings to this illustrated individual.\nDeliver a polished single thumbnail with integrated Japanese lettering and correct anatomy. No official photo pasted in, no team/league/sponsor logo, no watermark, no extra panels.",
+    "generator": "image_gen.imagegen（内蔵画像生成、初回1枚、修正0回、出力1672×941px）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-03T03:17:10.600143+00:00",
+  "publication_approved": false
+}
