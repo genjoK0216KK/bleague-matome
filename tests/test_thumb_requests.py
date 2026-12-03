@@ -317,6 +317,17 @@ class OldArticles(unittest.TestCase):
         self.assertEqual(len(tr.record(self.root, naive)['old']), 5)
         self.assertEqual(tr.record(self.root, naive)['old'], [])
 
+    def test_day_boundary_is_japan_midnight(self):
+        for i in range(12):
+            name = 'article-extra%02d.html' % i
+            (self.root / name).write_text(page(name))
+        before = datetime(2026, 10, 27, 14, 59, tzinfo=timezone.utc)            # 日本時間 23:59
+        after = datetime(2026, 10, 27, 15, 1, tzinfo=timezone.utc)              # 日本時間 翌日 0:01
+        self.assertEqual(len(tr.record(self.root, before)['old']), 5)
+        self.assertEqual(tr.record(self.root, before)['old'], [])
+        self.assertEqual(len(tr.record(self.root, after)['old']), 5)             # 日本時間の日付が変われば続きを積む
+        self.assertEqual(tr.record(self.root, after)['old'], [])
+
     def test_refresh_is_judged_by_the_real_attribute(self):
         self.assertTrue(tr._is_refresh('<meta http-equiv="refresh" content="0;url=/">'))
         self.assertTrue(tr._is_refresh("<META HTTP-EQUIV = ' Refresh ' content='0'>"))
