@@ -1,8 +1,10 @@
 """記事を作った時に1回だけサムネの依頼を積む（MINI-8、本人 10/26「サムネは記事を作成する時のみ。巡回は必要ない」）。
 例外：毎日の記事は、本文が書き換わった時に作り直しを積む（本人 10/30「C」、1記事 REDO_MAX 回まで）。"""
 import json
+import os
 import tempfile
 import unittest
+from unittest import mock
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -239,6 +241,116 @@ class Record(unittest.TestCase):
         text = (Path(__file__).resolve().parents[1] / 'scripts/build.py').read_text()
         main = text[text.index('def main():'):]
         self.assertLess(main.index('write_sitemap()'), main.index('thumb_requests.record(ROOT)'))
+
+
+class OldArticles(unittest.TestCase):
+    """古い記事（START より前・日付の無い記事）を1日 OLD_PER_DAY 本まで積む（本人 12/03）。"""
+    def setUp(self):
+        self.temp = tempfile.TemporaryDirectory(); self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        (self.root / 'data/thumbs').mkdir(parents=True)
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True}))
+        for name in ('article-daily-20261025.html', 'article-daily-20261020.html', 'article-daily-20261013-2.html',
+                     'article-stats-20261024.html', 'article-kawamura.html', 'article-preview-506464.html',
+                     'article-daily-20260804.html'):
+            (self.root / name).write_text(page(name))
+        (self.root / 'article-moved.html').write_text('<meta http-equiv="refresh" content="0;url=/">')
+        (self.root / 'article-moved2.html').write_text("<html><head><META HTTP-EQUIV = 'Refresh' content='0;url=/'>")
+        tr.init(self.root, T0)
+        env = mock.patch.dict(os.environ, {tr.OLD_ENV: '1'}); env.start(); self.addCleanup(env.stop)
+
+    def ledger(self):
+        return json.loads((self.root / tr.REQUESTS).read_text())['events']
+
+    def test_adds_up_to_five_per_day_newest_first(self):
+        r = tr.record(self.root, T0)
+        self.assertEqual(r['old'], ['article-stats-20261024.html', 'article-daily-20261020.html',
+                                    'article-daily-20261013-2.html', 'article-daily-20260804.html',
+                                    'article-preview-506464.html'])
+        e = self.ledger()['article-stats-20261024.html']
+        self.assertEqual((e['status'], e['old'], e['target_date']), ('requested', True, '20261024'))
+        self.assertEqual(e['event_id'], tr.event_id('article-stats-20261024.html'))
+        self.assertNotIn('article-daily-20261025.html', r['old'])         # 新しい記事は対象外（基準のまま）
+
+    def test_same_day_adds_nothing_more_next_day_continues(self):
+        tr.record(self.root, T0)
+        self.assertEqual(tr.record(self.root, T0.replace(hour=10))['old'], [])     # 日本時間で同じ日
+        nxt = tr.record(self.root, T0.replace(day=28))['old']
+        self.assertEqual(nxt, ['article-kawamura.html'])                 # 残りは1本。転送だけのページは積まない
+        self.assertEqual(tr.record(self.root, T0.replace(day=29))['old'], [])
+
+    def test_articles_with_image_are_skipped(self):
+        ta.save_json(self.root / ta.REGISTRY, {'entries': {'article-stats-20261024.html': {'id': 'a'}}})
+        self.assertNotIn('article-stats-20261024.html', tr.record(self.root, T0)['old'])
+
+    def test_per_day_from_config_and_zero_stops(self):
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True, 'old_per_day': 2}))
+        self.assertEqual(len(tr.record(self.root, T0)['old']), 2)
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': True, 'old_per_day': 0}))
+        self.assertEqual(tr.record(self.root, T0.replace(day=28))['old'], [])
+
+    def test_disabled_adds_nothing(self):
+        (self.root / ta.CONFIG).write_text(json.dumps({'enabled': False}))
+        self.assertNotIn('old', tr.record(self.root, T0))
+        self.assertTrue(all(e['status'] == 'baseline' for e in self.ledger().values()))
+
+    def test_only_when_env_is_set(self):
+        with mock.patch.dict(os.environ, {tr.OLD_ENV: ''}):
+            self.assertEqual(tr.record(self.root, T0)['old'], [])
+        self.assertEqual(len(tr.record(self.root, T0)['old']), 5)
+
+    def test_same_day_content_is_identical(self):
+        tr.record(self.root, T0)
+        first = (self.root / tr.REQUESTS).read_text()
+        (self.root / tr.REQUESTS).unlink(); tr.init(self.root, T0)
+        tr.record(self.root, T0.replace(hour=10))          # 同じ日の別の時刻に、古い台帳から積んでも同じ中身
+        self.assertEqual((self.root / tr.REQUESTS).read_text().split('"baseline_at"')[1].split('"events"')[1],
+                         first.split('"baseline_at"')[1].split('"events"')[1])
+        self.assertEqual(self.ledger()['article-stats-20261024.html']['recorded_at'], '2026-10-27T00:00:00+09:00')
+
+    def test_numbered_name_after_start_is_handled_here(self):
+        (self.root / 'article-daily-20261113-2.html').write_text(page('連番'))
+        self.assertEqual(tr.record(self.root, T0)['old'][0], 'article-daily-20261113-2.html')
+
+    def test_naive_now_is_treated_as_utc_and_still_counts(self):
+        naive = T0.replace(tzinfo=None) if T0.tzinfo else T0
+        self.assertEqual(len(tr.record(self.root, naive)['old']), 5)
+        self.assertEqual(tr.record(self.root, naive)['old'], [])
+
+    def test_day_boundary_is_japan_midnight(self):
+        for i in range(12):
+            name = 'article-extra%02d.html' % i
+            (self.root / name).write_text(page(name))
+        before = datetime(2026, 10, 27, 14, 59, tzinfo=timezone.utc)            # 日本時間 23:59
+        after = datetime(2026, 10, 27, 15, 1, tzinfo=timezone.utc)              # 日本時間 翌日 0:01
+        self.assertEqual(len(tr.record(self.root, before)['old']), 5)
+        self.assertEqual(tr.record(self.root, before)['old'], [])
+        self.assertEqual(len(tr.record(self.root, after)['old']), 5)             # 日本時間の日付が変われば続きを積む
+        self.assertEqual(tr.record(self.root, after)['old'], [])
+
+    def test_refresh_is_judged_by_the_real_attribute(self):
+        self.assertTrue(tr._is_refresh('<meta http-equiv="refresh" content="0;url=/">'))
+        self.assertTrue(tr._is_refresh("<META HTTP-EQUIV = ' Refresh ' content='0'>"))
+        self.assertTrue(tr._is_refresh('x' * 20000 + '<meta http-equiv="refresh" content="0;url=/">'))   # 後ろの方でも見る
+        self.assertFalse(tr._is_refresh('<meta data-http-equiv="refresh" content="0">'))
+        self.assertFalse(tr._is_refresh('<meta http-equiv="refresh-extra" content="0">'))
+        self.assertFalse(tr._is_refresh('<p>http-equiv="refresh" と書いた本文</p>'))
+
+    def test_fake_refresh_pages_are_still_requested(self):
+        (self.root / 'article-fake-20261001.html').write_text(
+            '<html><head><meta data-http-equiv="refresh" content="0"><meta http-equiv="refresh-extra" content="0"></head>'
+            + page('article-fake-20261001.html')[len('<html>'):])
+        r = tr.record(self.root, T0)
+        self.assertIn('article-fake-20261001.html', r['old'])
+        self.assertNotIn('article-moved.html', r['old'])
+        self.assertNotIn('article-moved2.html', r['old'])
+
+    def test_old_requests_are_never_redone(self):
+        tr.record(self.root, T0)
+        (self.root / 'article-daily-20261020.html').write_text(page('書き換え', title='別'))
+        r = tr.record(self.root, T0.replace(day=28))
+        self.assertNotIn('article-daily-20261020.html', r['requested'])
+        self.assertEqual(self.ledger()['article-daily-20261020.html'].get('revision'), None)
 
 
 if __name__ == '__main__':
