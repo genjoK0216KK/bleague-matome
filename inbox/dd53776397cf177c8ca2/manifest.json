@@ -1,0 +1,125 @@
+{
+  "id": "dd53776397cf177c8ca2",
+  "article_path": "article-games-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "7a117da1d3c867da380586b3b828c10a6681c629",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6f5a8f4cf19f20929faf9e4485f7698308dfc708f64d90549c649ff46fc3e867",
+  "last_observed_blob_sha": "7a117da1d3c867da380586b3b828c10a6681c629",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dd53776397cf177c8ca2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dd53776397cf177c8ca2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T11:16:32.270705+00:00",
+  "creation_event_id": "77711145d37c722333f2",
+  "event_blob_sha": "7a117da1d3c867da380586b3b828c10a6681c629",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/dd53776397cf177c8ca2/thumbnail.png",
+  "image_sha256": "913472ffcbb33aec4454e7de7dc2317a3070bca07adb7a13e094ccb97c8c9337",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7a117da1d3c867da380586b3b828c10a6681c629",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.04",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "20:06 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dd53776397cf177c8ca2/source.html",
+        "role": "固定本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+        "blob_sha_verified": true
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dd53776397cf177c8ca2/source.txt",
+        "role": "固定本文の根拠",
+        "evidence": [
+          "12/04 試合結果（公式記録の確定待ち）",
+          "各試合の状態は 2026-12-04 20:06 JST 時点の公式記録です",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "qualifiers_preserved": "公式記録の確定待ち・20:06 JST時点を画像に明記。今季平均EFFを当日成績として扱わず、勝敗・スコア・出場・個人成績・選手名は画像に入れていない。本文根拠に外部ページは使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ザック・オーガスト",
+        "selection": "ランダム",
+        "selection_reason": "複数試合と登録選手の一覧を扱う記事で、一人の主役に絞れないため。",
+        "selection_method": "本文に実名がある全20選手を本文の表の登場順に並べ、Python random.Random('dd53776397cf177c8ca2').choice(names) で抽選。",
+        "candidate_names": [
+          "岡田 侑大",
+          "ブライアン・アンゴラ",
+          "ナシール・リトル",
+          "ラクラン・オルブリッチ",
+          "ニック・ケイ",
+          "齋藤 拓実",
+          "トレイ・ケル",
+          "キヨンテ・ジョンソン",
+          "ザック・オーガスト",
+          "マイク・コッツァー",
+          "新本 風河",
+          "髙木 慎哉",
+          "イブラヒム・ディアビ",
+          "ジャマル・ポップラー",
+          "ハイデン・コヴァル",
+          "重冨 周希",
+          "石井 智大",
+          "神田 壮一郎",
+          "ジェイコブ・コナー",
+          "ジャック・アンドリュー"
+        ],
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000312",
+        "official_image_url": "https://www.bleague.jp/files/user/roster/698/2026-27/51000312_03.png",
+        "reference_viewed": true,
+        "observed_appearance": "後ろへ編み込んだコーンロウ、短い側頭部、縦長の輪郭、暗い目、眉と鼻筋、口ひげと顎に沿うひげ、褐色の肌、筋肉質の体格、両腕のタトゥー。公式写真をview_imageで確認し、イラストの顔・髪型と照合。",
+        "use": "容姿確認のみ。公式写真は貼り付けず、人物は内蔵画像生成で描画。特定の実際の試合場面の再現ではない。画像には名前・成績・出場・活躍を記載せず「イラスト（AI生成）」「イメージ」を表示。"
+      }
+    ],
+    "prompt": {
+      "initial": "Create exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, preferably 2048 × 1152 pixels (at least 1000 pixels wide). Use case: illustration-story. This is the thumbnail for the fixed manuscript titled “12/04 試合結果（公式記録の確定待ち）”. All games' official records were still unconfirmed at 20:06 JST on 2026-12-04. No game scores, individual results, player attendance or winners may be invented.\n\nVISUAL STYLE: Match the approved black/lime basketball editorial illustration seen in the conversation: deep black #151A18, vivid lime #CCF43B, warm off-white type, bold hand-painted ink, expressive dry brush streaks and sparse splatters, high contrast, few elements, polished Japanese sports editorial cover. Clearly a hand-drawn illustration, never photographic. Do not carry over any name, number, score, portrait or date from the approved style reference.\n\nSUBJECT: One real basketball player, Zach Auguste (ザック・オーガスト), randomly selected from the names in this manuscript, illustrated in a powerful low driving/dribbling stance on the RIGHT 42% of the composition. This is a generic conceptual basketball pose, not a recreation of any real game or a claim that he played on this date. He must look like the official B.LEAGUE portrait inspected in the conversation: tight dark cornrow braids running back from the forehead and tied at the back, slightly faded sides, long oval face, high forehead, strong cheekbones, dark almond eyes, relatively broad straight nose, neatly edged dark mustache and close beard following the jaw with slightly fuller chin, medium brown skin, tall muscular lean body, dense tattoos on both upper arms. Preserve recognizable facial features while rendering in bold black and off-white ink with limited warm skin shading. Expression focused, mouth relaxed. Three-quarter forward view with face large enough to recognize. Plain sleeveless dark jersey, off-white edge accents, no writing or numbers. One orange basketball controlled by his lowered right hand, clearly depicted fingers curved over the ball, other arm naturally bent for balance. Show head, both hands, ball and torso completely within the frame, crop only below mid-thigh if necessary. Anatomically correct two arms and two hands, no added fingers. A diagonal lime brush sweep behind him conveys movement; abstract background, no identifiable arena, no opponents, no hoop or factual game details. DO NOT paste the official photograph into the result, DO NOT reproduce jersey logos, sponsor lettering, league marks or team crests.\n\nTYPE / LAYOUT: Left 58% is a clean graphic type area on black, all horizontal Japanese writing in a very bold, crisp, readable Japanese sans-serif. Use these exact visible strings and no other text:\ntop-left small publication label: “バスケまとめ”\nbelow it medium date: “2026.12.04”\nlarge off-white main headline: “試合結果”\nbelow it, a highly prominent lime qualifier on TWO lines, readable at thumbnail size:\n“公式記録の”\n“確定待ち”\nbelow the qualifier, smaller but clearly readable: “20:06 JST時点”\nbottom-left footer, readable and entirely within a safe margin: “イラスト（AI生成）｜イメージ”\n\nThe qualifier must be almost as visually prominent as “試合結果”, to make the pending status unmistakable. Keep generous 5% margins around all text, ball and head. Type and face must not overlap. Do not put Zach Auguste's name anywhere in the image, do not show individual statistics, do not imply a performance or appearance, do not use “成績をもとにしたイメージ”. Make this a striking, uncluttered final thumbnail, not a collage, mockup, alternate sheet or photographic portrait.",
+      "revision": "Edit this existing basketball thumbnail. Make ONLY this composition safety correction while preserving the excellent existing design, every Japanese text line, exact dates and time, colors, black/lime ink illustration style and this recognizable Zach Auguste likeness.\n\nThe original orange basketball is clipped at the bottom and the player's braided head is too close to the top edge. Scale the ENTIRE player-and-ball illustration down to approximately 83% of its present scale, uniformly, and reposition it to sit entirely within the RIGHT HALF, with generous black/lime background margins. The TOP of his complete cornrow hairstyle must have at least 60 pixels of empty background above it, and the BOTTOM of the COMPLETE ROUND BASKETBALL must have at least 65 pixels of empty background below it. BOTH HANDS including all fingertips must remain inside the image. His anatomical right hand must still rest naturally over the basketball, with five clear fingers; the other hand must remain natural. Preserve body proportions and face, do not crop the head or ball, no extra limbs. It is fine for the thigh to end at the bottom but neither basketball nor fingers may touch the border. Reconstruct surrounding black/lime brush background elegantly. Make the ball visibly ROUND AND FULLY ENCLOSED with a completely visible outer contour, not hidden by the frame. Keep text occupying the left half exactly as it is, without shrinking it or changing it. Do not overlap the text with the player or ball.\n\nKeep these existing strings exactly:\nバスケまとめ\n2026.12.04\n試合結果\n公式記録の\n確定待ち\n20:06 JST時点\nイラスト（AI生成）｜イメージ\n\nKeep the real player's tight cornrow hairstyle tied at the back, long oval face, dark eyes, close dark beard and mustache, medium brown skin and tattooed arms as illustrated. Keep the plain black sleeveless uniform without names, numbers, logos, sponsors or team marks. Keep this obviously hand-drawn illustrative generic dribbling pose, not a photograph or a claim of an actual match event. Output just ONE final landscape PNG, same approximately 16:9 aspect ratio, at least 1000px wide."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count_delivered": 1,
+      "generation_calls": 2,
+      "revision_count": 1,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_viewed": true,
+      "unused_optional_style_reference_note": "指定のA-faison-ivory-v3.pngは当該ディレクトリに存在せず。実在し目視確認した黒×ライムのB案のみ採用。",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a240c5-2a99-7d90-9d3f-bd38576ce309/exec-34d076de-35bc-45a7-9fd5-465c3efefcd2.png",
+      "qa_method": "生成画像を実際に目視確認。初稿はボールの下端の見切れで不合格とし、1回の修正後に全文字・日付時刻・留保・顔の特徴・手指・頭とボールの収まり・AI注記を再確認。",
+      "qa_observations": {
+        "text_and_numbers": "バスケまとめ、2026.12.04、試合結果、公式記録の、確定待ち、20:06 JST時点を目視。未確定スコアや個人の数値はなし。",
+        "source_qualifiers": "「公式記録の確定待ち」が大きく表示され「20:06 JST時点」が添えられている。ランダム選手への個人評価・出場表現なし。",
+        "likeness_or_no_named_person": "公式写真で見たコーンロウ、後頭部の結び、細長い輪郭、目鼻、ひげ、体格、腕のタトゥーをイラストとして反映。写真・チームロゴ・リーグロゴ・スポンサー文字なし。",
+        "layout": "見出しと人物が干渉せず、頭部・両手・指先・丸いボールが枠内に収まる。手は左右各5指で重大な形状破綻なし。",
+        "ai_label": "左下の「イラスト（AI生成）｜イメージ」を目視確認。"
+      },
+      "ready_executed": false,
+      "published": false,
+      "external_delivery": false,
+      "output_dimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "output_sha256": "913472ffcbb33aec4454e7de7dc2317a3070bca07adb7a13e094ccb97c8c9337"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T11:20:08.905919+00:00",
+  "publication_approved": false
+}

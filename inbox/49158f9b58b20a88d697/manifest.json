@@ -1,0 +1,91 @@
+{
+  "id": "49158f9b58b20a88d697",
+  "article_path": "article-results-one-next-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "6436b9f75047885045b209f01707e6f5b30db1b2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6f5a8f4cf19f20929faf9e4485f7698308dfc708f64d90549c649ff46fc3e867",
+  "last_observed_blob_sha": "6436b9f75047885045b209f01707e6f5b30db1b2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/49158f9b58b20a88d697/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/49158f9b58b20a88d697/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T11:16:32.932056+00:00",
+  "creation_event_id": "7cdc6350aeee24eb889e",
+  "event_blob_sha": "6436b9f75047885045b209f01707e6f5b30db1b2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/49158f9b58b20a88d697/thumbnail.png",
+  "image_sha256": "6a1df6d448e4fffef311d6b0a045ae4c811fde82b9fa4c42278024672e2c4381",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6436b9f75047885045b209f01707e6f5b30db1b2",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.04",
+      "12/04",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "12/04 20:06 JST時点",
+      "イラスト（AI生成） イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/49158f9b58b20a88d697/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261204.html",
+        "scope": "本文の根拠。HTMLのblob SHAは指定値と一致。試合状態は2026-12-04 20:06 JST時点で公式記録未確定。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/49158f9b58b20a88d697/source.txt",
+        "scope": "本文の根拠。全試合の公式記録・当日のEFF・最高の手札は確定待ち。今季平均の選出は出場確定を意味しない。サムネでは数値・順位・出場・勝敗を記載しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000711",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/51000711_03.png",
+        "scope": "実在選手の本人確認と容姿の参照だけに使用。公式プロフィール写真を実際にview_imageで確認。公式写真は完成画像に貼り付けていない。外部ページの成績は本文・サムネの根拠に使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで確認。黒×ライム、太い日本語、手描きインク・ブラシの画風のみ参照。選手・成績・日付は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャック・アンドリュー",
+        "selection": "ランダム",
+        "selection_reason": "複数の選手を並列に扱う記事で主役を絞れないため、本文に名前がある20人から1人を選んだ。",
+        "selection_method": "Python random.Random('49158f9b58b20a88d697').choice(source.htmlのstrong要素に登場順で列挙された20人)",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=51000711",
+        "official_portrait": "https://www.bleague.jp/files/user/roster/2728/2026-27/51000711_03.png",
+        "observed_features": "明るい肌、短く密な赤茶色の巻き毛、短い側頭部、つながった赤茶色の口ひげとあごひげ、明るい目、幅のある顔とあご、がっしりした肩幅を公式写真と生成画で照合。",
+        "depiction": "1人の選手がボールを両手で保持して身体をひねるプレーのイラスト。特定試合の再現ではない。画像に選手名・背番号・成績・出場・活躍・チーム名・チームロゴ・リーグロゴは入れない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1600x900 or 1536x864, at least 1000 px wide. This is a new image. It must be entirely a hand-drawn ink-and-brush illustration with Japanese editorial typography.\n\nArt direction: match the previously inspected approved black-and-lime thumbnail style: near-black green background #151A18, vivid lime #CCF43B, warm ivory bold Japanese type, gritty broad dry-brush strokes and sparse ink flecks. Orange basketball is the only additional strong accent. Minimal elements, high contrast, strong clean hierarchy. Do not copy the old reference's player, name, score, date, or pose.\n\nOne real basketball player: Jack Andrew (ジャック・アンドリュー), identified from the B.LEAGUE official profile https://www.bleague.jp/roster_detail/?PlayerID=51000711 and official portrait https://www.bleague.jp/files/user/roster/2728/2026-27/51000711_03.png. The official portrait has just been visually inspected: pale fair skin, very dense short copper/ginger tight curls on top with short cropped sides, ginger full close-cropped beard and connected moustache, light eyes, broad angular-to-oval face, strong jaw, straight broad nose, broad shoulders, large athletic build. Preserve these distinctive features; make him recognizably this real person, not a fictional generic player. Draw his face and body anew in expressive black/ivory ink with restrained warm ginger hair and beard accents. No photograph pasted in, no photorealism.\n\nComposition: player dominates the RIGHT 44 percent, three-quarter view from thighs up, torso twisting into a strong pivot while gripping an orange basketball firmly with TWO anatomically correct hands at chest level toward his right side. His eyes look across the court, brow concentrated. The head, curly hair, elbows, hands, fingers and whole ball are inside frame, with a 5 percent safe margin. Dynamic broad lime brush arc behind shoulders gives movement, but does not touch or obscure the lettering. No extra people, no spectators, no hoop, no scoreboard. Plain ivory basketball singlet with dark ink shadows and small lime trim, no logos, no sponsor marks, no numbers, no team name. Bottom cropping at mid-thigh is intentional; arms and ball must not be cropped.\n\nText on LEFT 56 percent, all fully readable with safe margins, no overlap with person. Use heavy clean Japanese Gothic lettering. The required exact visible text is ONLY:\nTop small brand: 「バスケまとめ」\nSmall date below brand: 「2026.12.04」\nLarge main headline on two lines: 「12/04」 then 「試合結果」\nProminent lime status band below main headline with dark text on two lines: 「公式記録の」 then 「確定待ち」\nSmaller readable qualifier below the status band: 「12/04 20:06 JST時点」\nBottom left readable disclosure: 「イラスト（AI生成）」 followed on the same line or a separate line by 「イメージ」\n\nEditorial meaning and hard restrictions: the sole article sources are the provided fixed source.html and source.txt. They state that official game records are not yet confirmed at 2026-12-04 20:06 JST. All final results and same-day EFF rankings are pending. Jack Andrew was randomly selected from names in this article for an illustrative playing image only; his participation or performance on that date is NOT asserted. Thus DO NOT show his name anywhere in the image, DO NOT show statistics or EFF, DO NOT show a score, winner, victory, ranking, team matchup, or suggestion that this is an actual documented game moment. Do not write 「成績をもとにしたイメージ」 because this image is not based on a recorded performance. Keep the exact 「イラスト（AI生成）」 and 「イメージ」 disclosures. No team or league logos, no official photography, no watermarks. Pay particular attention to exact Japanese glyphs, dates, and natural two hands with five fingers each; no duplicate limbs.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "revisions": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_file": "/Users/genjo/.codex/generated_images/01a240c8-7681-7fd3-af9a-b3e109e3bcf3/exec-0a2bc0f4-15c6-4b26-8ed5-971ace1f21ac.png",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/49158f9b58b20a88d697/generated.png",
+      "sha256": "6a1df6d448e4fffef311d6b0a045ae4c811fde82b9fa4c42278024672e2c4381"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T11:23:03.600228+00:00",
+  "publication_approved": false
+}
