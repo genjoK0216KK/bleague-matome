@@ -1,0 +1,94 @@
+{
+  "id": "005395a6da3e4246a92d",
+  "article_path": "article-analysis-kobe-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-kobe-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "811e9f8d3df9bdc9d457f742564e0c7c06d2ae2c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d5b22a5c44857b12af995f07ff5987b9457b11f2c9c50c259100eaaef7823885",
+  "last_observed_blob_sha": "811e9f8d3df9bdc9d457f742564e0c7c06d2ae2c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/005395a6da3e4246a92d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/005395a6da3e4246a92d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T03:20:01.289704+00:00",
+  "creation_event_id": "233e7f7a89adc4942d0e",
+  "event_blob_sha": "811e9f8d3df9bdc9d457f742564e0c7c06d2ae2c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/005395a6da3e4246a92d/thumbnail.png",
+  "image_sha256": "187c12a5f881f9b8c1198e17ba31d13937f00c8c0019432daadf5d78e09e6a95",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "811e9f8d3df9bdc9d457f742564e0c7c06d2ae2c",
+    "text_lines": [
+      "神戸ストークス",
+      "直近5試合 1勝4敗",
+      "5試合合計の得失点差",
+      "前半 −66点",
+      "後半 ＋9点",
+      "対象：11/7〜11/18",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/005395a6da3e4246a92d/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-kobe-20261204.html",
+        "source_blob_sha": "811e9f8d3df9bdc9d457f742564e0c7c06d2ae2c"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/005395a6da3e4246a92d/source.txt",
+        "verified_facts": [
+          "神戸ストークスの対象5試合は11/7〜11/18で1勝4敗",
+          "5試合合計の前半得失点差は-66点、後半は+9点"
+        ],
+        "qualifiers_preserved": "対象期間と5試合合計の得失点差を明記。1試合の点差や個人成績として扱わず、66点差を全て取り返したという表現は使わない。順位・相手調整の比較は掲載していない。"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_reviewed": true,
+        "notes": "黒×ライム、太い和文、手描きのインクとブラシを参照。参照画像の人物や成績は転用していない。白地の代替参照A-faison-ivory-v3.pngは指定先に存在しなかったため未使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ヨーリ・チャイルズ",
+        "selection": "ランダム",
+        "selection_reason": "記事全体はチーム分析で単独選手が主役ではないため、固定本文に名前が出る3選手からPython secrets.choiceで1名を選んだ。",
+        "selection_candidates": [
+          "ファーダウス・アイマク",
+          "ヨーリ・チャイルズ",
+          "金田龍弥"
+        ],
+        "official_profile_url": "https://www.storks.jp/player_lp/yoeli_childs/",
+        "official_image_url": "https://storks.bl.kuroco-img.app/v=1794539023/files/user/_/player_26-27/image/260911kbs_player_lp1920x1080_23.jpg",
+        "official_image_visually_reviewed": true,
+        "appearance_observed": "黒い短い巻き毛、側面を短くした髪型、太い眉、幅のある鼻、唇、口ひげとつながる整えた黒い顎ひげ、幅のある顎、がっしりした肩と腕。生成後もこれらの特徴を目視照合した。",
+        "usage": "公式写真は容姿確認だけに使用し、画像へ貼り付けていない。氏名・背番号・個人成績は表示せず、ロゴも入れない。動作は特定の試合場面を再現しないプレーのイメージ。",
+        "checked_at": "2026-12-04"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: Japanese basketball editorial thumbnail, one finished PNG, landscape 16:9, target 1920 x 1080 pixels.\n\nCreate ONE original, clearly hand-drawn ink-and-dry-brush sports illustration with integrated Japanese typography. Approved art direction: nearly black #151A18 background, electric lime #CCF43B brush strokes, ivory type and grayscale figure, orange basketball as the only small warm accent. Bold crisp Japanese gothic headline; visible brush texture and energetic ink hatching. Few elements, exceptionally readable on mobile. No photorealism.\n\nSubject: Exactly one REAL basketball player, Yoeli Childs (ヨーリ・チャイルズ), selected randomly from the players named in this team-analysis article. His name must NOT be printed anywhere. I have visually checked his official Kobe Storks profile image: https://storks.bl.kuroco-img.app/v=1794539023/files/user/_/player_26-27/image/260911kbs_player_lp1920x1080_23.jpg . Re-create these visible identity traits in an original DRAWING: compact dense black curly top with closely tapered sides, a broad forehead, strong dark eyebrows and dark almond eyes, relatively broad nose, full lips, a neatly shaped full dark beard connected to moustache and sideburns, broad rounded-square jaw; very muscular broad shoulders and thick arms. Adult man, medium-brown skin rendered in grayscale ink. Preserve this recognizable face rather than inventing a generic athlete. No pasted photographic material.\n\nComposition: Figure fills the LEFT 43 percent, twisting through a strong low attacking step, three-quarter face clearly visible, gathering an orange basketball securely with both hands beside his waist. Shoulders angled, one knee bent into the drive, motion implied by one sweeping lime brush mark behind him. Clear natural anatomy, exactly two arms and two hands, correctly attached fingers cupping the ball, no motion-ghost limbs. Keep his face and both hands and ball entirely in frame. Bottom may intentionally crop below thighs. This is a generic imagined basketball movement, NOT a re-creation of any specific game, basket, or incident. Plain sleeveless basketball uniform and shorts, grayscale/charcoal with a simple pale edge: NO logo, sponsor, team crest, league crest, jersey name, lettering or number. No second person, no crowd, no official arena signage.\n\nTypography on RIGHT 55 percent, generous dark breathing room. All type inside at least 5 percent outer safe margins. Do not overlap body and text. Team name at top, then small record line, then the qualifier, then two HUGE stacked score-difference lines. Make minus and plus signs unmistakable, digits the main focus. The two score lines describe TEAM aggregate points differential, not this player's personal numbers. Do not add any individual performance claims. Include exact Japanese text ONLY as follows:\n\"神戸ストークス\"\n\"直近5試合 1勝4敗\"\n\"5試合合計の得失点差\"\n\"前半 −66点\"\n\"後半 ＋9点\"\n\"対象：11/7〜11/18\"\nBottom footer, readable with ample padding:\n\"イラスト（AI生成）｜イメージ\"\n\nTreat the label '5試合合計の得失点差' as an essential visible qualification, not tiny fine print. Use lime for the huge −66 and +9 numerals and ivory for the rest. No claim of a full comeback: these are aggregates across five games. No rankings, no league comparison, no current season stats, no date or text beyond the exact specified lines. Article facts derive exclusively from the supplied frozen source.html and source.txt: team record 1 win 4 losses over Nov 7–18; first-half aggregate differential minus 66, second-half plus 9.\nFinal image must look like a polished Japanese editorial sports thumbnail, as a drawn illustration, never a photo.\n\n--- One applied revision ---\nEdit this existing thumbnail only to fix the left-side player's framing and preserve all other content. The player's outside hand is too close to / clipped by the left canvas edge. Slightly reduce the entire illustrated player's size to about 90 percent and reposition within the left panel so ALL fingers on BOTH hands, the whole basketball, and the full hair silhouette have at least 40 pixels of clear margin from the top and left image edges. Keep both arms naturally connected and the hands anatomically correct, exactly five fingers per hand, in the same two-handed ball-gathering pose. The player must retain the same recognizable Yoeli Childs face, curly black top with tapered sides, full trimmed connected beard and moustache, and muscular build. Keep the original hand-drawn ink-and-brush style, black/lime/ivory palette, plain unbranded uniform, orange ball. Preserve ALL seven Japanese text lines EXACTLY as in the input and keep typography just as large, readable and in the same locations. Preserve the 16:9 landscape composition and image resolution. No new text, no name, no logo, no photograph. This is the one permitted revision.",
+    "generator": {
+      "tool": "image_gen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_image_source": "/Users/genjo/.codex/generated_images/01a23f10-e4fa-7ab2-ae21-415d908506af/exec-5a5c1da7-701b-4925-8f72-b3a88715f86a.png",
+      "format": "PNG",
+      "qa_method": "生成結果を実際に表示して目視検品。初回の左手の縁への接近を1回修正し、修正版で両手・ボール・髪の見切れ解消、腕と手、全文字と数値、集計の留保、容姿、AI表記を確認。",
+      "width": 1672,
+      "height": 941
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T03:24:00.781173+00:00",
+  "publication_approved": false
+}
