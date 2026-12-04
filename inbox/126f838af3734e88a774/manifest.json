@@ -1,0 +1,123 @@
+{
+  "id": "126f838af3734e88a774",
+  "article_path": "article-daily-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "e0e10479d92f5d4389e469ce12c12d796a57c4e0",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "dbcb6aa4bae60efcf9c8fc5c822d5632f8ede2c0623e591a4664e40f0a973095",
+  "last_observed_blob_sha": "e0e10479d92f5d4389e469ce12c12d796a57c4e0",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/126f838af3734e88a774/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/126f838af3734e88a774/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T03:13:56.295531+00:00",
+  "creation_event_id": "95cfefb2306fea852289",
+  "event_blob_sha": "e0e10479d92f5d4389e469ce12c12d796a57c4e0",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/126f838af3734e88a774/thumbnail.png",
+  "image_sha256": "27cca535c49def0765a8bcd0410c21f3384b4bb9bb373c0ff1ce464c76deeca1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e0e10479d92f5d4389e469ce12c12d796a57c4e0",
+    "text_lines": [
+      "バスケまとめ",
+      "12/4 試合前の独自予測",
+      "三河 vs 宇都宮",
+      "鍵は宇都宮の",
+      "3ポイント",
+      "シーズン平均から分析",
+      "当日の出場は未確認",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/126f838af3734e88a774/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261204.html",
+        "scope": "本文・見出し・日付・予測と不確かさの根拠。記事URLのライブ本文は使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/126f838af3734e88a774/source.txt",
+        "scope": "試合前の独自予測、宇都宮の3ポイントが鍵、シーズン平均のみ、当日の出場未確認。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで目視。黒×ライム、インクとブラシ、太字見出しのみ参照。人物名・成績・日付は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "オーティス・フレイジャー III",
+        "team_in_fixed_article": "宇都宮",
+        "selection": "ランダム",
+        "selection_method": "チーム比較の記事で主役を1人に絞らず、本文に出る宇都宮の4選手からPython random.Random(job_id).choiceで1人を選出（先に宇都宮、次に三河）。",
+        "candidates": [
+          "トレイ・ケル",
+          "アイザック・フォトゥ",
+          "ギャビン・エドワーズ",
+          "オーティス・フレイジャー"
+        ],
+        "random_seed": "126f838af3734e88a774",
+        "official_profile_url": "https://www.utsunomiyabrex.com/player_lp/otis_frazier_III/",
+        "official_image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789530419/files/user/lp/players/image/otis_frazier_III/kv_pc.jpg",
+        "reference_viewed": true,
+        "appearance_notes": "短くカールした黒髪、上部に高さ・サイドは短い、細い口ひげと顎の短いひげ、面長気味で角のある輪郭、濃い眉・幅のある鼻・厚めの唇。公式写真を素材として貼らず文章で特徴を指定。",
+        "rendering_role": "紺に黄縁の無地ユニフォーム、ボールを扱う前景の選手。氏名・背番号・個人成績は表示しない。"
+      },
+      {
+        "name": "ショーン・オマラ",
+        "team_in_fixed_article": "三河",
+        "selection": "ランダム",
+        "selection_method": "本文に出る三河の4選手から同じ乱数列の次のchoiceで1人を選出。",
+        "candidates": [
+          "ダバンテ・ガードナー",
+          "ショーン・オマラ",
+          "アーロン・ホワイト",
+          "西田 優大"
+        ],
+        "random_seed": "126f838af3734e88a774",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=26912",
+        "official_image_url": "https://www.bleague.jp/files/user/roster/728/2026-27/26912_03.png",
+        "reference_viewed": true,
+        "appearance_notes": "短く刈った茶髪、整えた豊かな茶色の顎ひげと口ひげ、明るい目、長めの鼻、縦長の角張った輪郭、大きな耳・がっしりした体格。公式写真を素材として貼らず文章で特徴を指定。",
+        "rendering_role": "青の無地ユニフォーム、奥で守る選手。氏名・背番号・個人成績は表示しない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail as an original hand-drawn editorial illustration. Landscape 16:9, 1920x1080 or 1792x1024, minimum width 1000 pixels. Not a photograph. This is a conceptual pregame matchup illustration, not a depiction of any actual game or documented play.\n\nSTYLE: Match the approved black/lime basketball thumbnail visual language viewed earlier: nearly black #151A18 background, vivid lime #CCF43B rough diagonal paint swipes and sparse ink splashes, off-white large Japanese heavy sans-serif typography, expressive black ink brush strokes and hand-drawn hatching. Few elements, premium editorial sports poster. Make the athletes clearly illustrated using visible black pen/brush strokes and matte color shading. No photorealism.\n\nCOMPOSITION: Left 54% is uncluttered typography with strong hierarchy. Right 46% shows TWO recognizable real professional basketball players in a dynamic conceptual one-on-one basketball action. Both faces and hands visible, no faces or hands cut by the image edges. Frazier in the foreground drives laterally with an orange unbranded ball controlled with his LEFT hand at waist level; O'Mara in the background at far right bends defensively, one hand raised, following the ball. Show their upper bodies and enough legs/hips to communicate movement, anatomically coherent arms, one ball. Deliberate bottom-of-frame thigh crop allowed, no wrist or head cropping. Keep all text separated from faces and ball, with safe margins.\n\nREAL PERSON LIKENESSES, based on official profile images personally reviewed:\n1. Otis Frazier III, Utsunomiya: young adult man with medium brown skin, athletic muscular shoulders, short dark tightly textured curls with a taller slightly irregular curly top and closely trimmed/faded sides, oval-to-squared face, broad straight nose, defined eyebrows, dark almond-shaped eyes, full lips, short narrow moustache and sparse neatly trimmed goatee/chin hair, not a full thick beard. His official 2026 team portrait has these facial features. Plain dark navy basketball jersey with thin yellow edging. NO name, number, crest, team wordmark, maker mark, sponsorship or any other text on clothing.\n2. Sean O'Mara, Mikawa: very tall broad-shouldered sturdy white adult man, fair skin, short close-cut dark brown hair, slightly receding squared hairline, prominent ears, longer rectangular face, light eyes, long straight nose, full neatly trimmed brown beard and connected moustache, squared chin. Taller and broader than Frazier. Plain royal-blue basketball jersey with dark navy edging. NO name, number, crest, team wordmark, maker mark, sponsorship or text on clothing.\nRender both from scratch as ink illustrations. Do not paste or reproduce official photographs. Do not use generic invented athletes.\n\nEXACT TEXT ONLY, in Japanese, all fully legible, correctly rendered. Arrange these copy blocks:\nSmall upper-left brand in plain text: 「バスケまとめ」\nBelow it, a compact lime label with black type: 「12/4 試合前の独自予測」\nMedium-large white matchup line: 「三河 vs 宇都宮」\nLarge bold white headline line: 「鍵は宇都宮の」\nThe main emphasis, largest bold lime brush-accented text: 「3ポイント」\nSmall but clearly legible bottom-left qualifier: 「シーズン平均から分析」\nNext line in the footer: 「当日の出場は未確認」\nFinal footer disclaimer, high-contrast off-white, comfortably inside the canvas: 「イラスト（AI生成）　イメージ」\nThe Japanese quotation brackets are delimiters, DO NOT print the brackets. Keep the parentheses in イラスト（AI生成） exactly.\n\nFACTUAL GUARDRAILS: The only article claims in the image are the exact text above, derived from the fixed manuscript. The article is a pregame independent prediction based on season averages; attendance/appearance on game day is not confirmed. The two players were randomly selected from the article's named players and merely illustrate the matchup. Do not print their names, jersey numbers, stats, performance claims, claims of confirmed appearance, scores, winner claims, game-result claims or shot success. No B.LEAGUE logo, club logo, commercial logo, sponsor text, watermarks, official photograph, collage, photographic textures, additional athletes or crowd faces. Do not copy the names, 38 points, score, or date from the approved Culver style reference. Deliver one complete thumbnail image with all typography and disclosure in the generated image.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_attempts": 1,
+      "revision_attempts": 0,
+      "output_file": "generated.png",
+      "original_output_file": "/Users/genjo/.codex/generated_images/01a23f0b-5329-7273-a020-3a118acce617/exec-532ff5ab-6f70-4be2-b785-534832b19072.png",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "image_sha256": "27cca535c49def0765a8bcd0410c21f3384b4bb9bb373c0ff1ce464c76deeca1",
+      "postprocessing": "なし。内蔵ツールのPNGをバイト同一でコピー。",
+      "visual_reviewed_at": "2026-12-04T03:17:04.346Z",
+      "visual_review_notes": [
+        "生成結果と保存先PNGを目視確認。見出し・12/4・3ポイント・予測表記に誤記なし。ランダム選出選手の氏名・成績・出場断定の表示なし。",
+        "試合前の独自予測、シーズン平均から分析、当日の出場は未確認、イメージの表示を確認。実試合の再現や結果の断定をしていない。",
+        "公式写真と照らし、フレイジャーのカール髪・短い口ひげと顎ひげ、オマラの短い茶髪・豊かな顎ひげ・輪郭を確認。2人ともプレー姿のイラスト。",
+        "文字・両顔・見える手指とボールに意味を損なう見切れなし。手指のつながり・重複なし。約16:9、横1000px以上。チームやリーグのロゴ・スポンサー表示なし。",
+        "下部にイラスト（AI生成）とイメージの表記を確認。"
+      ],
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T03:17:11.865730+00:00",
+  "publication_approved": false
+}
