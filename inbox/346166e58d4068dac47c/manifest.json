@@ -1,0 +1,69 @@
+{
+  "id": "346166e58d4068dac47c",
+  "article_path": "article-stats-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "ac5471da435cebdb6d40517f8b5ba3082b08f7e9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b03f3512f74467027fcca60b8fe63fa5573c5f197e801a90ec1c1ebbe12e0fd9",
+  "last_observed_blob_sha": "ac5471da435cebdb6d40517f8b5ba3082b08f7e9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/346166e58d4068dac47c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/346166e58d4068dac47c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T17:54:02.232546+00:00",
+  "creation_event_id": "d1693192b5727df8ecc3",
+  "event_blob_sha": "ac5471da435cebdb6d40517f8b5ba3082b08f7e9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/346166e58d4068dac47c/thumbnail.png",
+  "image_sha256": "56915fe2fb722df25afa532221bdbd7f6b20609a27bc301b00dc90205ba330c6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ac5471da435cebdb6d40517f8b5ba3082b08f7e9",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.04｜6試合",
+      "貢献度 1位",
+      "岡田 侑大（島根）",
+      "EFF 42",
+      "33得点・7アシスト",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/346166e58d4068dac47c/source.html",
+        "role": "固定本文の根拠",
+        "evidence": "h1・lead・貢献度TOP3・TOP10：12月4日の6試合、岡田侑大（島根）が貢献度1位、EFF42・33得点・7アシスト。シーズン順位や国籍別順位ではない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/346166e58d4068dac47c/source.txt",
+        "role": "固定本文の照合",
+        "evidence": "HTMLと同じ日付・氏名・所属・順位・EFF・得点・アシストを確認。国籍別ランキングは未掲載。画像に国籍別の主張は入れない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岡田 侑大",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・導入・貢献度TOP3の1位として最も大きく扱われている。",
+        "source": "B.LEAGUE公式 選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=18475",
+        "portrait_url": "https://www.bleague.jp/files/user/roster/720/2026-27/18475_03.png",
+        "portrait_viewed": true,
+        "observed_features": "黒い直毛の短髪、厚めで少し不揃いな前髪、丸みのある卵形の輪郭、細めの目、直線的な眉、中程度の鼻・口、ひげなし。青いジャージ、本人の左腕の黒いスリーブ。",
+        "reference_scope": "容姿のみ参照。写真は素材として貼り付けず、ロゴ・スポンサー・背番号なしのプレー姿のイラストにする。特定の実際の場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, ideally 1792×1024 or 1920×1080, minimum width 1000px. A new hand-drawn editorial illustration, never photorealistic.\nVisual direction: the approved バスケまとめ v3 look already inspected: near-black #151A18 background, vivid lime #CCF43B dry-brush swashes, warm ivory lettering, energetic ink linework with rough crosshatching, limited elements and powerful Japanese typography. Do not reuse any names, dates, statistics, or athlete from the style references.\nSUBJECT: The single real athlete Yuta Okada / 岡田侑大, chosen because he is the main subject of the supplied fixed article. I inspected his B.LEAGUE official 2026-27 portrait at https://www.bleague.jp/files/user/roster/720/2026-27/18475_03.png. Depict his recognizable observed features faithfully in drawn ink: young Japanese male with thick straight black slightly tousled hair, full irregular fringe over the forehead and ears partly visible; soft oval face with rounded cheeks, relatively narrow almond eyes, straight eyebrows, straight medium nose, closed medium lips, entirely clean-shaven. Tall slim athletic guard. Wear a plain blue basketball jersey with white/black trim and a black sleeve on HIS LEFT arm, but NO jersey numbers, logos, club insignia, league insignia, sponsors or lettering. Blue can be a small secondary accent; keep face clean and legible in ivory/black drawn shading. Do not paste, trace or embed the official photograph.\nPOSE / COMPOSITION: Put the athlete on the LEFT 43% of the canvas, shown from head to upper thighs in a forward-driving low dribble, torso leaning diagonally toward center, ball controlled low by his RIGHT hand toward the left edge with anatomically correct five-finger hand visible; his left sleeved arm bends naturally in front for balance. Head turned slightly toward center/right, eyes focused forward. One orange basketball only, visibly controlled by the player, wholly within the frame. Hands, head and ball must stay in safe margins. This is a conceptual illustration informed by statistics, not a recreation of an actual game moment. No opponent, crowd, basket, scoreboards or invented decisive play. Sweeping lime brush strokes behind the figure convey movement.\nRIGHT 54%: highly legible heavy Japanese sans serif type and oversized brush numeral 42. Clean spacious hierarchy, do not put text over the player's face or hands. Minimum 4% edge padding. Full image opaque.\nExact visible text, all verified against the supplied fixed source.html/source.txt:\nSmall upper header: 「バスケまとめ」\nSmall date/scope line: 「2026.12.04｜6試合」\nBold headline: 「貢献度 1位」\nBold name underneath: 「岡田 侑大（島根）」\nLargest statistic: 「EFF 42」, with EFF prominent enough to make clear 42 is efficiency, NOT points.\nSupporting line: 「33得点・7アシスト」\nAlong the bottom in small but clearly readable ivory type on a dark unobstructed band: 「イラスト（AI生成）」 and 「成績をもとにしたイメージ」\nRender those Japanese strings accurately, no additions or translations. The ranking refers only to December 4's six games, not a season record. No claim of a career high, MVP, game-winning shot, or nationality ranking. No speech bubbles. Fully polished, few strong elements, readable at thumbnail scale.\n\n--- 実施した修正（1回）---\nEdit image 1, the existing finished thumbnail. Image 2 is ONLY a facial identity reference for real athlete Yuta Okada; never paste any photograph or import its uniform markings. This is the ONE permitted correction.\nThe first thumbnail fails safe margins: the ball and right-hand fingertips are cut by the left edge and hair touches the top. Fix that. Preserve the entire right-hand text area exactly, including every Japanese glyph, all statistics, date, footer, colors and hierarchy.\nReduce the left illustrated athlete AND his basketball as one proportional visual unit by approximately 18% and reposition them inward and downward enough that the entire head, all hair, both hands with every fingertip, and the entire orange ball have at least 45px dark clear margin from the canvas edges (canvas about 1672×941). Ball must be fully visible, not cut; right dribbling hand must be fully visible with five anatomically natural fingers, not cut. Keep the player as a dynamic diagonal driving/dribbling pose. Lower thighs may be cropped by the lower frame naturally; hands and ball must NOT be cropped. Fill the freed areas with the same black/lime ink background; do not add more players, objects or text.\nFace: preserve recognizable identity of Okada from official reference image 2, using the same drawn-ink illustration style as image 1, black straight thick hair with fringe, narrow almond eyes, straight eyebrows, soft oval face with rounded cheeks, clean-shaven. Do not turn it into a photograph or a different athlete. Plain blue jersey, black sleeve on HIS LEFT arm, no logos, no number, no sponsor marks.\nKeep ALL these exact visible strings UNCHANGED: バスケまとめ / 2026.12.04｜6試合 / 貢献度 1位 / 岡田 侑大（島根） / EFF 42 / 33得点・7アシスト / イラスト（AI生成） / 成績をもとにしたイメージ.\nKeep landscape aspect ratio and resolution, opaque background. Produce ONE corrected thumbnail only.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初稿1枚、見切れ修正1回。初稿は不採用、修正版を目視検品して採用。API/CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T18:08:25.637124+00:00",
+  "publication_approved": false
+}

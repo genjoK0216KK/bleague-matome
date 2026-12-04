@@ -1,0 +1,98 @@
+{
+  "id": "4e5bd2b4f1971f510751",
+  "article_path": "article-games-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "cc1022bb4ca5cf8965fb3ed29b3573fc9d05ae85",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c8fb8d5970f24a6f0df84fec988ea71cf39b6628e623cbaa88c421b836a486da",
+  "last_observed_blob_sha": "cc1022bb4ca5cf8965fb3ed29b3573fc9d05ae85",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e5bd2b4f1971f510751/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e5bd2b4f1971f510751/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T17:54:01.160988+00:00",
+  "creation_event_id": "f2446981a73ac60585fc",
+  "event_blob_sha": "cc1022bb4ca5cf8965fb3ed29b3573fc9d05ae85",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4e5bd2b4f1971f510751/thumbnail.png",
+  "image_sha256": "870000287b8f1d6662e4b312c96be9adaa2196e6dd8aa631b1c7549b887b0a66",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "cc1022bb4ca5cf8965fb3ed29b3573fc9d05ae85",
+    "text_lines": [
+      "バスケまとめ",
+      "12/05",
+      "試合予定",
+      "試合前",
+      "結果・当日のEFFは",
+      "公式記録の確定待ち",
+      "2026.12.05 02:52〜02:53 JST時点",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e5bd2b4f1971f510751/source.html",
+        "role": "固定本文の根拠。HTMLのGit blob SHAをgit操作なしで照合済み。対象記事 https://basuke-matome.jp/article-games-20261205.html",
+        "facts_used": "試合日2026-12-05、全試合が試合前、全試合の公式記録確定待ち、資料取得02:52〜02:53 JST"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e5bd2b4f1971f510751/source.txt",
+        "role": "固定本文の文章版。記事内容の根拠はこの2ファイルのみ。"
+      },
+      {
+        "url": "https://www.fivearrows.jp/team/roster/",
+        "role": "ランダム選出対象の現役所属確認のみ。記事の結果・出場・成績の根拠には使用していない。"
+      },
+      {
+        "url": "https://www.fivearrows.jp/team/players/detail/id=20522?PlayerID=51000140",
+        "role": "実在選手の本人確認・公式プロフィールの容姿参照のみ。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026112916/files/user/roster/722/2026-27/51000140_01.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e5bd2b4f1971f510751/references/imabayashi-official.jpg",
+        "role": "公式プロフィール写真を実際に表示して容姿を確認。完成画像への写真貼付け・写真流用は行っていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済み配色・インク／ブラシ・文字のスタイル参照。画像を表示して確認。氏名・成績は持ち越していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "今林 萌",
+        "romanized_name": "Hajime Imabayashi",
+        "team": "香川ファイブアローズ",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名がなく特定の主役を絞れないため、本文に登場する34チームをrandom.SystemRandom.choiceで等確率抽選し香川を選出。その公式現役ロスター13名を再度等確率抽選し今林萌選手を選出。抽選結果と母集団はselection.jsonに保存。",
+        "source": "https://www.fivearrows.jp/team/players/detail/id=20522?PlayerID=51000140",
+        "official_portrait": "https://bleague.bl.kuroco-img.app/v=2026112916/files/user/roster/722/2026-27/51000140_01.jpg",
+        "visual_observations": "黒〜暗褐色の中央寄り分けの髪、額の両側に落ちるカーテン状の前髪、耳周り短め、やや細長い卵形の顔、直線的な眉、切れ長の目、通った鼻筋、小ぶりな口、ひげなし。最終イラストでもこれらの特徴を照合。",
+        "usage": "ドリブルするプレーイメージ。実際の試合場面の再現ではない。画像内に氏名・背番号・成績・出場・活躍の主張なし。ロゴ・スポンサー文字・公式写真なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 1792 x 1008 pixels (16:9), full opaque PNG, for バスケまとめ.\n\nStyle: bold hand-drawn ink and dry-brush sports illustration. Deep near-black #151A18 background, electric lime #CCF43B brush accents, warm ivory typography, small orange basketball accent. Rough energetic brush marks, strong illustrated contours, selective crosshatching, limited palette, few elements. Clearly an illustration, never a photograph or a photorealistic rendering.\n\nMain subject: depict the REAL Japanese professional basketball player Hajime Imabayashi (今林萌), of Kagawa Five Arrows, as an original illustration. The official current team profile portrait was visually inspected to define these likeness requirements: youthful adult Japanese man, light skin, straight dark black-brown hair medium-short on top and shorter around ears, prominent near-center part with softly curved curtain strands down both sides of the forehead, no headband, straight fairly thick eyebrows, narrow almond eyes, straight medium nose, medium-small closed lips, long oval face tapering to a neat rounded chin, clean shaven with NO beard or moustache. Lean athletic guard build, broad shoulders, no visible tattoos. Preserve these recognizable face/hair proportions; do not substitute a generic player, curly hair, buzz cut, or a different person.\nDress him in a plain sleeveless basketball uniform, ivory with lime accents, with NO lettering, NO numbers, NO team marks, NO sponsors, NO league logos. Do not paste any official photograph into the artwork.\n\nComposition: dynamic diagonal driving-dribble pose occupies the LEFT 43% of the composition, knees bent, torso leaning forward, face visible in near-front three-quarter view, eyes looking toward space ahead. Show both arms with natural joints, one hand controlling a single orange basketball at hip/knee height and the other relaxed forward for balance. Plausible anatomy and five fingers per hand, no extra limbs. Frame from head through knees, keep head, hands and the whole basketball fully inside generous margins. Rough lime curved motion strokes behind him evoke movement. Abstract arena darkness only, no real venue, opponents, scoreboard, or actual game moment. This is a conceptual play illustration; it does NOT assert participation or achievement on this date.\n\nTypography occupies the RIGHT 53%, clear safe margins, no overlap with the face or hands. Exceptionally readable Japanese heavy Gothic, massive compact headline, coherent hierarchy. Use only these exact text strings, with no additional text:\nSmall masthead near upper right: \"バスケまとめ\"\nMain headline: \"12/05\"\nNext main headline line: \"試合予定\"\nMedium lime label: \"試合前\"\nBelow, white supporting line: \"結果・当日のEFFは\"\nNext supporting line, clearly readable: \"公式記録の確定待ち\"\nSmall date/source-status line: \"2026.12.05 02:52〜02:53 JST時点\"\nBottom in a clean readable ivory line: \"イラスト（AI生成）　イメージ\"\n\nEditorial facts are limited to the supplied fixed manuscript: games on December 5, 2026, all pregame in the 02:52–02:53 JST snapshot, with official results and daily EFF not yet finalized. Do not invent scores, results, rankings, best-five selections, achievements, player names, appearances, or performance claims. The player was randomly selected for visual illustration only and must NOT be named in image text. No source-photo reuse, logos, signature, watermark, extra player or branded ball. Maintain generous text margins and an uncluttered polished thumbnail.",
+      "correction": "Edit the supplied thumbnail ONE time to fix only the clipping of the illustrated basketball player. The top of his hair, the leftmost fingers and the left edge of the orange basketball were clipped in the initial composition. Make the entire illustrated player and his ball about 12% smaller and position them a little down and to the right, keeping them within the left 46% of the frame. Require at least 40 pixels of dark background between the complete top of the hair and the top edge, and at least 40 pixels between the entire hand/ball and the left edge. Keep face, hair, both hands and entire ball fully visible. Natural five-finger anatomy. The thighs may intentionally continue through the bottom edge. Preserve his recognizable Hajime Imabayashi facial features, center-parted black hair, clean-shaven youthful oval face, driving-dribble pose, plain numberless and logo-free uniform, ink illustration style, black/lime palette and every letter of the right-side Japanese text. Keep all text and its layout exactly unchanged, including the date, the pregame qualifier, the official-records-pending statement and the AI illustration label. Do not add any other person or text, logos, sponsors, or numbers to clothing. Maintain the same landscape approximately 16:9 canvas and at least 1000px width."
+    },
+    "generator": {
+      "name": "image_gen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a24234-92e9-7e00-a17a-46e76815f575/exec-9e2d955a-2446-4059-9bc5-7dad15301002.png",
+      "qa_method": "生成結果の実画像を目視確認。初稿の頭頂・指・ボールの見切れを不合格として1回修正。最終画像で全テキスト、日付と時刻、試合前と確定待ち、公式肖像に対する髪・顔・ひげなしの特徴、両手の指と関節、頭・手・ボールの余白、文字の非重複、AI注記、ロゴなしを確認。脚の下端は意図した構図内のトリミング。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T18:01:16.969800+00:00",
+  "publication_approved": false
+}
