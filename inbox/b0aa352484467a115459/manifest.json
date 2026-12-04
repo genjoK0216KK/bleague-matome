@@ -1,0 +1,93 @@
+{
+  "id": "b0aa352484467a115459",
+  "article_path": "article-daily-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "5cff7704ababe35c030e89dd445c75b74f021407",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a69fdf9ee9201066e429d42d08a519cd6335aae84ce5c450b4099a5092173c2c",
+  "last_observed_blob_sha": "5cff7704ababe35c030e89dd445c75b74f021407",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0aa352484467a115459/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0aa352484467a115459/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T23:16:43.104804+00:00",
+  "creation_event_id": "6335d6daf62ece6c242d",
+  "event_blob_sha": "5cff7704ababe35c030e89dd445c75b74f021407",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b0aa352484467a115459/thumbnail.png",
+  "image_sha256": "4c59238297f5ad65860c809da7fca8e21a843cafd014c8cb9bb3250bbf378bd3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5cff7704ababe35c030e89dd445c75b74f021407",
+    "text_lines": [
+      "バスケまとめ",
+      "12/5 試合前予測",
+      "千葉J",
+      "VS 茨城",
+      "契約解除後の一戦",
+      "ネイト・ウィリアムズ",
+      "12/4 契約解除",
+      "出場選手は未確認",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0aa352484467a115459/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+        "usage": "本文・対戦・日付・契約解除・試合前予測と出場未確認の根拠。ローカルHTMLのblob SHAをhashlibで照合済み。ライブ記事や外部ページを本文の根拠には使用していない。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0aa352484467a115459/source.txt",
+        "usage": "固定HTMLと本文内容を照合。ネイト・ウィリアムズを契約解除と得点源の議論で最も大きく扱う実在選手として選定。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認した承認済み黒×ライム、太い見出し、インク・ブラシの絵柄のみ参照。氏名・成績・顔は引き継いでいない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://chibajets.jp/news/detail/id=26963",
+        "image_url": "https://chibajets.bl.kuroco-img.app/v=1784339297/files/user/team/2025%E2%80%9026/3b7b30b0-df20-4394-83d1-524f88c270fc.jpg",
+        "usage": "千葉ジェッツ公式のネイト・ウィリアムズ選手写真を容姿確認だけに使用。写真を成果画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ネイト・ウィリアムズ",
+        "latin_name": "Nate Williams",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿で契約解除、平均得点、離脱、得点源への影響が複数節にわたり扱われており、最も大きく扱われる選手として選定。ランダム選定ではない。",
+        "reference_source": "千葉ジェッツ公式 選手契約締結のお知らせに掲載された本人写真",
+        "reference_url": "https://chibajets.jp/news/detail/id=26963",
+        "reference_image_url": "https://chibajets.bl.kuroco-img.app/v=1784339297/files/user/team/2025%E2%80%9026/3b7b30b0-df20-4394-83d1-524f88c270fc.jpg",
+        "reference_viewed": true,
+        "appearance_observed": "短く密な黒い巻き毛、横は短め、広い額、しっかりした眉、やや縦長の輪郭と頬骨、幅のある鼻、厚みのある唇、細い口ひげと短い顎ひげ。これらをイラストの顔と照合した。",
+        "depiction": "ボールを抱えて前へ踏み込むプレー姿のイメージ。特定試合の再現ではなく12/5の出場も示していない。本人のラベルに12/4 契約解除、全体に試合前予測・出場選手は未確認・イメージを明記。無地のユニフォーム、ロゴとスポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 or larger in exactly the same ratio. It must be an original hand-drawn ink-and-brush illustration with integrated Japanese headline typography, not a photograph.\n\nArticle content source is ONLY the supplied frozen article. Relevant facts: Chiba Jets vs Ibaraki Robots on December 5; this is an independent pregame prediction, not results. Nate Williams's contract was terminated on December 4; he is the main named subject of the article. Who will play on December 5 is unconfirmed. Do not invent performance, scores or actual game scenes.\n\nArt direction: approved バスケまとめ house style. Deep charcoal green black #151A18, vivid acid lime #CCF43B, warm off-white typography. Bold oversized Japanese sans-serif lettering, visible dry brush strokes, sharp editorial hierarchy, restrained ink spatters. A few forceful lime diagonal brush streaks behind the player. Use sparse elements and generous blank space around text. No team/league logos or emblems, no sponsor marks, no brand marks on ball/clothes, no photo collage.\n\nComposition: text occupies left 56%; an expressive illustration of ONE real player, Nate Williams (Jeenathan Williams), occupies right 44%. Show him leaning forward in an energetic driving/gathering basketball motion, holding one orange basketball at waist height with natural hands. Face angled only slightly three-quarter toward viewer/left so recognizable features remain visible. Head and ball and both hands fully inside image, no overlap with headline or footer. Lower thighs may end naturally above the footer; no floating limbs, correct joint and finger anatomy. Unmarked off-white/dark jersey and shorts with no letters or numbers. This is a conceptual player illustration, not a portrayal of him participating in the December 5 game.\n\nLikeness instructions grounded in the official Chiba Jets player portrait I inspected at https://chibajets.jp/news/detail/id=26963 (official image https://chibajets.bl.kuroco-img.app/v=1784339297/files/user/team/2025%E2%80%9026/3b7b30b0-df20-4394-83d1-524f88c270fc.jpg): Nate Williams is a Black male basketball player with short dense black tightly curled hair, softly rounded rectangular hair silhouette with close tapered sides, broad forehead, straight thick eyebrows, alert almond-shaped dark eyes, relatively elongated face and strong cheekbones, medium broad nose, full lips, narrow mustache and short neatly outlined goatee/short chin beard with comparatively clean cheeks, broad athletic shoulders and long muscular arms. Draw these facial traits carefully in visible black/ivory ink hatching. No long braids, no headband, no full bushy beard. Do not reproduce or paste the official photograph; fully re-illustrate the athlete in the new action pose. Do not reuse the face or name of Culver from the house-style example.\n\nRender ONLY the following exact text, with the stated hierarchy:\n1. Small upper-left masthead: 「バスケまとめ」\n2. A clean compact lime label under it: 「12/5 試合前予測」\n3. Huge primary headline, two left-aligned lines: 「千葉J」 then 「vs 茨城」\n4. Below the huge headline, a bold readable off-white secondary line: 「契約解除後の一戦」\n5. A small caption panel near the illustrated player's lower torso, with clear dark backing, two lines: 「ネイト・ウィリアムズ」 then 「12/4 契約解除」. This caption must be legible and clearly refer to the athlete so he is not represented as playing in the previewed match.\n6. Footer left: 「出場選手は未確認」\n7. Footer right: 「イラスト（AI生成）／イメージ」\n\nAll text must be spelled exactly, high contrast, non-overlapping, fully inside safe margins at least 4% from the edges. Footer on a quiet dark strip, no illustration over it. Hierarchy should read matchup first, pregame nature second, contract topic third. No extra text, no scores, no prediction of a winner, no stat numbers, no injury claims, no visual suggestion of an actual decisive basket. Professional publishable editorial thumbnail, energetic and restrained.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "generated_source_path": "/Users/genjo/.codex/generated_images/01a24358-8042-7b63-82d3-8b374f0eb2f6/exec-8028575b-1d51-4126-becc-d300f4fe4b3b.png",
+      "qa_method": "実際に表示された生成画像を目視確認。原稿と日付・対戦・氏名・契約解除の文字を照合。試合前予測と出場選手は未確認の留保、公式写真に基づく顔の特徴、両手と指・ボール・文字の見切れ、AI生成表記を確認。寸法とPNG形式はファイルヘッダーで確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T23:19:25.028947+00:00",
+  "publication_approved": false
+}
