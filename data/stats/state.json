@@ -1,11 +1,9 @@
 {
  "pending": {
-  "506612": "2026-12-04",
-  "506613": "2026-12-04",
-  "506614": "2026-12-04",
-  "506615": "2026-12-04",
-  "506616": "2026-12-04",
-  "506617": "2026-12-04"
+  "506618": "2026-12-05",
+  "506619": "2026-12-05",
+  "506620": "2026-12-05",
+  "506621": "2026-12-05"
  },
  "published": [
   "2026-10-12",
@@ -31,19 +29,10 @@
   "2026-11-15",
   "2026-11-16",
   "2026-11-17",
-  "2026-11-18"
+  "2026-11-18",
+  "2026-12-04"
  ],
  "days": {
-  "2026-11-27": {
-   "state": "no_games",
-   "games_total": 0,
-   "games_ready": 0,
-   "players": null,
-   "holds": [],
-   "excluded": [],
-   "content_as_of": "2026-11-28 20:43 JST",
-   "source": "data/match_articles/article-games-20261127.json"
-  },
   "2026-11-28": {
    "state": "no_games",
    "games_total": 0,
@@ -105,63 +94,57 @@
    "source": "data/match_articles/article-games-20261203.json"
   },
   "2026-12-04": {
-   "state": "held",
+   "state": "ready",
    "games_total": 6,
+   "games_ready": 6,
+   "players": 135,
+   "holds": [],
+   "excluded": [],
+   "content_as_of": "2026-12-05 02:52 JST",
+   "source": "data/match_articles/article-games-20261204.json"
+  },
+  "2026-12-05": {
+   "state": "held",
+   "games_total": 4,
    "games_ready": 0,
    "players": null,
    "holds": [
     {
-     "key": "506612",
-     "home": "横浜BC",
-     "away": "島根",
-     "status": "unconfirmed",
+     "key": "506618",
+     "home": "群馬",
+     "away": "信州",
+     "status": "scheduled",
      "record_note": null,
      "reason": "record_not_fixed"
     },
     {
-     "key": "506613",
-     "home": "三遠",
-     "away": "北海道",
-     "status": "unconfirmed",
+     "key": "506619",
+     "home": "千葉J",
+     "away": "茨城",
+     "status": "scheduled",
      "record_note": null,
      "reason": "record_not_fixed"
     },
     {
-     "key": "506614",
-     "home": "三河",
-     "away": "宇都宮",
-     "status": "unconfirmed",
+     "key": "506620",
+     "home": "京都",
+     "away": "広島",
+     "status": "scheduled",
      "record_note": null,
      "reason": "record_not_fixed"
     },
     {
-     "key": "506615",
-     "home": "名古屋D",
-     "away": "長崎",
-     "status": "unconfirmed",
-     "record_note": null,
-     "reason": "record_not_fixed"
-    },
-    {
-     "key": "506616",
-     "home": "滋賀",
-     "away": "A東京",
-     "status": "unconfirmed",
-     "record_note": null,
-     "reason": "record_not_fixed"
-    },
-    {
-     "key": "506617",
-     "home": "佐賀",
-     "away": "富山",
-     "status": "unconfirmed",
+     "key": "506621",
+     "home": "神戸",
+     "away": "A千葉",
+     "status": "scheduled",
      "record_note": null,
      "reason": "record_not_fixed"
     }
    ],
    "excluded": [],
-   "content_as_of": "2026-12-04 21:01 JST",
-   "source": "data/match_articles/article-games-20261204.json"
+   "content_as_of": "2026-12-05 02:52 JST",
+   "source": "data/match_articles/article-games-20261205.json"
   }
  },
  "definition": {
