@@ -1,0 +1,95 @@
+{
+  "id": "eff0cd60472949f93418",
+  "article_path": "article-results-one-next-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "fe985f9552c982c68d669738cff5714c414dba7b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5b855acd48275f07de61a9884a75267a4e36e8d7346a3f453623c81eacdd22d8",
+  "last_observed_blob_sha": "fe985f9552c982c68d669738cff5714c414dba7b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-04T21:03:18.941992+00:00",
+  "creation_event_id": "da64bbd2c12313c38434",
+  "event_blob_sha": "fe985f9552c982c68d669738cff5714c414dba7b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/eff0cd60472949f93418/thumbnail.png",
+  "image_sha256": "54ba8442b782e1488c5f17df5c63ac712ee22b7db39894ab51eb1d1971dcedcd",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "fe985f9552c982c68d669738cff5714c414dba7b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "試合前｜今季平均EFF",
+      "登録選手の",
+      "ベスト5",
+      "リーグ別に選出",
+      "出場確定ではありません",
+      "当日結果は確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/source.html",
+        "role": "記事本文の固定版。対象日、試合前、今季平均EFFによるリーグ別ベスト5、出場未確定、当日公式記録確定待ちの根拠。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/source.txt",
+        "role": "同じ固定版の文章。画像の見出し・留保の照合に使用。外部ページの成績や日程を本文の根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "山根 響（Hibiki Yamane）",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLのstrong要素に列記された30選手を文書順に抽出。random.Random('eff0cd60472949f93418').choice(names)で1名選出。",
+        "reason": "記事は3リーグの登録選手を同列に比較する試合前の記事で、単独の主役を絞れないため、本文に名前がある選手から選出。",
+        "sources": [
+          {
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=43471",
+            "role": "B.LEAGUE公式プロフィール。本人確認と容姿参照のみ。"
+          },
+          {
+            "url": "https://www.bleague.jp/files/user/roster/748/2026-27/43471_03.png",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/references/yamane-profile.png",
+            "role": "公式プロフィール顔写真をview_imageで確認。修正の参照画像にも指定。"
+          },
+          {
+            "url": "https://www.shinagawa-city.com/basketball/10762",
+            "image_url": "https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/07/%E5%B1%B1%E6%A0%B9%E9%9F%BF.jpg",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/references/yamane-official.jpg",
+            "role": "所属クラブ公式資料のプレー姿をview_imageで確認。容姿と体型の参照のみ。"
+          }
+        ],
+        "observed_features": "センター分けの黒い直毛、耳まわりの短い髪、やや縦長の卵形の輪郭、丸みのある顎、細めのアーモンド形の目、比較的まっすぐな眉、髭なし、引き締まったガードの体型。",
+        "qa_observation": "最初の候補の角張った輪郭を1回修正し、公式プロフィールと見比べて滑らかな輪郭・目鼻・髪型を確認。手は左右とも自然な指の構成で、ボールと手に見切れなし。顔やユニフォームは描画表現で、公式写真の貼付け、チーム・リーグロゴ、スポンサー文字なし。",
+        "depiction": "ドリブルするイラスト上のイメージ。実際の試合場面の再現ではない。選手名・背番号・個人成績・出場や活躍の断定を画像に入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail as a PNG, horizontal 2048×1152 (16:9), fully opaque.\n\nArticle content is a pregame preview for 2026-12-05, selecting registered players into a best five separately for each league using season-average EFF. This is NOT game results or confirmed participation. Depict a basketball illustration only; do not invent a historical game moment.\n\nApproved design direction: very dark charcoal green #151A18 background, vivid lime #CCF43B, warm ivory typography, hand-drawn ink and dry-brush strokes, a little orange only for the basketball. Bold Japanese sans-serif typography with beautiful editorial hierarchy and generous breathing room. Flat expressive ink drawing, visible brush hatching and screen-print grain, absolutely not a photo, not photorealistic, not a 3D render.\n\nThe ONLY player must be real professional basketball player Hibiki Yamane (山根響), randomly selected from the article's named players. His appearance has been checked against the official B.LEAGUE portrait at https://www.bleague.jp/files/user/roster/748/2026-27/43471_03.png and official club action image. Appearance: Japanese adult man, late twenties, compact athletic guard build; straight thick black medium-short center-parted curtain hair, smooth top with two swept curtains around forehead, tapering shorter at ears; clean shaven; gently elongated oval face, subtle cheekbones, relatively narrow rounded chin, straight medium eyebrows, slender almond eyes, straight medium-small nose, defined thin upper lip and slightly fuller lower lip, small natural skin marks. Keep recognizably these facial proportions rather than a generic anime face. No moustache or beard. No oversized eyes. Intent focused, gaze directed ahead slightly toward viewer's left. One person only.\n\nComposition: typography occupies left 58%; player occupies right 42%, athletic forward dribble, low stance and torso leaning diagonally toward left, one anatomically coherent hand contacting the upper outside surface of an orange ball at waist-to-hip level, other arm naturally bent for balance. Face at upper right is large, clear and unobstructed. Show head through mid thighs; intentional thigh crop is fine. Both hands and the ball must be fully within the canvas, 5 natural fingers per hand without duplicates. Keep the illustration within the right panel so no text is overlapped. Blank light ivory basketball jersey with black ink folds and narrow lime edging; no letters, no numbers, no names, no crests, no league/team/sponsor logos or trademarks. A curved lime dry-brush motion sweep behind the body expresses speed, with large empty dark area behind text. No opponents, crowd, scoreboards, or photo fragments.\n\nRender the following exact Japanese copy, and only this copy:\nTop left small masthead: 「バスケまとめ」\nDate at top right or beside masthead: 「2026.12.05」\nSmall but prominent pregame overline: 「試合前｜今季平均EFF」\nMain headline left, ivory bold: 「登録選手の」\nMain headline below, very large lime bold with energetic dry brush texture: 「ベスト5」\nBelow headline, moderate ivory: 「リーグ別に選出」\nBelow it, legible ivory qualifier: 「出場確定ではありません」\nBelow it, legible ivory qualifier: 「当日結果は確定待ち」\nFooter bottom left, clearly readable and high contrast: 「イラスト（AI生成）」\nFooter next to it: 「イメージ」\n\nAll text must be typeset accurately and cleanly, no extra text, no player name, no individual statistics, no jersey number, no scores. Keep qualifiers comfortably readable, not tiny fine print. Keep at least 64 px safe margins around text. Use large headline and very few graphic elements, like a premium hand-inked Japanese sports editorial cover. The words describe the article as a whole, not the random illustrated player. Final picture must unmistakably be a drawn illustration and an imagined basketball action, not documentary evidence.\n\nSINGLE CORRECTION PROMPT:\nUse case: identity-preserve.\nEdit image 1, the black-and-lime Japanese basketball thumbnail. Image 2 is the official B.LEAGUE profile photograph of Hibiki Yamane (山根響) and is a likeness reference only. Deliver one opaque PNG, preserve image 1's exact wide 16:9 canvas size, composition, typography, colors, body pose, hands, ball, blank unbranded jersey, and ALL existing Japanese text verbatim. DO NOT paste any photo, logo, number, brand, or words from image 2.\n\nOnly repair the illustrated player's facial likeness and hair based on image 2. The current image 1 looks too angular and older; make the face recognizable as the real person in image 2 while maintaining the strong hand-drawn ink illustration. Match image 2's gently elongated smooth oval face, softer jawline and rounded narrow chin, relaxed medium straight eyebrows rather than sharply slanted heavy brows, slightly smaller straight nose, natural narrow almond eyes, and subtle lips. Remove excessive facial creases and harsh cheek contours. Keep clean shaven. The black hair should match the photograph's simple short center-parted straight curtains, modest volume, with ends around temples, rather than a high wavy hairstyle. Keep the gaze intent during the imagined dribble, face fully visible. Retain painterly ivory/peach skin with ink hatching and small skin marks. This is a real athlete's illustration, never generic manga, never a photo. Only one person. Do not change the safe margins or crop text.\n\nKeep every existing text line exactly: バスケまとめ ; 2026.12.05 ; 試合前｜今季平均EFF ; 登録選手の ; ベスト5 ; リーグ別に選出 ; 出場確定ではありません ; 当日結果は確定待ち ; イラスト（AI生成） ; イメージ.\nNo player name or stats, no team/sponsor/league logos, no jersey number, no new content.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a242de-5df9-7841-8a54-4db59bd281ac/exec-f52e6ed6-3e11-42ad-89aa-baf417386ff8.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eff0cd60472949f93418/generated.png",
+      "width": 1671,
+      "height": 941,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_notes": "view_imageで承認済み黒×ライム案を実確認。白地案A-faison-ivory-v3.pngは指定フォルダに存在しなかったため使用していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-04T21:07:17.163255+00:00",
+  "publication_approved": false
+}
