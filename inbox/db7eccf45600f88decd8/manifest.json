@@ -1,0 +1,127 @@
+{
+  "id": "db7eccf45600f88decd8",
+  "article_path": "article-games-20261024.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261024.html",
+  "source_commit": "",
+  "source_blob_sha": "8fa3ce59ba7757f9566dd13652ee34f6e0800068",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "80135b1323188b9ed53d0c0414196cf4804f80c64e2e26dd6a132e96ae1d2dd9",
+  "last_observed_blob_sha": "8fa3ce59ba7757f9566dd13652ee34f6e0800068",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/db7eccf45600f88decd8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/db7eccf45600f88decd8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T15:03:03.574851+00:00",
+  "creation_event_id": "e89a003a2cc06a5ec6cd",
+  "event_blob_sha": "66d50680aa442e021c29f99b250557f148001c12",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/db7eccf45600f88decd8/thumbnail.png",
+  "image_sha256": "9fc1b4aa7d5fbe77a49a4c513c5655fbe5fde494f8be5956b725ab4654be77c7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8fa3ce59ba7757f9566dd13652ee34f6e0800068",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.24",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/db7eccf45600f88decd8/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261024.html",
+        "usage": "本文根拠。固定HTMLのblob SHAを生成前と保存前に照合。ライブ記事や外部資料の成績を本文根拠に使用していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/db7eccf45600f88decd8/source.txt",
+        "usage": "本文根拠。日付・試合結果・当日のEFF・リーグ別ポジション別TOP3と注記を確認。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。人物の選び方とランダム選出時の注記は今回の本人指示を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒とライム、太い見出し、インクとブラシのみ参照。人物・氏名・日付・成績を引き継いでいない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000410",
+        "image_url": "https://www.bleague.jp/files/user/roster/693/2026-27/51000410_03.png",
+        "usage": "公式2026-27選手肖像をダウンロードしてview_imageで目視確認。容姿のみ参照し、成績は使用しない。修正時の参照画像として使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://northern-happinets.com/news/detail/id=22714",
+        "image_url": "https://northern-happinets.bl.kuroco-img.app/v=1784161629/files/user/202607160927_1-300x0.jpg",
+        "usage": "公式クラブ契約発表の選手写真をview_imageで目視確認。容姿の補助資料のみ。最終顔の修正では最新公式リーグ肖像を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マーク・スミス",
+        "latin_name": "Mark Smith",
+        "selection": "ランダム",
+        "selection_reason": "日次の複数リーグ・複数ポジションの一覧記事で、本文全体の単独主役を絞れない。本文順位表に名前のある選手を優先して抽選。",
+        "selection_method": "固定HTMLの順位表に掲載された選手名34人を初出順に重複除去し、Python random.Random('db7eccf45600f88decd8').choice(names)で等重みの再現可能なランダム選出。",
+        "reference_sources": [
+          "https://www.bleague.jp/roster_detail/?PlayerID=51000410",
+          "https://www.bleague.jp/files/user/roster/693/2026-27/51000410_03.png",
+          "https://northern-happinets.com/news/detail/id=22714"
+        ],
+        "appearance_observed": "短い密な黒い縮れ髪、太い眉、細めの目、やや丸みのある鼻、厚めの唇、薄い口ひげと顎のひげ、頬に丸みがあり顎が細くなる輪郭。公式肖像のポーズや写真は貼り付けず、ドリブル姿へイラスト化。",
+        "image_claims": "画像に名前・所属・背番号・個人成績・出場や活躍の断定なし。注記はイラスト（AI生成）とイメージ。特定試合の場面再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1600 x 900 pixels or larger equivalent. This is a NEW ORIGINAL ILLUSTRATION, not a photograph or a match recreation.\n\nVISUAL STYLE: premium hand-drawn sports ink poster. Charcoal black #151A18 background, electric lime #CCF43B brush sweeps, warm off-white bold typography, a single orange basketball. Sparse elements, high-contrast broad ink marks, visible dry-brush textures and controlled crosshatching. Match the approved black/lime editorial style visible in the conversation, but do NOT copy that reference's player, pose, name, date, scores or statistics.\n\nSUBJECT: depict the REAL basketball player Mark Smith (マーク・スミス, born 1999), based on the OFFICIAL B.LEAGUE 2026-27 portrait inspected for this task. Recognizable features: short dense tightly curled black hair with tapered sides, warm medium-brown skin represented in expressive ink halftones, thick near-straight dark eyebrows, dark slightly narrowed eyes, softly squared oval face and tapered chin, medium broad nose with rounded nostrils, full lips, very faint narrow moustache and light chin/jaw stubble, NOT a heavy beard. Athletic muscular broad shoulders, long arms. Do not draw a generic invented player. Translate these specific likeness features into clearly hand-drawn black/off-white ink; no photographic face or pasted photo.\nShow this ONE player on the RIGHT approximately 43% of frame, in a powerful low forward-driving dribble, knees bent and torso angled, head lifted and face unobscured in three-quarter view, one hand controlling an orange basketball near hip/knee level, opposite arm naturally balancing. Correct anatomy, normal wrists and fingers. Keep the entire ball, hands, head inside the frame, with margin. Frame from head to below bent knees; any lower leg crop must be deliberate at the bottom. His plain off-white jersey and shorts have dark folds and no lettering, no names, no numbers, no logos, no sponsors. No other people. A lime brush arc behind him implies motion, with no detailed arena or scoreboard. This is an illustrative pose only, not a reconstruction of any play on October 24.\n\nTYPOGRAPHY / COMPOSITION: left 56% is a clean, quiet charcoal text field, strong readable Japanese Gothic typography with a little ink texture, not handwritten Japanese. All text stays well inside the edges with generous 65px safe margins. Crisp perfectly spelled Japanese. Main title large, compact, and immediately readable in a thumbnail; date smaller. Do not let player or brush overlap the words. Render ONLY these exact text strings, no extra text:\nTop-left small: 「バスケまとめ」\nBelow it medium: 「2026.10.24」\nLeft-center huge off-white: 「試合結果」\nDirectly below large lime: 「当日のEFF」\nBelow main headline a single smaller off-white line: 「リーグ別・ポジション別TOP3」\nBottom-left clearly readable footer: 「イラスト（AI生成）」\nBeside that footer: 「イメージ」\nThe quoted brackets above are instructional delimiters and must NOT appear in the artwork.\n\nCONTENT CONSTRAINTS: the article is a daily multi-league results and official daily EFF top-three-by-position summary. The player is randomly selected from named players in the fixed article, not singled out as its star. Therefore the image MUST NOT contain Mark Smith's name, team name, jersey number, individual score/statistic, rank, praise, game appearance claim, win claim, or specific match score. The only number strings allowed are the date and TOP3. The footer explicitly distinguishes illustrative depiction from real match footage. No team logos, league logos, branded ball markings, watermarks, official photos, 3D render, photographic realism, or tiny unreadable decorative text. Polished editorial spacing, few elements, dynamic original composition.\n\nSINGLE ALLOWED CORRECTION\nEdit the FIRST image, the finished black/lime Japanese basketball thumbnail. Use the SECOND image only as an official facial likeness reference for the real player Mark Smith; do NOT paste the photo.\n\nMake ONE targeted correction: redraw ONLY the player's head and face to match the SECOND portrait more closely, keeping the exact existing head pose, gaze direction, dynamic dribbling body pose and hand anatomy, and the strongly hand-drawn sports ink style. Match the actual portrait's compact short dense curls close to the scalp, softer oval face with cheek volume and a tapered chin, near-straight thick eyebrows, slightly narrow dark eyes, nose shape and fuller lips. Reduce the heavy goatee dramatically: use only the very light moustache and sparse chin stubble visible in the official reference. Keep the face proportionate to the strong neck and shoulders and not photographic. The subject must be recognizably this real player, not an invented athlete. Keep a focused game-like expression rather than copying the portrait smile.\n\nEverything else is locked and must remain visually unchanged: 16:9 landscape size at least 1600 pixels wide; charcoal #151A18 / lime #CCF43B / off-white / orange palette; brush textures; plain completely unbranded white uniform; layout; ball; arms; hands; typography; spacing; exact Japanese text and date:\nバスケまとめ\n2026.10.24\n試合結果\n当日のEFF\nリーグ別・ポジション別TOP3\nイラスト（AI生成）\nイメージ\nDo not add the player's name, number, statistics, team name, sponsor marks, team/league logos or any text from the reference photograph. Do not copy the pink jersey. This is an illustrative dribbling pose and not a reenactment of any actual game. Output only one revised finished thumbnail.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_images_delivered": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a246c6-1861-73c0-9245-4ec757d43e16/exec-84ca8a07-1466-4704-ac02-5a98c6b1fe35.png",
+      "final_output": "/Users/genjo/.codex/generated_images/01a246c6-1861-73c0-9245-4ec757d43e16/exec-c091595c-e6f3-4aba-9e92-3e6d3d01f08e.png",
+      "edit_reference_paths": [
+        "/Users/genjo/.codex/generated_images/01a246c6-1861-73c0-9245-4ec757d43e16/exec-84ca8a07-1466-4704-ac02-5a98c6b1fe35.png",
+        "/tmp/db7eccf45600f88decd8-reference/mark-smith-league.png"
+      ],
+      "note": "内蔵ツールのみ。API・CLI画像生成、新しい課金、git操作、公開、外部送信、ready実行なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "最終画像を目視確認。バスケまとめ／2026.10.24／試合結果／当日のEFF／リーグ別・ポジション別TOP3 の文字が正しい。選手名、個人成績、スコア、背番号は表示なし。",
+      "source_qualifiers": "当日のEFFであることとリーグ別・ポジション別という選出範囲を表示。今季平均、総合順位、実際の試合場面との断定なし。ランダム人物の注記はイメージ。",
+      "likeness_or_no_named_person": "公式B.LEAGUE 2026-27肖像とクラブ契約発表写真を目視参照。最終画像の短い縮れ髪、太い眉、細めの目、鼻、厚めの唇、薄い口ひげ、顎の輪郭を比較。初回よりひげと髪型を1回修正して確認。実在するマーク・スミス選手1人の手描きイラスト。写真貼付やロゴなし。",
+      "layout": "最終画像を目視確認。見出しと人物は重ならず、ボール、頭、両手、指は枠内。両腕・両手の構造に明らかな破綻なし。下腿は意図的なフレーム外。16:9相当の横長構図。",
+      "ai_label": "最終画像下部に『イラスト（AI生成）』『イメージ』が明瞭に表示されていることを目視確認。"
+    },
+    "artifact": {
+      "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/db7eccf45600f88decd8/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9fc1b4aa7d5fbe77a49a4c513c5655fbe5fde494f8be5956b725ab4654be77c7"
+    },
+    "status": "passed_local_generation_and_visual_qa",
+    "correction_reason": "初回はひげと髪型・顔の輪郭が公式最新肖像から離れていたため、公式写真を参照して顔だけ1回修正。修正版で全5項目を目視検品。",
+    "recorded_at": "2026-12-06",
+    "source_scope": "本文の事実は指定の固定source.htmlとsource.txtのみ。Notionは案件運用の確認のみ。今回の外部送信禁止に従いNotionへ書き込まず、成果の記録はこのbrief.jsonに保存。",
+    "style_reference_note": "指定ディレクトリにはB-culver-black-lime-v3.pngが存在し、これを目視参照。A-faison-ivory-v3.pngは同ディレクトリに存在しなかった。黒×ライム案のためBを使用。"
+  },
+  "prepared_at": "2026-12-05T15:19:22.795531+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,117 @@
+{
+  "id": "04096cabfc5e7cffc185",
+  "article_path": "article-games-20261023.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261023.html",
+  "source_commit": "",
+  "source_blob_sha": "209120aa45edb98ce544696320814e8e6bf40efb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f7463ea06e56d803ccf6f61a6e738292679d18a72bf99fd8a9d3aa5500d36700",
+  "last_observed_blob_sha": "209120aa45edb98ce544696320814e8e6bf40efb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T15:03:02.743387+00:00",
+  "creation_event_id": "80853bec355796ea714c",
+  "event_blob_sha": "65faee96d9c51269972946551499f17ccd3a7c3c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/04096cabfc5e7cffc185/thumbnail.png",
+  "image_sha256": "631dab939d47e5dea4716529044071277a7f5e020b34cf9298f1fdf93beaa446",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "209120aa45edb98ce544696320814e8e6bf40efb",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.23",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "10/24 16:58時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261023.html",
+        "source_blob_sha_verified": "209120aa45edb98ce544696320814e8e6bf40efb"
+      },
+      {
+        "role": "本文の唯一の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/source.txt",
+        "facts_used": [
+          "記事見出し：10/23 試合結果（公式記録の確定待ち）",
+          "試合日：2026.10.23",
+          "試合状態の基準：2026-10-24 16:58 JST",
+          "全試合の公式記録確定待ち。今季平均は当日実績とは別集計。出場確定を示す選出ではない。"
+        ],
+        "qualifier_handling": "確定待ちと基準日時を明記。試合結果・スコア・順位・出場・個人成績を断定する文字は入れない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラウリー・アルキンズ",
+        "latin_name": "Rawle Alkins",
+        "selection": "ランダム",
+        "selection_reason": "複数試合と登録選手一覧の記事で、単独の主役は絞れない。本文に登場する30選手を優先候補として1人選択。",
+        "selection_method": {
+          "algorithm": "Python random.Random(job_id).choice(names)",
+          "seed": "04096cabfc5e7cffc185",
+          "pool": "source.html の <td><strong> 内にある全30選手。掲載順。",
+          "draw_count": 1
+        },
+        "reference_source": "東京サンロッカーズ公式選手プロフィール",
+        "reference_url": "https://www.sunrockers.jp/lp/rawle-alkins/",
+        "reference_images": [
+          {
+            "url": "https://sunrockers.bl.kuroco-img.app/v=1790233123/files/user/26-27_SEASON/lp/players/img/rawle_mv_img01.png",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/references/rawle-official-main.png"
+          },
+          {
+            "url": "https://sunrockers.bl.kuroco-img.app/v=1789693731/files/user/26-27_SEASON/lp/players/img/rawle_player_img01.png",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/references/rawle-official-profile.png"
+          }
+        ],
+        "reference_review": "公式ページの本人写真2枚を実際に表示して確認。短い黒髪と刈り上げ、角のある生え際、広めの輪郭、目と眉、幅のある鼻、厚めの唇、口ひげと短いあごひげ、肩と腕の体格をイラストに反映。",
+        "usage": "容姿の参照に限定。公式写真を完成画像に貼り付けず、ロゴ・スポンサー文字・背番号を除いたプレー姿のインク画。氏名・チーム名・成績・出場・活躍は画像に記載しない。実際の試合場面の再現ではなくイメージ。",
+        "visual_inspection": true
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story / editorial sports thumbnail, using an approved thumbnail as a style template.\nMake ONE finished Japanese basketball editorial thumbnail. Landscape 16:9, ideally 2048 x 1152 pixels, PNG, opaque.\nReference image 1 is the approved black-and-lime thumbnail. Replace ALL its article-specific writing and its depicted player. Keep only its bold Japanese typographic character, #151A18 near-black / #CCF43B lime palette, white accents, sparse composition, energetic hand-drawn ink and dry-brush texture. Do NOT carry over Culver, 38 points, any score, the date, or a shooting pose from this template.\nReference images 2 and 3 are official portrait photographs of the ONE real athlete to draw: Rawle Alkins (ラウリー・アルキンズ). Use them ONLY to study his likeness, never paste or reproduce photographic pixels. Depict his actual recognizable facial features as an ink drawing: close-cropped black hair with a low fade and squared hairline, broad cheekbones and jaw, large attentive dark eyes, defined brows, broad nose, full lips, neat mustache and short trimmed beard strongest at the chin, muscular broad shoulders. Keep the likeness readable in the stylization; face must not disappear in heavy black shading. Draw his visible shoulder tattoos only as subtle ink features. No imaginary player and no additional people.\nNew composition: athlete on LEFT approximately 44% of frame, driving forward in a low athletic dribbling stance, 3/4 face clearly visible, his right hand controlling one orange basketball, left arm bent naturally for balance. Frame from head to mid-thigh if needed, both hands and the entire ball safely inside the canvas. Avoid copying the exact photo pose. Strong motion comes from diagonal lime brush marks behind him. Plain sleeveless charcoal/ivory basketball kit with no writing, no numbers, no logos, no sponsor marks; black compression sleeve on his left forearm is fine. Illustrated only, no photographic realism. No hoop, no opponent, no scoreboard, no crowd.\nRIGHT approximately 53% is a clear untextured typographic field. Simple readable horizontal Japanese typesetting, exceptionally heavy bold gothic letters, strong contrast, generous spacing. The caveat about pending official records must be very prominent, because no results are final in the fixed source.\nRender only the following exact text, in this hierarchy:\n- small masthead at the top: 「バスケまとめ」\n- medium date: 「2026.10.23」\n- large white heading: 「試合結果」\n- clearly prominent qualifier split in two lines, first white and second lime:\n「公式記録の」\n「確定待ち」\n- smaller but readable as-of line beneath: 「10/24 16:58時点」\n- along the bottom, with generous bottom clearance, exactly: 「イラスト（AI生成）」 and 「イメージ」\nKeep every letter correct, no duplicate glyphs or extra text, no overlap with the player, all text with at least 5% safe margins.\nArticle factual basis: the frozen article is titled 10/23 試合結果（公式記録の確定待ち）. It states all official match records and day-specific EFF standings are pending as of 2026-10-24 16:58 JST. The named athlete was RANDOMLY selected from 30 names in the article; he is an illustrative subject, not the article's star. Do NOT write his name, team, number, scoring, performance, participation, ranking, EFF, or a win/loss. Do NOT claim this depicts an actual play or actual match. Do not add 成績をもとにしたイメージ; the correct note is simply イメージ.\nQuality: print-like expressive ink illustration, strong editorial hierarchy, restrained number of elements. Accurate human anatomy and hands, no extra limbs or fingers; basketball belongs to the player. No team, league, sponsor, equipment or brand logos.",
+      "correction": "Edit this generated basketball thumbnail with ONLY a framing/layout correction. Keep ALL Japanese text exactly unchanged, all numbers unchanged, the athlete Rawle Alkins's facial likeness unchanged, pose and ink illustration style, no logos, palette and meaning unchanged.\nThe left player's left hand fingertips currently run beyond the bottom edge. The right hand and ball are too close to the left edge. The large right text is too close to the right edge.\nScale down the ENTIRE illustrated player WITH ball by about 12%, retaining his face, hair, beard, muscles, plain uniform, arm sleeve, pose and all five fingers on each hand. Position the full figure slightly inward, so the head, BOTH hands including all fingertips, and the WHOLE orange basketball are visible with at least 50 pixels of empty background margin. It is acceptable for a thigh to be cropped, but NOT fingers, hands, head, or ball. Do not add new limbs or basketballs. Athlete remains on the LEFT.\nSlightly reduce the right typographic block width so it has a minimum 60 pixel right margin; keep it large and easily readable, no overlaps. Keep bottom captions at least 55 pixels above the bottom. Maintain landscape 16:9 and high resolution; ideally 2048x1152.\nAll exact text to preserve:\nバスケまとめ\n2026.10.23\n試合結果\n公式記録の\n確定待ち\n10/24 16:58時点\nイラスト（AI生成）\nイメージ\nThis is the ONE permitted correction. No changes to article facts, no player name, no stats, no actual-match claim."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 2,
+      "corrections": 1,
+      "approved_style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_review": "view_image で確認した黒×ライムの承認済みv3を使用。白地参照 A-faison-ivory-v3.png は指定フォルダに存在しなかったため使用しない。",
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a246c2-5b3b-7773-b326-1713bf4ec933/exec-deb3212d-f4d4-49a1-9ba5-b3da859769ff.png",
+      "correction_reason": "初回は左手の指先が下端にかかっていたため、人物と文字のサイズ・余白を修正。",
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a246c2-5b3b-7773-b326-1713bf4ec933/exec-ead21add-92d6-4300-8872-6d5042dcd6f4.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04096cabfc5e7cffc185/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "qa_evidence": {
+        "text_and_numbers": "修正版画像を実際に表示して8行の文字、2026.10.23、10/24 16:58を固定原稿と照合。スコア・個人成績・名前はない。",
+        "source_qualifiers": "「公式記録の」「確定待ち」を大きく表示し、「10/24 16:58時点」も確認。未確定記録を確定結果として扱っていない。",
+        "likeness_or_no_named_person": "描かれた人物は公式プロフィールを参照した実在のラウリー・アルキンズ選手。髪型・輪郭・眉と目・口元のひげ・体格を見比べた。ランダム選出につき名前・出場・活躍を記載していない。",
+        "layout": "1672×941、約16:9。修正版の顔、両手・指先、ボール、全文字の収まりと重なりを目視確認。人物の下半身は意図的な部分描写。手の形に明らかな余分な指や腕はない。ロゴ・スポンサー文字はない。",
+        "ai_label": "修正版に「イラスト（AI生成）」「イメージ」が読める状態で表示されていることを目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T15:15:17.058427+00:00",
+  "publication_approved": false
+}

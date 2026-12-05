@@ -1,0 +1,89 @@
+{
+  "id": "144c4bd5ded8a6819910",
+  "article_path": "article-games-20261022.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261022.html",
+  "source_commit": "",
+  "source_blob_sha": "0d3ccf99f44ceabd2905e4676fbc4ffbf95857d4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "79f23c310a9fed3504a0bb169de0be17b431056b8b654ce7db2a3078d2182eca",
+  "last_observed_blob_sha": "0d3ccf99f44ceabd2905e4676fbc4ffbf95857d4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/144c4bd5ded8a6819910/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/144c4bd5ded8a6819910/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T15:03:01.886133+00:00",
+  "creation_event_id": "70471c8674b1f666a057",
+  "event_blob_sha": "681c133d0490e0d67163f02d97c9260ad26684d4",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/144c4bd5ded8a6819910/thumbnail.png",
+  "image_sha256": "0aa528e0844c5d5beb75cebe7f0d4aae5c877d3e9acc204ed81bd5b8b3ffa82f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0d3ccf99f44ceabd2905e4676fbc4ffbf95857d4",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.22",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/144c4bd5ded8a6819910/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261022.html",
+        "usage": "本文の根拠。見出し、試合日、当日の公式EFF、リーグ別・ポジション別TOP3を確認。HTMLのblob SHAをgitコマンドを使わず算出し指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/144c4bd5ded8a6819910/source.txt",
+        "usage": "本文の根拠。試合結果と当日のEFFを確認。今季平均・予想ではないこと、公式登録兼任ポジション・同率・公式EFF優先の注記を確認。画像はランキングの概要だけを示し個人の順位・成績・当日起用位置を断定しない。資料取得は原稿内2026-10-23 17:22〜17:24 JST。PV取得日は試合日と混同しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見した承認済みv3。黒#151A18×ライム#CCF43B、太い日本語、インク・ブラシの作風だけを参照。人物・名前・日付・成績は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岡島 和真",
+        "selection": "ランダム",
+        "selection_details": "複数試合・リーグ別/ポジション別比較の記事で単独の主役を絞れないため、固定HTMLのstrong内に登場する選手名を登場順で重複排除した37名から、Python random.Random('144c4bd5ded8a6819910').choice(names)で選択。",
+        "official_profile_url": "https://www.89ers.jp/roster/players/detail/id=18407?PlayerID=51000133",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026113008/files/user/roster/692/2026-27/51000133_01.jpg",
+        "official_current_roster_url": "https://www.89ers.jp/team/players/",
+        "reference_access": "公式プロフィールページを開き、そのリンク先の肖像画像を取得してview_imageで実見。外部資料は容姿の確認に限り、記事内容・成績の根拠には使用しない。",
+        "appearance_observed": "黒い根元と明るい茶色のハイライト、額を覆う丸い前髪、短い側頭部。やや角のある卵型の輪郭、暗い目、直線的な眉、控えめな口ひげと顎ひげ。修正版で前髪の形、目鼻、ひげ、輪郭を見比べた。",
+        "illustration_usage": "ロゴ・スポンサー・背番号のないユニフォームでドリブルするイメージ。実際の特定試合場面の再現ではない。画像内に選手名、所属、個人成績、出場・活躍の記述を入れない。公式写真は完成画像へ貼り付けず、イラストとして描き直した。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nAsset type: Japanese basketball editorial thumbnail for バスケまとめ. Create exactly ONE finished PNG image, landscape 16:9, 1600x900 or larger. Fully opaque.\nPrimary request: An energetic hand-drawn ink and dry-brush basketball poster with a real player, Kazuma Okajima (岡島和真), in a dynamic low dribble drive. This is a conceptual illustration, not a recreation of any actual game moment.\nStyle: approved black-and-lime editorial illustration: nearly black charcoal #151A18 background, acid lime #CCF43B bold brushstroke accents, warm off-white heavy Japanese gothic typography, scratchy expressive ink contours, limited flat tonal shading and subtle print grain. Clearly hand-illustrated, never photorealistic, never a photograph collage. Few elements and strong thumbnail readability.\nSubject: ONE actual player, Kazuma Okajima, based on the official Sendai 89ers portrait inspected at https://www.89ers.jp/roster/players/detail/id=18407?PlayerID=51000133 and image https://bleague.bl.kuroco-img.app/v=2026113008/files/user/roster/692/2026-27/51000133_01.jpg . Likeness details observed from this official portrait: compact athletic Japanese young adult guard, dark-rooted medium-brown hair with honey highlights, thick rounded fringe curling and parting around the forehead, shorter dark sides; oval slightly angular face, dark almond eyes, straight brows, straight medium-width nose, modest ears, sparse thin moustache, small goatee/short chin beard. Keep these recognizable facial features legible and illuminated, use off-white and charcoal ink planes plus restrained brown in hair. He is a real person, not a generic invented basketball player. Plain sleeveless light uniform with dark piping, absolutely no logos, no sponsors, no names, no jersey numbers. Ball orange, no brand lettering.\nComposition: Player on LEFT 43 percent of frame, leaning forward in a powerful low crossover dribble, three-quarter front view with face large enough to read, eyes looking up the court, one hand controlling a single basketball below his waist, other forearm naturally bent for balance. Show head, torso, hands, ball, and bent upper legs; intentional mid-thigh crop allowed, but no clipped fingers/head/ball. Correct natural hand anatomy, five fingers per hand, two arms only. Lime diagonal sweep behind him suggests speed. No other players, no crowd faces, no scoreboard, no hoop necessary.\nText on RIGHT 54 percent with generous safe margins, no overlaps. All text must be verbatim Japanese and perfectly readable. Use typography hierarchy:\ntop right small masthead: \"バスケまとめ\"\nbelow it medium date: \"2026.10.22\"\nmain headline very large off-white: \"試合結果\"\nsecond headline very large lime: \"当日のEFF\"\nsmaller supporting line below: \"リーグ別・ポジション別TOP3\"\nUse strong clear Japanese type, not simulated scribbles. Exact punctuation and characters.\nFooter at bottom right, clearly legible and separated from player:\n\"イラスト（AI生成）\"\n\"イメージ\"\nThese are the ONLY text strings in the image. Do not write the player's name, his statistics, his participation, scoring, achievement, club name, team score, or any additional words. Do not copy the name, date, 38 points, or score from any style reference.\nContent basis: fixed article title 10/22 試合結果・当日のEFF; results and official daily EFF top 3 by league and registered position, not season-average rankings or predictions. The player was randomly selected from names in the article and is ONLY illustrative. Avoid visual claims that this player is the day’s top performer. The generic article headings do not describe this individual.\nFinish as a polished bold minimal editorial thumbnail with exceptional text clarity, about 16:9. No team or league logos, no sponsors, no official photos in output, no realistic photography, no fabricated statistics.",
+      "revision": "Edit the FIRST attached image (the basketball thumbnail) once. The SECOND attached image is the official appearance reference for the SAME real player, Kazuma Okajima (岡島和真). Use the second image ONLY to correct his facial likeness and hair, never paste a photo. Keep the thumbnail clearly drawn in the current ink/brush illustration style.\n\nRequired corrections:\n1. Improve likeness to the official portrait: the hair is a relatively compact rounded brown fringe with black roots and a few honey highlights, smooth straight thick locks curled gently at the ends, not voluminous wavy/tousled hair. Fringe mostly covers the forehead with a slight off-center part. Follow the official portrait's oval face, dark almond eyes, straight brows, medium straight nose and ear shape. The moustache is thin and sparse, the short goatee/chin hair is subtle and sparse, not the heavy dark beard of the initial illustration. Preserve his youthful real-person likeness.\n2. The first image clips the top of his hair. Reduce/reposition the whole player slightly so there is at least 45 pixels of empty margin above his head. Keep all fingers and the entire basketball inside the canvas with a safe margin. The bent upper legs may be intentionally cropped at mid-thigh. Preserve this one-player energetic low-dribble pose and anatomy, two arms and five fingers on each hand.\n3. Keep the entire text block inside the canvas with at least 45 pixels clear margins to the right and bottom. Preserve the visual hierarchy and strong readability. Leave a little breathing space between the player and headline.\n\nINVARIANTS: Keep 16:9 landscape, at least 1600 pixels wide, black #151A18 and lime #CCF43B palette, the left-player/right-text composition, orange ball, expressive brushstroke background, plain uniform. Keep exactly the same verbatim text and only this text:\n\"バスケまとめ\"\n\"2026.10.22\"\n\"試合結果\"\n\"当日のEFF\"\n\"リーグ別・ポジション別TOP3\"\n\"イラスト（AI生成）\"\n\"イメージ\"\nNo player name, no performance stats, no club name, no scores, no logos, no jersey numbers, no sponsors, no photographic elements. No additional people. This is a conceptual illustration rather than a depiction of an actual match moment. Output one corrected finished PNG."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0aa528e0844c5d5beb75cebe7f0d4aae5c877d3e9acc204ed81bd5b8b3ffa82f",
+      "review": "初稿は頭頂部の見切れと髪型・ひげの差異があり不採用。1回の修正後に完成画像を実見。全7行を読み、日付・TOP3・EFF表記、原稿の集計範囲、実在選手の髪型/輪郭/目鼻/ひげ、頭・両手・ボールの収まり、指の形、文字の見切れなし、イラスト表現、ロゴなし、AI生成とイメージ表記を確認。下端の脚は意図した構図上のトリミング。最終PNGのみ納品。",
+      "delivery_scope": "この作業フォルダへの保存のみ。ready、git、公開、外部送信、Notion更新は実行しない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T15:11:11.873186+00:00",
+  "publication_approved": false
+}

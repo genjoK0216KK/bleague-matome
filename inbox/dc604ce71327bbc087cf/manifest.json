@@ -1,0 +1,113 @@
+{
+  "id": "dc604ce71327bbc087cf",
+  "article_path": "article-games-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "18c132c78f385f91d65eea5838c5462105408147",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "647dc7fb9037a8cf7118de17ab7e4d63a5cf7eb2574a8ce3cde0157547842e69",
+  "last_observed_blob_sha": "18c132c78f385f91d65eea5838c5462105408147",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dc604ce71327bbc087cf/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dc604ce71327bbc087cf/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T15:03:01.131071+00:00",
+  "creation_event_id": "a1a97a5111383819102e",
+  "event_blob_sha": "18c132c78f385f91d65eea5838c5462105408147",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/dc604ce71327bbc087cf/thumbnail.png",
+  "image_sha256": "1d2ca8c1d2a5cc19b658ad64362f5e758f7405caa2242a1a284c03e77ace521c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "18c132c78f385f91d65eea5838c5462105408147",
+    "text_lines": [
+      "バスケまとめ",
+      "12/06",
+      "試合予定",
+      "当日成績は",
+      "公式記録の確定待ち",
+      "2026.12.06 00:01 JST 時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dc604ce71327bbc087cf/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261206.html",
+        "blob_sha_verified": "18c132c78f385f91d65eea5838c5462105408147",
+        "evidence": "試合日2026.12.06。試合予定の各試合は2026-12-06 00:01 JST時点で試合前。当日のEFF・ポジション別TOP3および最高の手札は全試合の公式記録確定待ち。選手名の掲載はない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dc604ce71327bbc087cf/source.txt",
+        "evidence": "固定HTMLの本文と照合。記事見出しにはベスト5とあるが、本文は全試合の公式記録確定待ちのため、確定した選出・個人成績・結果を画像に載せない。"
+      },
+      {
+        "role": "style_reference_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_reviewed": true,
+        "evidence": "黒#151A18×ライム#CCF43B、太い日本語、手描きインク・ブラシの承認済みスタイルのみ参照。既存の選手名・成績・日付は流用しない。"
+      },
+      {
+        "role": "roster_and_appearance_only_not_article_content",
+        "url": "https://kawasaki-bravethunders.com/team/players/",
+        "evidence": "川崎公式の現行選手一覧で篠山竜青の在籍を確認。"
+      },
+      {
+        "role": "appearance_only_not_article_content",
+        "url": "https://kawasaki-bravethunders.com/team/players/detail/id=8224?PlayerID=8484",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/7.jpg",
+        "visually_reviewed": true,
+        "evidence": "公式プロフィール写真をローカルに取得してview_imageで目視。外部の成績・試合情報はサムネ本文の根拠に使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "篠山竜青",
+        "team": "川崎ブレイブサンダース",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名がなく、複数の試合予定が同じ扱いのため。本文に登場するチームの現役選手という優先順位で選出。",
+        "selection_method": "Python random.Random(int('dc604ce71327bbc087cf',16))を使用。固定HTMLに初出する順の38チームから川崎を抽出。続く乱数で公式選手一覧の検索結果に表示された13名（荒谷裕秀、松山駿、ジェイデン・リディ、マット・ボンズ、篠山竜青、野本建吾、米須玲音、津山尚大、長谷川技、山内ジャヘル琉人、アレックス・カーク、モハメド-アリ・アブドゥル-ラフマン、高橋秀成）から篠山竜青を抽出し、現行公式一覧と個人ページで確認。",
+        "source": "https://kawasaki-bravethunders.com/team/players/detail/id=8224?PlayerID=8484",
+        "official_photo": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/7.jpg",
+        "appearance_observed": "黒い幅広のヘッドバンド、中央から分かれて耳周りへ流れるやや長い波打つ黒髪、頬から顎へ細くなる輪郭、濃い眉と切れ長の目、鼻筋、口ひげと顎の短いひげ。",
+        "final_likeness_review": "最終画像の髪型・ヘッドバンド・目鼻・輪郭・口ひげ・顎ひげを公式写真と照合。写真風でないインク画として本人の特徴を反映。",
+        "scene": "左手でドリブルするイメージ。特定の実戦場面の再現ではない。",
+        "text_restrictions_verified": "選手名・背番号・個人成績・出場・活躍・選出の記述なし。注記はイラスト（AI生成）およびイメージ。",
+        "logos_and_photos": "チーム・リーグ・スポンサーのロゴと文字は描かず、公式写真は貼り付けていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate ONE finished Japanese editorial basketball thumbnail, landscape approximately 16:9, ideally 1792 × 1008 pixels, minimum width 1000 px. This is a new original illustration, not a photo and not a screenshot.\nPrimary request: thumbnail for the fixed article for December 6, 2026. All games in that fixed text are scheduled/pre-game; daily performance rankings and results await finalized official records. Do not imply that any player played, scored, won, made a decisive play, or was selected in a best five. The pictured real player was randomly selected solely as a basketball illustration.\nSubject: exactly ONE real basketball player, Ryusei Shinoyama (篠山竜青) of Kawasaki Brave Thunders. His official 2026-27 portrait was visually checked at https://kawasaki-bravethunders.com/team/players/detail/id=8224?PlayerID=8484 and https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/7.jpg . Accurately draw his distinctive appearance as a hand-drawn ink illustration: Japanese adult male, slim athletic guard, medium-length wavy black hair with a center division sweeping out around the temples and ears, broad plain black forehead headband, oval face tapering to a narrow chin, prominent dark eyebrows and dark almond-shaped eyes, defined slightly long straight nose, small neat moustache and short pointed goatee/short chin stubble, cheekbones and jaw clearly readable. Keep the black headband and the hair silhouette; do not change him into a generic young clean-shaven player. No photo pixels or photorealism.\nAction and composition: player in the LEFT 46% of the canvas, large three-quarter view from head to upper thighs, body leaning diagonally forward into a low LEFT-HANDED dribble, with his left palm clearly making contact with the top of an orange basketball at hip/upper-thigh level. His face turns slightly toward the center/right with focused eyes. The other arm is bent naturally close to his body. Two anatomically natural arms only, coherent five-finger hands, both hands and the whole ball comfortably inside the frame; a deliberate mid-thigh crop is acceptable. His head remains entirely inside the frame with safe margin. A dynamic invented training-like basketball motion, explicitly an illustrative image, not the recreation of any actual game. No opponent or other people. Plain dark maroon and ivory basketball jersey with no logos, no sponsor text, no team names, no league logos, no numbers. It should be recognizable from the face, not from writing.\nStyle: bold handmade black-and-ivory ink drawing, dry-brush edges, energetic thick and thin brush strokes, screenprint grain and minimal crosshatching. Simple flat shapes, limited elements, no realistic arena. Editorial sports poster aesthetic. Dark green-black #151A18 background, vivid lime #CCF43B broad diagonal brush strokes BEHIND the left-side player only, ivory #F7F4E9 type and skin highlights, orange basketball as small accent. The face must be clearly lit in ivory with readable eyes, nose, moustache, and goatee, not lost in dark shading. Bold Japanese headline typography, ultra-heavy clean gothic forms with slightly rough ink texture on big numbers, no ornamental effects.\nLayout: LEFT player, RIGHT clear typography, avoiding overlaps. Main right-side copy aligned left, plenty of clean background and margins. Small brand at top right. A very large lime date, then very large ivory Japanese headline. Below these, a two-line medium-small qualification with clear spacing. Along the bottom a clean narrow footnote band spanning the canvas. All text must be accurately spelled, legible and fully within the image.\nText to render EXACTLY, with no additional words or numbers:\nTop small: \"バスケまとめ\"\nRight date, very large: \"12/06\"\nRight headline, very large: \"試合予定\"\nRight below, first line: \"当日成績は\"\nRight below, second line: \"公式記録の確定待ち\"\nBottom small timestamp: \"2026.12.06 00:01 JST 時点\"\nBottom annotation, clearly legible: \"イラスト（AI生成）\"\nBottom annotation next to it: \"イメージ\"\nConstraints: only these text strings. Do NOT print the player's name, nickname, jersey number, individual stats, best-five selection, performance claim, match result, or any claim that he will appear. No invented match score. No team or league logo. No sponsor or brand marks on uniform or ball. No copying the official photograph into the output. Keep the whole basketball inside the frame. Keep enough clean space for text, stable visual hierarchy, at least 4% outside safe margins. Make the entire result look hand-drawn, dynamic, polished and immediately readable at thumbnail size.\n\nONE CORRECTION PROMPT\nEdit this existing thumbnail with one tightly scoped layout correction. Keep the landscape canvas and ALL existing Japanese text, spelling, date, timestamp, AI label, colors, sizes and positions unchanged. Keep the same real person Ryusei Shinoyama, the same recognizable face, broad black headband, medium wavy black hair, moustache and short goatee, same maroon unbranded uniform, left-hand dribbling action, black/ivory handmade ink style, and black/lime background. Do not add names, logos, numbers or any other text.\nThe current image crops the top of his hair at the upper canvas edge and crops the basketball behind the bottom ivory footer. Correct BOTH crops: redraw the WHOLE left-side player and his basketball together at about 80% of their current size, translated slightly inward. The highest strand of his hair must be at least 45 pixels below the canvas upper edge. The ENTIRE orange basketball must be clearly visible as a complete circle, with at least 30 pixels of dark background between its lowest edge and the top of the ivory footer. Keep his left hand resting naturally on the top of that basketball, five coherent fingers; keep his other hand and both elbows entirely inside the frame. Preserve his identity and facial proportions. A deliberate upper-thigh crop is allowed, but no part of the head, fingers or ball may be cropped. The text block on the right and the bottom footer remain unchanged. Fill the newly freed space on the left with the existing dark/lime brush background. Keep the image strictly illustrative, never photographic. Produce one final corrected PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "calls": 2,
+      "correction_count": 1,
+      "original_candidate": "/Users/genjo/.codex/generated_images/01a246ba-edbb-7a80-9a01-28fb4be317bd/exec-d9509203-f4d7-48f4-81f5-8bcb05e6f05f.png",
+      "accepted_candidate": "/Users/genjo/.codex/generated_images/01a246ba-edbb-7a80-9a01-28fb4be317bd/exec-d99ae1ed-55d1-4659-bf4b-1e44ad517f21.png",
+      "final_file": "generated.png",
+      "visual_qa_notes": {
+        "text_and_numbers": "8つの文字列を最終画像で目視。12/06、2026.12.06 00:01 JST 時点の数字・時刻・表記が固定本文と一致。スコア・個人成績なし。",
+        "source_qualifiers": "試合予定および当日成績は公式記録の確定待ちと明記。取得時点を画像下部に表示。結果やベスト5確定、描いた選手の出場を断定していない。",
+        "likeness_or_no_named_person": "実在する篠山竜青の公式写真と最終イラストを目視照合。ヘッドバンド、波打つ髪、目鼻、輪郭、口ひげ・顎ひげを確認。人物は1人。",
+        "layout": "初回は頭頂部とボール下端が切れていたため不合格。1回の修正後、頭頂部・両手・両肘・ボール全体が画面内に収まり、見出し・注記との重なりなし。両手は親指と4本の指が自然につながり、余分な腕や指なし。人物は上腿までの意図的な構図。",
+        "ai_label": "イラスト（AI生成）とイメージの両表記を下部の明るい帯で目視確認。"
+      },
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "png_sha256": "1d2ca8c1d2a5cc19b658ad64362f5e758f7405caa2242a1a284c03e77ace521c",
+      "file_validation": "PNG signature, all chunk CRCs, dimensions, copied bytes, source blob SHA, required QA fields verified."
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T15:07:02.555836+00:00",
+  "publication_approved": false
+}
