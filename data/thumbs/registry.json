@@ -4679,13 +4679,6 @@
  },
  "log": [
   {
-   "article": "article-daily-20261129.html",
-   "at": "2026-11-29T03:32:56.859150+00:00",
-   "event": "imported",
-   "id": "7c208c50cc929a180832",
-   "image": "bd78fe54ed4e"
-  },
-  {
    "article": "article-analysis-gunma-20261129.html",
    "at": "2026-11-29T03:37:34.285011+00:00",
    "event": "imported",
@@ -5237,6 +5230,13 @@
    "event": "imported",
    "id": "b67efdf9d96028d26a66",
    "image": "5a503736d889"
+  },
+  {
+   "at": "2026-12-05T03:52:46.859525+00:00",
+   "detail": "id が記事パスと本文指紋（または元HTML）から再計算した値と違う",
+   "event": "rejected",
+   "id": "9017a67280a62eb443d0",
+   "reason": "manifest_invalid"
   }
  ],
  "seen": {
@@ -5414,6 +5414,7 @@
   "8df0690ede1d9702deb9": "imported",
   "8e8971609c980f2a3fdf": "superseded:091b3c06f77815c82f47",
   "8f1871583449ec819a47": "superseded:58206906c67f60873ddf",
+  "9017a67280a62eb443d0": "rejected:manifest_invalid",
   "92907f5e3191ad3e0565": "superseded:5371bea30124ef22fa57",
   "934355c9baaddd366a4c": "imported",
   "93914547b56a98f20c09": "imported",
