@@ -1,0 +1,87 @@
+{
+  "id": "88023da19096a0feac78",
+  "article_path": "article-stats-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "51461d924ce01886ee39c30ca695726df5953bed",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2de91f7171a23c8ee135e17b4e10f06e5adb90bce084e18044dba4d1dd131dd2",
+  "last_observed_blob_sha": "51461d924ce01886ee39c30ca695726df5953bed",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88023da19096a0feac78/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88023da19096a0feac78/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T10:13:45.503156+00:00",
+  "creation_event_id": "60a93224a69e6292bccc",
+  "event_blob_sha": "51461d924ce01886ee39c30ca695726df5953bed",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/88023da19096a0feac78/thumbnail.png",
+  "image_sha256": "5557d0d6a1e284b826e8afec4004fc1dc6fce70414c4b5d31138495b7275f473",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "51461d924ce01886ee39c30ca695726df5953bed",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05｜4試合の集計",
+      "ブランドン・",
+      "ランドルフ",
+      "貢献度1位",
+      "EFF 55",
+      "53得点｜千葉J",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88023da19096a0feac78/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261205.html",
+        "verified_blob_sha": "51461d924ce01886ee39c30ca695726df5953bed",
+        "facts_used": "2026年12月5日の4試合集計。貢献度1位は千葉Jのブランドン・ランドルフ、EFF 55、53得点。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88023da19096a0feac78/source.txt",
+        "qualifiers_checked": "当日4試合の集計という範囲を日付とともに表示。年間順位・記録更新・MVP等の主張を追加していない。国籍別ランキング未掲載の留保に対して国籍に関する表現を入れていない。"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000643",
+        "image_url": "https://www.bleague.jp/files/user/roster/704/2026-27/51000643_03.png",
+        "usage": "公式プロフィール画像をダウンロードしview_imageで容姿を目視確認。本文の成績の根拠には使用せず、写真を成果画像へ貼り付けていない。"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒・ライム、太字、手描きインクの絵柄を参照。氏名、成績、日付、試合結果は流用していない。"
+      },
+      {
+        "role": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "本文の主役",
+        "reason": "記事タイトル・冒頭・貢献度TOP3・TOP10の首位として最も大きく扱われているため。ランダム選出ではない。",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000643",
+        "image_url": "https://www.bleague.jp/files/user/roster/704/2026-27/51000643_03.png",
+        "appearance_observed": "前から後ろへ編んだコーンロウ、短い側頭部、面長の輪郭、高めの頬骨、眉と目の形、口ひげ、短い顎周りのひげと尖った顎ひげ、長い腕。生成後にこれらの特徴を照合。",
+        "depiction": "ロゴ・スポンサー文字・背番号のない赤いユニフォームを着たドライブ中のイラスト。特定の実戦場面の再現ではなく、成績をもとにしたイメージ。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / sports editorial thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, at least 1600 pixels wide (prefer 1792×1008 or 1600×900). Opaque PNG.\nArt direction: approved editorial black and lime ink illustration style. Background near-black #151A18, broad dry-brush diagonal strokes in acid lime #CCF43B behind the athlete, warm ivory bold Japanese typography, sparse ink speckles. Restrained, very legible, energetic, hand-drawn pen-and-brush sports illustration, NOT photographic, NOT a photo collage. Orange basketball as a small accent. Few strong elements; no charts or extra badges.\n\nMain subject: ONLY the real basketball player Brandon Randolph (ブランドン・ランドルフ), selected because he is the central player in the supplied article, not random. His appearance has been checked against the official B.LEAGUE portrait at https://www.bleague.jp/files/user/roster/704/2026-27/51000643_03.png. Faithfully draw these observed features: dark hair in tightly braided cornrows running straight backward from a clear forehead hairline, short tapered sides; long oval face, high cheekbones, slightly angular jaw, almond-shaped eyes under defined dark brows, medium broad nose, full lips, thin mustache, neatly trimmed short beard along the jaw with a distinct longer pointed chin goatee; brown skin, tall lean athletic build and long arms. Do not invent a short curly afro. Convert all features to strong original ink illustration. A simplified abstract tattoo pattern is visible on his left upper arm. Wear an unbranded sleeveless red basketball jersey with off-white trim, no lettering or numbers or logos.\nPose/composition: athlete occupies right 43% of frame, dynamic low driving dribble with torso leaning diagonally toward the left, visible recognizable face in a front three-quarter view, knees bent, one hand controlling an orange basketball low near his right hip, other arm naturally bent for balance. Hands anatomically clear, five fingers where visible, no extra limbs, no clipping of head, hands or basketball. Crop at mid-thigh if necessary. This is an illustrative generic play pose, NOT a reconstruction of any actual moment, opponent, decisive shot or match photograph. No other people.\n\nText layout on left 55% with generous outer margin, unobscured by illustration. Hierarchy: small masthead and date at top, bold surname, the biggest lime numeral 55 with ivory EFF prefix, supporting rank and points. Exact visible text, each phrase only once:\n「バスケまとめ」\n「2026.12.05｜4試合の集計」\n「ブランドン・」\n「ランドルフ」\n「貢献度1位」\n「EFF 55」\n「53得点｜千葉J」\nAt bottom in a clean dark footer with sufficient legible padding:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nAll facts and numbers come only from the user-provided fixed source.html/source.txt: 2026-12-05, four games; Brandon Randolph of Chiba J, day's contribution ranking first, EFF 55, 53 points. EFF 55 must not look like 55 points. Do not add averages, all-time records, MVP claims, nationality, ranking for a whole season, scores, a made-up quote, English nicknames, extra text, or results from reference material. Preserve exact Japanese spelling and punctuation, especially 貢献度, ランドルフ, イラスト（AI生成）. Never carry over カルバー, 38, old dates or scores from the style reference. No team, league, sponsor or sportswear logos. Do not paste or reproduce the official photo. Make the picture clearly a drawing, with strong likeness and a powerful editorial layout.",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen). 1 generation; 0 corrections. No API/CLI generation. Candidate visually reviewed before saving.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T10:24:50.878684+00:00",
+  "publication_approved": false
+}

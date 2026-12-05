@@ -1,0 +1,180 @@
+{
+  "id": "fab25544f5984feca356",
+  "article_path": "article-games-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "061845f66512a12556304ef565d5c78b752b094d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "cd25a1b011730c5e13f151bc2a4effe89263d82935be045f6b73a1e80dccdbbd",
+  "last_observed_blob_sha": "061845f66512a12556304ef565d5c78b752b094d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab25544f5984feca356/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab25544f5984feca356/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T10:13:44.542454+00:00",
+  "creation_event_id": "a04284a12e1ba2ffd2c2",
+  "event_blob_sha": "061845f66512a12556304ef565d5c78b752b094d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fab25544f5984feca356/thumbnail.png",
+  "image_sha256": "3c58392f214c86ea7628e3648d496d17a0df09dfe3426d420481f5bd1bcbfccb",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "061845f66512a12556304ef565d5c78b752b094d",
+    "text_lines": [
+      "バスケまとめ",
+      "12/05",
+      "試合結果",
+      "19:05 JST時点",
+      "一部公式記録は未確定",
+      "EFF順位・最高の手札は確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_body_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab25544f5984feca356/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+        "source_blob_sha": "061845f66512a12556304ef565d5c78b752b094d",
+        "notes": "本文・日時・留保の根拠。ライブ記事は参照せず固定版を使用。19:05 JST時点で品川対山口は公式記録未確定。B.PREMIER/B.ONEは公式ポジション未確認、B.NEXTと最高の手札は全試合の公式記録確定待ち。"
+      },
+      {
+        "role": "article_body_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab25544f5984feca356/source.txt"
+      },
+      {
+        "role": "operating_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "notes": "実在選手をランダムに描く最新の依頼を優先。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visual_inspected": true,
+        "notes": "黒×ライム、太い日本語見出し、手描きのインクとブラシ。選手名・得点・日付は流用しない。"
+      },
+      {
+        "role": "roster_eligibility_only",
+        "url": "https://firebonds.jp/roster/",
+        "notes": "本文の根拠には用いず、本文に登場するチームの現役選手候補を確認。"
+      },
+      {
+        "role": "person_identity_and_appearance_only",
+        "url": "https://firebonds.jp/roster/players/detail/id=15890?PlayerID=51000251"
+      },
+      {
+        "role": "official_portrait_likeness_only",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120108/files/user/roster/711/2026-27/51000251_01.jpg",
+        "visual_inspected": true,
+        "notes": "公式プロフィールに掲載された写真をview_imageで確認。最終画像に写真・ロゴは使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "米山ジャバ偉生",
+        "english_name": "Java Eo Yoneyama",
+        "team": "福島ファイヤーボンズ",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく試合一覧が主題。本文に登場するチームを抽選し、そのチームの公式選手一覧から1人を抽選。",
+        "selection_method": {
+          "team_seed": "fab25544f5984feca356",
+          "team_algorithm": "Python random.Random(job_id).choice(article_teams)",
+          "article_teams": [
+            "神戸",
+            "A千葉",
+            "京都",
+            "広島",
+            "群馬",
+            "信州",
+            "千葉J",
+            "茨城",
+            "岩手",
+            "福島",
+            "岐阜",
+            "熊本",
+            "岡山",
+            "立川",
+            "愛媛",
+            "徳島",
+            "青森",
+            "福岡",
+            "山形",
+            "静岡",
+            "越谷",
+            "香川",
+            "金沢",
+            "新潟",
+            "福井",
+            "横浜EX",
+            "奈良",
+            "FE名古屋",
+            "鹿児島",
+            "東京Z",
+            "湘南",
+            "三重",
+            "品川",
+            "山口"
+          ],
+          "selected_team": "福島",
+          "player_seed": "fab25544f5984feca356:player",
+          "player_algorithm": "Python random.Random(player_seed).choice(official_roster_candidates)",
+          "official_roster_candidates": [
+            "大久保友貴",
+            "渡邊翔太",
+            "新川敬大",
+            "アキ・チェンバース",
+            "森田雄次",
+            "小川翔矢",
+            "パトリック・ガードナー",
+            "ワイリー光希スカイ",
+            "ジャック・ナンジ",
+            "マム シェッハ イブラヒマ・ディオップ",
+            "益子拓己",
+            "米山ジャバ偉生",
+            "ケニー・マニゴールト",
+            "アルタンゲレル・アズバヤル"
+          ],
+          "notes": "公式検索結果の14人を抽選候補に使用。個別ページと公式ロスター本文で選出者の掲載を再確認。"
+        },
+        "profile_url": "https://firebonds.jp/roster/players/detail/id=15890?PlayerID=51000251",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026120108/files/user/roster/711/2026-27/51000251_01.jpg",
+        "observed_features": "黒く密な巻き毛が頭頂から横に広がる髪型、短いサイド、太い眉、アーモンド形の目、幅のある鼻、厚めの唇、短い顎ひげ、幅広の肩。公式写真と生成後のイラストを目視比較。",
+        "depiction": "1人がボールを操作して踏み込むプレー姿の手描き風イラスト。特定の試合場面の再現ではない。無地ユニフォーム。画像に選手名・個人成績・当日の出場や活躍を示す文字は入れない。",
+        "reference_photo_pasted": false
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1536x864 pixels or larger, PNG. This is a new illustration for バスケまとめ, not an actual game photograph or reconstruction.\n\nAPPROVED VISUAL STYLE: the previously viewed black/lime reference B-culver-black-lime-v3.png is a STYLE guide only. Matte near-black #151A18 ground, electric lime #CCF43B dynamic dry-brush ink streaks, warm off-white typography, restrained orange basketball accent, gritty hand-drawn brush and crosshatching. Few elements, confident negative space, bold Japanese Gothic type. Do not copy any name, statistic, score, date, face or pose from that style reference.\n\nPERSON: depict precisely ONE real player, Java Eo Yoneyama (米山ジャバ偉生) of Fukushima Firebonds, selected randomly among current players of teams named in the article. His name MUST NOT appear anywhere in the image. Likeness is based on the official portrait just inspected at https://bleague.bl.kuroco-img.app/v=2026120108/files/user/roster/711/2026-27/51000251_01.jpg : young adult with medium warm brown skin, dense black naturally curly hair spreading upward/outward in a high textured crown with shorter sides; relatively broad oval face and solid jaw; straight thick dark eyebrows, almond dark eyes, medium-broad nose, full gently closed lips, very faint moustache and a small distinct dark chin goatee, no full beard. Muscular broad shoulders and powerful arms. Draw these specific facial features distinctly, in expressive hand-inked illustration rather than photorealism. Do not use or paste a photograph.\n\nCOMPOSITION: left 55 percent is clear editorial typography. Right 45 percent is the recognizable player in a dynamic low drive, leaning diagonally forward with knees bent and torso twisting, three-quarter front face clearly visible. One hand controls an orange basketball near hip height and the other arm balances naturally. Exactly two arms and anatomically plausible hands/fingers. Keep hair, face, both hands, ball fully inside the canvas with comfortable margins; legs may finish at lower edge. Abstract lime brush arc reinforces the motion. Plain off-white and charcoal basketball singlet/shorts with restrained lime trim, NO jersey number, NO names, NO team or league or sponsor logos, NO sponsor wording. No other people, no crowd, no scoreboard. This is a generic imagined basketball action, with no claim of actual participation, individual performance or a decisive moment on the article date.\n\nTEXT: Render only the following Japanese text, exactly as written, crisp and readable, without altering characters or adding words. All text must be safely inset from edges. Highest visual hierarchy to the large date and headline:\nsmall upper-left brand: 「バスケまとめ」\nvery large off-white date: 「12/05」\nvery large lime headline directly below: 「試合結果」\nsmaller clear white time line: 「19:05 JST時点」\nmedium qualifier: 「一部公式記録は未確定」\nsmaller but legible qualifier: 「EFF順位・最高の手札は確定待ち」\nbottom margin footer in clearly legible off-white: 「イラスト（AI生成）」 and 「イメージ」\n\nSOURCE CONTEXT, do not print additional facts: the supplied fixed article is dated 2026-12-05 and its game status cutoff is 19:05 JST. Some game records remain unconfirmed; EFF rankings and the best five-player hand await confirmation. Therefore there must be no score, player name, personal result, appearance claim, ranking, winner claim, or invented statistical number in the image. This information comes only from fixed source.html/source.txt. Official profile reference is used solely for identity/appearance and roster eligibility.\n\nFINAL QUALITY: professional editorial thumbnail, striking large Japanese headline, clean spacing between text and illustration, strong hand-drawn ink texture but no texture obscuring letters or face. Keep all small qualifier text legible. Opaque background, no watermark except requested AI disclosure.",
+      "correction": "Edit the FIRST image, the existing finished black/lime Japanese basketball thumbnail. The SECOND image is the official portrait of the real player Java Eo Yoneyama (米山ジャバ偉生), supplied ONLY as a likeness reference, never paste that photo into the output.\n\nMake ONE targeted layout correction: zoom the entire illustrated player and the basketball out slightly (about 10-12%) and reposition the figure so the whole curly hair silhouette has a clear near-black margin above it (at least 35 px), and the rightmost elbow/arm has at least 35 px margin from the right edge. Keep both hands and the ball fully within the frame. Lower legs can continue naturally below the bottom edge. Preserve the same dynamic driving pose, hand-drawn ink illustration, recognizable face, tight chin goatee, curly hair, muscular body, plain unbranded jersey, color palette, brush background, and exact image dimensions/16:9 proportions. Maintain clear separation from the left headline.\n\nCRITICAL invariants: ALL existing text is already correct; preserve it verbatim, in the same location, sizes, and typography:\n「バスケまとめ」\n「12/05」\n「試合結果」\n「19:05 JST時点」\n「一部公式記録は未確定」\n「EFF順位・最高の手札は確定待ち」\n「イラスト（AI生成）」\n「イメージ」\n\nNo new words, dates, names, numbers, team marks, logos, sponsor lettering, people or objects. No actual game moment claim, no photo textures. Deliver exactly ONE corrected PNG at least 1000 px wide."
+    },
+    "generator": {
+      "name": "OpenAI built-in image_gen.imagegen",
+      "api_or_cli_used": false,
+      "initial_generations": 1,
+      "corrections_used": 1,
+      "final_deliverables": 1,
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a245b2-0a31-7b00-8cbd-39fbad5bd67d/exec-2369272a-53f9-40c4-a749-c673d32bbdc6.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fab25544f5984feca356/generated.png",
+      "format": "PNG",
+      "width": 1671,
+      "height": 941,
+      "initial_candidate_issue": "頭頂部と画面右端の腕の見切れを検出。人物とボールを縮小して余白を確保する修正を1回実施。",
+      "qa_observations": {
+        "text_and_numbers": "最終画像を目視。8つのtext_linesを確認。12/05、19:05 JST時点は固定原稿と一致。スコア・選手名・個人成績は画像にない。",
+        "source_qualifiers": "一部公式記録は未確定、EFF順位・最高の手札は確定待ち、の表示を目視。原稿の未確定情報を確定済みと誤認させる記載なし。",
+        "likeness_or_no_named_person": "実在する米山ジャバ偉生選手の公式写真を目視参照し、巻き毛・眉・輪郭・鼻と唇・顎ひげ・体格を最終イラストと比較。写真風でなくインク調。ランダム選出なので氏名や成績は表示しない。",
+        "layout": "最終画像を目視。頭髪・顔・ボール・両手・両肘が画面内に収まる。両手の指形状と2本の腕を確認。脚だけが下端に続く構図。文字と人物の干渉なし。1671×941px、比率約1.776、PNG構造とCRC・IDAT展開を確認。",
+        "ai_label": "最終画像の下部にイラスト（AI生成）とイメージの両方を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T10:18:11.281617+00:00",
+  "publication_approved": false
+}

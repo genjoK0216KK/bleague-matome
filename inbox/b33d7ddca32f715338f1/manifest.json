@@ -1,0 +1,155 @@
+{
+  "id": "b33d7ddca32f715338f1",
+  "article_path": "article-results-one-next-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "54b6b855405c602be002209b99d48149c5768567",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "cd25a1b011730c5e13f151bc2a4effe89263d82935be045f6b73a1e80dccdbbd",
+  "last_observed_blob_sha": "54b6b855405c602be002209b99d48149c5768567",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b33d7ddca32f715338f1/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b33d7ddca32f715338f1/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T10:13:45.030341+00:00",
+  "creation_event_id": "ce85a778f6b74a364626",
+  "event_blob_sha": "54b6b855405c602be002209b99d48149c5768567",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b33d7ddca32f715338f1/thumbnail.png",
+  "image_sha256": "c63172152233efd794fd7050a4d521073c883e049236d28107d3bc89f117713f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "54b6b855405c602be002209b99d48149c5768567",
+    "text_lines": [
+      "バスケまとめ",
+      "12/05",
+      "試合結果",
+      "一部試合の記録は未確定",
+      "EFFランキングは掲載待ち",
+      "19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b33d7ddca32f715338f1/source.html",
+        "role": "固定版本文の根拠。Git blob形式のSHA-1を照合済み。記事タイトル・日付・試合状態・掲載待ちの留保を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b33d7ddca32f715338f1/source.txt",
+        "role": "固定版文章の根拠。本文に選手名なし。19:05 JST時点の一部試合記録未確定、EFF掲載待ちを確認。"
+      },
+      {
+        "url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+        "role": "対象記事の識別子。公開本文は取得せず固定原稿のみを使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。ランダム選手と注記は今回のユーザー指示を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "目視した承認済みスタイル参照のみ。選手名・成績・試合内容は転用しない。"
+      },
+      {
+        "url": "https://www.fivearrows.jp/team/players/",
+        "role": "人物選定のための公式現役選手一覧のみ。本文の事実や成績の根拠には使わない。"
+      },
+      {
+        "url": "https://www.fivearrows.jp/team/players/detail/id=20560?PlayerID=9279",
+        "role": "五十嵐貴志の公式プロフィール。所属・容姿の参照のみ。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026110811/files/user/roster/722/2026-27/9279_01.jpg",
+        "role": "公式プロフィール写真をダウンロードしてview_imageで目視。顔・髪型の参照のみ。写真の貼付けは行わない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "五十嵐 貴志",
+        "team": "香川ファイブアローズ",
+        "selection": "ランダム",
+        "selection_reason": "固定本文には選手名がなく、試合結果の一覧で特定選手を主役に絞れないため、本文に登場するチームの現役選手から選出。",
+        "selection_method": "Python random.Random('b33d7ddca32f715338f1')。本文出現順の34チームから香川を選び、同じ乱数系列の次のchoiceで取得した現行公式選手一覧13名から選出。検索要約と現行ページに相違があったため、現行ページの掲載順を採用。",
+        "team_pool": [
+          "神戸",
+          "A千葉",
+          "京都",
+          "広島",
+          "群馬",
+          "信州",
+          "千葉J",
+          "茨城",
+          "岩手",
+          "福島",
+          "岐阜",
+          "熊本",
+          "岡山",
+          "立川",
+          "愛媛",
+          "徳島",
+          "青森",
+          "福岡",
+          "山形",
+          "静岡",
+          "越谷",
+          "香川",
+          "金沢",
+          "新潟",
+          "福井",
+          "横浜EX",
+          "奈良",
+          "FE名古屋",
+          "鹿児島",
+          "東京Z",
+          "湘南",
+          "三重",
+          "品川",
+          "山口"
+        ],
+        "player_pool": [
+          "色摩 尊",
+          "高橋 克実",
+          "ジェイコブ・ランプキン",
+          "サルダール・カルフーン",
+          "ファイ パプ月瑠",
+          "松本 礼太",
+          "佐古 竜誠",
+          "福田 健人",
+          "五十嵐 貴志",
+          "高橋 耕陽",
+          "小林 巧",
+          "チュクゥディエベレ・マドゥアバム",
+          "今林 萌"
+        ],
+        "profile_url": "https://www.fivearrows.jp/team/players/detail/id=20560?PlayerID=9279",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026110811/files/user/roster/722/2026-27/9279_01.jpg",
+        "observed_features": "黒い短髪、短い側頭部と少し立った毛先、額の見える分け目、縦長の卵型の輪郭、細めの目、直線的な眉、ひげなし。公式写真と修正版を目視比較。",
+        "depiction": "ボールを両手で保持して体をひねり、パスを準備するイメージイラスト。実際の12/05の出場・プレー・成績を表さない。画像内に名前、背番号、チーム名、成績を入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nAsset type: one finished Japanese basketball news thumbnail, landscape PNG, 16:9, 1536x864 or higher, opaque background.\n\nCreate ONE original editorial illustration for a fixed article titled \"12/05 試合結果・当日のEFF\". The content sources are only the supplied frozen manuscript: games as of 2026-12-05 19:05 JST, one game still lacking official final records, and EFF rankings awaiting publication. Do not invent any scores, winners, rankings, appearances or individual performance.\n\nVisual references already visible in the conversation:\n1. Approved black/lime Culver thumbnail: STYLE ONLY (dark #151A18, lime #CCF43B, ivory, hand-drawn ink and dry brush texture, bold Japanese headline, sparse strong elements). Do not copy its player, text, score or composition.\n2. Official portrait of Takashi Igarashi / 五十嵐貴志 from Kagawa Five Arrows: LIKENESS ONLY. This is the real player to draw, selected randomly from a team mentioned in the manuscript. Draw his recognizable short black, slightly tousled and parted hair, oval slightly long face, straight eyebrows, narrow almond eyes, straight nose, closed firm mouth, clean-shaven chin and jaw, tall athletic broad-shouldered build. This official portrait is a reference for an original drawing, never paste or photo-collage it.\n\nComposition: put the illustrated player in the LEFT 47% of the canvas, in a dynamic three-quarter waist-to-upper-thigh basketball pivot, torso turning toward the right, both hands securely holding ONE orange basketball at mid-chest ready for a pass. His face is large and visible, looking slightly right with focus. Fingers and wrists must be anatomically clear with natural grip. Keep all of his hair, head, arms, hands and the whole ball inside generous margins. Cropping lower thighs at the bottom is allowed. Use a plain sleeveless basketball jersey with no logos, lettering, numbers, patches or sponsors, rendered mainly ivory with black shading and a few lime accents.\nThe RIGHT 50% is clean negative space for large editorial typography, not obscured by the player or brush strokes. Sharp hand-drawn ink lines, expressive dry-brush shadows, flat ivory face highlights with recognizable facial structure, NOT photorealistic, NOT a generic invented character, NOT a mascot. Lime diagonal brush energy behind the player, minimal background. No other people, court signage, scoreboard, hoop, team logos or league logos. Fresh composition, distinct from the sample.\n\nExact Japanese text to render, with no added text:\nSmall top-right masthead: \"バスケまとめ\"\nVery large lime date: \"12/05\"\nVery large ivory headline: \"試合結果\"\nSmaller but clearly readable supporting lines:\n\"一部試合の記録は未確定\"\n\"EFFランキングは掲載待ち\"\n\"19:05 JST時点\"\nAt the bottom, a clean readable ivory label on dark background:\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nTypography: very heavy, crisp Japanese gothic headline; date has a restrained dry-brush texture, text remains readable. Supporting lines have excellent contrast. At least 5% safe padding. Do not add the player's name, jersey number, team name, scores, claims of appearance or success. This is an imagined basketball pose, NOT a recreation of an actual game or decisive play. The date is the article date only. Preserve both AI-generated illustration and image disclaimers exactly.\n\nONE CORRECTION PROMPT\nEdit the FIRST image, the generated basketball thumbnail. The SECOND image is the official identity reference portrait of the real player Takashi Igarashi (五十嵐貴志), only for likeness. Do not paste any photograph into the thumbnail.\n\nMake one targeted correction pass to the illustrated player only:\n- Correct his hair to closely follow the official portrait: SHORT black tousled hair with short sides around the ears, modest lift on top and a loose slight side part, exposed forehead. Remove the current long center-parted, flowing fringe and oversized hairstyle.\n- Match the portrait's long oval face, fuller cheeks, straight narrow eyes and eyebrows, natural straight nose, clean-shaven face and closed firm lips. Avoid an exaggerated scowl, frown or comic-book angular jaw. Still unmistakably a hand-inked editorial illustration, never photographic.\n- Scale down the entire player-and-ball group slightly and reposition within the left portion so ALL hair, both elbows, both hands and the whole ball are comfortably inside the canvas. Have visible dark margin above the hair and to the left of the arm. Only the lower torso/thighs may crop at the bottom. Keep the same dynamic torso-turning pose holding the ball in both hands. Natural five-finger anatomy.\n\nKeep EVERYTHING ELSE unchanged: landscape approximately 16:9 PNG at least 1536px wide; black #151A18 background, lime #CCF43B and ivory palette, orange ball, hand-drawn ink and dry brush style, unbranded uniform with no lettering/numbers/logos, the right-side layout, and all existing Japanese text EXACTLY:\nバスケまとめ\n12/05\n試合結果\n一部試合の記録は未確定\nEFFランキングは掲載待ち\n19:05 JST時点\nイラスト（AI生成）\nイメージ\n\nNo player name, no team name, no scores, no actual-game claims, no photographic elements, no extra people. Deliver ONE corrected image.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a245b6-1849-7633-bdd2-11a0040d49d4/exec-36bf4f42-6cc0-42fc-8709-dd27340c596b.png",
+      "final_dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "output_format": "PNG",
+      "qa_method": "生成画像を実際に目視。初稿の長すぎる髪型と頭・腕の余白不足を1回修正。修正版の全8行、数字と時点、未確定・掲載待ちの留保、公式肖像の特徴、両手とボール、見切れ、AI生成およびイメージの表記を確認。ロゴ・写真・選手名・個人成績なし。",
+      "qa_result": "pass"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T10:21:59.217413+00:00",
+  "publication_approved": false
+}
