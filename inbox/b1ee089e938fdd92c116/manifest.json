@@ -1,0 +1,87 @@
+{
+  "id": "b1ee089e938fdd92c116",
+  "article_path": "article-analysis-shimane-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-shimane-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "cc13bf9a13aae368383aa24ee4c98761dfb349c5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f5d194773ab298a77e4ef2f0a4e8d2f56ea2432c500bb768bbf1263fac103d06",
+  "last_observed_blob_sha": "cc13bf9a13aae368383aa24ee4c98761dfb349c5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b1ee089e938fdd92c116/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b1ee089e938fdd92c116/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:37:26.661590+00:00",
+  "creation_event_id": "dc70dafda23da7d44a89",
+  "event_blob_sha": "cc13bf9a13aae368383aa24ee4c98761dfb349c5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b1ee089e938fdd92c116/thumbnail.png",
+  "image_sha256": "a6c0c070968d10b1cd610de4fcb7846dedcbba66d9206e78fbc691415c4db260",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "cc13bf9a13aae368383aa24ee4c98761dfb349c5",
+    "text_lines": [
+      "バスケまとめ",
+      "島根スサノオマジック",
+      "ペイント内の失点",
+      "26チーム最少",
+      "1試合平均 28.0点",
+      "直近5試合比較｜11/11〜12/4",
+      "相手の強さ・日程は未調整",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "記事本文・数値・比較条件の根拠",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b1ee089e938fdd92c116/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-shimane-20261205.html",
+        "notes": "固定HTMLのみを本文の根拠に使用。直近5試合、11/11〜12/4、ペイント内失点1試合平均28.0点、26チーム最少。相手の強さ・日程の違いは未調整。"
+      },
+      {
+        "role": "固定本文の文章版照合",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b1ee089e938fdd92c116/source.txt"
+      },
+      {
+        "role": "人物の容姿参照のみ。記事の成績根拠には使用しない",
+        "url": "https://www.susanoo-m.com/lp_page/roster202627_77",
+        "image_url": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg",
+        "viewed": true
+      },
+      {
+        "role": "承認済みの配色・画風参照のみ。選手名・成績・構図は転用しない",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "viewed": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岡田侑大",
+        "selection": "ランダム",
+        "method": "記事はチーム分析で単独の主役選手を絞れないため、本文に名前のある5選手からPython secrets.choiceで1人を選択。",
+        "candidates": [
+          "岡田侑大",
+          "デクスター・デニス",
+          "ニック・ケイ",
+          "ジョーダン・ヒース",
+          "マーク・アルーホリー"
+        ],
+        "official_source": "https://www.susanoo-m.com/lp_page/roster202627_77",
+        "official_image": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg",
+        "appearance_verified": "公式写真を実際に閲覧。黒いストレートの短い丸みのある髪、前髪と黒いヘッドバンド、長めの卵形の輪郭、眉と目鼻、ひげのない口元を参照。最終画像の顔・髪型・輪郭・目鼻を目視照合。",
+        "depiction": "1人で守備のステップを踏むプレー姿の手描きイラスト。特定試合の再現ではない。選手名・背番号・個人成績・出場や活躍を画像の文字にしない。チーム統計と比較範囲のみ掲載。",
+        "final_visual_review": "顔、頭髪、両手各5本の指、右肘、見出し・数値・注記を目視確認。右肘の見切れに対しレイアウト修正を1回実施し、最終画像で解消。下肢は動きを表す意図的なフレーム外へのトリミング。ロゴ・スポンサー文字・公式写真の貼付なし。"
+      }
+    ],
+    "prompt": "Create ONE finished Japanese basketball editorial thumbnail, wide 16:9 landscape PNG, preferably 1920×1080 and at least 1000 pixels wide. Use case: illustration-story. It is an original illustration for バスケまとめ.\n\nSTYLE: Match the approved black/lime ink-brush thumbnail viewed in this conversation: deep charcoal #151A18, electric lime #CCF43B, warm off-white, bold condensed Japanese headline typography, raw hand-drawn black ink, sparse energetic brush streaks, confident editorial sports illustration. The reference is STYLE ONLY: do not copy its player, numbers, name, date, result, or shooting pose. No photographic look, no pasted photography, no official team or league logo, no sponsors. Limited elements, high impact, strong small-thumbnail legibility.\n\nSUBJECT: Exactly ONE real basketball player, 岡田侑大 (Yuta Okada), drawn in an energetic low defensive lateral slide on the RIGHT side, torso turned three-quarter toward the viewer, knees flexed, one open hand held higher and the other extended lower, both hands anatomically clear and wholly inside the canvas. The player should occupy approximately the right 40% with enough space for his face and arms. This is an imagined basketball action illustration, not the recreation of any real game or achievement.\nUse the official Shimane club portrait visually inspected in this conversation at https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg solely as likeness reference. Preserve Okada's actual features: young Japanese man, straight dense black rounded short hair with a heavy fringe and black athletic headband, neat shorter sides, straight dark brows, almond-shaped dark eyes, long oval face tapering toward a rounded pointed chin, straight moderate nose, defined lips, clean shaven with no beard or mustache. Athletic slender guard build. Clear expressive face, ink-line shading with off-white highlights; do not black out the eyes and face. Plain unbranded jersey and shorts rendered in white, charcoal and a restrained blue accent. NO text or numbers anywhere on the jersey. No other players, no anonymous silhouettes, no photo, no logos, no arena signage. No ball needed for this defensive pose.\n\nLAYOUT: Left roughly 60% is a carefully typeset headline zone. Clear top and bottom safe margins of 5%. Face, hands and all text inside safe margins, no awkward joint cropping. Lime brush energy behind the defender, subdued enough not to compromise face or text. Keep typography separate from the player's silhouette.\nTypeset ONLY the exact text listed below. Do not include the player's name or personal statistics. These are TEAM statistics. Main headline communicates SHIMANE's points allowed in the paint, not the player’s scoring.\nTop small brand label:\n「バスケまとめ」\nTeam heading in bold off-white:\n「島根スサノオマジック」\nMain headline, large bold off-white:\n「ペイント内の失点」\nMain emphasis, the LARGEST type in lime:\n「26チーム最少」\nSupporting metric, clearly grouped directly under that headline:\n「1試合平均 28.0点」\nComparison scope, readable small text:\n「直近5試合比較｜11/11〜12/4」\nQualification immediately below scope, still clearly legible:\n「相手の強さ・日程は未調整」\nBottom footer separated from the above by breathing room, white text on clean dark field:\n「イラスト（AI生成）」 「イメージ」\n\nFACT AND QUALIFIER RULES: The fixed article alone says Shimane allowed 28.0 points per game in the paint over its five games from November 11 to December 4, lowest among 26 teams when each team's recent five games are compared. Strength of opponent and schedule differences are NOT adjusted. The scope and caveat MUST appear with the headline. Do not add season-long ranking, claim best overall defense, add a score, date beyond the specified range, or personal achievements. Okada was randomly selected from named players merely to illustrate the team article. No personal name, personal performance, appearance claim, or purported actual block/winning play in the image.\nRender Japanese characters, decimals and all punctuation accurately. Return exactly one polished illustration.\n\n--- ONE ALLOWED CORRECTION (layout only) ---\nEdit this existing thumbnail with ONE targeted layout correction only. Keep the exact image dimensions and the entire left-side typography completely unchanged: every Japanese character, number, punctuation mark, position, size, color, all comparison scope and caveat, and both bottom labels. Preserve the black/lime ink-brush style, the real player Yuta Okada's facial identity and headband, plain unbranded white/blue uniform, the defensive slide pose, two normal hands with five fingers each, and all content.\n\nCorrect the PLAYER FIT: proportionally reduce the entire illustrated player by about 10% within the right side, and position him so his hair has a clear top margin of approximately 45 pixels and his far-right elbow is fully inside the canvas with at least 40 pixels of clean margin. Keep both hands and all five fingers clearly inside the image. Keep face large and readable. Lower thighs may extend below the frame deliberately, but do not cut through the elbow, head, or hands. Extend the existing dark/lime brushed background naturally behind the small movement. Do not shift or re-render the text. No additional players, balls, numbers, names, logos or statistics. Preserve all original text and the AI illustration label exactly.",
+    "generator": "Built-in image_gen.imagegen; 1 initial generation + 1 layout correction; final PNG 1672x941; no API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:40:44.407495+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,94 @@
+{
+  "id": "b67efdf9d96028d26a66",
+  "article_path": "article-games-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "27873899a97edc0b160f75058ab3dbcfaa97eb7e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c39efdcecb711c545a1a838509115e714e954ee040696d90e9c6d17e7fbad861",
+  "last_observed_blob_sha": "27873899a97edc0b160f75058ab3dbcfaa97eb7e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b67efdf9d96028d26a66/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b67efdf9d96028d26a66/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:37:27.167161+00:00",
+  "creation_event_id": "09a26e26a5d030c82a2e",
+  "event_blob_sha": "27873899a97edc0b160f75058ab3dbcfaa97eb7e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b67efdf9d96028d26a66/thumbnail.png",
+  "image_sha256": "5a503736d889acc329c5e603876d23f1e88b5cb5358819c42a3023a6c8971b05",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "27873899a97edc0b160f75058ab3dbcfaa97eb7e",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "12:22 JST 時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b67efdf9d96028d26a66/source.html",
+        "url": "https://basuke-matome.jp/article-games-20261205.html",
+        "usage": "本文の根拠は固定HTML/TXTのみ。HTMLのgit blob形式SHA-1をローカル計算し指定SHAと一致確認。外部の当日成績は使わない。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b67efdf9d96028d26a66/source.txt",
+        "usage": "見出しは12/05試合結果（公式記録の確定待ち）。2026-12-05 12:22 JST時点。当日EFF・最高の手札は公式記録確定待ち。今季平均表の選手を当日の出場・成績と扱わない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "usage": "黒×ライムのインク画、目視検品、修正1回まで。本人の最新依頼に従い、実在選手を描き、ready・外部送信・公開は行わない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで目視確認。色・太い日本語・ブラシ表現のみ参照。人物・氏名・得点等は持ち越さない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://hiroshimadragonflies.com/team/players/detail/id=21083?PlayerID=5100000055",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120511/files/user/roster/721/2026-27/5100000055_01.jpg",
+        "usage": "公式選手プロフィール写真をダウンロードしてview_imageで確認。容姿参照のみ。写真そのもの、ロゴ、スポンサー文字、背番号は生成画像へ使用しない。"
+      },
+      {
+        "type": "workflow_context",
+        "url": "https://app.notion.com/p/3fea07aafd1281bba76cd2e781ec5953",
+        "usage": "案件の正本を読取。スタイルと担当範囲の文脈のみ確認。記事本文の根拠として使用せず、今回の外部送信禁止に従い更新なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "クリストファー・スミス",
+        "selection": "ランダム",
+        "selection_reason": "記事は複数リーグの試合状態と登録選手の今季平均一覧で、特定選手が主役ではないため。",
+        "selection_pool": "固定source.htmlの今季平均表に名前が掲載された30選手（本文での順序）",
+        "selection_method": "Python random.Random('b67efdf9d96028d26a66').choice(names)。namesは固定HTMLの<td><strong>...</strong>から抽出。",
+        "reference_source": "広島ドラゴンフライズ公式選手プロフィール",
+        "reference_url": "https://hiroshimadragonflies.com/team/players/detail/id=21083?PlayerID=5100000055",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120511/files/user/roster/721/2026-27/5100000055_01.jpg",
+        "observed_appearance": "頭皮に沿って後方へ編んだコーンロウ、やや縦長の卵形の輪郭、短い口ひげとあご・顎線のひげ、濃い目、幅のある鼻、厚みのある唇、広い肩。右腕に黒いスリーブ。生成画像で髪・輪郭・目鼻・ひげを照合した。",
+        "illustration": "1人の低い姿勢のドリブル。特定試合の再現ではない。",
+        "image_claims": "名前・所属・背番号・出場・得点・成績・活躍の文字なし。「イラスト（AI生成）」「イメージ」と表示。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese editorial basketball thumbnail, landscape 16:9, 1536x864 or larger, PNG. This is for バスケまとめ article dated 2026-12-05. The frozen article contains no confirmed game results: all official records await confirmation as of 12:22 JST. Never imply this player's participation, results or heroics.\n\nDESIGN: approved black-and-lime ink illustration style. Nearly black background #151A18, vivid lime #CCF43B, warm off-white text. Bold expressive hand-drawn ink strokes, dry brush texture, restrained speckles, clean editorial hierarchy, very few elements. CLEARLY DRAWN illustration, not photography or photorealistic art. Use fresh composition: player on LEFT 43%, typography on RIGHT 54%, quiet footer. Strong diagonal brush streaks lead from lower-left toward upper center. Thin suggested court stroke only, no arena or extra people.\n\nREAL SUBJECT: one and only one real player, Christopher Smith (クリストファー・スミス) of Hiroshima, selected randomly from named players in the article, not its star. Base recognizable appearance on the official profile visually inspected: https://hiroshimadragonflies.com/team/players/detail/id=21083?PlayerID=5100000055 ; portrait https://bleague.bl.kuroco-img.app/v=2026120511/files/user/roster/721/2026-27/5100000055_01.jpg . Black male adult, athletic broad shoulders, oval slightly long face, dark cornrow braids tightly parted and swept back close to scalp, short closely trimmed mustache joined to a neat short goatee/beard around chin and jaw, dark eyes, straight broad nose, full lips, focused expression. Preserve these specific features. He wears a plain black/off-white basketball uniform with NO letters, NO number, NO emblem, NO sponsor, and black compression sleeve on his right arm. Subtle arm tattoos rendered as abstract ink textures, not text.\nPOSE: dynamic low attacking dribble in three-quarter view, body leaning diagonally forward, bent knees, head up, face large and readable; right hand resting naturally on the upper side of a single orange basketball low at his side, left forearm bent naturally for balance. Ball entirely inside frame and visibly controlled by player, not a separate icon. Both hands and ball fully visible. Anatomically coherent fingers, arms, joints. No opponent, no fictional extra player. This is an imagined basketball movement, NOT the recreation of any actual game.\n\nEXACT TEXT only, all crisply readable Japanese bold gothic type:\nSmall upper-right brand: 「バスケまとめ」\nDate beneath brand: 「2026.12.05」\nMain huge off-white headline: 「試合結果」\nProminent lime secondary headline in two lines: 「公式記録の」 then 「確定待ち」\nSmaller supporting line: 「12:22 JST 時点」\nBottom footer, clearly legible with generous margin: 「イラスト（AI生成）」 then a separate 「イメージ」\nUse the exact characters, no quotation marks printed. Do not add the player's name, team name, scores, rankings, stats, jersey number or any performance wording. No B.LEAGUE logo, team logo, manufacturer logo, sponsor lettering, official photo pixels or watermark.\nKeep headline and footer unobstructed. Minimum 4% outer margins around ALL text, hands, face, ball. Fully coherent beautiful ink portrait, clear Japanese typography, restrained finish.\n\nONE ALLOWED CORRECTION\nEdit the supplied thumbnail with ONE targeted layout correction only. Preserve every Japanese text string exactly, all typography, text placement, colors, black/lime ink illustration style, the single real player's recognizable cornrow hairstyle and face, uniform without branding, and anatomical coherent hands. The bottom of the orange basketball is currently cut off. Scale the complete player-and-ball group to about 88% of its current size, anchored in the LEFT half and move it upward slightly so the entire round basketball is visible, with at least 45 pixels of background margin below and left of the ball. Keep both hands completely visible and maintain the natural contact of his right hand on the ball. Keep face readable, no head cropping. The bottom of legs may extend out of frame naturally, but the ball and hands must never be cropped. Do not change or add any text, do not invent a second player, do not add logos, names or numbers. Keep the same 16:9 canvas and resolution. Required exact text remains: バスケまとめ / 2026.12.05 / 試合結果 / 公式記録の / 確定待ち / 12:22 JST 時点 / イラスト（AI生成） / イメージ.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回＋配置修正1回。最終候補 exec-8b7a9519-7df9-46cf-b124-890e85eb5135.png を採用。初稿はボール下端の見切れにより不採用。最終画像を実際に目視し、文字・留保・容姿・両手とボール・AI表記を確認。API/CLI生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:44:00.424676+00:00",
+  "publication_approved": false
+}
