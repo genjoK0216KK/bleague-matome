@@ -1,0 +1,100 @@
+{
+  "id": "28098dddab68181b6e1e",
+  "article_path": "article-games-20261021.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261021.html",
+  "source_commit": "",
+  "source_blob_sha": "07aa691c99890d8193f0d2c080d506f7878e110b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5d5507ec18665794410cfb32ab6f66e7013cf765726290b8e806bdb1f58ebe85",
+  "last_observed_blob_sha": "07aa691c99890d8193f0d2c080d506f7878e110b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28098dddab68181b6e1e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28098dddab68181b6e1e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:10:01.173776+00:00",
+  "creation_event_id": "bdf0a0b59a2ec1635fa2",
+  "event_blob_sha": "cd29d2dbadd2dc2b36c0f2d22150d13cecbab672",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/28098dddab68181b6e1e/thumbnail.png",
+  "image_sha256": "3fc3313c9116e7d1941e076e8b79e7024e09dd19e51b62058d673a1894345a34",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "07aa691c99890d8193f0d2c080d506f7878e110b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.21",
+      "B.PREMIER",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28098dddab68181b6e1e/source.html",
+        "role": "記事内容の固定版根拠。h1、試合日2026.10.21、B.PREMIER試合結果、当日のEFF・ポジション別TOP3を照合。HTMLのblob SHAが指定値と一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28098dddab68181b6e1e/source.txt",
+        "role": "記事本文の固定版根拠。公式記録確定後の当日集計であり今季平均や予想ではない。公式登録ポジション別で、当日の起用位置は断定しない。公式配信EFFを優先。画像に個人の数値・試合場面の再現・出場や活躍の主張は入れていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。人物選択は今回の本人指示を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "実際にview_imageで確認した承認済みスタイル参照。黒×ライム、太い日本語、インク・ブラシ表現のみ参照。別記事の氏名・数値は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンジェロ・カロイアロ",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手を扱う一覧記事で、一人の主役を特定できないため。固定原稿のEFF表に掲載された11人を重複排除して抽選。",
+        "selection_method": "Python random.Random(int('28098dddab68181b6e1e', 16)).choice(names)。namesはsource.htmlの.game-eff tbody strongをDOM順に取得して重複排除。",
+        "selection_candidates": [
+          "マーク・スミス",
+          "齋藤 拓実",
+          "米須 玲音",
+          "ブライアン・アンゴラ",
+          "キーボン・ハリス",
+          "ドウェイン・エバンス",
+          "アンジェロ・カロイアロ",
+          "ヨーリ・チャイルズ",
+          "ジェイデン・リディ",
+          "ジョシュ・ホーキンソン",
+          "スコット・エサトン"
+        ],
+        "official_profile": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026120512/files/user/roster/699/2026-27/51000269_01.jpg",
+        "inspected_local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28098dddab68181b6e1e/references/angelo-caloiaro-official.jpg",
+        "reference_use": "公式プロフィール写真を実際にview_imageで確認し、髪型・輪郭・ひげ・目鼻の参照に限定。写真の貼付やロゴの転用はしていない。",
+        "observed_features": "短く密な暗色の巻き髪、短いサイド、面長で角のある輪郭、目鼻立ち、短いひげと口ひげ、長い腕と体格をイラストで照合。",
+        "scene": "ボールを両手で持ち、体をひねるパス準備のイメージ。実際の試合の特定場面を再現したものではない。",
+        "no_player_name_or_performance_text": true
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim)\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, wide 16:9 canvas, ideally 1792 x 1008 pixels or larger. Brand: バスケまとめ.\nPrimary request: show the article theme of the fixed 2026-10-21 daily game results and that day's official EFF position rankings. The sole information source for article copy is the supplied fixed article. Do not add game scores, player names, personal stats or result claims.\n\nSTYLE REFERENCE: the previously inspected B-culver-black-lime-v3.png is only a style reference: rich near-black #151A18 background, vivid lime #CCF43B dry brush accents, warm ivory typography, lively hand-drawn ink hatching and expressive brushwork. Do not reuse its player, pose, date, numbers or text. Generate a NEW composition. Clearly a hand-drawn editorial sports illustration, not a photo, photomontage or photorealistic rendering.\n\nSUBJECT / LIKENESS: exactly one REAL basketball player, Angelo Caloiaro (アンジェロ・カロイアロ), randomly selected from the article's player list, as a stylized action illustration. Base the face on the official Kyoto Hannaryz profile photo already viewed in this conversation, https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269 (portrait at https://bleague.bl.kuroco-img.app/v=2026120512/files/user/roster/699/2026-27/51000269_01.jpg). Carefully retain his short, densely curly dark-brown hair with shorter sides, slightly receded temples, long angular face, pronounced cheekbones and squared chin, straight prominent nose, dark eyebrows and deep-set eyes, short dark stubble beard connected to a restrained moustache, visible ears, light olive skin, long athletic lean muscular arms. Do not make him the different player in the style sample. Draw him from scratch; never paste the official photograph into the design.\n\nCOMPOSITION: player on the LEFT 43% of the canvas, shown approximately mid-thigh-up in a dynamic low planted pivot / two-handed pass preparation, torso turning toward the right and focused face visible at three-quarter angle, holding one orange basketball near his left hip with two anatomically natural hands. Both hands and the whole ball clearly visible, no finger errors, no extra limbs. His head, arms, hands and ball all comfortably inside the frame. Plain unbranded ivory basketball uniform with dark/lime trim, no names, numbers, team logos, league logos, sponsor marks, footwear brands, or tattoos invented from nowhere. A sweeping lime dry-brush arc behind the player conveys movement. This is a generic imagined basketball action, NOT a recreation or claim of an actual play in a particular game. No additional people, no opponent, no scoreboard, no arena photograph.\n\nTYPOGRAPHY on the RIGHT 54%: huge bold readable Japanese characters, arranged in a clear editorial hierarchy with ample negative space. Keep all text at least 55px from the edges and avoid overlaps with the player and ball. Set the date modestly, main headline largest, the EFF subhead next, and its qualifier directly below. One coherent small footer strip across the bottom with the AI label and image disclaimer. No tiny clutter, icons or extraneous text. The only visible text must be these exact strings, spelled correctly:\n1. バスケまとめ\n2. 2026.10.21\n3. B.PREMIER\n4. 試合結果\n5. 当日のEFF\n6. ポジション別TOP3\n7. イラスト（AI生成）\n8. イメージ\n\nUse lime for 試合結果, ivory for 当日のEFF and ポジション別TOP3. Make ポジション別TOP3 clearly readable; TOP3 applies to each position, not one overall ranking. Group B.PREMIER with the topic so league scope is clear. The date is the game date, not today's date. Do not imply season averages, predictions, or that the illustrated player was the best performer. No player's name anywhere. No specific player's numbers or statistics. The footer must be legible: イラスト（AI生成）　イメージ. Final is one clean flat image without borders or mockup devices.\n\nSINGLE REVISION PROMPT (verbatim)\nEdit this generated basketball thumbnail exactly once to correct the framing of the illustrated player. Keep the existing 16:9 composition, near-black/lime/ivory palette, expressive ink illustration, every headline, date, league label, qualifier and footer unchanged. All existing text is correct: バスケまとめ / 2026.10.21 / B.PREMIER / 試合結果 / 当日のEFF / ポジション別TOP3 / イラスト（AI生成） / イメージ. Do not add any text.\n\nTargeted correction: Scale down the entire LEFT player-plus-ball group slightly (about 87%), then position it so the highest curls have at least 55 pixels of clear background above them and every leftmost fingertip and the whole ball have at least 55 pixels of clear background on the left (for a roughly 1792x1008 image). Keep the player's face, both natural five-finger hands and whole basketball fully visible. Leave the right-side headline panel exactly where it is; no overlaps. Cropping the lower thighs at the bottom edge is acceptable, but not the head, arms, ball or hands. Preserve the recognizable Angelo Caloiaro facial features and short curly hair; keep his hair compact and close to the official reference, not excessively tall. Plain logo-free, number-free jersey. This remains a clearly drawn imagined pass/pivot action of a real player, no photograph, no additional people. Output one finished PNG in 16:9, at least 1792px wide.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初回画像は頭髪と左側の指先が端に近かったため、人物とボールを縮小して余白を確保。",
+      "initial_output": "/Users/genjo/.codex/generated_images/01a24443-f8cd-7c61-9702-eb476a4d5c09/exec-da66046e-37bc-4f2f-91e0-7896fec7882f.png",
+      "accepted_output": "/Users/genjo/.codex/generated_images/01a24443-f8cd-7c61-9702-eb476a4d5c09/exec-f42cbc2d-a5b1-4cd7-85e6-83640345d0bd.png",
+      "qa_method": "生成された修正版の実画像を目視。全テキスト・日付・リーグとポジション別の限定・顔の特徴・両手とボールの形と見切れ・AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:37:10.451817+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,88 @@
+{
+  "id": "321a4cc891401c328274",
+  "article_path": "article-daily-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "fba1cfc383559d32f35fdc0a1c5045ed012a7e02",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "db457e632acb1472afe9d2dc80727b68e4bee6042b44ab66e6a865b63d6d72d3",
+  "last_observed_blob_sha": "fba1cfc383559d32f35fdc0a1c5045ed012a7e02",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/321a4cc891401c328274/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/321a4cc891401c328274/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:27:45.016684+00:00",
+  "creation_event_id": "2aec40b41fe0de763aa9",
+  "event_blob_sha": "fba1cfc383559d32f35fdc0a1c5045ed012a7e02",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/321a4cc891401c328274/thumbnail.png",
+  "image_sha256": "211e4234f38fb5ccb0e904e6787ebdb93174c462652a0020e66b7032da094b1e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "fba1cfc383559d32f35fdc0a1c5045ed012a7e02",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "千葉J vs 茨城",
+      "試合前",
+      "予測",
+      "ネイトと契約解除",
+      "出場選手は未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/321a4cc891401c328274/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+        "note": "本文の根拠は指定の固定HTMLとTXTだけ。ローカルでblob SHAを算出し指定値との一致を確認。記事URLの現行本文や関連記事は根拠にしていない。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/321a4cc891401c328274/source.txt",
+        "support": [
+          "試合前予測／独自分析",
+          "千葉J vs 茨城",
+          "2026.12.05",
+          "ネイト・ウィリアムズと契約解除",
+          "5日の試合に誰が出るかは未確認"
+        ],
+        "qualifier_review": "試合前予測、出場選手は未確認、契約解除の表示を画像上で確認。勝敗・得点・出場・実際の場面を断定しない。"
+      },
+      {
+        "role": "制作手順",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "承認済みスタイル参照",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで確認。黒×ライム、太い日本語、手描きインク・ブラシを参照。参照元の名前・成績・日付は転用していない。白地案Aは指定フォルダに存在せず、確認済みの黒地案Bを使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ネイト・ウィリアムズ（Nate Williams）",
+        "selection": "本文の主役",
+        "selection_reason": "契約解除、平均得点、離脱、得点源の穴が複数段落で最も大きく扱われる選手として選定。",
+        "source": "千葉ジェッツ公式・選手プロフィール写真（契約解除のお知らせ内）",
+        "url": "https://chibajets.jp/news/detail/id=27613",
+        "image_url": "https://chibajets.bl.kuroco-img.app/v=1794243480/files/user/team/2026-27/19nate-400x500.jpg",
+        "reference_usage": "容姿参照のみ。公式画像をダウンロードしてview_imageで実見し、修正時の顔・髪型参照に使用。写真の貼り付け、ロゴ、スポンサー、背番号の使用なし。本文の事実根拠にはしていない。",
+        "observed_features": "短く密な黒い丸形の髪、長めの卵形の輪郭、落ち着いた目、鼻筋、薄い口ひげ、小さな顎ひげ。",
+        "qa_review": "初稿の長いカールと頭上余白を1回修正。最終画像で短髪、輪郭、目鼻、口元を公式写真と比較し確認。顔・手・ボールの見切れなし、手指は自然。",
+        "scene": "ロゴのない汎用ユニフォームでドライブするプレー姿のイラスト。契約解除した選手についての記事を表す象徴的イメージで、12/5の出場や実際の試合場面の再現を意味しない。"
+      }
+    ],
+    "prompt": "【初回生成で実際に使用したプロンプト】\nUse case: illustration-story\nCreate ONE finished Japanese basketball editorial thumbnail, landscape approximately 16:9, ideally 1600x900 or larger. It is an AI-generated illustration, never a photograph.\n\nVisual references already inspected in this conversation:\n- Style reference: the approved black and lime basketball thumbnail showing Culver. Use ONLY its black #151A18, lime #CCF43B, off-white typography, bold ink and dry-brush illustration language, high contrast and restrained elements. Do NOT reuse its subject, statistics, date, wording, pose or team.\n- Identity reference: the official Chiba Jets portrait of real player Nate Williams (ネイト・ウィリアムズ), from https://chibajets.bl.kuroco-img.app/v=1794243480/files/user/team/2026-27/19nate-400x500.jpg . This is a likeness reference only. Do NOT paste or reproduce the photograph, uniform logos, sponsors, team wordmarks, or number.\n\nSubject: One real player, Nate Williams, recognizable stylized likeness to the inspected official portrait: young adult Black man, very short dense black curls forming a neat slightly high rounded top with close sides, longish oval/angular face and defined cheekbones, deep-set almond eyes and strong level brows, medium broad nose, thin moustache and short neat chin goatee, long neck and athletic powerful shoulders. Preserve these distinguishing facial features with crisp ink lines and readable facial planes. He is the main named player in the supplied article, which discusses his contract termination. The illustration is symbolic, NOT his participation in the upcoming game.\n\nComposition: Big concise Japanese headline on the left 56 percent, one dynamic three-quarter action illustration on the right 44 percent. Nate leans forward and across in a strong driving basketball pose, controlling an orange basketball low near his hip with one anatomically natural hand, other arm bent for balance. Head, face, hands and entire ball must be visible with comfortable margins. No hoop, opponent or specific arena. A simple diagonal lime dry brush and a few speed strokes imply movement. Different pose from the reference shooting portrait. Jersey and shorts are generic unbranded dark/ivory with subtle lime trim, completely plain: no letters, numbers, emblems, sponsor text or logos. Monochrome ink skin shading, not realistic photography.\n\nTypography: Bold heavy Japanese sans serif, excellent legibility. White team matchup and lime oversized two-line forecast heading. Keep the text separate from the player, no overlapping his face or hands. 60px safe margins all around. Tiny textures must not interfere with text. Treat the following as the COMPLETE allowed visible text; reproduce every string accurately, with no additional score, player statistic, date or name:\nTop small: 「バスケまとめ」\nDate beneath: 「2026.12.05」\nLeft prominent single line: 「千葉J vs 茨城」\nLargest headline in two lines: 「試合前」「予測」\nBelow main headline, a modest off-white line: 「ネイトと契約解除」\nSmaller clear qualifier beneath: 「出場選手は未確認」\nBottom full-width footer in readable off-white: 「イラスト（AI生成）｜イメージ」\n\nEditorial constraints from the fixed article: This is an independent PRE-GAME prediction, NOT a result or confirmed lineup. Nate's contract has been terminated. No assertion of playing, scoring, returning or starring in this match. No scores or stats. No recreation of an actual game scene. No official team or league logo, no photographic assets, no watermark other than the required AI illustration label. The player must not be fictional. Produce one polished final thumbnail only.\n\n【1回の修正で実際に使用したプロンプト】\nEdit the first image, the already-created black/lime Japanese basketball thumbnail. The second image is the official photo of the intended real player, Nate Williams (ネイト・ウィリアムズ), and is a FACE/HAIR REFERENCE ONLY. Do not paste the photo or use photographic texture, team logos, lettering, sponsors or jersey number.\n\nMake ONLY this targeted correction to the illustrated player:\n- Replace the current overly long textured curls and generic face with a faithful HAND-DRAWN INK likeness of the man in the SECOND image. His hair is a very short dense close-cropped black afro, neatly rounded and compact, with short sides. NO long ringlets, dreadlocks, loose spikes, high fluffy curls or fade under tall curls.\n- Match the official portrait's calm almond/deep-set eye shape, evenly shaped brows, long oval face, relatively narrow chin, broad straight nose, thin understated moustache and small close-trimmed goatee. His jawline facial hair is very faint, not the prominent beard in the first image. Preserve his natural Black facial features. Keep the face clearly illustrated in the existing black/off-white ink brush treatment, NOT photorealistic.\n- Adjust only head scale/placement enough that ALL hair has at least 35-45 pixels of background above it and the complete head fits comfortably. Keep the neck connection anatomically coherent.\nKeep exactly the same driving pose, ball, hands, generic unbranded jersey, all background brushwork, 16:9 aspect ratio, high resolution, overall layout, palette, and ALL Japanese text unchanged and readable. All text to preserve: バスケまとめ / 2026.12.05 / 千葉J vs 茨城 / 試合前 / 予測 / ネイトと契約解除 / 出場選手は未確認 / イラスト（AI生成）｜イメージ .\nNo other edits. This is a symbolic illustration of the player discussed as having his contract terminated, never a scene from or an assertion of participation in the upcoming game.",
+    "generator": "内蔵 image_gen.imagegen（functions tools.image_gen__imagegen）。初回1回、容姿・頭上余白の修正1回。最終候補を実見検品済み。API・CLIによる画像生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:31:05.520428+00:00",
+  "publication_approved": false
+}

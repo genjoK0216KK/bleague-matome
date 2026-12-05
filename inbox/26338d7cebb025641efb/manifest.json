@@ -1,0 +1,117 @@
+{
+  "id": "26338d7cebb025641efb",
+  "article_path": "article-daily-20261024.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261024.html",
+  "source_commit": "",
+  "source_blob_sha": "d977769c462f7dd313123f261c5d2ed76eb4b014",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a836adb397c541628dfab392cea1d7187e34b3c086eb7d9526d399263269f390",
+  "last_observed_blob_sha": "d977769c462f7dd313123f261c5d2ed76eb4b014",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26338d7cebb025641efb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26338d7cebb025641efb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:10:00.416125+00:00",
+  "creation_event_id": "1125f27e3e02b9d9a3b6",
+  "event_blob_sha": "829921255cbec6b6bc1a9418f50cd19d2bcc5519",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/26338d7cebb025641efb/thumbnail.png",
+  "image_sha256": "9802a63b5105bdc7af5b2a2644112fd2c28d6a43798c262dbd0bd53b1ba88ed4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d977769c462f7dd313123f261c5d2ed76eb4b014",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.24｜全国20試合",
+      "注目3カード",
+      "を比較",
+      "今季平均EFFをもとに独自分析",
+      "10/24未明のデータ／出場・勝敗は保証しません",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26338d7cebb025641efb/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261024.html",
+        "role": "記事内容の根拠。HTMLのblob SHAをgitを使用せず計算し指定値と一致確認。",
+        "supported_content": [
+          "2026年10月24日",
+          "全国20試合（訂正後）",
+          "独自に選んだ3カードの比較",
+          "今季平均EFFに基づく独自分析"
+        ]
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26338d7cebb025641efb/source.txt",
+        "role": "記事内容の根拠。本文の留保を確認。",
+        "qualifiers_preserved": [
+          "今季平均EFFは10/24未明取得時点の値",
+          "出場・勝敗を保証しない",
+          "個人の当日出場時間・成績は未確認",
+          "試合後スコアは間接確認で、川崎—仙台は確定表示未確認"
+        ],
+        "treatment": "未確定スコア・勝敗・個人の活躍を画像に記載せず、取得時点と非保証を明記。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。人物選択は今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで実見。黒×ライム、太字日本語、インク・ブラシの画風のみ参照。選手名や成績は転用しない。",
+        "note": "もう一方のA-faison-ivory-v3.pngは指定フォルダに存在しなかったため不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コフィ・コーバーン",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある全10選手からPython secrets.choiceで等確率に1人選択。複数カードの比較記事で単独の主役に絞れないため。",
+        "candidate_names": [
+          "コフィ・コーバーン",
+          "ドウェイン・エバンス",
+          "ジャレット・カルバー",
+          "キヨンテ・ジョンソン",
+          "マーク・スミス",
+          "ラポラス・アイヴァナーカス",
+          "トレイ・ボイド",
+          "レイナルド・ガルシア",
+          "サム・ティミンズ",
+          "ジョーダン・ジャイルズ"
+        ],
+        "official_source": "https://hiroshimadragonflies.com/news/detail/id=20829",
+        "official_image_url": "https://hiroshimadragonflies.bl.kuroco-img.app/v=1747546165/files/user/%E3%82%B3%E3%83%95%E3%82%A3%E3%83%BB%E3%82%B3%E3%83%BC%E3%83%8F%E3%82%99%E3%83%BC%E3%83%B3_%E5%AE%A3%E6%9D%90%E5%86%99%E7%9C%9F.jpg",
+        "reference_inspected": true,
+        "appearance_notes": "公式宣材写真をview_imageで実見。短い黒髪、広い額、幅のある輪郭と鼻、厚い唇、薄い口ひげと顎ひげ、太い首と肩・腕を確認。生成イラストでも対応する特徴を目視確認。",
+        "usage": "公式写真は容姿の確認のみに使用し、完成画像への貼付はなし。無地のユニフォーム。氏名、背番号、個人成績、当日の出場・活躍は画像に記載なし。ポーズはリバウンドをつかむイメージで実試合の再現ではない。"
+      }
+    ],
+    "prompt": "Create ONE finished Japanese basketball editorial thumbnail, landscape approximately 16:9, target 1920x1080 PNG. This is a new artwork, not a recreation of a real match.\n\nART DIRECTION: Match the approved black-and-lime ink illustration seen earlier in this conversation: near-black #151A18 background, electric lime #CCF43B broad dry-brush diagonal marks, warm off-white typography, minimal orange accent only on the basketball. Bold Japanese gothic type, strong hierarchy, few elements, handmade brush/ink strokes and hatching, graphic print aesthetic. Definitely an illustration, never photorealistic. Do not copy the reference's player identity, names, score or old date.\n\nSUBJECT: Exactly one REAL athlete, Kofi Cockburn / コフィ・コーバーン, selected at random from this article's named players. His official Hiroshima Dragonflies headshot was visually checked: short close-cropped upright textured black hair with gently tapered sides, high forehead, broad square-oval face, broad nose, dark eyes, thick lips, a thin mustache and distinct short chin goatee (not a full beard), exceptionally powerful thick neck, very broad shoulders and massive upper arms. Preserve recognizable facial likeness and this powerful build. Dark skin rendered in expressive warm gray / ivory / black ink hatching. Use the official portrait visible earlier only as an appearance reference; do NOT paste or reproduce the photograph. He wears a plain light basketball jersey, absolutely no logos, no sponsors, no words, no numbers. No invented second athlete.\n\nSCENE AND LAYOUT: Text on the left 58%, athlete on right 42%, dynamically twisting three-quarter torso in midair, securing an orange basketball with TWO hands just above and to the right of his head after a rebound. Face unobstructed, both hands anatomically correct, natural grips, connected arms, head and ball fully within canvas. His raised arms and powerful diagonal torso contrast with the stable text. Lower body may fade into ink at the bottom; no accidental hand, ball, or head clipping. This is a symbolic basketball action image, not a specific historical play. No arena, scoreboard, crowd or opponent. Lime brush stroke sweeps behind him; controlled grit, ample clean negative space behind text.\n\nTEXT: Render ONLY the exact following Japanese copy, no other words or numbers:\nSmall brand top left: \"バスケまとめ\"\nDate and schedule kicker: \"2026.10.24｜全国20試合\"\nHuge main headline (two lines): \"注目3カード\" / \"を比較\"\nMedium subline below headline: \"今季平均EFFをもとに独自分析\"\nSmall legible qualifier along lower left above footer: \"10/24未明のデータ／出場・勝敗は保証しません\"\nFooter bottom left: \"イラスト（AI生成）／イメージ\"\nMake the numeral 3 a strong lime emphasis within the main headline, other main text off-white. All text must be correct, sharply legible and not cut off, with comfortable safe margins (at least 4% on every edge). Footnote and AI disclosure large enough to read at output size. Do not put the athlete's name, individual statistics, performance claims or jersey number anywhere.\n\nCONTENT GUARANTEES: The article is a comparison of three selected cards within a 20-game day, using season-average EFF with uncertainty. It is not an assertion of confirmed participation, a result, a win or a particular player's performance. Do not add scores, victory claims, official symbols, team logos, league logos, trademarks, watermarks, extra people, extra digits, extra limbs or photographic cutouts. Keep the AI illustration and image disclaimer visible. Deliver just one polished thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a24441-647d-7483-a1a9-e4f72caf319b/exec-473b5a26-5087-48e6-a1bc-5541faf49981.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26338d7cebb025641efb/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9802a63b5105bdc7af5b2a2644112fd2c28d6a43798c262dbd0bd53b1ba88ed4",
+      "qa_method": "生成ツールの画像表示と保存済み画像のview_imageによる目視検品。PNGヘッダから寸法確認。文字・日付・20試合・3カード、留保、本人の顔の特徴、両手の形、頭・ボール・文字の見切れ、AI表記を確認。下半身と右肘側のフレーム外へのトリミングは構図上のもので、顔・両手・ボール・文字は画内。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:33:54.808013+00:00",
+  "publication_approved": false
+}
