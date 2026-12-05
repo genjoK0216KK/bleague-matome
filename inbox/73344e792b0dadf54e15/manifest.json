@@ -1,0 +1,121 @@
+{
+  "id": "73344e792b0dadf54e15",
+  "article_path": "article-daily-20261023.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261023.html",
+  "source_commit": "",
+  "source_blob_sha": "69f0a3501e56dc28eca0d277759cc34ffa54dc1c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a422e717644ded952c632a63834a3342ff2f9028f680acf33c70584c1338e5d9",
+  "last_observed_blob_sha": "69f0a3501e56dc28eca0d277759cc34ffa54dc1c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73344e792b0dadf54e15/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73344e792b0dadf54e15/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:09:59.656351+00:00",
+  "creation_event_id": "e35860f28f773e2af026",
+  "event_blob_sha": "986f3fa937cf730a7223439df200934f38aeff28",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/73344e792b0dadf54e15/thumbnail.png",
+  "image_sha256": "1c33b4367f7fd1f40f18a9e39cc906629e878b1dc5c0aa5e90637965a8b1f97d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "69f0a3501e56dc28eca0d277759cc34ffa54dc1c",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.23",
+      "八王子 vs 東京U",
+      "GAME2",
+      "独自プレビュー",
+      "19:05開始予定｜町田市立総合体育館",
+      "GAME1 結果未確認",
+      "記事作成時点",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73344e792b0dadf54e15/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261023.html",
+        "role": "本文の根拠。記事の日付・対戦・GAME2・開始予定時刻・会場・独自プレビュー・GAME1結果未確認。HTML blob SHAを読取バイトから計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73344e792b0dadf54e15/source.txt",
+        "role": "本文の根拠。HTMLと照合。記事作成時点は2026-10-23 19:04頃。現時点での結果確認を意味しない。未採用の78-75、順位・出場・個人成績・観戦企画は画像に使用しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで実見。黒×ライム、インク・ブラシ、太い見出しのみ参照。元画像の選手・名前・成績は流用しない。白地参照A-faison-ivory-v3.pngは指定先に存在せず未使用。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=749&tab=2",
+        "role": "本文に登場する八王子の現役選手候補確認のみ。記事本文・試合結果の根拠には使わない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://trains.co.jp/team/players/detail/id=18985?PlayerID=15855",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120512/files/user/roster/749/2026-27/15855_01.jpg",
+        "role": "神里和の容姿確認のみ。写真をダウンロードしview_imageで実見。人物の参照として修正時に内蔵画像生成へ渡した。完成画像に写真やロゴを転載・貼り付けていない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=15855",
+        "role": "選手名と2026-27八王子所属の確認のみ。記事本文や出場・活躍の根拠には使用しない。"
+      }
+    ],
+    "person_reference": {
+      "name": "神里 和",
+      "romanized_name": "Nagomu Kamizato",
+      "team": "東京八王子ビートレインズ",
+      "selection": "ランダム",
+      "selection_reason": "本文に選手名がなくチームの対戦プレビューが中心。本文の主カードに登場する八王子の現役選手から1名を無作為に選定。",
+      "selection_method": "Python random.Random('73344e792b0dadf54e15').choice(pool)。以下の公式ロスター掲載順を候補集合とした再現可能な抽選。",
+      "selection_pool": [
+        "リース・ヴァーグ",
+        "髙岡 圭汰朗",
+        "ジャグシャーンビル・ジャワール",
+        "平 凌輝",
+        "宮本 龍世",
+        "山本 楓己",
+        "タレン・サリバン",
+        "松村 竜吾",
+        "石橋 永遠",
+        "ネイサン・ラシェフスキー",
+        "工藤 貴哉",
+        "クベマ スティーブ",
+        "神里 和",
+        "大金 広弥"
+      ],
+      "reference_url": "https://trains.co.jp/team/players/detail/id=18985?PlayerID=15855",
+      "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120512/files/user/roster/749/2026-27/15855_01.jpg",
+      "observed_features": "暗褐色に明るい筋のある丸い前髪、眉にかかるストレートな束、丸みのある卵形の輪郭、細めの目、まっすぐな鼻、ひげのない顔、コンパクトなガード体格。",
+      "rendering": "低くドリブルしながら切り込む1人のイメージイラスト。実際の試合場面の再現ではなく、出場の確認・予測を意味しない。画像には選手名・背番号・個人成績を入れず、チーム・リーグ・スポンサーのロゴも使用しない。"
+    },
+    "prompt": "INITIAL GENERATION:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1792x1024 or 1920x1080, PNG, at least 1000px wide.\nUse the approved black/lime basketball thumbnail previously shown in this conversation ONLY as visual style reference: near-black #151A18, electric lime #CCF43B, off-white type, expressive hand-ink and dry-brush marks, few bold elements. Do not copy that image's player, name, stats or raised-arm shooting pose.\nSubject: ONE real professional player, Nagomu Kamizato (神里和) from Tokyo Hachioji Bee Trains. Use the official head-and-torso profile photograph already shown in this conversation ONLY to understand his facial appearance. Draw a fresh hand-ink illustration of HIM, not an imaginary generic athlete. His face has a rounded oval outline, softly squared tapered chin, straight nose, dark narrow almond eyes, straight medium eyebrows, clean-shaven lips and chin, straight dark brown hair with light brown highlights, a full rounded textured fringe down near his eyebrows with slightly offset parting, ears partially visible. Compact lean athletic guard physique. Preserve these identifying features while maintaining clearly drawn, non-photographic treatment.\nPose: Dynamic low driving dribble, torso leaning forward and diagonally into the frame, head turned three-quarter toward viewer and eyes focused forward. One anatomically correct hand with 5 fingers over and in contact with a single orange basketball at hip/knee height; the other arm bent naturally. Upper legs and bent knees can be visible. Place the large figure on the RIGHT 42% of the canvas, with his face unobstructed and the ball fully visible. Use an unbranded plain basketball jersey and shorts rendered mostly ivory/black with a small muted-red accent. Absolutely no letters, names, numbers, crests, team or league logos, or sponsor marks on clothing or ball. No additional people or silhouettes. Do NOT reproduce or paste the official photograph. This is a conceptual playing illustration, NOT a claim that he appeared in this match or that this action happened.\nComposition: Main copy on LEFT 55-58%, massive bold legible Japanese sans type; negative space between text and player. Lime brush slashes behind the player and a short underline accent. All text inside safe margins of at least 65 pixels; no clipping. Restrained ink texture so the face and text remain clear. Different pose from the style reference.\nRender ONLY these exact Japanese text blocks, no other words or numbers:\nSmall top-left brand: 「バスケまとめ」\nSmall date under brand: 「2026.10.23」\nLarge team matchup: 「八王子 vs 東京U」\nLargest lime headline: 「GAME2」\nBold white subheadline: 「独自プレビュー」\nSupporting line: 「19:05開始予定｜町田市立総合体育館」\nClear readable lower-left status box: 「GAME1 結果未確認」\nSmaller note directly under status: 「記事作成時点」\nBottom-left footer, readable and unclipped: 「イラスト（AI生成）　イメージ」\nThe schedule is a plan according to the fixed article, never label it a confirmed played game. Do not add scores, rankings, victory claims, player names, individual stats, attendance claims, injury claims, sponsors or ticket prices. The unconfirmed GAME1 result qualifier and independent-preview wording are essential. Ensure Japanese characters are correct, especially 「独自」「結果未確認」「町田市立総合体育館」「イラスト（AI生成）」.\nOverall: polished editorial sports illustration, energetic, bold, readable at thumbnail size. No photo look, no realistic photo compositing, no collage of reference photos.\n\nONE PERMITTED REVISION:\nEdit the FIRST supplied image (the black/lime Japanese basketball thumbnail). The SECOND supplied image is the official profile photo of Nagomu Kamizato, identity reference ONLY, never to be pasted or copied as a photo.\nMake this single final correction pass:\n1. Correct framing: scale the entire drawn player WITH his basketball down about 13%, keep him in the right-hand area and preserve his dynamic low dribble pose. Keep the top of his hair at least 45px below the top canvas edge. Keep the complete ball at least 45px ABOVE the bottom edge. Keep both entire hands within the frame and leave clear separation between his leftmost hand and the nearby copy. Only his lower thighs may naturally run off the bottom; no head, finger, or ball clipping.\n2. Refine the drawn facial likeness using the official portrait: slightly rounder oval cheeks and softer jaw/chin, straighter smaller dark eyes, natural short full brown fringe with highlights and straighter rounded cap shape, no huge windswept hairstyle. The official photo shows a clean-shaven face and a compact lean guard, not a bulky manga hero. Preserve ink illustration style, no photorealism. Remove generic-anime exaggeration.\nEverything else MUST be preserved: landscape 16:9 dimensions, near-black #151A18 and lime #CCF43B, existing brushwork style, unchanged placement and exact spelling of ALL current Japanese copy, no additional text, no names, no scores, no logos, no jersey lettering or numbers. Preserve the unbranded clothing, one orange basketball, realistic arm and hand anatomy with exactly five fingers per hand (natural occlusion allowed), and no extra players.\nExact text must remain:\nバスケまとめ\n2026.10.23\n八王子 vs 東京U\nGAME2\n独自プレビュー\n19:05開始予定｜町田市立総合体育館\nGAME1 結果未確認\n記事作成時点\nイラスト（AI生成）　イメージ\nThis is an imagined playing illustration; no claim this action occurred in the actual game. Deliver one corrected PNG thumbnail only, at least 1000px wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_candidate_path": "/Users/genjo/.codex/generated_images/01a2443a-5305-7012-bfa5-3968a8cbffbd/exec-f99348a1-9d3d-415f-99bf-2e59fd7a7809.png",
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "inspection": {
+        "initial": "文字と留保は合格。頭頂部とボールの見切れを検出したため不採用。",
+        "final": "修正版の実画像を目視。全掲載文字と数値を固定原稿に照合。独自プレビュー・開始予定・GAME1結果未確認・記事作成時点の留保がある。公式写真と髪型・輪郭・目鼻・ひげなしを比較。頭頂部・両手・ボールは画面内、5指の自然な重なり、顔と文字の重なりなし。下腿の構図上の見切れのみ。AI生成とイメージの注記を実見。写真風・ロゴ・スポンサー・選手名・成績なし。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:27:30.525312+00:00",
+  "publication_approved": false
+}

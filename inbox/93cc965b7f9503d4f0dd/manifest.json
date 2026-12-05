@@ -1,0 +1,83 @@
+{
+  "id": "93cc965b7f9503d4f0dd",
+  "article_path": "article-daily-20261022.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261022.html",
+  "source_commit": "",
+  "source_blob_sha": "56d89cd5c13a4acab9be112f330d7bdb776a3b8c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8b79c8c047ae93c848a8686db75d184c97256b39b97d7020b09967b2fb368158",
+  "last_observed_blob_sha": "56d89cd5c13a4acab9be112f330d7bdb776a3b8c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93cc965b7f9503d4f0dd/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93cc965b7f9503d4f0dd/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:09:58.892195+00:00",
+  "creation_event_id": "fed1ff2205add507530c",
+  "event_blob_sha": "59f4859e99722b94e92cc1880a1bf4ad5d83d205",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/93cc965b7f9503d4f0dd/thumbnail.png",
+  "image_sha256": "9c8e63d98c389883a30e1e0840ca4d41ae78889e97f120fb045e1951faab6c21",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "56d89cd5c13a4acab9be112f330d7bdb776a3b8c",
+    "text_lines": [
+      "4試合を独自プレビュー",
+      "湘南vs山口",
+      "ポジション別",
+      "EFF比較",
+      "試合前の独自分析",
+      "10/14取得データ｜日程に異説・出場未確認",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93cc965b7f9503d4f0dd/source.html",
+        "role": "固定版の本文根拠。blob SHAを実ファイルから計算して指定値との一致を確認。",
+        "article_url": "https://basuke-matome.jp/article-daily-20261022.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93cc965b7f9503d4f0dd/source.txt",
+        "role": "固定版の本文根拠。4試合の独自プレビュー、湘南対山口のポジション別平均EFF比較、10/14取得、開催日表記の食い違い、出場未確認を確認。外部ページから本文事実や成績を補完していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ハイデン・コヴァル（Hayden Koval）",
+        "selection": "本文の主役",
+        "selection_reason": "本文で最も具体的に扱われる湘南対山口の比較のうち、平均EFF24.5とインサイドの影響力が特に取り上げられている選手を選出。画像には選手名や個人成績を掲載していない。",
+        "source": "B.LEAGUE公式 選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=43437",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png",
+        "reference_local_path": "/tmp/basuke-93cc-koval-reference.png",
+        "appearance_confirmed": "公式プロフィール写真をview_imageで目視。短い明るい茶髪の横分け、縦長で角張った輪郭、長く通った鼻、明るい目、ひげのない顔、長い首を参照。生成画像で各特徴を確認。",
+        "depiction": "ボールを両手で確保し体をひねるプレー姿のイメージ。実際の試合場面・出場・活躍を示すものではない。ロゴ・スポンサー文字・公式写真の貼り付けなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / stylized sports editorial illustration.\nEdit the first reference thumbnail into one finished, original Japanese basketball article thumbnail. Use reference 1 ONLY for the approved black-and-lime editorial illustration style; completely replace its text, player, layout details and basketball action. Reference 2 is the OFFICIAL appearance reference for the real player Hayden Koval (ハイデン・コヴァル); use it only for likeness, never paste any part of the photo.\nOutput: one opaque PNG, landscape 16:9, ideally 1600x900 or larger. At least 1000 pixels wide.\n\nArticle content basis (fixed supplied manuscript only): a pregame independent preview of four games, with the most detailed section comparing Shonan vs Yamaguchi by position using season-average EFF collected on October 14. The game date has conflicting listings and player participation is unconfirmed. No result, winner, confirmed appearance, live stat or exact game moment may be asserted.\n\nSubject: exactly ONE real player, Hayden Koval, depicted in energetic hand-drawn ink and brush illustration, waist-to-thigh-up on the right. He is very tall, slim-athletic with long arms and neck, fair skin, a long angular face, defined jaw and slightly pointed chin, straight long nose, light eyes, short light-brown/dark-blond hair parted to the side with a little wavy volume on top, clean-shaven, no beard or moustache. Preserve these specific likeness cues from reference 2. Face visible in three-quarter view. Show him rotating his torso while securing an orange basketball with both hands at upper chest / shoulder height after an imagined rebound, elbows bent asymmetrically, focused expression. Both hands anatomically believable, natural fingers gripping the ball. This is a generic imagined action, not recreation of a documented play. No other player, silhouettes or crowd.\nClothes: plain off-white basketball jersey and shorts with charcoal shadow brushwork, no words, no jersey numbers, no sponsor, team, league or manufacturer logos. Do not copy reference 2's jersey graphics.\n\nStyle: powerful editorial screenprint / hand-drawn sports manga ink, bold thick contours, visible brush texture and hatching, no photorealism or pasted photo. Near-black #151A18 background, vivid lime #CCF43B brush swash diagonally behind athlete, warm ivory lettering, orange basketball as the only extra color. Minimal elements and abundant readable negative space. Do not retain any text, player identity, score, date, or uniform from reference 1.\nComposition: left approximately 56 percent is typography; player occupies right 44 percent, with clean separation from headline. The face, entire basketball and both hands stay comfortably inside frame. Cropping at mid-thigh is deliberate. Quiet full-width footer band with clear legible qualifying text. Keep all text within a 5% safe margin and never cover it with art.\n\nText, verbatim, with no additional text anywhere:\nTop small white kicker: \"4試合を独自プレビュー\"\nMain heading line 1, large white: \"湘南vs山口\"\nMain heading line 2, medium-large white: \"ポジション別\"\nMain heading line 3, largest bold lime brush lettering: \"EFF比較\"\nBelow headline, clear white subheading: \"試合前の独自分析\"\nFooter qualifier, readable white: \"10/14取得データ｜日程に異説・出場未確認\"\nBottom small but readable white label: \"イラスト（AI生成）　イメージ\"\n\nText must be exact Japanese. Especially preserve \"日程に異説・出場未確認\" so the illustration cannot imply a confirmed appearance or date. No player name, no personal stats, no scoreboard, no winning claim, no team logos. Finish as a polished usable thumbnail, not a mockup, no frame.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "reference_images": [
+        "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "/tmp/basuke-93cc-koval-reference.png"
+      ],
+      "style_reference_note": "承認済み黒×ライムv3を目視し使用。手順書に記載されたA-faison-ivory-v3.pngは当該フォルダに存在せず未使用。",
+      "original_output": "/Users/genjo/.codex/generated_images/01a24437-db38-77f3-ae0b-53da0f97426a/exec-c245d40c-5f6c-46f4-bb1d-4e4187571cb4.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "9c8e63d98c389883a30e1e0840ca4d41ae78889e97f120fb045e1951faab6c21",
+      "inspection": "生成結果を実画像で目視し、全テキスト・数字、日程異説と出場未確認の留保、公式資料に基づく顔の特徴、両手と指、文字と人物の配置・見切れ、AI生成表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:23:22.421732+00:00",
+  "publication_approved": false
+}

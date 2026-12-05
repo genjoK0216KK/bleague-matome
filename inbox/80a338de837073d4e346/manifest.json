@@ -1,0 +1,80 @@
+{
+  "id": "80a338de837073d4e346",
+  "article_path": "article-results-one-next-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "acda4363a026b34e114b4c193906fbf6a9c92387",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2af1341c57446d8a75c981f77dfe290f304e395d46285e41bb5b7bb7f81eea50",
+  "last_observed_blob_sha": "acda4363a026b34e114b4c193906fbf6a9c92387",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/80a338de837073d4e346/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/80a338de837073d4e346/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:09:57.092819+00:00",
+  "creation_event_id": "daf9dad48d10c5710ab3",
+  "event_blob_sha": "acda4363a026b34e114b4c193906fbf6a9c92387",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/80a338de837073d4e346/thumbnail.png",
+  "image_sha256": "6ae2e5140ea5c6436229dbb21577877a19dc58de98cb9462b53ed8ee2fe593ae",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "acda4363a026b34e114b4c193906fbf6a9c92387",
+    "text_lines": [
+      "バスケまとめ",
+      "12/04",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/80a338de837073d4e346/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261204.html"
+      },
+      {
+        "role": "本文の唯一の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/80a338de837073d4e346/source.txt",
+        "qualifiers": "2026.12.04の試合結果と当日・リーグ別・ポジション別の公式EFF TOP3。今季平均や予想とは別。兼任ポジションと同順位があり、当日の起用位置は断定しない。画像では個人成績・試合スコア・カード得点を表示せず、これらの留保に反する主張を追加していない。"
+      },
+      {
+        "role": "承認済みスタイル参照（view_imageで確認）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png"
+      },
+      {
+        "role": "人物の容姿確認専用・本文や成績の根拠には不使用",
+        "url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577"
+      },
+      {
+        "role": "公式プロフィール写真・view_imageで容姿確認のみ、完成画像に貼り込みなし",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120421/files/user/roster/2488/2026-27/12577_01.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "馬場 雄大",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手のランキング記事で単独の主役を絞れないため、固定HTMLの当日EFF表に掲載された重複除去済み23人から選出。",
+        "selection_method": "Python random.Random('80a338de837073d4e346').choice(本文の当日EFF表にある選手名23人・出現順・重複除去)",
+        "reference_source": "長崎ヴェルカ公式 選手プロフィール",
+        "reference_url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120421/files/user/roster/2488/2026-27/12577_01.jpg",
+        "visual_observation": "黒い短髪でトップを横へ流す髪型、長めの輪郭と顎、眉・細めの目・鼻筋・唇、ひげなしを公式写真で確認。完成画像を目視し、同特徴を保ったインク画と確認。",
+        "depiction": "ボールを両手で保持して前進するイメージ。実際の試合の場面の再現ではない。名前・個人成績・出場や活躍の断定なし。無地ユニフォーム、ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, a wide 16:9 PNG, at least 1536 pixels wide (target 1536×864). This is a brand-new artwork.\nStyle references already viewed in this conversation: B-culver-black-lime-v3.png is ONLY the approved visual style reference. Use its charcoal #151A18, electric lime #CCF43B, warm white, rough ink and dry-brush marks, bold Japanese type, sparse high-impact composition. Do not reuse its person, words, dates or scores.\nIdentity reference already viewed: the official Nagasaki Velca portrait of Yudai Baba (馬場雄大), 400×500, dark short side-parted swept hair, longer tousled top, clean-shaven face, elongated oval/angular jaw, fairly straight thick eyebrows, narrow eyes, defined nose, natural medium lips, athletic Japanese male. He must be the one real recognizable athlete depicted, faithfully drawn from that portrait rather than a generic or fictional basketball player. The portrait is solely a likeness reference; redraw everything as a clearly hand-drawn ink illustration, no pasted photographs.\nComposition: left roughly 55 percent holds very bold, beautifully spaced Japanese editorial typography, right roughly 45 percent shows Baba in an energetic three-quarter view driving forward, torso leaning, ball gathered firmly in two anatomically correct hands near the right side of his waist, his face clearly visible at large size, looking toward an off-frame basket. Frame from above his hair to mid-thigh; face, hands and the orange basketball must be completely in frame. His top has no letters, no number, no branding, no logos, no sponsor text: a plain light gray basketball jersey with charcoal shading. The ball is a prop held by the player. Behind him a single upward diagonal electric-lime brush stroke, restrained splatters; no crowd or other people. Strong motion with accurate shoulders, arms, wrists and fingers; no extra limbs.\nExact visible text ONLY (Japanese glyphs must be correct and legible):\nTop left small: 「バスケまとめ」\nBelow it date: 「12/04」\nLargest white headline: 「試合結果」\nLarge lime secondary headline: 「当日のEFF」\nSmaller white subline: 「ポジション別TOP3」\nBottom left clearly readable white annotation: 「イラスト（AI生成）」\nImmediately beside that annotation with clear spacing: 「イメージ」\nKeep all text safely inset at least 5 percent from edges. Hierarchy: 試合結果 biggest, 当日のEFF next, date and TOP3 smaller. No other text anywhere.\nArticle basis: frozen manuscript dated 2026.12.04 is a multi-game results roundup and same-day position-by-position EFF top-three tables. No additional factual claims. This player was randomly chosen from the manuscript's listed players, so DO NOT display his name, team name, personal score, EFF value, playing time, accomplishment, or claim he is the day's top player. This is explicitly an imagined basketball pose, NOT a reconstruction of an actual match moment, basket or highlight.\nConstraints: one real player only; no fictional athletes; no photo-realism; no league or club logos; no official-photo pixels; no jersey lettering; no stats/scores beyond the exact general date and TOP3 text; no cards, charts, tables or decorative badges. Finished premium thumbnail, not a mockup or a contact sheet.\n\nSINGLE PERMITTED REVISION\nEdit this generated thumbnail, making ONLY this layout correction: the top of Yudai Baba's hair is clipped by the top canvas edge. Reduce the player illustration (including his entire body, both hands and the held basketball as one coherent unit) by about 7 percent, anchored near the lower right, so that ALL his hair is inside the frame with a clear dark margin above it, at least 35 pixels. Keep the existing player's recognizable face and all facial features, hair style, pose, anatomy and the two hands exactly the same. Preserve the canvas's approximately 16:9 aspect ratio and high resolution. Do not crop any text. Keep all typography, every Japanese glyph, positions, wording, date, colors, background brush marks, and the exact labels 「イラスト（AI生成）」 and 「イメージ」 unchanged. Keep the plain logo-free jersey and no player name or personal statistics. No new objects, text, people, numbers or logos. This is the sole permitted correction; output exactly one complete finished PNG.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回＋修正1回（頭髪上端の見切れを解消）。API・CLIは不使用。採用ファイル: /Users/genjo/.codex/generated_images/01a24431-c9d6-7f42-b18b-faed30828024/exec-1914f429-3cff-4e5f-963d-167f0ea1f763.png",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:17:17.187391+00:00",
+  "publication_approved": false
+}

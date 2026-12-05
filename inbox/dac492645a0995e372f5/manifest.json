@@ -1,0 +1,98 @@
+{
+  "id": "dac492645a0995e372f5",
+  "article_path": "article-daily-20261021.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261021.html",
+  "source_commit": "",
+  "source_blob_sha": "6ac4f910162892188969bd163d5c540426ae33d6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c1f489de2ec8676ab355e3fcb71897c14d2c5225008a60a909063f64a6bc3cde",
+  "last_observed_blob_sha": "6ac4f910162892188969bd163d5c540426ae33d6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:09:58.129760+00:00",
+  "creation_event_id": "a1705f5b73bcab8efea5",
+  "event_blob_sha": "6b6f945749e7a89a02042916d1727a51a484e886",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/dac492645a0995e372f5/thumbnail.png",
+  "image_sha256": "d9983011dcbca97a577b16157001f54e0ad1295690938017c346ab977a494b94",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6ac4f910162892188969bd163d5c540426ae33d6",
+    "text_lines": [
+      "バスケまとめ",
+      "2028-29 クラブライセンス",
+      "大阪は",
+      "継続審議",
+      "10/28 再審査予定",
+      "2026.10.21記事｜報道をもとに整理",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261021.html",
+        "evidence": "h1、pmeta、lead、大阪エヴェッサの継続審議の節とnote。2028-29ライセンス、大阪は継続審議、10月28日に再審査予定、2026.10.21記事。降格の確定は書かない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/source.txt",
+        "evidence": "固定HTMLと一致する本文を確認。継続審議と再審査予定の留保、報道をもとにした記事であることを反映。本文で名前のある選手は八村塁のみ。関連記事の選手名は候補に含めていない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "evidence": "view_imageで確認。黒#151A18、ライム#CCF43B、太い日本語見出しと手描きインク。既存の選手名や成績は流用していない。"
+      },
+      {
+        "role": "appearance_only",
+        "url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/references/rui-hachimura-official.png",
+        "evidence": "NBA公式プロフィールの画像を取得してview_imageで目視。本文内容や見出しの根拠には使わず、容姿の参照に限る。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村塁（Rui Hachimura）",
+        "selection": "ランダム",
+        "selection_reason": "クラブライセンスが主題で選手の主役を絞れないため、本人指定の選出順に従い本文で名前のある選手から選出。該当候補は八村塁1名。",
+        "reference_source": "NBA公式プロフィール",
+        "reference_url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "reference_image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "reference_local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dac492645a0995e372f5/references/rui-hachimura-official.png",
+        "observed_features": "短く刈った黒い縮毛と短いサイド、広い頬骨、横幅のある鼻、アーモンド形の目、厚めの唇、薄い口ひげと顎・輪郭沿いの短いひげ、肩幅のある体格。",
+        "depiction": "無地の黒・アイボリーの服でドライブする手描きイラスト。実際の試合場面の再現ではない。特定クラブへの所属・出場・成績・活躍を示す文字はなく、氏名・背番号・チーム／リーグ／スポンサーのロゴもない。",
+        "image_labels": [
+          "イラスト（AI生成）",
+          "イメージ"
+        ]
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, PNG, landscape 16:9, ideally 2048 x 1152 pixels. This is a brand-new artwork, not a mockup.\n\nVisual style reference: the approved black-and-lime thumbnail B-culver-black-lime-v3.png seen earlier in this conversation. Use its charcoal #151A18, acid lime #CCF43B, warm ivory, bold Japanese type, expressive hand-drawn ink and dry brush texture, high contrast and restrained elements. Do not copy the previous player's face, name, points, date or score. Keep all text extremely clean and readable.\n\nSubject: ONE real basketball player, Rui Hachimura (八村塁), drawn anew as an unmistakably hand-inked illustration. His official NBA headshot was just shown in the conversation and is the sole facial appearance reference. Preserve the visible short tightly curled black hair with tapered sides, broad cheekbones, wide nose, almond-shaped eyes, full lips, fine mustache, short close beard along jaw and chin, and athletic broad shoulders. No generic invented player. Do not paste the photo, no photorealism. Mostly ivory/gray/black ink rendering with subtle warm skin tones and lime edge accents.\n\nComposition: break from the sample's right-side shooter. Put the player dynamically on the LEFT 40–43% of the frame, leaning forward into a powerful drive, torso twisted slightly, face in clear three-quarter view facing toward the center, eyes focused ahead, one hand controlling an orange basketball near hip height, other arm balancing naturally. Show enough torso, bent knees and leg gesture to communicate motion. Both hands, face and the entire ball must be inside the canvas; lower legs may be intentionally cropped. Anatomically sound hands and arms, no extra limbs. He wears a completely blank generic charcoal and ivory basketball jersey and shorts, with NO team colors, NO names, NO numbers, NO emblems, NO sponsor marks. Minimal abstract sweeping lime brush marks behind him suggest speed; this is NOT a depiction of any actual game, opponent, venue, or event. No additional people.\n\nOn the RIGHT, a spacious type composition with huge bold Japanese headline. Place the following exact text, and nothing else:\nSmall top publication label: 「バスケまとめ」\nSmaller topic line: 「2028-29 クラブライセンス」\nMain headline in two massive lines:\n「大阪は」\n「継続審議」\nUse ivory for 大阪は and vivid lime for 継続審議. All four characters 継続審議 must be correctly rendered, sharp and legible.\nA modest supporting line under headline: 「10/28 再審査予定」\nA smaller but readable editorial qualifier under that: 「2026.10.21記事｜報道をもとに整理」\nAt the bottom in a clear unbroken footer, away from the player and inside generous safe margins: 「イラスト（AI生成）」 and 「イメージ」.\n\nFactual constraints: The source is a fixed article dated 2026.10.21 about 2028-29 club licensing; Osaka is under continued review, with a re-review planned on October 28. Do NOT state relegation is decided, do NOT imply final license denial. The dates are historical article context, not current news.\nRui is a randomly selected illustration subject from the only player named in the article, NOT its sporting protagonist, NOT an Osaka or Toyama player. Do not print his name, stats, participation, achievements or affiliation anywhere. The image is only an illustrative basketball scene, not a reconstruction of a real event.\nDo not add scores, trophies, medals, calendar graphics, official logos, league logos, watermarks, sponsor lettering, photos or random tiny text. Keep the final result polished, uncluttered, and readable at thumbnail size with 60px safe margins.\n\nONE QA CORRECTION PROMPT:\nEdit the first image only, preserving its 16:9 black/ivory/lime editorial thumbnail design, its orange ball, typography, and ALL existing Japanese text exactly. The second image is the official appearance reference for Rui Hachimura only; do not paste any photograph or copy clothing/logos.\n\nMake only these two QA corrections:\n1. Correct the illustrated player's identity to Rui Hachimura as shown in the second image. The first version's hair is much too tall, long and curly. Match the official short close-cropped tightly coiled black hair, low taper and nearly flat rounded top silhouette (hair only about 2–3 cm high, NOT tall curls). More accurately match the broad cheekbones, softly almond-shaped eyes with slightly heavy eyelids, wide nose, full lips and subtle fine mustache and short close beard/goatee from the photo. Keep the focused expression, same drive pose and unmistakable textured ink illustration; no photographic skin, no pasted cutout.\n2. Move and scale the entire player with BOTH hands and ball as a coherent group slightly inward and slightly smaller so all head hair, fingers and the full ball have at least 50 pixels of clear space from top/left/right canvas edges. The leftmost hand must not be clipped. Natural human anatomy: exactly five fingers on each hand, no duplicated joints. Lower legs may still crop intentionally at the bottom. Preserve the dynamic low driving pose and the left-player/right-headline arrangement. Keep every letter unchanged and inside the frame.\n\nText must remain verbatim:\nバスケまとめ\n2028-29 クラブライセンス\n大阪は\n継続審議\n10/28 再審査予定\n2026.10.21記事｜報道をもとに整理\nイラスト（AI生成）\nイメージ\n\nPreserve the blank generic black-and-ivory uniform with no team/league/sponsor logos, names or numbers. Do not add player name, stats, affiliations, extra people or new text. This is an illustration, not a real game reconstruction. Produce exactly one final image.",
+    "generator": {
+      "tool": "built-in image_gen",
+      "mode": "one generation plus one correction",
+      "generation_count": 1,
+      "correction_count": 1,
+      "api_or_cli_used": false,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a24434-c095-7973-9dd5-503c6efdd193/exec-57f42a68-5aee-412b-94ab-4f3fddbfa3ed.png",
+      "accepted_output": "/Users/genjo/.codex/generated_images/01a24434-c095-7973-9dd5-503c6efdd193/exec-0e361a2a-75b7-4b25-9ab0-1a4edfce09a3.png",
+      "qa_review": "修正前に文字・数字・留保・AI表記を目視。初稿では左手の端の余白と髪型が不十分だったため1回修正。修正後画像を実際に見て、短い髪、輪郭・目鼻・ひげ、両手の指、ボール全体の収まり、全ての文字、日付・年、未確定を示す継続審議／再審査予定、イラスト表記を再確認して合格。",
+      "publication_performed": false,
+      "ready_performed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:20:40.861916+00:00",
+  "publication_approved": false
+}

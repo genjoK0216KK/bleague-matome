@@ -1,0 +1,113 @@
+{
+  "id": "c4a23e14e460a3ef3955",
+  "article_path": "article-games-20261204.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+  "source_commit": "",
+  "source_blob_sha": "07b48a30897f14dca2e375eedac41f80bbffdefc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2af1341c57446d8a75c981f77dfe290f304e395d46285e41bb5b7bb7f81eea50",
+  "last_observed_blob_sha": "07b48a30897f14dca2e375eedac41f80bbffdefc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:09:56.592707+00:00",
+  "creation_event_id": "5b97e469dc5eafdc38d4",
+  "event_blob_sha": "07b48a30897f14dca2e375eedac41f80bbffdefc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c4a23e14e460a3ef3955/thumbnail.png",
+  "image_sha256": "4c00f2ac2fed935f83b275e8c0b36398a755974e8ba9af38c92710fdc819b422",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "07b48a30897f14dca2e375eedac41f80bbffdefc",
+    "text_lines": [
+      "バスケまとめ",
+      "12/04",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261204.html",
+        "scope": "固定HTML。本文の根拠。Git blob形式のSHA-1をhashlibで計算し指定値と一致を確認。gitコマンド不使用。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/source.txt",
+        "scope": "固定文章。12/04試合結果・当日のEFF・リーグ別ポジション別TOP3の根拠。個人の成績、順位、出場、活躍を画像に記載していない。"
+      },
+      {
+        "type": "instructions",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "scope": "制作方法と承認済みスタイル。人物選定と注記は今回の本人指定を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで確認。黒×ライム、太い日本語見出し、インク・ブラシ表現のみ参照。名前・成績は転用していない。白地案Aは指定場所に無く、黒地案Bを採用。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=43437",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/references/hayden-koval-official.png",
+        "scope": "人物の公式プロフィールと容姿の照合だけに使用。記事本文・数値の根拠には使用していない。公式写真を完成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ハイデン・コヴァル",
+        "name_en": "Hayden Koval",
+        "selection": "ランダム",
+        "selection_reason": "記事は複数リーグの結果・ポジション別ランキングを並列に扱い、特定の1選手を本文の主役に絞れないため。固定source.htmlのstrong要素に記載された重複なし23選手からsecrets.choiceで1人を選定。抽選結果はselection.json。",
+        "source": "https://www.bleague.jp/roster_detail/?PlayerID=43437",
+        "reference_image": "https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png",
+        "official_photo_viewed": true,
+        "observed_features": "短い明るい茶色の髪、横に流した前髪、縦長の細い輪郭、長い首、直線的な鼻、明るい青い目、ひげなし。",
+        "likeness_review": "修正後の実画像と公式写真を比較。短い髪と輪郭・目鼻・ひげなしの特徴をインク画調で確認。陰影はハッチング表現。",
+        "depiction": "実在選手がボールを両手で確保する架空のプレーイメージ。特定の試合場面の再現ではない。",
+        "in_image_name": false,
+        "in_image_personal_stats": false
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story\nAsset type: Japanese basketball news website thumbnail, ONE finished flat PNG artwork, landscape 16:9, target 1600 x 900 pixels or larger.\nCreate an original hand-drawn editorial sports illustration in the approved black-and-lime visual style seen earlier in this conversation: near-black #151A18 background, electric lime #CCF43B broad dry-brush diagonals, warm ivory heavy Japanese typography, bold black ink hatching and expressive scratchy brushwork, restrained orange on the basketball. Clearly illustrated, NOT a photograph or photorealistic render. Keep the design simple and striking at thumbnail size.\n\nEditorial content comes ONLY from the fixed manuscript: article is the December 4, 2026 daily game results with same-day official EFF top three lists by league and position. It is a multi-player results roundup with no single protagonist. No individual results or scores should appear on this thumbnail.\n\nSubject: exactly ONE real player, Hayden Koval (ハイデン・コヴァル), randomly selected from the player names in the fixed manuscript. Do NOT substitute a generic invented player. Use the observed official B.LEAGUE portrait as likeness guidance: fair skin; short light golden-brown hair with slightly longer textured top, swept toward his right (viewer left) with a subtle side part; long narrow oval face and defined angular jaw; prominent straight nose; light blue eyes; thin light eyebrows; clean-shaven face with NO moustache and NO beard; long neck; very tall lean athletic build with long arms. His face must remain visible in a three-quarter angle and retain these facial characteristics, drawn with ink and ivory highlights. Do not paste any official photograph. Uniform should be plain ivory with dark ink folds and subtle lime trim; absolutely no logo, sponsor, player name, jersey number, team lettering or league insignia.\n\nComposition: left 57% is a clean typography zone. Right 43% is the energetic Koval illustration: torso twisting as he secures an orange basketball firmly with BOTH hands at the upper-right side of his chest/shoulder after a rebound. Both elbows bent naturally, exactly two arms and two anatomically plausible hands holding opposite sides of the ball, fingers readable. His upper body through upper thighs is visible, body may flow toward the bottom edge but head, ball, hands and elbows remain entirely inside the image. One broad lime brushstroke behind him implies upward momentum. A generic imagined basketball movement, NOT a recreation of any particular game, decisive shot, opponent, documented rebound or recorded play. No other players, no crowd, no scoreboard, no hoop needed.\n\nText (render these exact strings in Japanese, crisp and legible; these are the ONLY text elements):\nTop-left small brand line: \"バスケまとめ\"\nBelow that a medium date label: \"12/04\"\nMain largest ivory headline on left: \"試合結果\"\nSecond large lime line: \"当日のEFF\"\nSupporting smaller ivory line, can use two balanced lines if needed: \"リーグ別・ポジション別TOP3\"\nBottom-left clearly readable disclosure: \"イラスト（AI生成）\"\nBeside the disclosure: \"イメージ\"\n\nTypography: extra-bold modern Japanese gothic with slight brush texture, high contrast, generous line spacing. Headlines must not overlap the athlete. The largest headline is 試合結果, not TOP3. Keep all lettering and the disclosure safely inset at least 5% from the canvas edges. Do not include the player's name, personal statistics, team name, score, claim of his participation or performance, fantasy-card totals, or any extra captions. The AI label must be legible and complete. No border, no watermark. Deliver one completed illustration, not a mockup, not alternatives.",
+      "revision": "Edit Image 1, the generated black/lime Japanese basketball thumbnail. This is the ONE allowed correction. Image 2 is the official portrait of the real athlete Hayden Koval for likeness reference ONLY. Image 3 is the approved ink/brush visual style reference ONLY; do not copy its person or words or statistics.\n\nPreserve the existing black #151A18 / lime #CCF43B / warm ivory palette, brush diagonals, left-hand text hierarchy, one-player composition, orange basketball held in both hands at shoulder level, plain logo-free ivory jersey with lime trim, and hand-drawn ink editorial illustration style. Retain the complete accurate text. Do not introduce any extra text or elements.\n\nCorrect the athlete's likeness from Image 2: his hair must be SHORT light brown/blond with a tidy side-swept top, short close sides and no long wavy bangs or flyaway spikes. Use the actual long narrow oval face, subtly angular jaw, straight prominent nose, thin light eyebrows, light blue eyes and long neck seen in the portrait. No facial hair. Avoid a generic manga superhero face or exaggerated brows. Slim the build to the tall lean athlete's proportions. The pose can stay focused rather than smiling. Keep the player's identity as Hayden Koval while maintaining a clearly hand-drawn ink illustration, NOT photorealistic, never paste/copy photographic pixels, and never copy his photographed jersey, lettering, logos or number.\n\nFix safe framing: scale down the illustrated athlete slightly and move down enough that ALL of his hair and head are completely within the frame with around 5% canvas-height clear space above the hair. Keep the ball, both hands, fingertips, arms and both elbows fully inside the right edge. Anatomically believable hands with five digits per hand (some may naturally be occluded by the ball); no extra limbs. Body/shorts may continue past the bottom as an intentional torso crop. Inset the left headlines slightly so no letter is closer than 4% of the width to the left edge; keep ample readable separation from the athlete.\n\nRender exactly these existing words and numbers, legible and correct, no personal name or personal statistics:\n\"バスケまとめ\"\n\"12/04\"\n\"試合結果\"\n\"当日のEFF\"\n\"リーグ別・ポジション別TOP3\"\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nThis is an imagined generic movement, NOT a reconstruction or claim about an actual game. Exactly ONE real player only. No team or league logos, sponsors, number, name, score or official-photo collage. One final flat landscape PNG, 16:9, 1600 x 900 or larger."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected": "修正版",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "saved_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c4a23e14e460a3ef3955/generated.png",
+      "sha256": "4c00f2ac2fed935f83b275e8c0b36398a755974e8ba9af38c92710fdc819b422",
+      "output_source": "/Users/genjo/.codex/generated_images/01a2442e-185f-7e90-bf3f-74093260c770/exec-b1fb6e23-4032-43af-82f4-54d82048afcf.png",
+      "original_candidate_status": "不採用。髪が長く、頭頂部がフレームにかかっていたため、容姿と余白を1回だけ修正。",
+      "qa_evidence": {
+        "text_and_numbers": "最終生成画像を目視。12/04、試合結果、当日のEFF、リーグ別・ポジション別TOP3を固定原稿と照合。別記事の名前や得点なし。",
+        "source_qualifiers": "当日の集計かつリーグ別・ポジション別であることを画像に明記。今季平均、予想、起用位置の断定、カード合計点を掲示しない。ランダム選手の名前・個人成績・活躍の説明なし。「イメージ」表記あり。",
+        "likeness_or_no_named_person": "公式写真をview_imageで確認し、最終画像の短髪、輪郭、長い首、目鼻、ひげなしを比較。実在のハイデン・コヴァル1人。写真風でなくインク画。ロゴ・スポンサー・背番号なし。",
+        "layout": "最終画像を目視。日本語の欠字・見切れなし、頭頂部・ボール・両手・両肘がフレーム内。左右の腕の接続とボールを持つ手の形に明らかな破綻なし。胴体下部は意図したトリミング。PNG寸法とCRC、コピー前後SHA-256を確認。",
+        "ai_label": "左下の「イラスト（AI生成）」と「イメージ」を目視確認。背景とのコントラストと可読性あり。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:14:03.025675+00:00",
+  "publication_approved": false
+}
