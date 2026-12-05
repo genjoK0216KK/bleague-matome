@@ -1,0 +1,78 @@
+{
+  "id": "93787f886f7efc763127",
+  "article_path": "article-results-one-next-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "6764dedc9d27d93624c9e365db0ac1756686a147",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8bfe94ab364e40d5d861c9ad6261b80fc86fe62bfa6ca2eaef1735c6ff357cbe",
+  "last_observed_blob_sha": "6764dedc9d27d93624c9e365db0ac1756686a147",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93787f886f7efc763127/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93787f886f7efc763127/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T20:43:57.003984+00:00",
+  "creation_event_id": "8c422d475a835b59ed9a",
+  "event_blob_sha": "6764dedc9d27d93624c9e365db0ac1756686a147",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/93787f886f7efc763127/thumbnail.png",
+  "image_sha256": "866632f356c672d7112437e17220b3b98e60a6a69e8875b0d47851a0eceb428d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6764dedc9d27d93624c9e365db0ac1756686a147",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06",
+      "今季平均EFFで選出",
+      "登録選手の",
+      "ベスト5",
+      "当日の対戦クラブから・リーグ別",
+      "出場確定ではありません",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93787f886f7efc763127/source.html",
+        "role": "固定版HTML。記事内容の根拠。ファイルからGit blob形式のSHA-1を計算し、指定SHAと一致を確認（gitコマンド不使用）。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93787f886f7efc763127/source.txt",
+        "role": "固定版文章。記事内容の根拠。対象日2026-12-06、対象試合の登録選手を今季平均EFFでリーグ別選出。出場確定ではなく当日公式記録は確定待ち。個人成績・試合結果を画像に表示しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ・ケル（Trey Kell III）",
+        "selection": "ランダム",
+        "selection_method": "source.html の daily-lineups に氏名がある30人（ベスト5・サブ5）から Python secrets.choice で等確率に1人を選出。記事は複数選手を同じ形式で扱い、単独の主役はいない。",
+        "official_profile_url": "https://www.utsunomiyabrex.com/player_lp/trey_kell_III/",
+        "official_image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789530179/files/user/lp/players/image/trey_kell_III/kv_pc.jpg",
+        "reference_use": "宇都宮ブレックス公式プロフィールの本人写真を実際に画像表示して確認。容姿の確認にのみ使用。写真・チームロゴ・リーグロゴ・スポンサー文字を生成物に転載しない。",
+        "observed_features": "非常に短い黒髪と低めのフェード、幅のある卵形の輪郭と明瞭な顎、暗い目と眉、整えた口ひげ・顎ひげ、がっしりした体格。",
+        "depiction": "本人の特徴を参照した非写実的なインク／ブラシのドライブ姿。実際の試合場面の再現ではない。氏名・背番号・個人成績・出場・活躍を示す文字は入れず、「イラスト（AI生成）」「イメージ」を明記。",
+        "likeness_review": "初稿の髪が長く頭頂部の余白が狭かったため、1回だけ修正。最終画像の短髪・輪郭・目鼻・口ひげと顎ひげを公式資料と目視比較。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim)\nUse case: illustration-story.\nCreate exactly ONE finished editorial basketball article thumbnail, landscape 16:9, 1792x1024 or preferably 1920x1080, PNG. It must be at least 1000 pixels wide and approximately 16:9. This is a brand-new illustration, not an official photograph.\nApproved art direction: black #151A18 and lime #CCF43B, off-white type, vigorous hand-drawn ink contours, dry-brush hatching and a few diagonal lime brush strokes, restrained orange basketball. The previously inspected black/lime reference is STYLE ONLY; do not copy its player, names, score, date or typography content.\nSubject: ONE real professional basketball player, Trey Kell III (トレイ・ケル), selected randomly from the names in the supplied article. Re-create his observed official-profile likeness as an expressive nonphotorealistic pen-and-brush illustration: close-cropped dark black hair with tight small curls and a clean low fade, broad oval face and defined squared jaw, dark straight eyebrows, focused slightly hooded dark eyes, medium broad straight nose, full lips, neat narrow moustache and a short dark goatee concentrated below lower lip and on chin, mostly clean cheeks, light-to-medium warm brown skin, powerful muscular guard build. Keep likeness readable with off-white and gray facial highlights. Do not substitute a generic athlete.\nPose and framing: dynamic driving dribble at a three-quarter angle on the RIGHT 42% of canvas, torso leaning forward, knees bent in a powerful step, a concentrated face visible at three-quarter angle; his right hand naturally guiding an orange basketball below waist height, his other arm bent naturally beside his body. Show two arms and plausible five-finger hands, no extra hands. Basketball is a prop held/controlled by the player. All of ball, face, head, hands and elbows fully inside canvas. Upper legs visible; lower body can exit bottom edge. Plain unbranded charcoal basketball uniform with ivory edging, NO jersey number, NO lettering. Use an abstract black background with diagonal lime strokes behind him and a minimal court arc, no crowd, no second person.\nComposition: large readable Japanese type in the LEFT 58%, generous margins and clear hierarchy. The biggest text is ベスト5. Small masthead and date at top left. Keep text separate from athlete, no overlaps. Footer on dark clear strip. Few visual elements. Hand-painted sports magazine finish, unmistakably illustration, not photo or 3D.\nText, exact verbatim strings only:\ntop masthead: 「バスケまとめ」\ndate: 「2026.12.06」\nsmall lime kicker: 「今季平均EFFで選出」\nlarge heading line 1 off-white: 「登録選手の」\nlargest heading line 2 lime: 「ベスト5」\nsupporting line: 「当日の対戦クラブから・リーグ別」\nclearly readable disclaimer: 「出場確定ではありません」\nbottom label: 「イラスト（AI生成）」\nbottom alongside label: 「イメージ」\nThese are the ONLY visible words and numbers. Do not show the player's name or number, personal statistics, team names, game scores, winner claims, MVP or actual-match achievements. This drawing is an imagined basketball action used as a generic editorial image, not a recreation of the December 6 game. The fixed article is a pregame selection using season-average EFF among current registered players of that day's participating teams, separately per league; actual appearances are not confirmed and game-result stats remain pending. The image must retain that meaning.\nAvoid team logos, league logos, sponsor marks, brand marks, watermarks, official photographs or pasted photo textures. Make the AI illustration label perfectly legible.\n\nSINGLE REVISION PROMPT (verbatim)\nEdit the supplied thumbnail only. Preserve every Japanese character, all numbers, typography, text positions, colors, labels, pose, hands, basketball, body, jersey and brush composition exactly.\nCorrect ONLY the athlete's hair and head clearance to match real Trey Kell III's official profile: the observed official photo shows a very short tightly cropped buzz-cut / short waves, less than 1 cm tall, with a low fade and rounded skull silhouette; NOT a tall curly top. Remove the excess tall curls from the top and keep the hair close to the scalp. This should leave a clearly visible black/lime background gap of at least 24 pixels above the head at this resolution so no part of the head touches or clips the image border. Keep face, moustache and short chin goatee recognizably Trey Kell III. Preserve the illustration style. No new objects, text, logos or statistics. One corrected image, same wide 16:9 size.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "external_api_or_cli_used": false,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_review": "承認済み黒×ライムの参照画像をview_imageで確認。別記事の選手名・数値は引き継いでいない。",
+      "final_generated_source": "/Users/genjo/.codex/generated_images/01a247f2-ff29-7301-9560-0c728040235b/exec-30aefda3-96b1-409b-a5c1-3ef605330f68.png",
+      "qa_review": "最終生成画像を実際に表示して、全文字・日付・ベスト5・選出範囲・今季平均の留保・出場非確定、顔の特徴、両手の形、ボールと頭部の収まり、余白、ロゴなし、AI表記を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T20:47:15.990898+00:00",
+  "publication_approved": false
+}
