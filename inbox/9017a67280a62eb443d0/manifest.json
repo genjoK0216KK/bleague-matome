@@ -1,0 +1,82 @@
+{
+  "id": "9017a67280a62eb443d0",
+  "article_path": "article-results-one-next-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "ee1b0b503e171367ab24791ca2564d7edea4861d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "41329754507884de395f1ef991362ce9405ae36242e89c544c2e9e8668fea7c4",
+  "last_observed_blob_sha": "ee1b0b503e171367ab24791ca2564d7edea4861d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T03:37:27.654313+00:00",
+  "creation_event_id": "9d1bad4667cc5aeb533d",
+  "event_blob_sha": "4a9adf455193cb631fa9a0454f34765b0bae5734",
+  "repinned_at": "2026-12-05T03:48:59.448275+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/9017a67280a62eb443d0/thumbnail.png",
+  "image_sha256": "0f7f66ba2a65a0e5a81f2c42e43908e4123746274f460a0602d55c21e9e9cc3f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ee1b0b503e171367ab24791ca2564d7edea4861d",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "12:41 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+        "note": "固定HTML。blob SHAを生成前と保存前に照合。公式記録は2026-12-05 12:41 JST時点で確定待ち。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/source.txt",
+        "note": "固定文章。記事内容の根拠はこのTXTと固定HTMLのみ。試合結果・当日EFF・当日TOP3は未確定。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視。黒・ライム、太い日本語、インク・ブラシの表現のみ参照。人物・氏名・数字・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ・ボイド（Tray Boyd）",
+        "selection": "ランダム",
+        "selection_method": "この作業フォルダのselection.jsonに残る、固定原稿掲載30名からsecrets.choiceで等確率選択した結果を継承。現固定原稿にも掲載されていることを再確認。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/selection.json",
+        "reason": "複数リーグ・複数選手が同程度に掲載され、記事を代表する主役1人を絞れないため。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=43445",
+        "official_portrait_url": "https://www.bleague.jp/files/user/roster/714/2026-27/43445_03.png",
+        "local_portrait": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9017a67280a62eb443d0/references/tray-boyd-profile.png",
+        "portrait_sha256": "5bc4305ccc37eff60d1390b6bfb6116f8ab59fe4aa032fced30f2882a59f7645",
+        "reference_verification": "公式プロフィールを閲覧し、公式画像の取得内容とローカル参照PNGがバイト一致することを確認。view_imageで容姿を実見。",
+        "observed_features": "幅広い黒のヘッドバンド、首から肩ほどの細い編み髪、楕円形の輪郭、太い眉、アーモンド形の目、広い鼻、口ひげと顎ひげ、細身で筋肉質の体格。",
+        "usage": "容姿だけの参照。写真の貼り付け・転用なし。ロゴ・スポンサー文字・背番号のないユニフォームで、低いドリブルのイラストとして描写。実際の試合の再現ではない。",
+        "image_text_restriction": "選手名・成績・出場・活躍の記載なし。「イラスト（AI生成）」「イメージ」を表示。",
+        "visual_qa": "生成画像を実見し、ヘッドバンド・編み髪・眉・目鼻・ひげの特徴、2本の腕、両手とボールの形、頭部・手・ボールが画面内にあることを確認。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1920x1080, minimum width 1000 pixels. Built-in image generation.\n\nAPPROVED STYLE: Match the black and lime illustrated thumbnail previously viewed in this conversation, B-culver-black-lime-v3.png: nearly black #151A18, vivid lime #CCF43B, warm ivory ink, rough dry brush strokes, expressive hand-drawn sports illustration, bold highly legible Japanese typography. Borrow only the visual language. Do not copy that reference's player, text, names, date, statistics or score.\n\nSOURCE FACTS: Fixed source.html and source.txt for this task say December 5, 2026 game results, official records still awaiting confirmation at 12:41 JST. No final scores or daily player performances are confirmed. Only represent those facts. The featured athlete is a RANDOM illustrative selection, not a report that he played or excelled in these games.\n\nSUBJECT AND LIKENESS: Exactly one REAL player, Tray Boyd (トレイ・ボイド), as an originally drawn play illustration. His official B.LEAGUE portrait was viewed in this conversation (local references/tray-boyd-profile.png, official https://www.bleague.jp/files/user/roster/714/2026-27/43445_03.png). Use that portrait for facial identity only. The face must resemble the reference: medium-brown complexion interpreted in warm ivory and black ink, oval facial outline, heavy brows, almond-shaped eyes, broad nose, full short dark beard and moustache, shoulder/neck-length thin individual braids, wide plain black headband. Athletic lean muscular long limbs. No generic invented player. Do not paste or reproduce the photograph. No photorealism.\nPlain dark sleeveless uniform with small ivory edge highlights, no logos, no lettering, no numbers, no necklace. Suggest arm tattoos with loose ink marks without readable words.\n\nACTION AND COMPOSITION: On the right half, three-quarter frontal view of Boyd in a dynamic low dribbling drive, knees bent and torso inclined, face clearly visible, one hand reaching naturally over a single orange basketball, other arm in a natural balancing position. The ball is his prop. Two arms, two anatomically coherent hands, plausible fingers. A generic imagined basketball move, not a recreation of any actual game. A diagonal lime brush sweep behind him adds motion. Keep background simple and abstract.\nAll of the player's crown, hair, head, hands and the whole ball MUST fit inside generous margins. The complete player-and-ball silhouette must stay between x=53% and x=95%, with crown no higher than y=10%; keep the whole ball above y=85%. A deliberate lower-leg crop above the footer is acceptable. Avoid giant heads or body parts touching the canvas boundaries.\nTypography occupies left 49 percent, no overlap with the face, hands or ball. Safe margins 5 percent. Keep footer area quiet and dark. No extra people, crowds, courtside ads, trophies, scoreboard, team marks or league marks.\n\nEXACT TEXT, all and only the following eight strings:\nバスケまとめ\n2026.12.05\n試合結果\n公式記録の\n確定待ち\n12:41 JST時点\nイラスト（AI生成）\nイメージ\n\nTEXT HIERARCHY: Small compact brand top left, date below, large ivory 試合結果, two large lime lines 公式記録の / 確定待ち forming the prominent status message; readable time note below. Footer イラスト（AI生成） and イメージ both clear, not tiny. Correct Japanese glyphs, exact date and 12:41 time. No other text. Especially no player name, team name, performance statistic, result, score, participation claim, victory language or jersey number. Keep the large status visible at thumbnail size. Clearly an editorial illustration, not official artwork.",
+    "generator": "OpenAI 内蔵 image_gen（image_gen.imagegen）。この実行は初稿1枚、修正0回。PNG 1672×941。API・CLIは未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T03:51:48.056939+00:00",
+  "publication_approved": false
+}
