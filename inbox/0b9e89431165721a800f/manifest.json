@@ -1,0 +1,104 @@
+{
+  "id": "0b9e89431165721a800f",
+  "article_path": "article-results-one-next-20261022.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261022.html",
+  "source_commit": "",
+  "source_blob_sha": "ce1211b72de2cec21962897f8dd876591c1c10b9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a39da846fd355724c64119a296d5f35384d9ad9b76083f59a7e508404aefac4b",
+  "last_observed_blob_sha": "ce1211b72de2cec21962897f8dd876591c1c10b9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T15:03:05.168846+00:00",
+  "creation_event_id": "b9563d797c342ea12f82",
+  "event_blob_sha": "9b4de4680f415c34027298c4523f9a7793789232",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0b9e89431165721a800f/thumbnail.png",
+  "image_sha256": "498df3206411efa3765b3a8a46c30c81b8579063ca22982a7ae0ba835dba34a3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ce1211b72de2cec21962897f8dd876591c1c10b9",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.22",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/source.html",
+        "role": "本文の根拠（固定HTML）。見出し・試合日・当日EFFのリーグ別／ポジション別TOP3の範囲を確認。",
+        "sha1_blob": "ce1211b72de2cec21962897f8dd876591c1c10b9"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/source.txt",
+        "role": "本文の根拠（固定文章）。特定の主役がなく複数リーグの選手を同列に扱う記事。",
+        "sha256": "a39da846fd355724c64119a296d5f35384d9ad9b76083f59a7e508404aefac4b"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済み作風の参照のみ。選手名・数字・構図は転用しない。"
+      },
+      {
+        "url": "https://tubc.tokyo/team/players/detail/id=60000",
+        "role": "東宏輝選手の本人確認・容姿のみ。記事本文や成績の根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120523/files/user/roster/2725/2026-27/15841_01.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/references/hiroki-higashi-official.jpg",
+        "role": "公式プロフィール写真をview_imageで目視参照。完成画像への貼付なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "東 宏輝",
+        "romanized_name": "Hiroki Higashi",
+        "selection": "ランダム",
+        "selection_method": "ランダム（本文の選手を重複除外し、SystemRandom.choiceで1名抽選）",
+        "candidate_count": 37,
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/selection.json",
+        "reason": "記事は複数リーグ・ポジション別の結果一覧で、特定選手を最大の主役に絞れないため。本文に名前が出る37名から抽選。",
+        "official_profile": "https://tubc.tokyo/team/players/detail/id=60000",
+        "official_portrait": "https://bleague.bl.kuroco-img.app/v=2026120523/files/user/roster/2725/2026-27/15841_01.jpg",
+        "appearance_observed": "額を出した黒髪の横分けと耳周りの外向きのうねり、縦長の輪郭、黒い眉と目、細めの鼻筋、あご先だけの小さなひげを参照。",
+        "depiction": "ボールを両手で保持してドライブへ入るイメージ。実際の試合場面の再現ではない。画像内に本人名、出場・活躍の説明、個人成績、背番号を入れていない。ロゴ・スポンサーなし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Create ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 2048 x 1152 pixels, at least 1000 pixels wide. Use case: illustration-story / sports article thumbnail.\n\nART DIRECTION: Match the approved black-and-lime basketball thumbnail shown in this conversation: deep black #151A18, electric lime #CCF43B, warm ivory typography, vigorous hand-inked crosshatching and dry-brush strokes. This is an unmistakable hand-drawn editorial illustration, not a photograph, not photorealism. Few elements, bold compact Japanese type, excellent small-thumbnail legibility. Do not copy the reference's names, scores, date, or athlete. No team logos, league logos, sponsor text, brands or watermarks.\n\nCOMPOSITION: Large, clean, left-aligned text on the left 56%, with one real player in an energetic driving stance on the right 44%. Break the repeated jump-shot composition: show him leaning forward and changing direction, holding an orange basketball with both hands at waist height as he gathers to drive. Show him from upper thighs upward with a dynamic diagonal torso. Keep his head, face, both arms, both hands and the entire ball inside the canvas, with comfortable edge margins. His fingers must grip the ball naturally; no duplicate limbs or malformed hands. A few sweeping lime brush strokes behind him communicate movement without crossing text. No actual arena, scoreboard, opponent or specific game-winning moment.\n\nSUBJECT AND LIKENESS: The only athlete is real professional player HIROKI HIGASHI (東 宏輝), randomly selected from the fixed article's named players. His official Tokyo United player portrait has been visually inspected. Draw his distinctive likeness: Japanese adult man, lean athletic build; elongated oval face, high forehead, gently tapered jaw; medium-short black hair with an off-center part, top swept to the side and back, slight wave and outward curls beside the ears and nape; large dark almond-shaped eyes with visible upper lids, relatively straight dark eyebrows; straight slender nose; defined small lips; a small narrow pointed dark goatee centered only on the chin, no full beard and no prominent moustache. Preserve these features clearly in the ink illustration, rather than a generic or fictional player. Three-quarter face angle, focused eyes. Plain ivory-and-dark basketball jersey with simple dark trim, no lettering, no numbers, no logo. The official portrait is reference for appearance only: do not paste or reproduce the photograph in the artwork.\n\nEXACT TEXT, and no other text:\nSmall upper-left brand: \"バスケまとめ\"\nSmall date under brand: \"2026.10.22\"\nLargest ivory headline: \"試合結果\"\nSecond large lime headline: \"当日のEFF\"\nMedium ivory scope line below: \"リーグ別・ポジション別TOP3\"\nBottom-left clear readable disclaimer: \"イラスト（AI生成）\"\nImmediately next to the disclaimer: \"イメージ\"\n\nAll text must be precisely readable Japanese, correctly spelled, without omitted or added characters. Use thick Japanese sans-serif for the main title, with restrained dry-brush texture on the lime accents. Keep 5% safe margins around all text. The scope line must remain clearly readable and must not overlap the athlete.\n\nEDITORIAL CONSTRAINTS: The fixed article is about October 22, 2026 game results and THAT DAY'S official EFF rankings by league and position. Do not introduce scores, player statistics, ranking numbers attached to this person, season averages, predictions, or names. In particular, DO NOT print Higashi's name or claim that he played or excelled in this day's games. This is an illustrative sports image, not a reconstruction of an actual moment. The required labels are \"イラスト（AI生成）\" and \"イメージ\". Produce exactly one thumbnail.\n",
+      "revision": "Edit the first image as the only thumbnail deliverable. The second image is ONLY an official appearance reference for the same real player Hiroki Higashi; do not paste the photo or any of its logos, numbers, or text.\n\nONE TARGETED CORRECTION: Correct the athlete's framing. His hair touches and is clipped by the top edge, and the outer hand is too close to the right edge. Reduce the complete athlete and basketball together slightly in size and reposition within the right half so that ALL hair, head, arms, fingers and ball have safe visible clearance, at least 35 pixels from the top and right canvas edges. Retain the energetic bent-forward drive stance, natural five-finger hands around the ball, and intentional lower-thigh crop at the bottom. Preserve the distinctive face and hairstyle, narrow chin goatee, and ink crosshatching likeness to the second image. No invented person, no photographic skin, no copied official photograph.\n\nKeep the landscape canvas dimensions and all existing typography, wording, date, left text block, colors, contrast, brushwork and editorial meaning unchanged. All seven existing strings must remain spelled exactly: \"バスケまとめ\", \"2026.10.22\", \"試合結果\", \"当日のEFF\", \"リーグ別・ポジション別TOP3\", \"イラスト（AI生成）\", \"イメージ\". Do not add player name, scores, stats, uniform number, sponsors or logos. Keep the black #151A18 / lime #CCF43B / ivory hand-drawn editorial style. Exactly one final thumbnail.\n"
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "initial_result": "頭頂部が上端に接したため構図修正。初稿は不採用。",
+      "final_result": "合格",
+      "final_generated_source": "/Users/genjo/.codex/generated_images/01a246cd-469f-7f40-bbb1-1846d63028de/exec-4013eacf-c23f-4d09-971b-85144366084c.png",
+      "saved_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b9e89431165721a800f/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "498df3206411efa3765b3a8a46c30c81b8579063ca22982a7ae0ba835dba34a3",
+      "inspection": "生成結果画像を実際に見て確認。修正後は頭頂部・手・ボールに余白があり、両手の指と保持姿勢、文字・日付・TOP3の選出範囲、AI注記、写真ではない本人の特徴を確認。下端の太ももは意図したトリミング。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T15:26:47.751718+00:00",
+  "publication_approved": false
+}
