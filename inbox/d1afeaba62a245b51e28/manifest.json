@@ -1,0 +1,96 @@
+{
+  "id": "d1afeaba62a245b51e28",
+  "article_path": "article-daily-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "2d92290cd9c704024321a8cb95d9f1803c31c3b7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0a5b65a304a142f883498564ff4bf665b761dda371db4a6b9d1467bdb5a7ed4b",
+  "last_observed_blob_sha": "2d92290cd9c704024321a8cb95d9f1803c31c3b7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1afeaba62a245b51e28/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1afeaba62a245b51e28/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-05T10:26:04.988303+00:00",
+  "creation_event_id": "45896b4b7c4141df04eb",
+  "event_blob_sha": "2d92290cd9c704024321a8cb95d9f1803c31c3b7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d1afeaba62a245b51e28/thumbnail.png",
+  "image_sha256": "8eb0cb838a20882fdd0ed2b4f331acb31bfa49c83282102c93dbbdba856f7198",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2d92290cd9c704024321a8cb95d9f1803c31c3b7",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05｜試合後検証",
+      "ランドルフ",
+      "53得点",
+      "千葉J 113-109 茨城",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文・掲載文字の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1afeaba62a245b51e28/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261205.html",
+        "evidence": "本文h1および【検証】節（39、47〜59行）。千葉J 113対109 茨城、ブランドン・ランドルフ53得点。19時更新の試合後検証を採用。HTMLの古いtitle/metaに残る試合前予測を現在の結果として扱っていない。"
+      },
+      {
+        "role": "本文・掲載文字の唯一の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1afeaba62a245b51e28/source.txt",
+        "evidence": "12月5日、千葉Jが113対109で勝利。ブランドン・ランドルフが53得点。試合前の予測と試合後の検証を区別。"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "evidence": "view_imageで実見。黒#151A18×ライム#CCF43B、太い日本語、手描きインク・ブラシ、少ない要素。参照画像の選手名・日付・数値は使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のh1と試合後検証の先頭で53得点が最も大きく扱われている。ランダム選択ではない。",
+        "source": "千葉ジェッツ公式 選手プロフィール",
+        "url": "https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120517/files/user/roster/704/2026-27/51000643_01.jpg",
+        "reference_use": "容姿のみ。公式プロフィール写真を取得しview_imageで確認。写真やロゴを成果画像に貼り付けていない。試合の数字は公式ページから追加せず固定原稿だけを根拠にした。",
+        "observed_features": [
+          "後方に編み込んだコーンロウ、短く整えた側頭部",
+          "縦長の輪郭、太めの眉、切れ長の目、やや幅のある鼻、厚みのある唇",
+          "薄い口ひげとあご中心の濃いひげ",
+          "長い腕、引き締まった体格、左腕のタトゥー"
+        ],
+        "depiction": "無地の赤いユニフォームでボールを両手で保持して踏み込むプレーのイメージ。実際の試合の特定場面の再現ではない。",
+        "visual_qa": "生成画像を実見して髪型・輪郭・眉目鼻・口元のひげの特徴を確認。イラスト調を維持。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished editorial basketball article thumbnail, landscape 16:9, 1792x1024 or preferably 1920x1080 / 2048x1152, PNG. A polished Japanese sports editorial graphic for バスケまとめ.\n\nSTYLE: Approved ink-and-brush poster aesthetic: near-black #151A18 background, electric lime #CCF43B energetic dry-brush swaths, ivory-white heavy Japanese gothic typography, rough hand-ink hatching. Few elements and generous clean negative space for headline. It must obviously be a hand-drawn illustration, never photographic or photorealistic. Orange basketball and a modest red jersey accent.\n\nSUBJECT: ONE real identifiable player, Brandon Randolph (ブランドン・ランドルフ), the article's main player. Draw a new illustration of his features as verified in the official Chiba Jets profile photo: medium-dark brown skin, long oval face, high forehead, close neat cornrow braids running back from the hairline with visible scalp partings, closely trimmed sides, strong straight eyebrows, dark almond-shaped eyes, fairly broad nose, full lips, thin moustache, short close beard along jaw and a darker compact slightly pointed chin goatee. Tall lean athletic build, defined shoulders, long arms. His left arm has dark tattoos. Do not substitute a generic short-afro player, a fictional player, or a different person. Use a plain red sleeveless basketball jersey with simple white neck/arm trim, without any letters, numerals, sponsors or logos.\n\nPOSE AND COMPOSITION: Left approximately 55% is typography, right 45% is the illustrated player in an energetic forward drive, bent slightly at the waist, torso angled, face visible in three-quarter frontal view and focused toward the left. He is gathering an orange basketball near waist/chest level with both hands, natural fingers and arm anatomy, readable silhouette. A dynamic diagonal lime brush stroke behind him. Show from head to upper thighs, deliberate crop through the thighs only; keep face, hair, both hands and entire basketball safely inside the canvas. No second player, no crowd, no hoop, no scoreboard, no fabricated decisive-shot moment. This is a conceptual basketball action illustration based on reported performance, not a reconstruction of the actual game.\n\nEXACT JAPANESE TEXT, with no additional wording:\nSmall upper-left publication name: 「バスケまとめ」\nBelow it, modest-sized date and context: 「2026.12.05｜試合後検証」\nLarge bold ivory headline: 「ランドルフ」\nLargest visual element in the left middle: 「53得点」 — huge lime brush numerals 53, ivory 得点.\nBelow the main statistic, clear ivory score line: 「千葉J 113-109 茨城」\nBottom left readable footer, with ample bottom margin:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nContent grounding: Fixed article source.html/source.txt says Chiba Jets defeated Ibaraki 113 to 109 on December 5, 2026, with Brandon Randolph scoring 53. Article includes both earlier predictions and a later post-game verification; represent the post-game verification. Do not add other statistics, superlatives, awards, records, predictions presented as fact, or names. All labels exactly as supplied, crisp Japanese glyphs, no cut-off text, no text covering the face, hands, or basketball. Keep footer readable. 5% safe margin. Absolutely no team logos, league logos, sponsor marks, watermarks, pasted photographs, or fake photographs. Deliver one complete finished thumbnail.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "8eb0cb838a20882fdd0ed2b4f331acb31bfa49c83282102c93dbbdba856f7198",
+      "qa_evidence": {
+        "text_and_numbers": "実際の生成画像で『ランドルフ』『53得点』『千葉J 113-109 茨城』『2026.12.05』を読んで固定原稿と照合した。",
+        "source_qualifiers": "画像に『試合後検証』と『成績をもとにしたイメージ』が表示されている。試合前予測を確定事実と誤記していない。実際の特定場面や決勝シュートという断定もない。",
+        "likeness_or_no_named_person": "実在のブランドン・ランドルフ1人を描写。公式写真と比べ、コーンロウ、顔の輪郭、眉・目・鼻、口ひげとあごひげの特徴を確認した。",
+        "layout": "1672×941の約16:9。文字が読め、顔・髪・ボール・両手が画面内に収まり、指や腕に明確な破綻なし。腰下の意図したトリミング。チーム・リーグ・スポンサーのロゴなし。写真風ではない。",
+        "ai_label": "画像下部の『イラスト（AI生成）』『成績をもとにしたイメージ』を実見した。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-05T10:29:04.377925+00:00",
+  "publication_approved": false
+}
