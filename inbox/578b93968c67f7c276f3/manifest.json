@@ -1,0 +1,86 @@
+{
+  "id": "578b93968c67f7c276f3",
+  "article_path": "article-results-one-next-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "e4244c152eae950ae2790eaab9f2ca0f166d99c7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3cc5524d0bca289d8f2986afe9fd7fcfcb7066025018384bb2465d2baa4f8b6e",
+  "last_observed_blob_sha": "e4244c152eae950ae2790eaab9f2ca0f166d99c7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/578b93968c67f7c276f3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/578b93968c67f7c276f3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T20:46:14.133589+00:00",
+  "creation_event_id": "26a88fa2d1331af2d585",
+  "event_blob_sha": "e4244c152eae950ae2790eaab9f2ca0f166d99c7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/578b93968c67f7c276f3/thumbnail.png",
+  "image_sha256": "09afcc42bb70ff17cc1f460f6b856db5e8bdf309e31207158d1a2032265fb425",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e4244c152eae950ae2790eaab9f2ca0f166d99c7",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07",
+      "試合前｜今季平均EFF",
+      "登録選手の",
+      "ベスト5",
+      "対象試合からリーグ別に選出",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/578b93968c67f7c276f3/source.html",
+        "role": "固定版の記事本文。見出し・対象日・対象試合の登録選手・リーグ別の今季平均EFFによる選出・出場未確定の根拠。blob SHAをローカルで計算し指定値と一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/578b93968c67f7c276f3/source.txt",
+        "role": "固定版の記事本文。HTMLと照合。記事内容の根拠はこのTXTとHTMLだけ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール。本文の根拠には不使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。黒・ライム、太い日本語文字、インク・ブラシ表現のみ参考。人物・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "東 宏輝",
+        "selection": "ランダム",
+        "selection_method": "固定HTML内のstrong要素に掲載された20選手を候補に、Python secrets.choiceで1名を無作為抽出。引き直しなし。",
+        "article_role": "本文のB.ONEサブ5に掲載。本文全体は複数選手を同列に扱い、単独の主役がいない。",
+        "profile_url": "https://tubc.tokyo/team/players/detail/id=60000",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120523/files/user/roster/2725/2026-27/15841_01.jpg",
+        "reference_source": "東京ユナイテッドバスケットボールクラブ公式選手プロフィールと、同ページに掲載された公式プロフィール写真。",
+        "reference_inspection": "公式ページの東宏輝氏に対応する画像を取得しview_imageで実際に確認。横に流した中程度の長さの黒髪、額、細長い輪郭、目鼻、耳、細い口、小さな顎ひげを参照。",
+        "rendered_identity_check": "生成画像を実際に目視。流した黒髪、縦長の顔、目鼻、顎ひげを反映した手描きイラストを確認。",
+        "usage": "容姿の参照のみ。公式写真の貼り付けなし。画像に選手名、個人成績、出場・活躍の断定、背番号なし。ロゴ・スポンサー文字なし。実際の試合場面の再現ではない想像上のプレー姿。注記はイラスト（AI生成）とイメージ。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese editorial basketball thumbnail as a PNG, landscape 16:9, ideally 1792 x 1024 or 1920 x 1080, at least 1000 pixels wide.\nThis is an illustrated pre-game overview for 2026-12-07, NOT a completed game's results.\n\nVisual direction: follow the approved black-and-lime thumbnail previously viewed in this conversation (B-culver-black-lime-v3.png) for its hand-drawn ink, dry brush strokes, paper-grain textures, bold Japanese headline, limited palette and visual energy. Dark charcoal #151A18 background, electric lime #CCF43B brush accents and warm ivory type. Do not reproduce that sample's person, name, numbers, score, date, or overhead shooting pose.\n\nSubject: ONE real basketball player, Hiroki Higashi / 東宏輝, chosen at random from the supplied article's registered player names. Follow the official portrait viewed in this conversation for his identity, not a generic fictional player. Observed face: Japanese adult man, long lean oval face, prominent ears, high forehead, medium-length black hair side-parted and swept back with a loose wave curling near the temple/ear, straight dark eyebrows, alert dark eyes, long straight nose, thin lips, small distinct dark pointed chin goatee with very faint moustache; lean athletic build. Keep these facial features recognizable in the strongly illustrated ink rendering. His official portrait is identity reference only: DO NOT paste or reproduce any photo, uniform branding, team logo or sponsor marks. Draw a completely new imagined basketball action.\n\nComposition: oversized bold Japanese typography on the left about 58% of the canvas. Player on the right about 42%, in a dynamic low driving stride, torso turning slightly toward the viewer, eyes looking toward the open court to the left, gathering an orange basketball near his hip with two anatomically correct hands, one knee bent forward. This action is imagined and is not a reconstruction of any actual match. Keep his face, both hands and basketball fully inside the canvas and clearly visible; lower legs may naturally extend beyond the bottom edge. Monochrome ivory/charcoal ink player, plain unbranded dark basketball kit with a little lime trim; NO jersey text and NO numbers. Use a sweeping lime brush curve behind the player to imply movement. No opponents or extra people, no crowd detail. Maintain ample negative space around typography and a 5% safety margin.\n\nText to render EXACTLY in Japanese, with flawless crisp glyphs. Do not add any other text:\nTop small identity: \"バスケまとめ\"\nTop date: \"2026.12.07\"\nSmall pre-game eyebrow: \"試合前｜今季平均EFF\"\nHeadline, first line medium-large ivory: \"登録選手の\"\nHeadline, second line VERY LARGE lime/ivory: \"ベスト5\"\nSupporting line: \"対象試合からリーグ別に選出\"\nReadable caveat below: \"出場確定ではありません\"\nBottom clearly readable label: \"イラスト（AI生成）｜イメージ\"\n\nThe word ベスト5 is an article-wide selection label, NOT a claim that the pictured randomly selected player made the best five. Do not put the player's name, personal performance, points, game appearance, victory, score or hero claim anywhere. No team name or logo, no league logo, no watermarks beyond the required AI label. No additional dates/numbers. Typography must be legible at thumbnail scale. Keep the final illustration unmistakably hand drawn and not photorealistic. Prioritize facial likeness, natural hands, clean type, high contrast and a restrained, bold layout.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "generated_original": "/Users/genjo/.codex/generated_images/01a24d1b-730c-7f10-9d18-e5be5f81e0a4/exec-889e0545-3664-4642-aa3c-af1ba826a5e0.png",
+      "inspection": "生成画像を実際に見て検品。文字と日付、対象試合・リーグ別・今季平均EFF・出場未確定の留保、公式資料に寄せた人物、顔と両手とボールの配置、見出し・注記の可読性、ロゴ不使用、AI生成とイメージの表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T20:49:03.260863+00:00",
+  "publication_approved": false
+}
