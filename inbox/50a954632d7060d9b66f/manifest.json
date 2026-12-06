@@ -1,0 +1,91 @@
+{
+  "id": "50a954632d7060d9b66f",
+  "article_path": "article-stats-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "aadbc189243f88b2f836f3e65bfc64323097cc98",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c55bc120bd5bce869705aec69947e5eee5073435d86cdca802066680941260a7",
+  "last_observed_blob_sha": "aadbc189243f88b2f836f3e65bfc64323097cc98",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50a954632d7060d9b66f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50a954632d7060d9b66f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T12:03:21.376253+00:00",
+  "creation_event_id": "ea16d834063eb0f6b5db",
+  "event_blob_sha": "aadbc189243f88b2f836f3e65bfc64323097cc98",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/50a954632d7060d9b66f/thumbnail.png",
+  "image_sha256": "a48ce040ad36226ca1c748e77a37d2227271c67bde24fe4cc243d3b596929ad5",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aadbc189243f88b2f836f3e65bfc64323097cc98",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06｜6試合",
+      "貢献度1位",
+      "EFF 40",
+      "ダラル・ウィリス",
+      "ジュニア（富山）",
+      "29得点・8REB・3AST",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50a954632d7060d9b66f/source.html",
+        "role": "固定本文・記事内容の根拠",
+        "article_url": "https://basuke-matome.jp/article-stats-20261206.html",
+        "verified_blob_sha": "aadbc189243f88b2f836f3e65bfc64323097cc98",
+        "evidence": "h1・lead・貢献度TOP3・TOP10の1位行：2026年12月6日の6試合、ダラル・ウィリス ジュニア（富山）、EFF 40、29得点・8リバウンド・3アシスト。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50a954632d7060d9b66f/source.txt",
+        "role": "固定本文・文章の照合",
+        "evidence": "HTMLと日付・対象6試合・1位選手・EFF・得点・REB・ASTが一致。国籍別ランキングは未掲載という留保に従い、国籍別の表現は画像に含めない。シーズン通算1位やMVP、決勝プレー等の表現は含めない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みの配色・インク画・文字階層の参照のみ。人物・氏名・成績・日付は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ダラル・ウィリス ジュニア",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・導入・ランキング1位で最も大きく扱われる選手。ランダム選出ではない。",
+        "references": [
+          {
+            "publisher": "富山グラウジーズ公式",
+            "url": "https://grouses.jp/team/players/detail/id=24441?PlayerID=51000318",
+            "image_url": "https://bleague.bl.kuroco-img.app/v=2026120621/files/user/roster/696/2026-27/51000318_01.jpg",
+            "viewed": true
+          },
+          {
+            "publisher": "富山グラウジーズ公式",
+            "url": "https://grouses.jp/news/detail/id=24416",
+            "image_url": "https://grouses.bl.kuroco-img.app/v=1786239447/files/user/game/2425willisjr-300x0.jpeg",
+            "viewed": true
+          }
+        ],
+        "observed_features": "短く密な黒い巻き毛、面長の輪郭、頬骨、目鼻、厚めの唇、薄い口ひげと顎ひげ。2枚目では黒いヘッドバンド・眼鏡なし。左上腕にタトゥー。これらをイラストで参照した。",
+        "depiction": "実在選手1人によるボールを両手で確保したドライブ姿のイメージ。特定の実際の試合場面の再現ではない。公式写真の貼り付けなし。ユニフォームは赤と黒の無地で、チーム・リーグ・スポンサーのロゴや文字を含めない。",
+        "inspected_final": "修正後の画像を実際に見て、短い巻き毛、ヘッドバンド、面長の輪郭、目鼻、口元・顎ひげ、両手の自然な形と指の重なりを確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, PNG, landscape 16:9, approximately 1792×1008 pixels, at least 1000 pixels wide.\nArticle: バスケまとめ, December 6 2026 daily contribution (EFF) ranking covering six games. All editorial facts below come exclusively from the supplied frozen article. Do not add other facts.\n\nArt direction: match the approved black-and-lime ink illustration style visible earlier in this conversation (B-culver-black-lime-v3), but do NOT copy its player, pose, text, score, or date. Deep charcoal #151A18 background, electric lime #CCF43B dry-brush strokes, ivory typography, hand-drawn black/ivory ink hatching, restrained vivid red uniform and orange basketball. Visibly illustrated, never a photograph or photorealistic face. Very few elements; strong mobile-size readability.\n\nSubject: exactly ONE real player, Darral Willis Jr (ダラル・ウィリス ジュニア), the article's clear protagonist. Use the two official Toyama Grouses portraits already viewed as likeness guidance only; DO NOT paste or incorporate any official photo pixels. Closely resemble his actual face: medium-brown skin rendered as warm grayscale/ivory ink tones, elongated oval face with defined cheekbones and tapered chin, short dense tightly curled black afro with a slightly irregular top, high forehead, fairly straight eyebrows, dark almond-shaped eyes, moderately broad nose, full lips, thin moustache and small chin goatee, no full beard. Official second portrait shows him without glasses and with a black headband; depict that black headband and no glasses. Athletic tall lean-muscular build, tattoo shading on his left upper arm. Red basketball jersey with simple black trim, completely plain: NO team logo, NO league logo, NO sponsors, NO brand marks, NO jersey lettering or number.\nPose: dynamic three-quarter attacking drive toward the right, knees bent and torso leaning forward, both hands naturally gathering an orange basketball near the waist, head up and face clearly readable. Show from head through upper thighs, preserving the full ball and all hands, fingers, elbows, and hair inside the frame. Anatomically coherent wrists and fingers, no extra limbs. The scene is an imagined action illustration based on statistics, NOT a reconstruction of any actual play. No opponent, no scoreboard, no arena signage, no claims about a decisive shot.\n\nComposition: player occupies the LEFT 43 percent, with a diagonal lime brush arc behind him. Typography occupies the RIGHT 52 percent. Keep player/ball separate from text. Safe margins at least 5 percent for every text element, clear quiet bottom footer. Large bold Japanese Gothic typography, not illegible calligraphy. Visually prioritize “貢献度1位” and huge “40” with the label EFF immediately adjacent so it cannot be read as 40 points.\n\nRender ONLY these exact text lines, using full correct Japanese:\nSmall header at top right:\n\"バスケまとめ\"\n\"2026.12.06｜6試合\"\nMain headline in the right panel:\n\"貢献度1位\"\n\"EFF 40\"\nName on two clearly connected lines:\n\"ダラル・ウィリス\"\n\"ジュニア（富山）\"\nMedium supporting line:\n\"29得点・8REB・3AST\"\nTwo clearly readable footer labels on dark quiet background:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\n\nDo not include any other words or numbers. Do not use the reference design's 38 points, Culver name or score. Date and six-game scope must remain readable. No invented records, no MVP claim, no national classification, no season-long ranking claim. The drawing is an illustration and the exact footers must stay present. A professional, energetic, balanced sports editorial thumbnail with beautifully drawn recognizable facial features and confident graphic hierarchy.\n\nONE ALLOWED CORRECTION PROMPT\nEdit the FIRST image only, keeping its exact 16:9 sports thumbnail design, black #151A18 and lime #CCF43B palette, ink illustration medium, plain red uniform, pose, typography and ALL existing text/figures unchanged.\nImages 2 and 3 are official portraits of Darral Willis Jr used ONLY as facial likeness reference. Do not paste photos, do not copy any logos, lettering, sponsors or jersey number.\nMake this one targeted correction: fix the player's framing and refine his head likeness.\n1. Reduce the entire illustrated player including ball to approximately 88 percent of current scale, anchored near lower-left but shifted slightly right. Ensure a clear minimum 35 px black/brush-background margin above every hair curl and left of the bent elbow. Full head/hair, both hands, all fingers, both elbows and entire ball must be inside the frame; intentional crop only through the upper thighs at bottom. Do not move or resize the right text panel.\n2. Match official portrait 2 (without eyeglasses) more closely: shorter tightly curled hair rather than a tall afro, black headband retained, slender elongated oval face, thin moustache and a SMALL narrow chin goatee. Remove the thick full-looking jawline beard. Keep distinctive cheekbones, full lips, nose and eye shape close to this real man. Use portrait 3 as a secondary face/hair reference. Keep clearly hand-drawn ink, never photo-like. Keep him without glasses.\n3. Preserve clean anatomical hands holding the basketball, each with five digits with natural occlusion. No extra fingers.\nPreserve these exact text strings, without adding other text:\nバスケまとめ\n2026.12.06｜6試合\n貢献度1位\nEFF 40\nダラル・ウィリス\nジュニア（富山）\n29得点・8REB・3AST\nイラスト（AI生成）\n成績をもとにしたイメージ\nKeep footer fully readable with safe bottom margin. One final PNG, at least 1000 px wide. No team or league logos or sponsors anywhere.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。初回生成1回、修正1回。最終候補 exec-31255b5b-bcda-4881-a05f-2efb4a7c2ae8.png を目視検品し採用。API/CLI生成・画像の後加工なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T12:14:20.282505+00:00",
+  "publication_approved": false
+}

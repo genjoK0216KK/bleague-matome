@@ -1,0 +1,110 @@
+{
+  "id": "7ab93fb6dbd758b7f9e9",
+  "article_path": "article-results-one-next-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "0bb5f03b5b8b086077b43ab2487457953ab01951",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "80ed36f98dd10d1688f17863568da102bbce457dc8033414c0a18bb894772e7b",
+  "last_observed_blob_sha": "0bb5f03b5b8b086077b43ab2487457953ab01951",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T12:03:20.854814+00:00",
+  "creation_event_id": "ce5f705b49886f879eaf",
+  "event_blob_sha": "0bb5f03b5b8b086077b43ab2487457953ab01951",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7ab93fb6dbd758b7f9e9/thumbnail.png",
+  "image_sha256": "7630983767282535b3729f329697f5816ae8e6dbca4c1375b29233e015f8b276",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0bb5f03b5b8b086077b43ab2487457953ab01951",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261206.html",
+        "use": "本文根拠。見出し・試合日・当日のEFFのリーグ別ポジション別TOP3を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/source.txt",
+        "use": "本文根拠。今季平均・予想とは別集計、公式登録ポジション、同率・最大3人という留保を確認。選手個人成績・順位を画像に掲載せず、集計の範囲のみ表現。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "use": "本人の今回指定を優先して人物選出・ローカル保存のみ実施。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで目視。黒・ライム・太い文字・インクとブラシのみ参照し、旧選手・旧成績・旧日付は不使用。白地参照A-faison-ivory-v3.pngは指定場所に存在せず、利用していない。"
+      },
+      {
+        "type": "official_player_appearance_only",
+        "url": "https://www.koshigaya-alphas.com/team/players/detail/id=47606",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120621/files/user/roster/745/2026-27/5100000006_01.jpg",
+        "use": "容姿の確認専用。本文・成績の根拠には利用せず、公式写真・ロゴを成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "池田 祐一",
+        "selection": "ランダム",
+        "selection_reason": "記事は当日の複数試合・リーグ別ポジション別EFFを並列に扱う集計記事で、単独主役を特定できない。固定source.htmlのstrongタグに記載された選手名を重複排除した33人からSystemRandom.choiceで1人を抽選した。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/selection.json",
+        "reference_source": "越谷アルファーズ公式 選手プロフィール",
+        "reference_url": "https://www.koshigaya-alphas.com/team/players/detail/id=47606",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120621/files/user/roster/745/2026-27/5100000006_01.jpg",
+        "reference_local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7ab93fb6dbd758b7f9e9/person-reference-ikeda.jpg",
+        "reference_viewed": true,
+        "observed_features": "短めの明るい茶金色のトップを横へ流した髪、暗く短いサイド、広い額、楕円から角張った顎の輪郭、薄い口ひげと短い顎ひげ。公式写真と生成画像を実際に見比べて確認。",
+        "depiction": "1人のドライブするプレー姿。実際の試合場面の再現ではないイメージ。",
+        "image_text_policy": "選手名、個人成績、出場や活躍に関する説明は画像に一切入れず、イラスト（AI生成）とイメージを表示。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536×864 or larger, opaque PNG.\nThis is a NEW image. The previously viewed black/lime basketball thumbnail is a STYLE REFERENCE ONLY; do not copy that player, scores, name, date, layout, or any old article content. The previously viewed official portrait is an IDENTITY REFERENCE ONLY for real basketball player Yuichi Ikeda (池田祐一). Do not paste, trace as a photograph, or reproduce the official photo, uniform branding, sponsor marks or logos.\nSubject: one recognizable illustrated Yuichi Ikeda in an energetic low driving dribble, three-quarter torso angled toward the right, eyes looking ahead, right hand controlling an orange basketball at hip height, off-hand naturally extended. Use the observed features from his official portrait: short honey-blond/light brown wavy top brushed up and to the side, much darker closely cropped sides, open forehead, dark straight eyebrows, almond-shaped dark eyes, oval face with a firm jaw, small sparse moustache and short goatee/stubble around chin, athletic lean muscular shoulders. Preserve those specific facial proportions and hair, rather than making an anonymous generic player. No additional people.\nVisual: expressive hand-drawn ink and dry-brush sports illustration, graphic black/ivory shadows, restrained ochre blond hair, orange ball; absolutely not photorealistic. Plain ivory basketball singlet with dark trim and plain shorts, entirely blank, with NO name, number, team logo, league logo, sponsor lettering, or clothing brand.\nComposition: player occupies left 43% of the canvas, shown from head through upper thighs, leaning dynamically into the center while keeping face, both hands, and the entire basketball safely inside the canvas. Bold lime brushstroke motion accents behind him. Keep the right 53% clean for large crisp Japanese typography. Minimal elements, dramatic spacing, readable on a small thumbnail. Main colors deep near-black #151A18, lime #CCF43B, ivory #F4F1E8. No cards, scoreboards, crowd, awards, or decorative statistics.\nExact text, no additions:\nSmall masthead at top right: \"バスケまとめ\"\nDate below masthead: \"2026.12.06\"\nMain headline right, huge heavy Japanese Gothic in ivory: \"試合結果\"\nSecond headline right, equally bold, lime: \"当日のEFF\"\nSupporting line below in smaller ivory: \"リーグ別・ポジション別TOP3\"\nFooter along bottom with sufficient contrast and at least 28px at target size: \"イラスト（AI生成）\" followed separately by \"イメージ\".\nThe only numeric text is the date and the 3 in TOP3. Render all Japanese exactly and legibly with no cropping. Keep text at least 5% from outer edges and away from the figure.\nEditorial meaning: article-wide results for December 6, 2026 and that day's EFF rankings by league and registered position. Ikeda is randomly selected from the players named in the fixed article as the visual subject. Do NOT print his name, his stats, any claim of his appearance or performance, or any statement that this artwork depicts an actual moment of the reported games. This is an illustrative imagined basketball pose, clearly labelled イメージ. The exact footer イラスト（AI生成） is mandatory.\nQuality: strong hierarchy, intentionally rough brush texture but clean Japanese glyphs; correct hands, two arms, natural anatomy, no duplicated limbs, no logos or watermarks.",
+      "correction_1": "Edit image 1 (the generated black/lime Japanese basketball thumbnail) once to fix the framing and improve the same person's identity likeness. Image 2 is ONLY the official identity reference of Yuichi Ikeda; do not insert or reproduce any photographic pixels or logos from it.\nPreserve the existing black #151A18 / lime #CCF43B / ivory dry-brush illustration style, one-player dribbling composition, hierarchy, and the exact correct Japanese wording. Final remains a single 16:9 landscape opaque PNG, at least 1536 pixels wide.\nRequired corrections:\n1. Reframe the player about 12% smaller and slightly inward so the entire hair silhouette, both hands with every fingertip, the ball, and both arms are fully inside the image. Leave clearly visible breathing room of at least 36 pixels at the top and left edges. Intentional upper-thigh crop at the bottom is okay. Do not cut the ball, fingers or hair. Keep anatomically correct five-fingered hands.\n2. Improve likeness to Yuichi Ikeda in image 2: his blond top is relatively SHORT and swept to the side, with dark close-cropped sides, not tall exaggerated curls; soften the heavy eyebrow scowl, keep the real oval/square jaw proportions, a sparse fine moustache and short chin stubble rather than a heavy full beard. Keep face recognizable in hand-drawn ink style, not photorealistic, while retaining the dynamic dribble and forward gaze.\n3. Keep the whole text block safely inside the frame, with at least 40 pixels right margin. Reduce text block size slightly if necessary. Make the masthead and date modest compared to the main two headlines. Retain readable footer at the bottom.\nAll exact text must remain:\nバスケまとめ\n2026.12.06\n試合結果\n当日のEFF\nリーグ別・ポジション別TOP3\nイラスト（AI生成）\nイメージ\nNo name or individual stats. No team/league logos, sponsors, clothing labels or uniform number. This is an imagined illustration, not a documented match scene. Do not add other people or any new text."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a24b3f-d1b4-7732-9f41-e00c56d5438c/exec-90d981bb-f86f-4f75-976f-fd329cdad416.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "7630983767282535b3729f329697f5816ae8e6dbca4c1375b29233e015f8b276",
+      "qa_method": "修正画像を実際に目視。日本語全文と日付、集計範囲の限定、公式写真に対する髪・輪郭・ひげ、両手の指と見切れ、AIとイメージの注記を確認。",
+      "qa_observations": {
+        "text_and_numbers": "全7行の文字を読んで照合。日付2026.12.06とTOP3以外の数値・個人成績はなし。",
+        "source_qualifiers": "当日のEFF、リーグ別・ポジション別TOP3を明示。シーズン平均や選手全体での総合上位との誤表示なし。ランダム選手への成績・活躍の帰属なし。",
+        "likeness_or_no_named_person": "実在の池田祐一選手の公式写真を参照し、明るい短髪・暗いサイド・輪郭・薄い口ひげと顎ひげを照合。写真風ではない。選手名やロゴなし。",
+        "layout": "頭、両手の5本の指、ボールは全て枠内。下端は意図した腿のトリミング。文字の見切れ・人物との重なりなし。約16:9。",
+        "ai_label": "下部にイラスト（AI生成）およびイメージの可読な表示あり。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T12:10:34.680698+00:00",
+  "publication_approved": false
+}
