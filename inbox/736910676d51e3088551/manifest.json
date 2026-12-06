@@ -1,0 +1,89 @@
+{
+  "id": "736910676d51e3088551",
+  "article_path": "article-results-one-next-20261023.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261023.html",
+  "source_commit": "",
+  "source_blob_sha": "b63afa486cfcc8423eb4f59f7ec4f86bca19491e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "96543aa97dda86106fabad1e2c2d042e90d4db155b2d95be5ce5136a44461024",
+  "last_observed_blob_sha": "b63afa486cfcc8423eb4f59f7ec4f86bca19491e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/736910676d51e3088551/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/736910676d51e3088551/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T17:47:17.796609+00:00",
+  "creation_event_id": "056434b70cc559b86d62",
+  "event_blob_sha": "9f6ef94b5eca6298158ad1290ffd4f3795f3719e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/736910676d51e3088551/thumbnail.png",
+  "image_sha256": "8b501ed843c94ad257fd95cb073d331d495da88c92e239495c48d575e84c5db3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b63afa486cfcc8423eb4f59f7ec4f86bca19491e",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.23",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "2026.10.24 16:58時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/736910676d51e3088551/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261023.html",
+        "note": "指定された固定HTML。内容の根拠。blob SHAをローカルで計算し指定値と一致。掲載時点の全試合が公式記録未確定。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/736910676d51e3088551/source.txt",
+        "note": "固定文章。試合日2026-10-23、試合状態の基準は2026-10-24 16:58 JST。今季平均は当日の実績と別集計、選出は出場確定ではない。選手の名前・成績・出場・勝敗の断定を画像に入れない。"
+      },
+      {
+        "role": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "主役の選定、注記、ready実行禁止は今回の本人指示を優先。"
+      },
+      {
+        "role": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視。黒#151A18・ライム#CCF43B、太い文字、インクとブラシの表現を参照。参照画像の人物・成績・日付は流用しない。白地案A-faison-ivory-v3.pngは指定ディレクトリに存在しないため未使用。"
+      },
+      {
+        "role": "appearance_only",
+        "url": "https://www.sunrockers.jp/team/players/detail/id=22981?PlayerID=51000515",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1790213801/files/user/26-27_SEASON/player/%230_Rawle%20Alkins.jpg",
+        "note": "東京サンロッカーズ公式プロフィール写真をダウンロードしview_imageで容姿を確認。本文の補完、写真の貼付、所属や成績の更新には使わない。修正生成時の容姿参照。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラウリー・アルキンズ",
+        "romanized_name": "Rawle Alkins",
+        "selection": "ランダム",
+        "selection_method": "特定の選手が本文の主役ではないため、固定HTMLのdaily-lineupsに記載された30人を本文順に抽出し、Python random.Random('736910676d51e3088551').choice(names)で1人を選出。本人指定の第1優先候補群（本文に名前がある選手）から選んだ。",
+        "reference_source": "東京サンロッカーズ公式選手プロフィール",
+        "reference_url": "https://www.sunrockers.jp/team/players/detail/id=22981?PlayerID=51000515",
+        "reference_image_url": "https://sunrockers.bl.kuroco-img.app/v=1790213801/files/user/26-27_SEASON/player/%230_Rawle%20Alkins.jpg",
+        "appearance_confirmed": "短い黒髪とサイドのフェード、広い額、丸みのある頬と鼻、目の形、口ひげと短いあごひげ、厚い肩を公式写真と比較。初稿の髪型・顔の輪郭を1回修正し、最終画像を目視確認。",
+        "depiction": "左側で前傾ドリブルをする1人のインク画。無地のユニフォーム。実際の試合場面の再現ではない。画像に選手名・所属・個人成績・出場・活躍の記載なし。",
+        "qa_observation": "顔・両手・ボールと全テキストを視認。余分な腕・手の明確な破綻なし。下半身は意図したトリミングとブラシ表現。チーム・リーグ・スポンサーロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION (new illustration; no image attachment arguments)\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, horizontal 16:9, 1536 x 864 pixels or larger. It must be a newly drawn raster illustration, not a photograph, collage, or a copy of any reference.\n\nArticle grounding: The frozen article's title is「10/23 試合結果（公式記録の確定待ち）」. Its fixture date is 2026-10-23. All game results and daily player rankings are still pending official confirmation as of 2026-10-24 16:58 JST. This thumbnail must preserve that pending status, and must not invent a result, winner, score or individual performance.\n\nVisual direction: match the approved black-and-lime basketball thumbnail seen in the conversation: near-black #151A18 background, vivid lime #CCF43B, warm off-white type, bold hand-drawn ink contours, dry-brush sweeps, restrained stipple/halftone texture. Orange basketball is the one small additional accent. Very strong Japanese typography, few elements, editorial sports-poster quality. Vary the layout from the reference: player on the LEFT, type on the RIGHT. Broad lime brush stroke behind the player's body, clean quiet black field behind the words.\n\nReal human subject: Rawle Alkins / ラウリー・アルキンズ only, selected randomly from the 30 named players in the frozen article. Use the official portrait already visually checked in the conversation as appearance guidance only, and draw him afresh in an invented basketball motion. His identity should be recognizable: Black adult man, muscular thick shoulders and strong build; very short close-cropped black textured hair with closely faded sides and neat slightly curved hairline; broad forehead, strong dark brows, almond-shaped eyes, broad rounded nose, full lips, broad cheekbones and jaw; narrow mustache joined to a short close beard around mouth and jaw, with a more distinct short pointed chin goatee. Do not confuse him with Jarrett Culver from the style sample. Render the face in expressive ivory/gray ink planes, retaining his actual proportions and facial features, clearly hand illustrated, not photo-real.\n\nPose: dynamic low forward-driving dribble, three-quarter frontal view, body leaning toward viewer, face clearly visible, right hand over an orange basketball at hip/knee height, left arm naturally balancing. Show a single coherent body with two anatomically correct arms and hands. Draw from head to upper shins, with lower legs deliberately fading into brush texture; keep entire head, both hands and basketball comfortably inside the canvas. No opponent, no hoop, no scene-specific venue, no suggestion of a documented scoring play. Wear plain off-white sleeveless basketball kit with black side panels; NO team emblem, league emblem, sponsor, brand, lettering, number or name on the clothing or ball.\n\nTypography: Right-hand approximately 57% width. All text must be completely legible, correctly spelled, without cropped edges; generous 55px safe margin. At upper-right small off-white site name then date. Below, huge heavy Japanese gothic「試合結果」. Beneath it, lime headline split into two lines「公式記録の」「確定待ち」, each very large and visually dominant. Small but readable as-of line below. Along the bottom-left footer, include the AI disclosure and image disclaimer. No other text at all. Exact text:\n「バスケまとめ」\n「2026.10.23」\n「試合結果」\n「公式記録の」\n「確定待ち」\n「2026.10.24 16:58時点」\n「イラスト（AI生成）」\n「イメージ」\n\nConstraints: Do not include the player's name or any statement about his performance, participation, statistics or team. Never import any player names, numbers, scores or dates from the style reference. This is explicitly an imagined play illustration, not a recreation of a real game. All letters must be clean; do not scatter decorative pseudo-text. No logos, no official photo pixels, no photorealism, no watermark. One complete production-ready thumbnail only.\n\nONE PERMITTED CORRECTION (edit target: exec-8ca947fe-2d46-4328-a28a-916d13e53363.png; supporting identity reference: official profile photo)\nEdit the FIRST supplied image only, keeping its 1672x941 landscape size, all Japanese text, text layout, background, dribbling pose, basketball, and clothing exactly unchanged. The SECOND image is an official appearance reference for the actual person Rawle Alkins; it is NOT an image to put into the poster.\n\nMake one targeted correction: redraw ONLY the illustrated player's head and facial features to resemble Rawle Alkins in the second reference more closely. Match his very short tightly cropped hair with fade (reduce the present tall individually twisted curls to the closely cropped rounded texture in the portrait), broad gently rounded forehead and face, softer broader cheeks, almond-shaped eyes, broad rounded nose, full lips, slim mustache, short close facial hair at the jaw and distinct modest pointed chin goatee. Preserve the forward-facing, intent dribbling expression, but do not exaggerate angry brows or deeply carved forehead lines. It must remain a clearly hand-drawn ink-and-brush illustration in the existing palette, not a photograph. Do not paste official photograph pixels. Keep his face identity recognizable in this stylized drawing. Do not alter the hands, body, or anatomy.\n\nStrict invariants: Every text character and numeral stays exactly as in the first image:\nバスケまとめ\n2026.10.23\n試合結果\n公式記録の\n確定待ち\n2026.10.24 16:58時点\nイラスト（AI生成）\nイメージ\nNo extra text, no player name, no performance claim, no jersey number, no team or league logos, no sponsor or brand marks. Keep the player completely illustrated and the portrait/reference itself absent from the finished image. Output one corrected final thumbnail only.",
+    "generator": "Built-in image_gen.imagegen only. 1 initial generation + 1 permitted correction. Selected final: /Users/genjo/.codex/generated_images/01a24c88-6dd8-7983-96e7-432e24435cf8/exec-31d50a95-14c6-472e-815e-516ee98710d6.png. No API/CLI generation or image post-processing.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T18:08:49.749456+00:00",
+  "publication_approved": false
+}
