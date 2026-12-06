@@ -1,0 +1,121 @@
+{
+  "id": "fde8a70f27b4d737f579",
+  "article_path": "article-results-one-next-20261019.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261019.html",
+  "source_commit": "",
+  "source_blob_sha": "b657c93b3169015898eaeaac3429309ef413b66f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8239deb1f13717d2ec9bc2e2df2eac4a409276ddb0f49edb6e180296e1aa183c",
+  "last_observed_blob_sha": "b657c93b3169015898eaeaac3429309ef413b66f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fde8a70f27b4d737f579/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fde8a70f27b4d737f579/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T17:47:17.014966+00:00",
+  "creation_event_id": "7b7c0455aabec56ca17d",
+  "event_blob_sha": "fa2e3e4f6012108ff4d5ba5bb468b5a67034a4fd",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fde8a70f27b4d737f579/thumbnail.png",
+  "image_sha256": "64728ff05d3decb5e935c2d23d20678fc354a474b17e70443506eb89c10cf3b1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b657c93b3169015898eaeaac3429309ef413b66f",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.19",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fde8a70f27b4d737f579/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261019.html",
+        "title": "10/19 試合結果・当日のEFF",
+        "verified_blob_sha": "b657c93b3169015898eaeaac3429309ef413b66f",
+        "evidence": "試合日2026.10.19。複数試合の結果と当日のEFF・リーグ別・ポジション別TOP3。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fde8a70f27b4d737f579/source.txt",
+        "qualifiers": "公式配信EFFによる当日集計。今季平均や予想とは別。登録上のポジションを用い、当日の起用位置を断定しない。同率の取扱いあり。画像では順位や個人成績を掲示せず、リーグ別・ポジション別TOP3と表記。"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_reviewed": true,
+        "usage": "黒#151A18・ライム#CCF43B、太い日本語見出し、手描きインク・ブラシ。作例の選手名・数値は転用しない。"
+      },
+      {
+        "role": "optional_style_reference_unavailable",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "usage": "指定場所にファイルが存在しないため未使用。確認できた承認済み黒×ライム作例を採用。"
+      },
+      {
+        "role": "likeness_only_official",
+        "url": "https://www.susanoo-m.com/lp_page/roster202627_77",
+        "image_url": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg",
+        "visually_reviewed": true,
+        "usage": "岡田侑大の容姿のみ参照。写真・ロゴ・所属表記・記事外の成績は画像に使用しない。"
+      },
+      {
+        "role": "identity_only_official",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=18475",
+        "usage": "岡田侑大の本人確認のみ。本文情報の補完・差替えには使用しない。"
+      }
+    ],
+    "person_reference": {
+      "players": [
+        {
+          "name": "岡田 侑大",
+          "selection": "ランダム",
+          "reason": "複数試合・複数選手を同じ形式で扱うまとめ記事で、本文の主役を1人に絞れないため。",
+          "selection_method": "source.htmlの表に登場するstrong要素の選手名を登場順に重複除去した23人から、Python random.Random('fde8a70f27b4d737f579').choice(names)で抽選。",
+          "official_profile": "https://www.susanoo-m.com/lp_page/roster202627_77",
+          "official_reference_image": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg",
+          "viewed_local_reference": "/tmp/fde8a70f27b4d737f579-okada-official.jpg",
+          "appearance_observed": "黒い直毛の丸みのある短髪、額に下ろした前髪、まっすぐな眉、切れ長の目、面長から顎へ細くなる輪郭、ひげなし。公式画像と生成イラストを目視比較。",
+          "illustration": "ロゴ・番号・文字のないウェアで、ボールをコントロールしながら前へ踏み込むプレー姿。特定試合の再現ではない。",
+          "name_or_personal_performance_in_image": false
+        }
+      ],
+      "label": "イラスト（AI生成）｜イメージ",
+      "fictional_players": false,
+      "official_photograph_embedded": false
+    },
+    "prompt": "INITIAL GENERATION (verbatim):\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1792x1024 or 1920x1080, minimum 1000 pixels wide. This is a BRAND NEW illustration, not an edit of a photo.\n\nSTYLE REFERENCE: the black/lime approved thumbnail already viewed in this conversation, B-culver-black-lime-v3.png. Use its deep black #151A18, electric lime #CCF43B, warm white, rough hand-inked brushwork and spare high-impact typography. Do NOT carry over that reference's player, name, score or stats.\n\nPERSON LIKENESS REFERENCE: the official Shimane Susanoo Magic 2026-27 profile hero photograph of real basketball player Yuta Okada / 岡田侑大 already viewed in the conversation, from https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg . Use only his physical likeness. Japanese male basketball guard; straight dense black rounded crop haircut with a tidy blunt fringe across forehead, slightly tapered sides, clean-shaven, straight dark eyebrows, narrower almond-shaped eyes, oval face tapering to a softly pointed chin, straight nose, slim defined lips, lean athletic frame. Keep his face recognizably consistent with the official reference. Do not paste any part of the photo or reproduce the poster.\n\nCOMPOSITION: Reverse the approved reference's layout: action player on the LEFT roughly 44 percent, bold headline on the RIGHT roughly 52 percent. One real player ONLY, Yuta Okada, in a forceful low forward driving step. His body leans diagonally toward the viewer and center, face in a clear front three-quarter view looking ahead. His right hand controls an orange basketball just beside his hip in the gather phase of a drive, left arm naturally bent for balance; one bent knee visible, lower legs may naturally exit bottom edge. Both hands anatomically correct, no extra fingers or limbs; all hands, face, and ball fully within canvas. Plain unbranded warm-white and charcoal basketball kit, NO number, NO name, NO team/league/sponsor logos or insignia. Black-and-white hand-drawn face and body, visible black ink hatching, not photorealistic and not a generic fictional athlete. Lime speed strokes diagonally behind him. No other players, no crowd, no detailed arena or scoreboards. Restrained orange ball as a held prop, not an independent central subject.\n\nEXACT VISIBLE TEXT, and no other text:\ntop right small brand: 「バスケまとめ」\nbelow it, date in lime, medium-large: 「2026.10.19」\nmain headline very large heavy Japanese gothic warm white: 「試合結果」\nsecond headline very large heavy Japanese gothic with lime emphasis on EFF: 「当日のEFF」\nsmaller but clearly legible supporting line: 「リーグ別・ポジション別TOP3」\nbottom right, clearly legible and safely inset: 「イラスト（AI生成）｜イメージ」\nThe Japanese quotation brackets delimit the copy; do not print the brackets. Text must be accurate with clean readable glyphs. Keep 5 percent safe margins for all text and avoid overlap with the player.\n\nEDITORIAL GROUNDING: The only article basis is the supplied fixed source.html and source.txt for 2026-10-19, titled 10/19 試合結果・当日のEFF. This article summarizes multiple games and official daily EFF rankings by league and registered position. No single player is the main subject. Okada was randomly chosen among named players solely as an illustrative subject. The image is a conceptual basketball illustration, NOT reconstruction of an actual game, actual scoring play or specific achievement. Do not print Okada's name, number, stats, participation or performance claims. No win/loss score. Do not imply overall rankings, predictions, season averages or a specific position played that day. Preserve the exact qualifying text 'リーグ別・ポジション別TOP3' and the AI illustration / image label. Sparse composition, strong motion, outstanding thumbnail readability. Output a single opaque PNG.\n\nSINGLE CORRECTION (verbatim):\nMake exactly ONE corrected version of the attached finished thumbnail. This is a targeted layout correction only. Preserve the existing real Yuta Okada likeness, pose, clean-shaven face, straight black rounded fringe hairstyle, ink illustration style, black #151A18 and lime #CCF43B colors, white unbranded jersey, orange ball, all Japanese text, and hierarchy.\n\nCRITICAL FIX: The current left-hand fingertips and top of the hair are clipped by the left/top canvas boundaries. Reframe the ENTIRE existing artwork slightly smaller, roughly 88-90% of its current scale, inside the same landscape approximately 16:9 canvas, adding deep black and matching restrained brush texture around it. This must reveal the ENTIRE head/hair with at least 4% top padding and the ENTIRE ball-control right hand with all fingers naturally present and at least 4% left padding. Keep all text at least 4% from right/top/bottom edges. The lower legs alone may continue off the bottom as an intentional action crop; no hand, finger, hair, ball, or text may be cut off. Both hands must be anatomically correct with no extra fingers. Avoid adding elements. The person remains on the LEFT and headline RIGHT. Face must remain recognizably consistent with the official Yuta Okada reference seen earlier; do not turn him into another person.\n\nEXACT text remains:\nバスケまとめ\n2026.10.19\n試合結果\n当日のEFF\nリーグ別・ポジション別TOP3\nイラスト（AI生成）｜イメージ\n\nNo athlete name, jersey number, individual performance, score, logos, sponsor words, photos or extra people. This remains a clearly nonphotographic AI conceptual action illustration, not a reconstruction of a specific game. Output a single landscape PNG of at least 1000 pixels wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "external_api_or_cli": false,
+      "generation_calls": 2,
+      "correction_count": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a24c84-c3b7-7f71-9ddb-0a37bf90f127/exec-5b7ed3dc-8c91-4dae-8edb-9e11106219fd.png",
+      "accepted_output": "/Users/genjo/.codex/generated_images/01a24c84-c3b7-7f71-9ddb-0a37bf90f127/exec-d60050c7-2f3d-4eeb-8c36-517fe1a8343f.png",
+      "destination": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fde8a70f27b4d737f579/generated.png",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "inspection": {
+        "method": "生成ツールが表示した完成画像を実際に目視して検品。初稿の髪・指先の見切れを修正1回で解消し、修正版を再検品。",
+        "text_and_numbers": "全6行を目視照合。2026.10.19、試合結果、当日のEFF、リーグ別・ポジション別TOP3、AI注記が正しい。選手名・個人成績・試合スコアの掲示なし。",
+        "source_qualifiers": "記事の当日集計・リーグ別・ポジション別という範囲を維持。単独の総合順位や予想、平均、当日起用位置の断定なし。イメージ表記あり。",
+        "likeness_or_no_named_person": "岡田侑大の公式写真と髪型・輪郭・ひげなし・目鼻を比較。実在選手1人の非写実イラストとして確認。架空の選手なし。",
+        "layout": "1672×941、約16:9。修正版は頭髪、ボール、両手、指先、全テキストが枠内。手指の接続・本数と腕の形が自然。下端の脚のみ意図的トリミング。ロゴ・スポンサー・公式写真なし。",
+        "ai_label": "右下の『イラスト（AI生成）｜イメージ』を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T18:05:25.844124+00:00",
+  "publication_approved": false
+}

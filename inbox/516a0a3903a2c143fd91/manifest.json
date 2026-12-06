@@ -1,0 +1,99 @@
+{
+  "id": "516a0a3903a2c143fd91",
+  "article_path": "article-daily-20261020.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261020.html",
+  "source_commit": "",
+  "source_blob_sha": "06ee21a205c84703bdfdf204adfa622c908a7f95",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "549d7cab13642789e267b8e709ccdc403c881fa3d6931fa3ef520189be1013cd",
+  "last_observed_blob_sha": "06ee21a205c84703bdfdf204adfa622c908a7f95",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/516a0a3903a2c143fd91/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/516a0a3903a2c143fd91/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T17:47:14.656533+00:00",
+  "creation_event_id": "ca2dce95d64ad9e2268e",
+  "event_blob_sha": "04433407600f6a21e756c24b860742a345f9fbe4",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/516a0a3903a2c143fd91/thumbnail.png",
+  "image_sha256": "4e15190175c8a2ad4298e7c84bfbf5183a8ce424c9e37b67fc64b2cc2bf3daa0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "06ee21a205c84703bdfdf204adfa622c908a7f95",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.20",
+      "広島 開幕",
+      "8連勝",
+      "山崎稜が劇的3P",
+      "広島 77–75 三遠",
+      "報道をもとに編集｜記録の詳細は公式で確認",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/516a0a3903a2c143fd91/source.html",
+        "note": "本文・見出し・日付・得点・留保の根拠。固定HTMLのblob SHAをPython hashlibで指定値と照合。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/516a0a3903a2c143fd91/source.txt",
+        "note": "固定本文のリードと第1節が主題。広島77-75三遠、開幕8連勝、山崎稜の劇的3P。外部ページの数値は使用していない。"
+      },
+      {
+        "type": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視した承認済み黒×ライムのインク・ブラシ調。選手名・成績・日付を流用しない。白地A-faison-ivory-v3.pngは指定場所に存在せず、使用していない。"
+      },
+      {
+        "type": "workflow_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "note": "画像生成・検品ルールを参照。実在選手必須とready実行禁止は今回の本人指示を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "山崎稜",
+        "selection": "本文の主役",
+        "selection_reason": "記事見出し・リード・最初の詳報で広島の開幕8連勝と山崎稜の3Pが最も大きく扱われているため。ランダム選出ではない。",
+        "source": "広島ドラゴンフライズ公式・山崎稜プロフィール",
+        "url": "https://hiroshimadragonflies.com/team/players/detail/id=18457?PlayerID=8504",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120513/files/user/roster/721/2026-27/8504_01.jpg",
+        "reference_checked": "公式ページの本人名とプロフィール画像を照合し、画像をダウンロードしてview_imageで目視。",
+        "observed_features": "中央分けでこめかみに流れる黒褐色の髪、縦長の卵形の輪郭、すっきりした顎、ひげのない顔、細めの目、まっすぐな鼻。これらをイラストに反映。",
+        "scope": "容姿の参考だけ。公式写真の貼付けなし。描写はシュート準備のイメージで、実際のブザービーター場面の再現ではない。ロゴ・スポンサー文字・背番号なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail PNG, landscape approximately 16:9, ideally 1792×1008 and always at least 1000 pixels wide. It must be a complete editorial artwork with the Japanese text integrated into the generated image.\n\nSTYLE: Approved black-and-lime editorial sports illustration. Matte charcoal black #151A18 background, acid lime #CCF43B, warm ivory typography, hand-drawn black ink, rough dry-brush marks, high contrast, restrained splashes, few elements. Strong bold Japanese gothic headlines with a brush-painted oversized numeral. Clearly an ink illustration, never a photograph or photorealistic rendering. Match the visual character of the approved black/lime reference seen in this conversation, but use a new composition and entirely new text. Do not reuse the reference athlete, statistics, or date.\n\nREAL PERSON: The only depicted person is professional basketball player 山崎稜 (Ryo Yamazaki), selected as the main subject of the supplied fixed article, not randomly. His likeness is based on the official Hiroshima Dragonflies profile photo just inspected at https://hiroshimadragonflies.com/team/players/detail/id=18457?PlayerID=8504 (photo https://bleague.bl.kuroco-img.app/v=2026120513/files/user/roster/721/2026-27/8504_01.jpg). The official photo shows: a Japanese adult man, straight dark brown-black hair parted in the center with two rounded curtain sections falling toward the temples/upper ears, subtly exposed forehead, long oval face, gently squared jaw and chin, clean-shaven cheeks and chin with NO beard or moustache, straight medium nose, narrow almond-shaped dark eyes, straight eyebrows, subtle closed lips, athletic but not bulky shoulders and arms. Keep these specific recognizable features, especially the middle-parted curtain hairstyle and clean-shaven oval face. Do not invent a generic player. Draw all skin and facial features with expressive ivory/black ink hatching, with a clear readable face.\n\nCOMPOSITION: Yamazaki fills the LEFT 43% of the image in a dynamic three-quarter shooting preparation pose, rising and lifting an orange basketball above the forehead with both hands. Face visible, looking slightly upward toward the right. Show torso down to waist, both elbows, both complete hands and the complete ball, ample top/left margin. Two anatomically correct arms, natural fingers gripping/supporting the ball. A plain orange-red sleeveless basketball jersey with thin turquoise neckline piping; absolutely no badge, logo, number, sponsor lettering or other garment text. This is a generic imagined playing pose and NOT a reconstruction of the article's specific buzzer-beater. Do not depict a clock, shot clock, arena identifier, scoreboard, rim, crowd, opponent, or any other person. Lime sweeping brush marks arc behind the player. The RIGHT 54% is quiet dark space for typography. Keep headline, face, ball and hands separate. A clean dark footer strip spans the bottom.\n\nEXACT TEXT, no additional wording:\nTop-right small masthead: 「バスケまとめ」\nNext small date: 「2026.10.20」\nRight headline line 1 in ivory bold: 「広島 開幕」\nRight headline line 2, by far the largest, lime brush numeral 8 with bold lime Japanese: 「8連勝」\nBelow headline, ivory bold: 「山崎稜が劇的3P」\nBelow this, medium ivory bold score line: 「広島 77–75 三遠」\nFull-width footer first line, legible ivory small text: 「報道をもとに編集｜記録の詳細は公式で確認」\nFull-width footer second line, legible ivory small text: 「イラスト（AI生成）｜成績をもとにしたイメージ」\n\nSource discipline: The fixed article source.html/source.txt is the sole basis for the headline, score, athlete selection and publication date. It reports Hiroshima winning 77-75 over San-en and reaching 8 straight opening wins, with Ryo Yamazaki's dramatic three-pointer. These are reported article claims; retain the footer qualifier. Do not add personal statistics, other results, achievements, unprovided quotes, or a 0.8-second clock. The official portrait is for likeness only, not match evidence.\nQUALITY: Crisp accurate Japanese text with the exact characters 稜 and 劇的 and AI生成; readable footer with generous contrast and padding. Safe margins at least 4% around text, entire ball, face and hands. Natural anatomy, no extra digits or limbs, no clipped head/ball/hands, no text overlapping the figure. Only one athlete. No official photograph pasted in, no team or league logos, no watermarks. Output one finished image.\n\nSINGLE ALLOWED CORRECTION\nEdit this existing Japanese basketball thumbnail. Make exactly ONE layout correction: scale the entire left-side illustrated athlete AND his ball AND both hands together down to about 80% of their current size. Keep the figure bottom-aligned immediately above the footer, place him inside the LEFT 46% of the canvas. This must move the currently clipped ball top and fingertips fully INSIDE the image with at least 65 pixels of clear black margin above the highest ball or finger, and at least 35 pixels of horizontal margin. The whole orange basketball, ALL fingers, both hands, both elbows, and the entire head must be visible. Preserve the pose and anatomical proportions by scaling the whole person/ball group as one. Do not introduce extra fingers, arms, people or balls. Fill newly exposed left-panel area with the existing black background and restrained lime brush strokes.\n\nPreserve everything else exactly: same landscape dimensions; the same black #151A18 / lime #CCF43B / ivory ink-brush illustration aesthetic; the same recognizable Ryo Yamazaki likeness, center-parted curtain dark hair, long oval face, clean-shaven face, straight nose and narrow eyes; plain orange-red jersey with turquoise piping and no logos or numbers; unchanged right-side text and footer text, exact spelling, sizes, and relative placement:\n「バスケまとめ」\n「2026.10.20」\n「広島 開幕」\n「8連勝」\n「山崎稜が劇的3P」\n「広島 77–75 三遠」\n「報道をもとに編集｜記録の詳細は公式で確認」\n「イラスト（AI生成）｜成績をもとにしたイメージ」\nNo other content changes. This is an imagined editorial playing pose, never a reconstruction of a specific real match. Preserve the existing readable typography and keep text separate from the athlete. Output exactly one corrected image.",
+    "generator": {
+      "tool": "内蔵 image_gen.imagegen",
+      "mode": "generate, then one edit",
+      "generation_count": 1,
+      "correction_count": 1,
+      "initial_result": "上端でボール・指先が見切れたため不採用。",
+      "final_result": "人物とボールを縮小し、ボール・指先・顔・両肘を画面内に収めた修正版を採用。",
+      "output_dimensions": [
+        1672,
+        941
+      ],
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a24c7a-124a-7e40-82c6-c4cd37149a7e/exec-1817fcd5-d3b4-419f-bf42-9a30ac31676e.png",
+      "qa_evidence": {
+        "text_and_numbers": "最終画像を目視し、山崎稜・広島・三遠、8連勝、77–75、日付2026.10.20と本文の一致を確認。",
+        "source_qualifiers": "報道をもとに編集・記録の詳細は公式で確認・成績をもとにしたイメージの3つの留保を画像で読めることを確認。",
+        "likeness_or_no_named_person": "公式本人写真と最終イラストを比較し、中央分けの髪・縦長の輪郭・ひげのない顔・細めの目・鼻の特徴を確認。架空の追加人物なし。",
+        "layout": "修正画像でボール全体・両手・指先・頭・両肘の見切れ解消を確認。腕と手の形に明確な破綻なし。見出しと人物の重なりなし。全テキストが画面内。",
+        "ai_label": "フッターのイラスト（AI生成）を目視で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T17:53:41.247873+00:00",
+  "publication_approved": false
+}

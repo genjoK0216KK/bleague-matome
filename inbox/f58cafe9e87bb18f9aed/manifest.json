@@ -1,0 +1,138 @@
+{
+  "id": "f58cafe9e87bb18f9aed",
+  "article_path": "article-games-20261020.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261020.html",
+  "source_commit": "",
+  "source_blob_sha": "1c7c5482d9fc5a4a994a9ae130b6263cabbe5683",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "78dbbbb0d71964a0fe801f141f6a2e737db5947b3dffa4bb7ffdd3f22eaac871",
+  "last_observed_blob_sha": "1c7c5482d9fc5a4a994a9ae130b6263cabbe5683",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f58cafe9e87bb18f9aed/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f58cafe9e87bb18f9aed/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T17:47:16.242517+00:00",
+  "creation_event_id": "674880cefa11a4b33921",
+  "event_blob_sha": "781343f8bd0455191f8b0ef4b425ecff904d8ca6",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f58cafe9e87bb18f9aed/thumbnail.png",
+  "image_sha256": "1eed860720d1296e8d264371d9e63437b5b7dfc749e0ec54d29e1ce69eb0f9df",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1c7c5482d9fc5a4a994a9ae130b6263cabbe5683",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.20",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "資料取得：2026.10.21 17:24 JST",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f58cafe9e87bb18f9aed/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261020.html",
+        "note": "固定HTML。本文内容の根拠。2026.10.20はB.PREMIER・B.ONE・B.NEXTの試合なし。資料取得2026-10-21 17:24 JST。HTMLのblob SHAをローカルで算出して指定値と一致確認。公開記事の現在本文は参照していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f58cafe9e87bb18f9aed/source.txt",
+        "note": "固定文章。上記日付・試合なし・対象リーグ・資料取得日時を照合。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "note": "画像生成・検品ルールを参照。主役は実在選手という今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで確認。黒×ライム、太い見出し、インク・ブラシの絵柄のみ参照。人物・名前・成績は持ち越していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Documents/Codex/2026-10-25/claude-2026-10-25/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "note": "手順書のautomation配下にはA画像が存在しなかったため、Notion正本記載の元保存先にある同名承認済み画像をview_imageで確認。"
+      },
+      {
+        "type": "person_selection_only",
+        "url": "https://chibajets.jp/team/players/",
+        "note": "公式の現役選手一覧。抽選候補の確認のみ。記事本文の内容根拠には使わない。"
+      },
+      {
+        "type": "person_appearance_only",
+        "url": "https://chibajets.jp/team/players/detail/id=9633?PlayerID=9055",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120620/files/user/roster/704/2026-27/9055_01.jpg",
+        "note": "千葉ジェッツ公式プロフィール。写真を取得してview_imageで容姿を確認。所属・現役と容姿の確認のみ。写真・ロゴを完成画像に貼り付けず、成績も採用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富樫勇樹",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿は試合なしの記事で選手名・チーム名の記載がなく主役を絞れない。本人指定の優先順によりB.LEAGUE現役選手から選定。",
+        "selection_method": "千葉ジェッツ公式選手一覧で確認した15選手を候補とし、Python secrets.choiceを1回実行。富樫勇樹を抽選した。",
+        "candidate_pool": [
+          "渡邊雄太",
+          "富樫勇樹",
+          "ジョナサン・ウィリアムズ",
+          "田代直希",
+          "瀬川琉久",
+          "菅野ブルース",
+          "ブランドン・ランドルフ",
+          "金近廉",
+          "深水虎太郎",
+          "佐藤巧",
+          "ウィリアムスニカ",
+          "マット・コステロ",
+          "荒尾岳",
+          "菅原佳依",
+          "原修太"
+        ],
+        "reference_url": "https://chibajets.jp/team/players/detail/id=9633?PlayerID=9055",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120620/files/user/roster/704/2026-27/9055_01.jpg",
+        "observed_features": "中央付近で分けて左右へ流す黒髪、見える額、横長の目、比較的直線的な眉、頬から顎へ絞られる輪郭、顎先の短いひげ。公式写真を目視し、イラストの顔・髪・ひげと比較。",
+        "depiction": "無地ユニフォームでドリブルするイラスト。実際の試合場面を再現したものではない。画像には選手名・背番号・成績・出場や活躍の主張を載せず、「イメージ」と表記。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape approximately 16:9, target 1792 x 1008 pixels, opaque PNG.\n\nThe article's only content basis is the supplied frozen source: on 2026-10-20 there were no games in B.PREMIER, B.ONE or B.NEXT; the source data was retrieved 2026-10-21 at 17:24 JST. This is a schedule thumbnail, not a game recap. Do not add results, player statistics, appearances or other claims.\n\nStyle: emulate the APPROVED black-and-lime illustrated thumbnail that was visually reviewed in this conversation: near-black #151A18 background, electric lime #CCF43B, warm ivory typography, bold Japanese gothic headline, expressive hand-drawn black ink contour lines, dry-brush strokes and sparse ink flecks. Clearly a drawn sports illustration, not a photograph, not a photo filter. Keep the composition simple and polished.\n\nSubject: exactly one REAL player, Yuki Togashi (富樫勇樹), randomly selected for an illustrative role, drawn with recognizable likeness from the official Chiba Jets profile photograph just reviewed. Preserve his compact athletic build, medium-length dark center-parted hair with a little wavy volume swept to both sides and a visible forehead, dark almond-shaped eyes, relatively straight eyebrows, oval cheek/jaw outline, straight nose, small closed mouth, short dark goatee at the chin with very light upper-lip stubble. His face must be readable in warm ivory and subtle natural skin highlights, not blacked out or generic. Do not use the other players from the approved style examples. Do not paste the official photograph or reproduce its jersey logos.\n\nScene: an imagined basketball movement, NOT a reenactment of any actual game. Place Togashi on the LEFT 42 percent of the canvas in a dynamic low forward-driving dribble posture, torso turned slightly toward the viewer so the face is clearly visible. One natural hand controls an orange basketball at hip-to-thigh level, other arm held naturally for balance. A single ball, anatomically believable arms, wrists, hands and five fingers per hand. Show the full head, both hands and the complete ball with safe margins. Plain unbranded ivory and black basketball vest and shorts, with NO team name, logo, league emblem, sponsor, jersey number or visible player name. Black and lime diagonal brush movement behind him. No opponent, scoreboard, arena advertising, crowd, trophy or victory pose.\n\nLayout: player occupies left, typography occupies right with a clean gap and at least 5 percent outer safety margins. Large primary Japanese headline on the right. Render only the following exact text, no other lettering:\n- small masthead at upper right: 「バスケまとめ」\n- clear date above the main headline: 「2026.10.20」\n- largest and dominant headline on the right in very bold ivory: 「試合なし」\n- smaller legible scope line beneath headline: 「B.PREMIER・B.ONE・B.NEXT」\n- small, readable source timestamp beneath scope: 「資料取得：2026.10.21 17:24 JST」\n- bottom footer with clear high-contrast type: 「イラスト（AI生成）」 and 「イメージ」\n\nNo player name anywhere in the artwork. Do not write 富樫勇樹 or Yuki Togashi. No player performance, attendance or achievements. The footer must say exactly イメージ, not 成績をもとにしたイメージ. Preserve the date, all three league labels, the no-games message and the AI disclosure. Keep the headline unobscured by the illustration. No clipped text or ball, no extra or fused fingers.",
+      "revision_1": "Edit this existing thumbnail once. Make only a layout/safe-margin correction, preserving the illustrated person Yuki Togashi's recognizable face, hairstyle, goatee, pose, anatomical hands, clothes, and the exact text, black #151A18 / lime #CCF43B / ivory palette and hand-drawn ink-brush style.\n\nThe current top of the hair is clipped by the canvas edge, the leftmost hand is against the edge, and the headline is too close to the right edge. Re-compose the same design onto the same approximately 16:9 landscape canvas, at least 1600 pixels wide: reduce and reposition the illustrated player so his ENTIRE hair, ENTIRE hands and ENTIRE basketball are inside the image with at least 55 pixels of safe space from the top and left edges. Naturally complete the missing top of his center-parted black hair. Keep a natural deliberate crop at the lower thighs if necessary. Reduce the right typography block as needed so ALL letters of 「試合なし」 and every other line fit with at least 65 pixels of blank dark margin on the right. Maintain an obvious gap between person and headline. Extend the dark textured background and lime brush accents naturally, no frame or inset border. Do not scale the canvas larger without adding actual margin; the content itself must be inset.\n\nPreserve every exact visible text:\n「バスケまとめ」\n「2026.10.20」\n「試合なし」\n「B.PREMIER・B.ONE・B.NEXT」\n「資料取得：2026.10.21 17:24 JST」\n「イラスト（AI生成）」\n「イメージ」\n\nNo player name, number, additional text, logo, extra person or statistics. This remains an imagined dribbling illustration, not a game reenactment. Single finished PNG."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "initial_image": "/Users/genjo/.codex/generated_images/01a24c81-0327-74c0-ab5a-82dfd2fd559c/exec-2627e221-ed2e-4070-9e9d-75cb63cf7e84.png",
+      "initial_qa_issue": "頭頂部の見切れと左右の余白不足。レイアウト修正を1回実施。",
+      "selected_image": "/Users/genjo/.codex/generated_images/01a24c81-0327-74c0-ab5a-82dfd2fd559c/exec-ab81dce9-7700-43b3-9f6f-2f1407337d5b.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "1eed860720d1296e8d264371d9e63437b5b7dfc749e0ec54d29e1ce69eb0f9df",
+      "qa_method": "生成画像を実際に表示して目視検品。最終PNGの形式・寸法・ハッシュはローカルで確認。",
+      "qa_observations": {
+        "text_and_numbers": "2026.10.20、試合なし、B.PREMIER・B.ONE・B.NEXT、資料取得2026.10.21 17:24 JSTを目視で照合。成績・スコア・選手名を追加していない。",
+        "source_qualifiers": "対象日、対象3リーグ、資料取得時刻を画像に残し、「イメージ」で実際の試合場面と区別。原稿にない出場・活躍を示していない。",
+        "likeness_or_no_named_person": "富樫勇樹の公式写真と比較し、髪の分け目・輪郭・目鼻・顎ひげを確認。実在選手を描き、氏名の印字はしていない。写真風・公式写真の貼付け・ロゴなし。",
+        "layout": "修正版の頭頂部、両手、ボール、見出し、注記に見切れなし。手指・腕のつながりに明らかな破綻なし。文字と人物の重なりなし。下半身は意図したトリミング。約16:9。",
+        "ai_label": "「イラスト（AI生成）」と「イメージ」を画像下部に目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T18:01:38.714355+00:00",
+  "publication_approved": false
+}
