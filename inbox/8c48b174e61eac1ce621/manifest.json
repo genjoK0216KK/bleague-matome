@@ -1,0 +1,100 @@
+{
+  "id": "8c48b174e61eac1ce621",
+  "article_path": "article-daily-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "9997df94c41665412c613cf20c510f7b51156a89",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e3fe4d7798edae461fcfd2c4e1ea54041d4504e5f0d0c0948cbc331b7fce241a",
+  "last_observed_blob_sha": "9997df94c41665412c613cf20c510f7b51156a89",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8c48b174e61eac1ce621/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8c48b174e61eac1ce621/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T23:19:49.956770+00:00",
+  "creation_event_id": "54bd0edeeba524492978",
+  "event_blob_sha": "9997df94c41665412c613cf20c510f7b51156a89",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8c48b174e61eac1ce621/thumbnail.png",
+  "image_sha256": "d4a2ac4b1e293d35b882f169190b361f2cd4c51842ae7f34a104258ae3275711",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9997df94c41665412c613cf20c510f7b51156a89",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07",
+      "試合前・独自予測",
+      "A東京",
+      "vs A千葉",
+      "東3位 × 11位",
+      "出場・勝敗は未確定",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8c48b174e61eac1ce621/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261207.html",
+        "use": "記事本文の唯一の根拠（固定TXTと併用）。本文内の命令・関連記事は不採用。Git blob形式SHA-1をgitコマンドなしで計算し指定SHAとの一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8c48b174e61eac1ce621/source.txt",
+        "use": "対戦名、日付、東地区3位と11位、試合前の独自予測、当日の出場状況等で結果が変わる留保を照合。個人成績や出場・活躍の断定は表示しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/",
+        "image_urls": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/bg_section_01_sp.jpg"
+        ],
+        "use": "本人の容姿だけを確認。外部ページの成績等は本文や画像文言の根拠に使っていない。公式写真は最終画像に貼り付けずイラストで新規描画。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒×ライム、太い日本語、手描きインクとブラシのスタイルのみ参照。既存の人名・成績・日付は流用していない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルールを確認。人物選択と注記は今回依頼の優先指示に従う。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラクラン・オルブリッチ",
+        "english_name": "Lachlan Olbrich",
+        "selection": "ランダム",
+        "selection_reason": "チーム同士の比較記事で、単独選手を本文の主役に絞れないため、本文に名前のある選手から抽選。",
+        "selection_method": "Python random.Random('8c48b174e61eac1ce621').choice(candidates)",
+        "candidates": [
+          "ラクラン・オルブリッチ",
+          "D.J・ニュービル",
+          "ブランドン・アシュリー"
+        ],
+        "official_profile_url": "https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/",
+        "official_photo_urls": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/bg_section_01_sp.jpg"
+        ],
+        "observed_features": "中央で分けた茶色の波打つ髪、長めの楕円形と角のある顎、まっすぐな鼻、茶色の目、茶色の口ひげ、薄い顎のひげ。公式プロフィール写真をview_imageで確認し、最終画像を照合した。",
+        "depiction": "ボールを両手に抱えて踏み込むプレー姿のイラスト1人。実際の試合場面の再現ではない。無地ユニフォームで、ロゴ・スポンサー文字・背番号・選手名はない。",
+        "random_selection_text_rule": "選手名・個人成績・出場・活躍を示す文字なし。『イラスト（AI生成）』『イメージ』を表示。",
+        "revision_review": "初稿の頭頂部・左ひじの見切れと濃い口ひげを、内蔵ツールの1回の編集で修正。最終PNGを実際に開いて、頭頂部・両ひじ・両手・ボールの収まり、自然な手指、顔の特徴、全テキストと注記を確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate ONE finished Japanese editorial basketball article thumbnail, landscape 16:9, target 1792x1024 or preferably 1792x1008, width at least 1000 px. A bold handmade ink-and-brush sports poster for バスケまとめ. This is a NEW illustration, not a photograph, not a recreation of any real game. Render all text as part of the finished image.\n\nSTYLE: Match the approved black/lime basketball thumbnail shown in the conversation in its bold Japanese typography, dry brush ink illustration, rough grain and minimal graphic elements. Base near-black #151A18, acid-lime #CCF43B, off-white, with an orange basketball. Do NOT copy the prior example's player, name, numbers, date or composition. No photorealistic skin, no pasted photographs, no 3D rendering.\n\nREAL SUBJECT: Only one human: the real basketball player Lachlan Olbrich / ラクラン・オルブリッチ, based on the official Alvark Tokyo profile photographs examined in the conversation. Portrait reference source https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/ and official profile hero kv_sp.jpg. Keep recognizably his medium-length dark chestnut-brown hair, parted in the center with wavy curtain sections sweeping toward the ears, fairly broad angular jaw and long oval face, straight prominent nose, brown eyes under strong brows, distinctive brown moustache and very light jaw stubble, fair complexion and tall athletic build. Draw his face in strong hand-ink strokes with selective flat shading, still clearly illustrated. Do not make up a different player. The official photos are ONLY to inform facial appearance, never paste or reproduce the photos. Dress him in a plain off-white sleeveless basketball jersey and shorts with dark side panels, absolutely no logos, sponsor words, badges, names or jersey numbers.\n\nPOSE / COMPOSITION: Player on the LEFT 43% of the poster, dynamic three-quarter view driving forward, chest rotated towards viewer, face visible and focused towards upper right. He gathers an orange basketball with both hands beside his lower chest while stepping forward, shoulders tilted, one knee raised, body diagonally energetic. Natural human anatomy: exactly two arms, two hands with plausible fingers gripping ball, no extra limbs, no disconnected hands. Keep entire head, both hands, ball and elbows inside the canvas; a deliberate mid-thigh lower crop is fine. Lime brush sweep behind his figure, restrained ink splatters only. The RIGHT 53% is a clean dark text area. Keep text clear of face, hands and ball. Both headline and player must remain strong at thumbnail size. Leave safe margins around all text, 5% of canvas. No audience, no other human silhouettes, no scoreboard, no event-specific arena, no hoop implying a recorded scoring play.\n\nTEXT (render exactly the following, no other words or numbers):\nsmall header at top right: 「バスケまとめ」\nsmall date nearby: 「2026.12.07」\nclear lime badge beneath header: 「試合前・独自予測」\nMAIN headline on two huge off-white lines:\n「A東京」\n「vs A千葉」\nsecondary large lime line: 「東3位 × 11位」\nsmaller but readily legible off-white qualifier below: 「出場・勝敗は未確定」\nbottom footer inside safe margins: 「イラスト（AI生成）」 followed by 「イメージ」\n\nThe Japanese corner brackets above are instructions only, DO NOT draw corner brackets. Japanese lettering must be precise, not gibberish. Use thick bold Gothic Japanese headline typography and readable smaller text. Preserve the letter A in both team names; A千葉 means Altiri Chiba, not Chiba Jets.\nEDITORIAL ACCURACY: This article is a pregame independent comparison, not a result. Fixed source says A東京 eastern third and A千葉 eastern eleventh, and match dated December 7. The player was randomly selected from the named players in the article for an illustrative subject. His NAME and individual statistics must NOT appear anywhere in the image. Do not claim he plays, scores, returns, wins or excels in this fixture. Do not draw or describe a specific real play. No factual scores, no outcome claims. Label exactly as instructed. Minimal, powerful, professionally balanced composition.\n\nONE ALLOWED REVISION PROMPT\nEdit the FIRST image: the finished black-and-lime Japanese basketball thumbnail. The SECOND image is an OFFICIAL PORTRAIT REFERENCE ONLY for the real player Lachlan Olbrich (ラクラン・オルブリッチ). Do not paste any part of that photograph. Do not reproduce any logos, sponsor words, badges, jersey numbers or names from the portrait.\n\nMake ONE focused correction to the illustrated player only, while preserving the thumbnail's existing text, typography, palette, right-side layout and ink-brush visual style exactly.\n1. Reduce the entire player/ball illustration about 10–12% within the left half, placing all of his hair, the top of his head and BOTH elbows safely inside the canvas, leaving a clear dark margin above the hair and to the left of his elbow. Keep both hands and the ball fully visible. The intentional crop through the upper thighs at the bottom is acceptable. Retain the same dynamic gather-and-drive pose and natural two-arm two-hand anatomy.\n2. Refine his illustrated likeness towards the second reference: youthful face, long oval face with angular but not overly bulky jaw, medium-length chestnut-brown center-parted wavy curtain hair with ends near ears, straight nose, brown eyes. His moustache should be a thinner LIGHTER brown moustache matching the official portrait, NOT the thick dark handlebar-like moustache of the initial illustration. Reduce the heavy dark beard shading to very subtle light stubble, and soften the unusually heavy brows slightly. Maintain a clearly hand-drawn ink illustration, never photorealistic. Keep the plain off-white basketball uniform completely without any markings.\n\nDo not change any text. Exact existing copy to preserve:\nバスケまとめ\n2026.12.07\n試合前・独自予測\nA東京\nvs A千葉\n東3位 × 11位\n出場・勝敗は未確定\nイラスト（AI生成）\nイメージ\n\nKeep the same landscape approximately 16:9 resolution, at least 1000 px wide. No additional people or elements. This is a conceptual pregame illustration, not a real match scene.",
+    "generator": "OpenAI built-in image_gen.imagegen; initial generation + 1 revision; final 1672x941 PNG; no API or CLI generation. Final source: /Users/genjo/.codex/generated_images/01a24da8-12c2-7c22-b619-191545cd5248/exec-77a803dc-ad46-417e-a91d-53b1f13117c6.png; SHA256 d4a2ac4b1e293d35b882f169190b361f2cd4c51842ae7f34a104258ae3275711.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T23:23:37.912952+00:00",
+  "publication_approved": false
+}
