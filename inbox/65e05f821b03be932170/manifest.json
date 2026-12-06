@@ -1,0 +1,110 @@
+{
+  "id": "65e05f821b03be932170",
+  "article_path": "article-games-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "8496975bf79b173d162fda090d9259b48a046093",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bb285f3a8155ca4bc5e27ace5bc7521b28abca0b1eaab65a787ecb090d763e28",
+  "last_observed_blob_sha": "8496975bf79b173d162fda090d9259b48a046093",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/65e05f821b03be932170/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/65e05f821b03be932170/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T10:12:33.639600+00:00",
+  "creation_event_id": "f561fbee6726ff02033d",
+  "event_blob_sha": "8496975bf79b173d162fda090d9259b48a046093",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/65e05f821b03be932170/thumbnail.png",
+  "image_sha256": "0ba2e1d9be6779fedcd5d0bc708a1e726ddcc53b22d88018ebce5eaee3ad2740",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8496975bf79b173d162fda090d9259b48a046093",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06",
+      "試合結果",
+      "当日のEFF",
+      "一部の公式記録は未確定",
+      "19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/65e05f821b03be932170/source.html",
+        "role": "記事本文の根拠。固定HTMLのblob SHAをgitコマンドを使わずSHA-1計算で照合済み。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/65e05f821b03be932170/source.txt",
+        "role": "記事本文の根拠。日付・見出し・19:05 JST時点の公式記録・一部未確定の留保を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで目視した承認済みスタイル参照。黒×ライム、手描きインク・ブラシ。参照の氏名・成績・日付は流用しない。"
+      },
+      {
+        "url": "https://www.shinagawa-city.com/basketball/11132",
+        "role": "人物の同定・容姿参照専用。外部の試合結果や成績は本文根拠に使用しない。"
+      },
+      {
+        "url": "https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/08/%E3%83%86%E3%82%A3%E3%83%9F%E3%83%B3%E3%82%BA%E3%81%95%E3%82%93%E6%9C%80%E7%B5%82.jpeg",
+        "role": "クラブ公式プロフィール写真をダウンロードしview_imageで実見。修正時の容姿参照のみ。写真の貼り付け・流用なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "サム・ティミンズ",
+        "selection": "ランダム",
+        "selection_reason": "全体の試合結果・ポジション別EFF一覧で、本文最大の主役を一人に絞れないため。",
+        "selection_method": "source.htmlのstrong要素から重複を除いた掲載選手12人を抽出し、Python secrets.choiceで1人抽選。",
+        "candidate_names": [
+          "板橋 真平",
+          "下田平 翔",
+          "山根 響",
+          "山口 力也",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "ケーレン ジョエル・アレン",
+          "ベルナルド・ダ・シルバ",
+          "サム・ティミンズ",
+          "マイク・エドワーズ",
+          "チャナティップ・ジャクラワン"
+        ],
+        "official_source": "https://www.shinagawa-city.com/basketball/11132",
+        "official_portrait": "https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/08/%E3%83%86%E3%82%A3%E3%83%9F%E3%83%B3%E3%82%BA%E3%81%95%E3%82%93%E6%9C%80%E7%B5%82.jpeg",
+        "observed_features": "短く厚い暗褐色の波打つ髪、太い眉、幅のある卵形から四角形の輪郭、通った鼻、口ひげとつながる整えた濃いあごひげ、長身で肩幅のある体格。",
+        "rendering": "実在選手のプレー姿を手描きイラスト化。ボールを両手で保持して切り返すイメージ。特定の実際の試合場面は再現しない。氏名・個人成績・背番号は画像に載せず、出場や活躍を主張しない。",
+        "likeness_check": "初稿の髪が長かったため1回修正。最終画像で短い波状の髪・輪郭・眉・目鼻・ひげを公式写真と見比べた。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate ONE finished Japanese editorial basketball article thumbnail, landscape approximately 16:9, 1536×864 or higher resolution, PNG, opaque background.\n\nARTICLE FACTS: Use only these supplied fixed-manuscript facts: article title \"12/06 試合結果・当日のEFF\", date 2026.12.06. Match status is as of 19:05 JST; some official records remain unconfirmed. Do not add scores, rankings, player performance, claims of participation, or other news details.\n\nART DIRECTION: Match the approved black-and-lime ink/brush aesthetic viewed in this conversation: background #151A18, energetic diagonal brush strokes #CCF43B, warm off-white type, a single orange basketball as an accent. Bold Japanese sans-serif headlines, natural hand-ink hatching and rough brush shading, minimal elements, premium sports editorial poster, clearly an illustration, never photorealistic. Do not copy the reference's player, name, date, score, or pose.\n\nSUBJECT / OFFICIAL LIKENESS REFERENCE: Depict exactly one real basketball player, Sam Timmins (サム・ティミンズ), selected at random from the twelve athletes named in the manuscript, NOT a fictional player. His official club portrait was visually checked at https://www.shinagawa-city.com/basketball/11132 and its portrait https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/08/%E3%83%86%E3%82%A3%E3%83%9F%E3%83%B3%E3%82%BA%E3%81%95%E3%82%93%E6%9C%80%E7%B5%82.jpeg .\nTranslate the visible appearance into hand-drawn ink: very tall broad-shouldered athletic adult man, light skin, short thick dark brown wavy hair with slightly tousled fringe, strong thick dark brows, broad oval/rectangular face, straight substantial nose, neatly shaped full dark beard and connected moustache, prominent jaw, small deep-set eyes. Face recognizably resembles the viewed official portrait, not a generic bearded athlete. Do not paste or reproduce the photo. Neutral plain off-white sleeveless basketball uniform with dark shading. Absolutely no chest letters, names, numbers, team logos, league logos, sponsors, brand emblems, or shoe logos.\n\nSCENE: On the right 45% of frame, Sam in a dynamic low post pivot, knees bent, torso rotating toward the left, holding an orange basketball securely with both hands near his right hip/lower ribs, looking over his left shoulder toward an imagined passing lane. Show face in a clear three-quarter view, shoulders, torso, arms and upper legs. Strong believable anatomy, exactly two arms and natural distinct hands with correct fingers, both hands connected to ball. Keep face, hair, elbows, hands and entire ball within frame. Intentional thigh crop at lower edge is fine. No other people or crowd silhouettes. Abstract brush background with subtle movement; no actual stadium, opponent, scoreboard or purported real-game reconstruction. This is an illustrative imagined basketball pose, not a claim of an actual event.\n\nLAYOUT: Left 55% carries clean highly legible typography with generous margins; player and brushwork must not overlap copy. Main headline is the largest element. Small but readable qualifier below. Clear footer label with no obstruction.\n\nEXACT VISIBLE TEXT ONLY (render verbatim, no other words):\nTop left small: \"バスケまとめ\"\nBelow it medium: \"2026.12.06\"\nLarge main line: \"試合結果\"\nSecond large line, lime accent: \"当日のEFF\"\nQualifier line, readable: \"一部の公式記録は未確定\"\nTime line: \"19:05 JST時点\"\nBottom left label: \"イラスト（AI生成）\"\nBeside that label: \"イメージ\"\n\nNever print Sam's name, individual stats, jersey number or any personal accomplishment. Do not say \"成績をもとにしたイメージ\". Preserve the exact AI-generated label and the word イメージ. High contrast, all text inside safe margins, no clipped glyphs.\n\nONE ALLOWED CORRECTION PROMPT\nEdit the first image (finished black/lime Japanese basketball thumbnail). The second image is ONLY the official appearance reference for real player Sam Timmins; do not paste any pixels from the photo, do not borrow its clothing/logos, and do not make the illustration photographic.\n\nMake this SINGLE focused correction to the athlete's head and face while preserving the rest of the design: the current hair is too long, high, curly and windswept. Match the official portrait's SHORT DARK BROWN thick mildly wavy hair, low volume, compact slightly uneven fringe, short sides, no large flying curls. Match his broad oval/rectangular facial outline, less sharply angular cheeks, substantial straight nose, strong brows, and neatly shaped full beard with connected moustache seen in the official reference. Preserve the three-quarter left-facing pose, focused expression, all body anatomy and lighting. Keep the entire top of his hair at least 24 pixels inside the canvas.\n\nKeep ALL OTHER THINGS EXACTLY AS THEY ARE: black #151A18 and lime #CCF43B ink/brush style, dimensions and aspect ratio, plain off-white uniform, natural two hands gripping the orange basketball, pose, text positions, line breaks and lettering. Do not introduce logos, brands, numbers, player names, extra people or photographic elements. Keep every Japanese character and all numbers unchanged:\nバスケまとめ\n2026.12.06\n試合結果\n当日のEFF\n一部の公式記録は未確定\n19:05 JST時点\nイラスト（AI生成）\nイメージ\n\nDeliver one opaque PNG thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "format": "PNG",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a24ad7-4ff5-7972-a761-8de5afbae46f/exec-aba357a5-ea96-4a45-afba-b5ba8577ab16.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/65e05f821b03be932170/generated.png",
+      "api_or_cli_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T10:16:17.508487+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "37c53d6b94b07fa9f052",
+  "article_path": "article-results-one-next-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "cb7418bd0274b07cbd3e55b2ca1e0ecd377b126e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bb285f3a8155ca4bc5e27ace5bc7521b28abca0b1eaab65a787ecb090d763e28",
+  "last_observed_blob_sha": "cb7418bd0274b07cbd3e55b2ca1e0ecd377b126e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37c53d6b94b07fa9f052/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37c53d6b94b07fa9f052/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T10:12:34.141305+00:00",
+  "creation_event_id": "92ee1f1060774e789195",
+  "event_blob_sha": "cb7418bd0274b07cbd3e55b2ca1e0ecd377b126e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/37c53d6b94b07fa9f052/thumbnail.png",
+  "image_sha256": "961d119c39579314746622e1b90659502c3f2d05458e141bb85a27986d70687b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "cb7418bd0274b07cbd3e55b2ca1e0ecd377b126e",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06",
+      "試合結果",
+      "当日のEFF",
+      "一部公式記録は確定待ち",
+      "19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37c53d6b94b07fa9f052/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261206.html",
+        "blob_sha": "cb7418bd0274b07cbd3e55b2ca1e0ecd377b126e",
+        "usage": "記事内容の根拠。記事タイトル、試合日2026.12.06、試合状態の基準時刻19:05 JST、一部の公式記録およびEFF掲載の確定待ちを確認。公開URL本文は参照していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37c53d6b94b07fa9f052/source.txt",
+        "usage": "本文内容の照合と、記載選手12人からのランダム選出。選手の成績、順位、出場、活躍、名前は画像内に掲載しない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒とライム、太い日本語見出し、手描きインクとブラシの絵柄のみ参照。別記事の選手名・日付・数値は流用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=45951",
+        "image_url": "https://www.bleague.jp/files/user/roster/2487/2026-27/45951_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37c53d6b94b07fa9f052/references/shimodaira-03.png",
+        "usage": "容姿確認のみ。公式写真はview_imageで確認し、完成画像には写真、ロゴ、スポンサー表示を貼り付けていない。外部ページの成績を記事内容の根拠にしていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "下田平 翔",
+        "selection": "ランダム",
+        "selection_reason": "複数の試合・選手を扱う当日まとめで、特定の主役選手を絞れないため、固定本文の重複を除く12人からrandom.SystemRandom().choiceで1人を選出。",
+        "selection_pool": [
+          "板橋 真平",
+          "下田平 翔",
+          "山根 響",
+          "山口 力也",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "ケーレン ジョエル・アレン",
+          "ベルナルド・ダ・シルバ",
+          "サム・ティミンズ",
+          "マイク・エドワーズ",
+          "チャナティップ・ジャクラワン"
+        ],
+        "reference_source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=45951",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/2487/2026-27/45951_03.png",
+        "reference_viewed": true,
+        "appearance_checked": "茶色系の中央分けのウェーブ髪、若い卵型の輪郭、目鼻と口元、ひげなしの特徴を公式写真と照合。イラストとして本人の特徴を反映。",
+        "depiction": "ボールを両手で確保しながら踏み込むイメージ。特定の試合場面を再現したものではない。",
+        "image_has_player_name_or_individual_performance": false
+      }
+    ],
+    "prompt": "Use case: illustration-story / Japanese sports editorial thumbnail.\nCreate ONE finished PNG, landscape 16:9, ideally 1536 x 864 pixels or 2048 x 1152 pixels, at least 1000 pixels wide, for the Japanese independent basketball site バスケまとめ.\n\nSTYLE: Match the previously inspected approved black-and-lime v3 reference in spirit: near-black #151A18 background, electric lime #CCF43B dry-brush swath, warm ivory heavy Japanese typography, confident hand-drawn black ink and brush illustration, subtle paper grain, sparse composition. Fully illustrated; absolutely no photorealism or pasted photographs.\n\nSUBJECT / IDENTITY: Exactly one REAL basketball player: Sho Shimodaira / 下田平 翔, randomly selected from the names in the fixed article. Base his likeness on the official B.LEAGUE portrait that has been viewed in this conversation (official profile PlayerID=45951, portrait /files/user/roster/2487/2026-27/45951_03.png). He has medium-length chestnut-brown hair parted near the middle in two soft wavy curtain sections, short tapered sides, a broad youthful oval face, defined jaw tapering to a rounded chin, straight dark eyebrows, narrow almond eyes, a straight medium-width nose, no beard or moustache, a small dark beauty mark low on his right cheek near the mouth. Retain these observed individual facial features in a vigorous ink drawing, with readable light facial planes. Athletic Japanese male guard, not a generic or fictional player. Do not depict any other people.\n\nACTION AND COMPOSITION: Place him on the RIGHT 45% of the image in an energetic three-quarter diagonal driving stance, knees bent, torso leaning forward, head turned slightly left looking upcourt, securely gathering ONE orange basketball with both hands near his right hip / waist. Clear, plausible fingers and wrists, two arms and anatomically coherent body; both hands and whole basketball within frame. Crop naturally at lower thigh if needed, no critical elements cut off. A single broad diagonal lime brush stroke behind him communicates forward momentum. Use a plain warm-ivory basketball jersey and shorts with fine dark trim, with NO team crest, NO league logo, NO sponsor, NO lettering, NO player name and NO jersey number. This is a general imagined basketball action illustration, never a recreation of a documented match moment.\n\nTYPOGRAPHY: Keep LEFT 55% clean, simple, strongly aligned and highly legible, generous margins at least 5%. Render only the following exact Japanese copy:\nSmall top-left masthead: \"バスケまとめ\"\nDate line below it, medium bold: \"2026.12.06\"\nVery large heavy headline: \"試合結果\"\nSecond large headline in lime: \"当日のEFF\"\nBelow headline, visibly legible smaller white qualifier: \"一部公式記録は確定待ち\"\nNext line: \"19:05 JST時点\"\nBottom-left footer, white and clearly legible: \"イラスト（AI生成）\"\nBeside that footer, with spacing: \"イメージ\"\n\nThe fixed article is a December 6 daily roundup. Its game-state cutoff is 19:05 JST. Some official game records and league EFF lists are awaiting confirmation. The copy must preserve that uncertainty. There must be no score, player statistic, ranking numeral, named player's performance, player name, team matchup, or claim that every game is finished. Do not borrow the name, scores, date or numerical values from the approved style example. Do not add TOP3, MVP, victory claims, extra logos, seals, badges, charts, watermarks, tiny decorative text or additional text. Minimal elements and powerful visual hierarchy. All text, entire ball, face and hands must be inside safe margins.",
+    "generator": "image_gen.imagegen (built-in); initial generation only; no revision; PNG 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T10:19:18.697424+00:00",
+  "publication_approved": false
+}
