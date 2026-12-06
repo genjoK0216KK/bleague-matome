@@ -1,0 +1,105 @@
+{
+  "id": "03025fb41070df42fb61",
+  "article_path": "article-results-one-next-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "2bda7e75da9bddd6d230fa625c034ad815b3877b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3e4024ed6d307cc68c6d421f47427e096673dfe50095dbba3303949c61d29d84",
+  "last_observed_blob_sha": "2bda7e75da9bddd6d230fa625c034ad815b3877b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/03025fb41070df42fb61/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/03025fb41070df42fb61/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T03:24:35.502125+00:00",
+  "creation_event_id": "9302186a2f18aa62f6bb",
+  "event_blob_sha": "2bda7e75da9bddd6d230fa625c034ad815b3877b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/03025fb41070df42fb61/thumbnail.png",
+  "image_sha256": "daf8b0ae17c946e4a39c58ba7136895ec0734d48f59148c28d352d925c46dbcb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2bda7e75da9bddd6d230fa625c034ad815b3877b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "B.PREMIER / B.ONE / B.NEXT",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/03025fb41070df42fb61/source.html",
+        "role": "固定本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261205.html",
+        "verified_blob_sha": "2bda7e75da9bddd6d230fa625c034ad815b3877b",
+        "sections": [
+          "h1: 12/05 試合結果・当日のEFF",
+          "試合日 2026.12.05",
+          "#daily-results: B.PREMIER / B.ONE / B.NEXT",
+          "#game-eff: 当日のEFF・ポジション別TOP3"
+        ],
+        "qualifiers": "当日の出場選手の公式配信EFFによるリーグ別・ポジション別集計。今季平均や予想ではない。兼任ポジションの登録は当日の起用位置を断定しない。個人成績、カード得点、順位、勝敗スコアを画像には転載せず、画像の人物の出場・活躍を主張しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/03025fb41070df42fb61/source.txt",
+        "role": "固定本文の文章照合",
+        "content_use": "見出し・試合日・対象リーグ・TOP3の集計対象と注記をHTMLと照合。関連記事や外部ページは記事内容の根拠に不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケーレン ジョエル・アレン",
+        "english_name": "Kaelen Joel Allen / KJ Allen",
+        "selection": "ランダム",
+        "selection_reason": "記事全体が複数試合・複数ポジションの集計で特定の主役を絞れないため。固定HTMLの#game-eff掲載選手38人を重複除外してrandom.SystemRandom().choiceで1人抽選。抽選記録はselection.json。",
+        "manuscript_location": "B.NEXT / PF / 3位の行（成績は画像に載せない）",
+        "references": [
+          {
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=49710",
+            "type": "B.LEAGUE公式プロフィール",
+            "image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/49710_03.png",
+            "local_reference": "/private/tmp/basuke-03025-kj-profile.png",
+            "visually_inspected": true,
+            "usage": "主たる容姿参照。短い自然な黒髪、広い楕円形の輪郭、目鼻、口ひげと顎ひげ、厚い首・肩・腕を確認。"
+          },
+          {
+            "url": "https://www.shinagawa-city.com/basketball/11035",
+            "type": "しながわシティ公式契約発表",
+            "image_url": "https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/08/KJ%E3%82%A2%E3%83%AC%E3%83%B3.jpg",
+            "visually_inspected": true,
+            "usage": "体格とプレー姿の補助参照。古い写真の編み髪は採用せず公式プロフィールの短髪を優先。"
+          }
+        ],
+        "depiction": "左側にドライブ姿の手描きインク画。実際の試合場面の再現ではない。氏名・背番号・チーム名・個人成績は非掲載。写真の貼付け、チーム／リーグロゴ、スポンサー文字は不使用。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, at least 1600 pixels wide. This is a new original illustration, not a photo and not a reenactment of any actual game.\nArt direction: match the approved black-and-lime basketball thumbnail visible in context: near-black #151A18, vivid lime #CCF43B, ivory white, bold hand-inked editorial sports illustration, dry brush diagonals, restrained speckles, very few elements, crisp readable Japanese heavy gothic headlines. Do not copy that reference's player, text, names, date, score, or pose.\nSubject: ONE real professional basketball player, Kaelen Joel Allen (KJ Allen / ケーレン ジョエル・アレン). Draw his recognizable likeness from the official B.LEAGUE 2026-27 portrait just inspected (https://www.bleague.jp/files/user/roster/748/2026-27/49710_03.png): short dense black natural curls with slightly higher top and close sides, broad oval face, full cheeks, dark relaxed slightly hooded eyes, moderately broad nose, full lips, thin moustache and short connected chin goatee/stubble, strong thick neck, muscular broad shoulders and substantial athletic build, arm tattoos reduced to non-lettered ink marks. The current portrait has SHORT HAIR; do not use the older braided hairstyle in the contract photo. His face must stay recognizable in expressive monochrome ink, with readable facial highlights. No invented player.\nComposition: player dominates the LEFT 45%, energetic three-quarter view in a low forward-driving move, body leaning toward center, head looking ahead, one hand visibly controlling an orange basketball low beside the body, other arm naturally bent for balance. Crop only at mid-thigh if needed; keep the entire head, ball, both arms and hands inside the frame with clear margins. Anatomically coherent hands and fingers, two arms only. Plain ivory and charcoal basketball kit with subtle lime edging; absolutely NO numbers, words, team emblems, league logos, manufacturers or sponsors on the uniform. The action is a general basketball image, with no opponent, arena branding, scoreboard, specific game moment, winning-shot or scoring claim.\nRIGHT 53% reserved for typography, no overlap with the player's face or hands. Establish strong hierarchy: small site title and date at top right, very large ivory title, very large lime second line, smaller clear subheading and league line. Use a lime brush sweep behind the player only. Keep text on clean dark background and all text at least 5% from outer edges.\nRender ONLY these exact text strings, verbatim:\n「バスケまとめ」\n「2026.12.05」\n「試合結果」\n「当日のEFF」\n「ポジション別TOP3」\n「B.PREMIER / B.ONE / B.NEXT」\nAt the bottom, clearly legible ivory text:\n「イラスト（AI生成）」\n「イメージ」\nThe date and article headings come solely from the supplied fixed manuscript. This is a broad results roundup, so the player was randomly selected from named players in the manuscript. Do NOT print his name, points, rankings, appearance claims, performance claims or club name anywhere. TOP3 describes the article's position-by-position tables, not an individual player. Do not add scores, statistics, fantasy points, card ranks, or any additional words.\nNo photographic textures or pasted official photographs. Hand-rendered ink artwork only. Entire result is a polished cohesive raster thumbnail, with clean Japanese spelling and no garbled text.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "daf8b0ae17c946e4a39c58ba7136895ec0734d48f59148c28d352d925c46dbcb",
+      "original_output_path": "/Users/genjo/.codex/generated_images/01a24968-65af-78f2-ae7d-12dd3192af6b/exec-c4e794fe-1b22-4856-8e83-12ede9ce30e3.png",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_visually_inspected": true,
+      "visual_inspection": "生成画像を実際に見て全8文字列・日付・TOP3表記を照合。顔の短髪・輪郭・目鼻・ひげ・体格を公式プロフィールと照合。顔・両手・ボールは判読でき、手指に余剰や融合は見られない。左腕外縁と太腿は構図上のトリミング。文字と人物は重ならず、ロゴなし。イラスト（AI生成）とイメージの注記を確認。",
+      "delivery_scope": "生成・目視検品・作業フォルダへの保存のみ。ready、git操作、公開、外部送信は未実行。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T03:34:50.870825+00:00",
+  "publication_approved": false
+}

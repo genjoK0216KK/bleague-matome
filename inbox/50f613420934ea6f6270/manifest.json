@@ -1,0 +1,80 @@
+{
+  "id": "50f613420934ea6f6270",
+  "article_path": "article-analysis-shinshu-20261206.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-shinshu-20261206.html",
+  "source_commit": "",
+  "source_blob_sha": "703ebf4d34ec61458426373580af1ba6c31e6982",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "27e0a4e6f031aa68bae1949518a653b871aaa3ce07055d84196a874e7cd1bb1e",
+  "last_observed_blob_sha": "703ebf4d34ec61458426373580af1ba6c31e6982",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50f613420934ea6f6270/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50f613420934ea6f6270/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T03:24:34.123613+00:00",
+  "creation_event_id": "819561db9fe073122a05",
+  "event_blob_sha": "703ebf4d34ec61458426373580af1ba6c31e6982",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/50f613420934ea6f6270/thumbnail.png",
+  "image_sha256": "5471dcbc30429c22fa5cd8f8c2034a20d6e425b1f6cf4459342dd42d03a0d339",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "703ebf4d34ec61458426373580af1ba6c31e6982",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.06",
+      "信州 直近5試合",
+      "1勝4敗",
+      "3Pと速攻に強み",
+      "課題はターンオーバー",
+      "11/8〜12/5｜チーム分析",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50f613420934ea6f6270/source.html",
+        "role": "本文の根拠。タイトル、直近5試合1勝4敗、対象期間11/8〜12/5、チームの3P・速攻の強みとターンオーバーの課題。blob SHAを計算して一致確認。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/50f613420934ea6f6270/source.txt",
+        "role": "本文の根拠。HTMLと併読。順位・個人成績・実際の特定場面は画像に追加していない。"
+      },
+      {
+        "type": "official_player_appearance_only",
+        "url": "https://www.b-warriors.net/news/detail/id=20389",
+        "image_url": "https://b-warriors.bl.kuroco-img.app/v=1784768778/files/user/images/%E6%96%B0%E8%A6%8F_%E3%82%B1%E3%83%9B%E3%82%99%E3%83%B3%E3%83%8F%E3%83%AA%E3%82%B9_%E3%82%B5%E3%83%A0%E3%83%8D.jpg",
+        "role": "信州ブレイブウォリアーズ公式の選手紹介画像をダウンロードしview_imageで目視。容姿の参照のみ。記事の成績・本文根拠には使用せず、写真・ロゴを成果物へ貼り付けていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで目視。黒×ライム、太い日本語見出し、手描きインク・ブラシのスタイルのみ参照。選手名・成績・日付は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キーボン・ハリス（Kevon Harris）",
+        "official_reference_name": "ケボン・ハリス（KEVON HARRIS）",
+        "selection": "本文の主役",
+        "selection_reason": "固定本文の「ハリス選手が攻撃の中心」節で明示的に中心選手として扱われ、冒頭で個人成績を説明されているため選択。",
+        "reference_source": "信州ブレイブウォリアーズ公式「ケボン・ハリス選手契約(新規)のお知らせ」",
+        "reference_url": "https://www.b-warriors.net/news/detail/id=20389",
+        "appearance_checked": "後ろへ流したロックス、幅のある顔の輪郭、太い眉、目鼻、厚い唇、口ひげにつながる濃いあごひげ、筋肉質の体格を公式画像と照合。修正版を実見し、顔が判読できるイラストとして確認。",
+        "scene": "特定試合の再現ではないドリブルのイメージ。実在選手1名のみ。個人名や個人成績の文字は入れず、チーム分析と明示。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, target 1792x1008 pixels (at least 1000 pixels wide).\n\nUse case: illustration-story / editorial sports thumbnail.\nThe article is a TEAM analysis of Shinshu Brave Warriors covering its five games from November 8 through December 5, 2026. The headline result is 1 win and 4 losses. Three-point shooting and fast-break offense are team strengths; turnovers are a team issue. These claims are exclusively from the fixed article supplied by the user. Do not invent any other facts or statistics.\n\nART DIRECTION:\nMatch the approved black and lime Japanese sports illustration style visible in the conversation: deep charcoal #151A18 background, electric lime #CCF43B brush strokes, warm ivory typography, hand-drawn black ink with confident brush hatching and subtle paper grain. Strong simple hierarchy and only a few elements. Clearly drawn editorial illustration; never photorealistic and no photographic collage. Make an original composition with aggressive curved sweeping brush movement, rather than copying the earlier player's shooting pose.\n\nSUBJECT:\nExactly one real basketball player: Kevon Harris, the central player discussed in the fixed article. Depict him in a dynamic low forward-driving dribble pose, body on the right 44 percent of the canvas, angled toward the viewer and toward the open left side, face visible in three-quarter view. Ball below waist height toward the lower center-right with his right palm naturally above it, left arm bent outward for balance. Visible hands anatomically coherent, five natural fingers when visible, no extra limbs. The ball and hands must be fully inside the canvas. Crop the athlete intentionally around the upper thighs if needed. This is an imagined editorial play illustration, NOT a reproduction of any actual game moment.\n\nFACE REFERENCE ALREADY VISUALLY CHECKED:\nOfficial team signing announcement https://www.b-warriors.net/news/detail/id=20389 and its portrait show Kevon Harris with a broad/oval powerful face, dark brown skin, dense full black beard along cheeks/chin and connected moustache, full lips, a broad nose, thick eyebrows, deep-set almond eyes, dark medium-length locs swept back from a clear hairline and hanging behind the ears toward the shoulders, a few subtle dark burgundy hair tips, strong neck and muscular broad shoulders. Keep these recognizable specific features, with visible eye whites and readable face planes. He is NOT the short-haired slim player from the approved style sample. Render his face and body in expressive ivory/charcoal ink with restrained warm gray/brown shading. Simple plain dark basketball jersey with thin ivory piping, no lettering or numbers, no logos, no sponsor marks. Do not paste or replicate the official photograph or its layout. No team logos, league logos, watermarks, sponsor text, brand marks, or other people.\n\nLAYOUT AND TEXT:\nLeft text block approximately 56% width with generous 60px safe margins. Keep face and ball separate from all typography. Dramatic large heavy Japanese gothic type; huge lime numerals for the main result, ivory Japanese words. Every listed line must be correctly legible. Use these exact strings and no other text:\n\nSmall upper-left brand line:\n「バスケまとめ」\nSmall date near upper-left:\n「2026.12.06」\nLarge section line:\n「信州 直近5試合」\nVery large dominant result:\n「1勝4敗」\nSupporting line in bold ivory:\n「3Pと速攻に強み」\nSupporting line in bold ivory:\n「課題はターンオーバー」\nSmall context line:\n「11/8〜12/5｜チーム分析」\nFooter on a clean dark background, clearly readable, not obscured:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nThe result and strengths/issues refer to the TEAM, not individual player statistics. Do not print the player's name or an individual performance number. No rankings, scoreboards, fabricated arena signs, opponent, game-winning moment, or extra captions. Keep the context range and both AI/image labels fully visible. Balanced professional thumbnail legible at small size, with expressive motion and likeness.\n\nONE PERMITTED CORRECTION\nEdit the provided generated basketball thumbnail. Make ONLY the following targeted layout correction while preserving every Japanese text string, typography hierarchy, black #151A18 and lime #CCF43B palette, editorial ink illustration style, and Kevon Harris's specific face, beard, swept-back locs and plain logo-free uniform.\n\nThe first candidate crops the basketball at the bottom edge and touches/crops the top of the hair. Recompose the athlete illustration within the right side: reduce the entire athlete and ball group to approximately 85% of its current size and reposition it slightly upward/right as needed. The complete round basketball MUST be visible, with at least 35 pixels of clear dark space below it. The entire crown and all loc tips MUST be inside the top edge, with at least 35 pixels of clear space above. All fingers, both hands and elbows must remain inside the canvas and anatomically correct. Maintain the powerful low driving dribble action and a recognizable face. The athlete may end naturally in an intentional crop of the thighs at the bottom, but do not crop the ball, hands or head.\n\nDo not change the image aspect ratio (approximately 16:9) or reduce its pixel size below 1000 wide. Keep the existing text at its current left positions and size:\nバスケまとめ\n2026.12.06\n信州 直近5試合\n1勝4敗\n3Pと速攻に強み\n課題はターンオーバー\n11/8〜12/5｜チーム分析\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nLeave all text unobstructed, readable, and correctly spelled. No additional text, names, logos, numbers, people, photo elements, or changed facts. Return exactly one corrected PNG.\n\nQA RECORD\n初稿はボール下端と頭部の収まりに問題があり不採用。1回の修正後、全テキスト、期間、チーム分析という文脈、顔の特徴、両手と指、ボールと頭部の収まり、ロゴなし、イラスト調、AI・イメージ表記を生成画像で目視確認。比較順位や相手・日程補正の有無に依存する数値は掲載せず、本文の留保を超える断定を避けた。修正版は1672×941 PNG、約16:9。固定HTMLのblob SHA一致を確認してコピー保存。ready・公開・git・外部送信は未実行。",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正1回。修正版 exec-ad7e2faa-d6da-4e05-8f56-876f897e62e0.png を採用。API・CLI画像生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T03:27:49.930550+00:00",
+  "publication_approved": false
+}

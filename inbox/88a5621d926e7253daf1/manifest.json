@@ -1,0 +1,93 @@
+{
+  "id": "88a5621d926e7253daf1",
+  "article_path": "article-games-20261205.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+  "source_commit": "",
+  "source_blob_sha": "261556261eb5cca1ca6529b1ec233e7169906d6f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3e4024ed6d307cc68c6d421f47427e096673dfe50095dbba3303949c61d29d84",
+  "last_observed_blob_sha": "261556261eb5cca1ca6529b1ec233e7169906d6f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-06T03:24:34.922332+00:00",
+  "creation_event_id": "3fad39fc62d732269320",
+  "event_blob_sha": "261556261eb5cca1ca6529b1ec233e7169906d6f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/88a5621d926e7253daf1/thumbnail.png",
+  "image_sha256": "8522944795cce072f74267a9060dfccf60125a02c80a077590ff1de9b85bbccf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "261556261eb5cca1ca6529b1ec233e7169906d6f",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.05",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別 TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261205.html",
+        "blob_sha_verified": true
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/source.txt",
+        "qualifiers_preserved": "当日の公式EFF、リーグ別・公式登録ポジション別TOP3。今季平均や総合順位ではない。個人成績・カード得点・特定試合の場面を画像に記載しない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_reviewed": true,
+        "notes": "黒×ライム、手描きインク・ブラシ、太い日本語。参考画像の名前・成績・日付は引き継がない。"
+      },
+      {
+        "role": "appearance_only",
+        "url": "https://www.fightingeagles.jp/team/players/detail/id=16456?PlayerID=10878&Year=2025",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026083122/files/user/roster/717/2026-27/10878_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/reference-yasuoka-official.jpg",
+        "visually_reviewed": true,
+        "notes": "公式写真は容姿確認のみに使用。完成画像は新規描画のイラスト。写真・ロゴ・スポンサー表示・背番号を含まない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "保岡 龍斗",
+        "selection": "ランダム",
+        "selection_reason": "複数リーグの試合結果と各ポジションTOP3の一覧で、単独の主役がない。固定HTMLのstrong要素から重複を除いた38選手よりsecrets.choiceで1人抽選。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88a5621d926e7253daf1/selection.json",
+        "source": "FE名古屋公式選手プロフィール／2026-27公式プロフィール写真",
+        "reference_url": "https://www.fightingeagles.jp/team/players/detail/id=16456?PlayerID=10878&Year=2025",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026083122/files/user/roster/717/2026-27/10878_01.jpg",
+        "observed_features": "黒い直毛のセンター寄り分け目と前髪、耳周りの短い髪、ひげなし、やや角のある卵形の輪郭、直線的な眉、細めの目、自然な鼻筋と唇。",
+        "visual_qa": "公式写真と修正版の髪型・顔の輪郭・眉目・鼻・唇・ひげなしを目視比較済み。顔は写真風でない手描き表現。",
+        "depiction": "ドリブルする一般的なイメージ。実際の12/05の場面を再現したものではない。画像内に選手名・個人成績・出場や活躍を示す文言はない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate ONE finished Japanese basketball news thumbnail, a wide 16:9 landscape PNG, ideally 1792×1008 or any native 16:9 size with width above 1000px. It is for バスケまとめ, an article dated 2026.12.05 summarizing game results and same-day official EFF rankings by league and registered position.\n\nVisual direction: match the approved black/lime hand-ink sports editorial reference inspected in this conversation: near-black #151A18 background, electric lime #CCF43B brush strokes, warm ivory heavy Japanese typography, expressive brush and pen hatching, minimal elements, bold readable at small size. Use an original composition. The athlete is on the RIGHT 45% in a dynamic low forward dribble driving pose, visible from head to mid thighs, leaning diagonally into the action, with the ball below his right hand and his other arm naturally bent. Keep head, face, both hands and the whole ball inside the image with clear safe margins. Place broad lime sweeping brushwork behind him. Text occupies the LEFT 52%, clear negative space with no overlap. No faux photograph; unmistakably hand drawn ink illustration.\n\nThe ONE player must portray the real Japanese basketball player Ryuto Yasuoka (保岡龍斗), not a fictional athlete. He was selected randomly from named players in the fixed article, so this is a general illustrative action pose and does not reconstruct a specific actual game moment. Appearance was checked against his official 2026-27 profile portrait: straight black hair with a center/slightly off-center part and thick curved curtain bangs, short hair around the ears; no beard or moustache; athletic broad shoulders; a lean oval to slightly angular face with a defined jaw and softly pointed chin, straight dark brows, narrow almond shaped dark eyes, a straight moderately broad nose, closed natural lips. Preserve these individual facial features in bold ink linework, slight three-quarter face but face clearly visible. Athletic proportions, natural hands with five fingers each. Draw simple plain sleeveless basketball kit in ivory and dark charcoal, with absolutely NO logos, lettering, sponsor marks or jersey numbers. The official photo is only an appearance reference; do not paste/reproduce the photograph or its uniform branding. Orange basketball as a handheld/dribbled prop only.\n\nExact visible text and no other text:\nTop left small masthead: \"バスケまとめ\"\nUnder masthead medium date: \"2026.12.05\"\nMain headline huge ivory: \"試合結果\"\nSecond headline huge lime: \"当日のEFF\"\nSmaller subhead: \"リーグ別・ポジション別 TOP3\"\nBottom left footer legible, with adequate padding: \"イラスト（AI生成）\"\nNext to that footer: \"イメージ\"\n\nAll Japanese text must be clean, spelled exactly and unclipped. The subhead qualifies the ranking as league and position specific; never imply one overall rank or season averages. No player names, individual scores, results, achievements, team names, rank numerals or player statistics anywhere in the image. The only numbers allowed are the date and TOP3. Do not carry over カルバー, 38得点, 80-71 or the old date from the style example. No logos, league emblem, watermarks, opponents, crowd faces, scoreboards, or invented actual-game details. One strong real-athlete illustration with a single ball, clean typography, spare bold graphic layout.\n\nSINGLE QA REVISION\nEdit the FIRST image, the completed black/lime Japanese basketball thumbnail. The SECOND image is the official portrait of real player Ryuto Yasuoka (保岡龍斗), used ONLY for drawing facial likeness; NEVER paste its pixels or photographic rendering, blue branded jersey, logos, text or number into the artwork.\n\nThis is the single final QA correction. Keep the 1672x941 approximately 16:9 canvas, all existing text exactly unchanged, every text position, black/lime/ivory palette, brush background and energetic dribbling concept. Correct the RIGHT-SIDE athlete illustration as follows:\n1. Pull the player and ball back slightly, reducing the athlete-plus-ball composition to about 85-88% of its present size, and center it inside the right panel. The ENTIRE basketball must be visible, with at least 40 pixels below it; leave at least 35 pixels above the hair and at the right elbow. Keep both hands fully visible and anatomically natural with five digits per hand. Do not overlap the bottom-left disclaimer. The lower thighs may end at the bottom frame, but no head, elbow, hand or ball is to be clipped.\n2. Redraw the face and hair with faithful individual likeness from the second official portrait, retaining the handmade brush/ink, non-photographic sports illustration. Match the short straight black curtain-parted hair (not a large fluffy anime hairstyle), shorter around the ears, the portrait's lean oval/somewhat angular face, straight brows, narrow almond eyes, natural straight nose, lightly full closed lips, defined jaw and no facial hair. Use realistic human proportions expressed through pen hatching rather than a generic manga face. Keep the face recognizable at a slight three-quarter angle and an attentive playing expression. Plain ivory/charcoal uniform, NO logos, numbers, sponsors or names.\n\nThe exact text MUST remain:\nバスケまとめ\n2026.12.05\n試合結果\n当日のEFF\nリーグ別・ポジション別 TOP3\nイラスト（AI生成）\nイメージ\n\nNo extra text or personal achievements, no score, no actual-game reenactment, no official photos in final artwork. Return one corrected finished PNG only.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 1,
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a24964-c31b-7973-b8c9-9463cafd90a1/exec-162b7085-e087-4fdc-9e4d-3e723728dda6.png",
+      "width": 1672,
+      "height": 941,
+      "qa_observation": "生成画像を実際に表示して検品。初回のボール下端の見切れを1回の修正で解消。修正版で日本語7行・日付・TOP3、リーグ別とポジション別の条件、容姿、両手、ボール全体、余白、AI表記を目視確認。頭・手・肘・ボール・文字の欠けなし。脚の下方は意図した構図の切り取り。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-06T03:31:47.898372+00:00",
+  "publication_approved": false
+}
