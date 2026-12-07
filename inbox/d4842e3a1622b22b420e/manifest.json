@@ -1,0 +1,110 @@
+{
+  "id": "d4842e3a1622b22b420e",
+  "article_path": "article-results-one-next-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "961faea076b3b9b8ca39fc274589d8522802736e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b91f6f5041dde93e6b3612a7620ff7b20d1681eb6e2ca26b0efbacf3e67af973",
+  "last_observed_blob_sha": "961faea076b3b9b8ca39fc274589d8522802736e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T13:32:21.641263+00:00",
+  "creation_event_id": "c30719da0c1efcb77533",
+  "event_blob_sha": "961faea076b3b9b8ca39fc274589d8522802736e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d4842e3a1622b22b420e/thumbnail.png",
+  "image_sha256": "e157e3faba4d85331e5275c8083ee6ae6898ce6eae6baf2088e3df0acb390316",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "961faea076b3b9b8ca39fc274589d8522802736e",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別",
+      "TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/source.html",
+        "usage": "記事内容・日付・当日EFFのリーグ別ポジション別TOP3・本文中の選手名の根拠。実バイトからGit blob方式のSHA-1を計算し指定値と一致確認。gitコマンド未使用。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/source.txt",
+        "usage": "固定HTML本文との照合。画像内の内容はこの2つの固定原稿のみを根拠にした。"
+      },
+      {
+        "type": "article_identifier_only",
+        "url": "https://basuke-matome.jp/article-results-one-next-20261207.html",
+        "usage": "依頼対象の識別のみ。公開記事は本文の根拠に使用していない。"
+      },
+      {
+        "type": "official_person_appearance",
+        "url": "https://trains.co.jp/team/players/detail/id=15683?PlayerID=41165",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120719/files/user/roster/749/2026-27/41165_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/references/kubema-official.jpg",
+        "usage": "クベマ スティーブの公式プロフィール写真を実見。容姿だけの参考資料。画像への写真の貼付け・ロゴ転用なし。成績情報を見出し根拠に使用していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム・手描きインクとブラシ・太字日本語のスタイルのみ参照。選手名・数字は転用していない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "usage": "制作手順。人物選びとready禁止については今回の本人指示を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "クベマ スティーブ",
+        "selection": "ランダム",
+        "selection_reason": "複数試合とポジション別ランキングを扱う記事で、特定の1人を本文の主役に絞れないため、本文中に名前がある選手から選んだ。",
+        "selection_method": "固定source.htmlのstrong要素内の選手名を出現順で重複除去した24名から、Python random.Random('d4842e3a1622b22b420e').choice(names)で1名を選択。",
+        "source": "東京八王子ビートレインズ公式選手プロフィール",
+        "source_url": "https://trains.co.jp/team/players/detail/id=15683?PlayerID=41165",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120719/files/user/roster/749/2026-27/41165_01.jpg",
+        "observed_features": "短い黒髪、側頭部を短くした髪型、縦長の顔、太めの鼻、厚い唇、短い口ひげとあご中心の黒いひげ、頬のひげが薄い、広い肩幅。公式写真と生成画像を実見して照合。",
+        "depiction": "ボールを両手で抱え、身体をひねるプレー姿のイラスト。実際の12月7日のプレーの再現ではなくイメージ。選手名、背番号、チーム名、個人成績・出場・活躍の説明を文字に入れていない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished editorial basketball thumbnail for the Japanese site バスケまとめ. Wide landscape 16:9, ideally 1600x900 or 1536x864, minimum width 1000 px. Opaque PNG.\nMatch the APPROVED style image already inspected, B-culver-black-lime-v3.png: near-black #151A18 background, vivid lime #CCF43B diagonal dry-brush strokes, ivory Japanese heavy display typography, strong ink contours, hand-drawn brush hatching and sparse screenprint grain. Not photographic. Few bold elements, strong mobile-size readability.\n\nSubject: ONE real professional basketball player, Steve Kubema / クベマ スティーブ, selected randomly from the names in the fixed article. His OFFICIAL portrait from https://trains.co.jp/team/players/detail/id=15683?PlayerID=41165 has been inspected: https://bleague.bl.kuroco-img.app/v=2026120719/files/user/roster/749/2026-27/41165_01.jpg . Recreate his distinctive likeness as a hand-drawn illustration: dark brown skin rendered in ivory/charcoal graphic tones, very short close-cropped black hair with a neat low fade and slightly rounded hairline, long oval/rectangular face, broad cheekbones, focused dark almond-shaped eyes beneath straight low eyebrows, broad nose, full closed lips, faint thin moustache and a short compact black goatee concentrated below the lower lip and on the chin, clean cheeks, strong jaw and broad muscular shoulders. Do not use a generic player or the person in the approved style example. No portrait photo pasted into the art.\nPose: dynamic three-quarter view on the RIGHT 43% of the composition, an explosive pivot after gathering a rebound, torso leaning diagonally, both hands firmly holding one orange basketball close to the upper chest/shoulder without obscuring the face. Visible bent arms and hands with correct anatomy; confident intense expression; face stays recognizably like the official portrait. Show body to the upper thighs, with one bent knee implied. Plain off-white basketball singlet over a plain dark fitted short-sleeve undershirt, no number, no team name, no logo, no sponsor. Orange basketball is only a prop held by this player. A few lime brush strokes suggest motion. This is a conceptual illustration, NOT a recreation of any actual play or documented game.\n\nLEFT 55%: generous negative space, organized typography.\nTop small site text: \"バスケまとめ\"\nBelow small date: \"2026.12.07\"\nLarge bold ivory headline: \"試合結果\"\nLarge bold lime headline: \"当日のEFF\"\nMedium clearly readable ivory line: \"リーグ別・ポジション別\"\nLarge bold lime: \"TOP3\"\nBottom footer with at least 36 px safe margin, small but readable white text, exactly:\n\"イラスト（AI生成）\"\n\"イメージ\"\nThese are the only words/numbers on the entire image. Keep all text exact, no duplication, no additional words. Do not include the player's name, performance, stats, ranking, scores, jersey number, team or league logos. TOP3 describes the article's league-and-position tables, not this player's placement.\nAll lettering must be fully in-frame, readable and separated from the player. Preserve 5% safe margins, no cropping of ball, face or fingers, correct two arms and five digits per hand where visible. The illustration may crop naturally at upper thighs. No extra players, no crowd, no scoreboards, no logos, no fake watermark, no photos. Generate a polished single thumbnail, not a sheet of alternatives.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "revisions": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a250b8-2158-7d82-924b-ffd2bd71e7af/exec-1ba59e13-1069-4988-9156-c4ad6e1adcbb.png",
+      "final_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d4842e3a1622b22b420e/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "qa_method": "生成された画像を実際に見て、文字・数値・留保・本人の顔の特徴・手の形・見切れ・AI表記を検品。file/sipsで実ファイルのPNG形式と寸法を確認。",
+      "qa_notes": {
+        "text_and_numbers": "画像の文字を全行確認。2026.12.07は原稿の試合日と一致。TOP3は記事見出しと一致。スコアや個人成績を追加していない。",
+        "source_qualifiers": "「当日のEFF」「リーグ別・ポジション別」で当日集計・区分の意味を維持。「イメージ」で実際の場面の再現を主張しない。シーズン平均・予想・カード点の断定なし。",
+        "likeness_or_no_named_person": "公式写真の短髪、縦長の輪郭、目鼻、唇、口ひげ・あごひげ、体格を生成画像で照合。実在選手1人を描画。ランダム選出のため画像内には選手名なし。",
+        "layout": "約16:9。見出しと人物を左右に分け、文字・顔・ボール・指先は画面内。両手でボールを保持する姿と腕のつながりに重大な破綻なし。上腿での構図上のトリミングあり。",
+        "ai_label": "「イラスト（AI生成）」「イメージ」を左下で実見。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T13:39:28.853760+00:00",
+  "publication_approved": false
+}

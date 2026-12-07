@@ -1,0 +1,98 @@
+{
+  "id": "97559bae2fa7c79f555a",
+  "article_path": "article-stats-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "12b7a5138fa5a8f8827c337117d25f2ed06db6a7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d769898c12583c567b82f518ffc9091f04747523de999fdacd653bdd460afcca",
+  "last_observed_blob_sha": "12b7a5138fa5a8f8827c337117d25f2ed06db6a7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97559bae2fa7c79f555a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97559bae2fa7c79f555a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T13:32:22.192852+00:00",
+  "creation_event_id": "cf799d5a09b2dc6ef641",
+  "event_blob_sha": "12b7a5138fa5a8f8827c337117d25f2ed06db6a7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/97559bae2fa7c79f555a/thumbnail.png",
+  "image_sha256": "48507235934fdbccdcfa71c006517648dba23511354a4dff37c7d03b74f0bb7c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "12b7a5138fa5a8f8827c337117d25f2ed06db6a7",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07｜全5試合",
+      "貢献度1位",
+      "EFF 40",
+      "キヨンテ・ジョンソン",
+      "A東京",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97559bae2fa7c79f555a/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261207.html",
+        "use": "固定原稿。日付、全5試合、貢献度1位、EFF 40、氏名、所属の根拠。HTMLのgit形式blob SHAをローカル計算して指定値と一致確認。gitコマンドは未使用。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97559bae2fa7c79f555a/source.txt",
+        "use": "固定原稿の文章。HTMLと見出し・順位・EFF・氏名・所属を照合。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認した承認済み黒×ライムの配色・インク／ブラシ表現。元画像の選手・数値・日付は転用しない。"
+      },
+      {
+        "type": "appearance_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/",
+        "use": "アルバルク東京公式選手プロフィール。容姿の確認のみ。記事の成績・日付の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キヨンテ・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定HTML/TXTのタイトル・リード・貢献度TOP3で1位として最も大きく扱われているため。",
+        "official_page": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/",
+        "official_images": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441750/files/user/_/player_lp/2026-27/keyontae_johnson/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441750/files/user/_/player_lp/2026-27/keyontae_johnson/images/bg_section_01_pc.jpg"
+        ],
+        "reference_review": "上記公式画像を取得しview_imageで実際に確認。短く密な丸い髪型、短く整った側頭部、広い額と輪郭、弧を描く眉、目鼻、厚い唇、細い口ひげと顎ひげ、肩幅を生成画像と目視照合した。",
+        "depiction": "本人のプレー姿を手描きインク調で表現。両手でボールを構えたドライブのイメージ。実際の12月7日の特定プレーを再現したとは記載していない。公式写真の貼付・写真風表現・チーム／リーグ／スポンサーのロゴなし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, horizontal 16:9, 1792 x 1008 pixels or higher, PNG. A single polished composition.\n\nArticle content is exclusively this fixed manuscript summary: On December 7, 2026, across all five B.LEAGUE PREMIER games that day, A Tokyo's キヨンテ・ジョンソン (Keyontae Johnson) ranked first in contribution/EFF with 40. This is a daily EFF ranking, not scoring 40 points, not a season ranking. Never label 40 as points. No other statistics are required.\n\nVisual style: match the approved black-and-lime thumbnail viewed in this conversation (B-culver-black-lime-v3.png): near-black #151A18, acid lime #CCF43B, warm white lettering, forceful hand-painted dry brush swashes, expressive ink outlines and crosshatching, a small amount of orange only in the basketball. High contrast, minimal elements, Japanese sports editorial graphic. Do not copy that sample's player, wording, date, or statistics.\n\nHero: depict the REAL Keyontae Johnson alone in a dynamic basketball drive, as an explicitly illustrative imagined play, not a recreation of the December 7 game. His likeness has been verified from the official Alvark Tokyo profile portrait at https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/ and its kv_sp.jpg portrait. Follow the official portrait's visible features: compact dense short rounded afro with subtly lighter brown top, clean tapered sides, broad forehead, strong dark arched brows, widely spaced almond-shaped light eyes, broad nose with rounded tip, full lips, broad angular cheek/jaw structure, a fine moustache and short distinct goatee with sparse beard along the jaw, powerful neck, broad muscular shoulders. The official profile image shown in the conversation is a facial appearance reference only. Render him entirely as a hand-drawn ink illustration; never paste, trace a photographic surface, or photorealistically reproduce the official photograph. Clearly recognizable, not a generic invented player.\n\nComposition: player takes the right 46% of the canvas, head clearly readable in a three-quarter view, leaning forward during a powerful low driving step, both hands naturally gathering an orange basketball near his outer hip. Show his head, torso, both arms and hands and upper legs without accidentally clipping hands or ball. Strong diagonal torso and motion strokes convey movement; this pose must differ from the approved sample's overhead shooting pose. Anatomically correct hands, coherent finger placement. Plain unbranded sleeveless near-black basketball uniform with warm-white ink highlights and subtle lime edging, NO team or league logo, NO sponsor marks, NO uniform words or numbers. No other people, crowd faces, logos, trophies, scoreboards or stadium signage.\n\nTypography and layout: left 54% is a calm readable type area. At top left small brand masthead and date/scope; in middle, bold white Japanese headline; below it a very large lime brush numeral 40 with substantial readable EFF immediately alongside, making clear it is contribution, not points. Underneath the stat, the full player name and A東京 in clear warm white type. Use bold, carefully typeset Japanese gothic, with generous safe margins at least 5%. Do not cover any text with the athlete or brush strokes. Keep all text completely inside the image. Bottom left has two discrete, clearly readable small labels.\n\nRender ONLY these exact text strings, once each, with no additions:\n「バスケまとめ」\n「2026.12.07｜全5試合」\n「貢献度1位」\n「EFF 40」\n「キヨンテ・ジョンソン」\n「A東京」\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nImportant: Japanese text must be correct, legible and unclipped. Preserve the full AI disclosure. No English taglines, no decorative fake writing. The uniform is generic with no logos. This is an illustrated concept based on published statistics; do not claim a specific historical scoring play.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 0,
+      "external_api_or_cli_used": false,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "48507235934fdbccdcfa71c006517648dba23511354a4dff37c7d03b74f0bb7c",
+      "visual_qa_notes": {
+        "text_and_numbers": "生成画像を目視し8つの表示文言を確認。40はEFFであり得点とは表示しない。日付・全5試合・順位・氏名・所属は固定原稿に一致。",
+        "source_qualifiers": "画像は12月7日の全5試合の貢献度順位と明示し、シーズン全体の順位としない。固定原稿の国籍別未掲載という留保に反する国籍分類なし。成績をもとにしたイメージと明示。",
+        "likeness_or_no_named_person": "公式プロフィール写真の髪型、眉、目鼻、輪郭、口ひげ・顎ひげ、体格を目視照合。実在の本文主役1人のみ描写。",
+        "layout": "横1672×縦941、約16:9。見出し・数値・氏名・注記を遮らない配置。顔、両手、ボールを確認し、不自然な余分な手足、主要部の見切れ、ロゴなし。",
+        "ai_label": "画像左下の『イラスト（AI生成）』と『成績をもとにしたイメージ』を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T13:42:28.503773+00:00",
+  "publication_approved": false
+}
