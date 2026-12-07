@@ -1,0 +1,104 @@
+{
+  "id": "ec4ea9884d5b40319363",
+  "article_path": "article-daily-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "80379fe4ddd993eb0bb62c9cdfa3699f945d86b8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0735e33a9144c08a323fe5663cb1ce38786600a74fab1213d2ccf4dffaf1565a",
+  "last_observed_blob_sha": "80379fe4ddd993eb0bb62c9cdfa3699f945d86b8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ec4ea9884d5b40319363/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ec4ea9884d5b40319363/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T10:24:44.004278+00:00",
+  "creation_event_id": "7feb09b40439d6a472c1",
+  "event_blob_sha": "80379fe4ddd993eb0bb62c9cdfa3699f945d86b8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ec4ea9884d5b40319363/thumbnail.png",
+  "image_sha256": "c614202a9fbcc6ec8db8d8642ba9bfb5741d58277dbd6eb832c3cfc0fe2b5c67",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "80379fe4ddd993eb0bb62c9cdfa3699f945d86b8",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07",
+      "試合前・独自予測",
+      "A東京",
+      "VS",
+      "A千葉",
+      "攻守を比較",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "source.html",
+        "role": "本文の根拠・固定HTML。見出し、12/7、試合前予測、両チームの攻守比較のみ使用",
+        "article_url": "https://basuke-matome.jp/article-daily-20261207.html"
+      },
+      {
+        "path": "source.txt",
+        "role": "本文の根拠・固定文章。HTMLとの内容照合"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。氏名・数値は引き継がない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "リース・ヴァーグ",
+        "romanized_name": "Rhys Vague",
+        "selection": "ランダム",
+        "selection_reason": "記事は両チームの攻守比較が主題で、特定選手一人が主役ではないため、固定原稿内に名前がある全6選手からSystemRandom.choiceで1人を抽選。",
+        "candidates": [
+          "ラクラン・オルブリッチ",
+          "D.J・ニュービル",
+          "ブランドン・アシュリー",
+          "ジョーダン・フェイゾン",
+          "マックス・ヒサタケ",
+          "リース・ヴァーグ"
+        ],
+        "source": "東京八王子ビートレインズ公式：リース・ヴァーグ選手契約合意(新規)のお知らせ",
+        "url": "https://trains.co.jp/news/detail/id=19007",
+        "image_url": "https://trains.bl.kuroco-img.app/files/user/2026-27.Rhys%20Vague.png?v=1785835928",
+        "official_reference_viewed": true,
+        "observed_features": "短い明るい茶髪、短く刈ったサイド、四角寄りの顎と輪郭、青い目、目立つ耳、薄茶色の口ひげ、頬と顎に濃いひげなし、両上腕のタトゥー",
+        "use": "容姿参照のみ。公式写真・チーム/リーグロゴは完成画像へ貼り付けない。人物名・成績・出場・活躍は画像文字にしない。架空のドリブル動作をイメージとして描く。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1792x1024 or preferably 1920x1080 / 2048x1152, minimum width 1000 pixels.\nApproved visual direction: deep charcoal black #151A18 background, vivid lime #CCF43B brush strokes, warm off-white Japanese type, hand-drawn black ink and expressive dry-brush illustration. Strong typographic hierarchy, few elements, generous breathing space; dramatic but readable at thumbnail size. Never photographic.\nSubject: ONLY the real professional basketball player Rhys Vague (リース・ヴァーグ), randomly selected from names in the fixed article. Accurate recognizable facial likeness based on the official Tokyo Hachioji Bee Trains club portrait https://trains.co.jp/news/detail/id=19007 and its portrait https://trains.bl.kuroco-img.app/files/user/2026-27.Rhys%20Vague.png?v=1785835928 . Observed features to preserve: pale skin, short light-brown hair with closely trimmed sides and lightly swept textured top, wide angular/rectangular jaw and broad chin, prominent ears, pale blue eyes under fairly light eyebrows, medium straight nose with rounded tip, thin light-brown moustache, otherwise clean-shaven cheeks and chin. Tall strong athletic build, visible dark tattoos on both upper arms. Render all of this as a stylized hand-inked illustration, never use/paste any official photo.\nComposition: left 55 percent typography; right 45 percent a dynamic three-quarter view of Vague leaning forward into a strong low dribble, head turned slightly toward the left, gaze scanning ahead. His right hand contacts the top side of ONE orange basketball at waist level; left forearm lifted for balance. Both hands anatomically natural, five fingers each. Show head, torso, arms, ball and part of shorts; head/hands/ball fully within safe margins. Plain off-white and dark grey basketball tank top and shorts, WITHOUT any team identity, number, text, league logo, manufacturer logo or sponsor. Deliberately generic non-team colors: this is a conceptual illustration and does not assert he is on either of the featured teams. Dry-brush lime diagonal energy strokes behind him. No other people. No goal or scoreboard, no invented actual match moment.\nText must be Japanese exactly as follows, no other text:\nTop-left brand, modest white: 「バスケまとめ」\nUnder brand small white date: 「2026.12.07」\nA clear lime rectangular category label with dark bold text: 「試合前・独自予測」\nMain left text, extremely bold, white, two matchup lines with small vs between: 「A東京」 「vs」 「A千葉」\nBelow matchup, bold lime: 「攻守を比較」\nFooter on a clean dark horizontal strip, high-contrast white, readable, not tiny: 「イラスト（AI生成）」 and 「イメージ」\nUse only these text strings. Do not print the player's name, jersey number, player statistics, results, point scores, win claims, return/appearance claims, or additional labels. This is a preview/comparison article; do not imply a final result. No logos or watermark apart from the requested text. No carry-over of Culver or Faison names or statistics from style examples. Text and footer inside 5% safe margins. The ball is only a held/dribbled prop, the real player remains the image protagonist.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a25008-ceee-7240-ba20-62cef66b9143/exec-9270e7a7-fad0-4cba-98a2-8f11a217daaf.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ec4ea9884d5b40319363/generated.png",
+      "width": 1672,
+      "height": 941,
+      "png_sha256": "c614202a9fbcc6ec8db8d8642ba9bfb5741d58277dbd6eb832c3cfc0fe2b5c67",
+      "visually_inspected_at": "2026-12-07T19:27:29.493827+09:00",
+      "inspection_notes": {
+        "text_and_numbers": "生成画像を目視。バスケまとめ、2026.12.07、試合前・独自予測、A東京、VS、A千葉、攻守を比較を確認。個人名・成績・スコアなし。",
+        "source_qualifiers": "試合前・独自予測のラベルとイメージ注記が明瞭。勝敗・出場確定や実際の場面再現を主張していない。本文の比較テーマを使用。",
+        "likeness_or_no_named_person": "実在のリース・ヴァーグを描写。公式写真と髪型、短いサイド、口ひげ、目、耳、輪郭、上腕タトゥーを比較。手描きインク画で写真貼付なし。ユニフォームにチーム/リーグ/スポンサーロゴなし。",
+        "layout": "約16:9。見出しと人物を分離。頭、両手、ボールが枠内。両手の5本の指と自然な関節を確認。文字や注記の見切れなし。下端の脚は意図したトリミング。",
+        "ai_label": "下端にイラスト（AI生成）とイメージが読める。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T10:27:37.692624+00:00",
+  "publication_approved": false
+}
