@@ -1,0 +1,124 @@
+{
+  "id": "bdf84c6fb7041d8f56cb",
+  "article_path": "article-analysis-kyoto-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-kyoto-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "61b345a362f5a7e05620a046f7e05274144907be",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6450e5cb3df350473a49c76ab97efe42043446278c5531e61494eabb94f53536",
+  "last_observed_blob_sha": "61b345a362f5a7e05620a046f7e05274144907be",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T10:31:10.164505+00:00",
+  "creation_event_id": "ac6f0cc26a51f6e00183",
+  "event_blob_sha": "61b345a362f5a7e05620a046f7e05274144907be",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bdf84c6fb7041d8f56cb/thumbnail.png",
+  "image_sha256": "af1c0b6d88df15fbfb5f5698710e874a40d13fc56f8768d0c1d204cb396922e0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "61b345a362f5a7e05620a046f7e05274144907be",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.07",
+      "京都ハンナリーズ",
+      "直近5試合 3勝2敗",
+      "3Pは抑えたが",
+      "2Pで失点",
+      "対象：11/9〜12/5｜相手の強さ・日程差は未調整",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "sole_article_content_evidence",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-kyoto-20261207.html",
+        "note": "本文の根拠は固定HTML/TXTのみ。公開記事や外部資料で本文の内容を更新していない。source.htmlのblob SHAを計算し指定値と一致確認。"
+      },
+      {
+        "role": "sole_article_content_evidence",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/source.txt",
+        "evidence": [
+          "京都ハンナリーズは直近5試合3勝2敗。対象は11/9北海道戦から12/5広島戦。",
+          "記事タイトルは『3Pは抑えたが2Pで失点』。本文では相手3P成功率26.8%、相手2P成功率61.6%。画像に成功率や順位は載せない。",
+          "相手の強さや日程の違いは調整していない。",
+          "個人主役ではないチーム分析。本文にジャクソン、カロイアロ、リバースが登場。"
+        ]
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視。黒×ライム、太い日本語、インク・ブラシの画風のみ参照。選手名・数字・試合内容は引き継がない。"
+      },
+      {
+        "role": "procedure",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "人物選出と注記は最新のユーザー指示を優先。readyは実行しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デメトレ・リバース",
+        "selection": "ランダム",
+        "selection_method": "チームが主役で主役選手を絞れないため、本文に名前のある3選手からPython secrets.choiceで1人を選出。抽選結果はselection.jsonに保存。",
+        "candidates": [
+          "チャールズ・ジャクソン",
+          "アンジェロ・カロイアロ",
+          "デメトレ・リバース"
+        ],
+        "official_sources": [
+          {
+            "title": "京都ハンナリーズ公式 選手プロフィール",
+            "url": "https://hannaryz.jp/team/players/detail/id=24803?PlayerID=51000638",
+            "image_url": "https://bleague.bl.kuroco-img.app/v=2026120717/files/user/roster/699/2026-27/51000638_01.jpg",
+            "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/references/rivers-official-profile.jpg"
+          },
+          {
+            "title": "京都ハンナリーズ公式 契約締結のお知らせ",
+            "url": "https://hannaryz.jp/news/detail/id=24567",
+            "image_url": "https://hannaryz.bl.kuroco-img.app/v=1782281216/files/user/202606241506_1.png",
+            "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdf84c6fb7041d8f56cb/references/rivers-official-announcement.png"
+          }
+        ],
+        "visually_observed": "公式プロフィール写真と契約発表写真をview_imageで確認。黒いヘッドバンド、中央の分け目と側頭部へ垂れる細い編み髪、細長い顔、頬骨、目鼻、口ひげにつながるあごひげ、長い腕の体格を参照。",
+        "depiction": "守備で横へ動くプレー姿のイラスト1人。特定試合の再現ではない。無地のウェア。写真の貼り付け、チーム・リーグ・スポンサーのロゴなし。",
+        "text_policy": "画像内にランダム選出した選手名・個人成績・出場・活躍の記述なし。『イラスト（AI生成）』『イメージ』を明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 2048 x 1152, minimum width 1000 pixels. This is a new illustration, not a photograph.\n\nSTYLE: Match the approved black-and-lime example shown in this conversation: near-black #151A18 background, electric lime #CCF43B paint swaths, warm white very bold Japanese Gothic headlines, hand-drawn ink linework, scratchy dry-brush texture and restrained speckles. Few strong elements; premium sports editorial poster. Do not copy the sample player's identity, names, numbers, game score, or date.\n\nSUBJECT: Exactly one real basketball player, Demetre Rivers (デメトレ・リバース), based on the official Kyoto Hannaryz profile portrait just viewed. Likeness reference only: https://hannaryz.jp/team/players/detail/id=24803?PlayerID=51000638 and its official portrait https://bleague.bl.kuroco-img.app/v=2026120717/files/user/roster/699/2026-27/51000638_01.jpg .\nObserved likeness: dark-brown skin, narrow oval face, high cheekbones, almond-shaped dark eyes, fairly broad nose, full lips, black medium-short hanging thin locks/braids with a visible center part, wide plain black headband, neat connected mustache and full short beard tapering below the chin. Tall lean athletic build and long arms. Preserve these distinctive facial traits in clearly hand-drawn ink illustration; the face must be readable rather than blacked out. This is Rivers, not the short-haired player in the style reference.\nClothing: plain basketball singlet and shorts, subdued teal panels rendered in mostly black/white ink, no text, no number, no emblems, no sponsor or manufacturer symbols. Never paste or reproduce any part of the official photograph.\nPOSE: A dynamic defensive lateral shuffle, knees bent, torso leaning diagonally forward, head in a readable slight three-quarter view, both arms naturally spread within the right-hand area, one hand higher and one lower. Show the player from head to around the knees. Anatomically natural hands and limbs, exactly two arms and two hands, no extra fingers. No opponent, no crowd faces, no basketball needed. This is an imagined basketball action illustration, never a recreation of a documented game.\n\nCOMPOSITION: Left roughly 57 percent is large typography with strong visual hierarchy. Right roughly 43 percent is the dynamic athlete, facing slightly toward the left text block, backed by a single diagonal lime brush slash. Keep face, both hands, and all letters safely inside the frame. Deliberate below-knee framing is acceptable. Minimal faint court arc texture only; no complex arena. No collisions between face, hands, headline and captions. Generous 5 percent outer safe margin, bottom notes in a clear dark strip.\n\nEXACT VISIBLE TEXT ONLY, no other text:\nTop small publication masthead: 「バスケまとめ」\nTop small date: 「2026.12.07」\nTeam heading: 「京都ハンナリーズ」\nCompact lime badge: 「直近5試合 3勝2敗」\nMain headline on TWO large lines:\n「3Pは抑えたが」\n「2Pで失点」\nThe second main line is the strongest lime emphasis; the first line is warm white.\nSmall but clearly legible bottom contextual line:\n「対象：11/9〜12/5｜相手の強さ・日程差は未調整」\nSeparate clearly legible footer:\n「イラスト（AI生成）｜イメージ」\nRender every Japanese character and number exactly. No player's name or personal statistics anywhere in the image.\n\nCONTENT LIMITS: The fixed article is a Kyoto team analysis of its five games from November 9 to December 5, 2026, with 3 wins and 2 losses, limiting opponents' threes but conceding on twos. The individual is randomly chosen from the players mentioned in the article and is illustrative only. Do not imply this player's individual performance, responsibility, appearance in any particular game, or a real captured scene. Add no statistic, rank, score, prediction, official mark, logo or watermark. Original illustration only.\n\nONE ALLOWED CORRECTION:\nEdit this existing thumbnail with ONE targeted composition correction only. The athlete's hand at the far right edge is cropped. Scale the entire athlete to about 90 percent of his current size and reposition slightly inward so that the entire head and both hands, including every fingertip, are comfortably inside the canvas with at least a 50 pixel right margin and 40 pixel top margin. Maintain his dynamic defensive posture, recognizable Demetre Rivers face, black headband and hanging braids, beard, teal blank uniform, and natural two arms/two hands with five fingers each. Keep the player on the right and avoid covering any lettering. The knee area may remain deliberately cropped at the footer. Keep the complete canvas size and aspect ratio unchanged. Preserve EVERY existing headline, number, date, footer, and Japanese character exactly as they are. Preserve the black #151A18 and lime #CCF43B palette, ink-and-brush illustrated style, background, strong typography and all other details. Do not add anything, do not change the copy, and do not introduce any logos.",
+    "generator": {
+      "name": "内蔵 image_gen",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "api_or_cli_generation": false,
+      "output": "generated.png",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "sha256": "af1c0b6d88df15fbfb5f5698710e874a40d13fc56f8768d0c1d204cb396922e0",
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a2500e-b2ee-7461-8143-74467fb6f9f1/exec-090a5c83-d954-4c0f-a057-36b5bb76daa1.png",
+      "correction_reason": "初稿は右端の手が見切れていたため不採用。1回の修正で人物を縮小し内側へ配置。修正版の頭部・両手全体・指先が画面内に収まり、文字との重なりなしを目視確認。",
+      "qa_observations": {
+        "text_and_numbers": "最終画像で全見出し、2026.12.07、直近5試合3勝2敗、11/9〜12/5を目視照合。追加の個人名・個人成績なし。",
+        "source_qualifiers": "対象期間と相手の強さ・日程差の未調整を明記。画像はイメージ表記、実際の場面を再現した旨なし。",
+        "likeness_or_no_named_person": "実在するリバース選手のみ。公式写真をもとに黒いヘッドバンド、編み髪、顔の輪郭と目鼻、ひげを目視比較。写真風ではない。",
+        "layout": "1672×941、約16:9。見出しと注記は判読可能。頭部・両手・指先と文字の見切れなし。両手の5本指、2本の腕を確認。膝より下は意図した画面外の構図。",
+        "ai_label": "下端に『イラスト（AI生成）｜イメージ』が明瞭にあることを目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T10:35:48.970374+00:00",
+  "publication_approved": false
+}
