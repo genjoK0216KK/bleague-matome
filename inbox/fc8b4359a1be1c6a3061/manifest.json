@@ -1,0 +1,113 @@
+{
+  "id": "fc8b4359a1be1c6a3061",
+  "article_path": "article-games-20261207.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261207.html",
+  "source_commit": "",
+  "source_blob_sha": "8114826527eab538d72cfca44ed4e49d35c98cc5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b4f2035f44abe3ae220b5ccff0d7cc2bf94c734b2310f70c604af476b6c8cd9b",
+  "last_observed_blob_sha": "8114826527eab538d72cfca44ed4e49d35c98cc5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fc8b4359a1be1c6a3061/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fc8b4359a1be1c6a3061/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T10:11:32.795338+00:00",
+  "creation_event_id": "6e5d1dcbea5ee6be2a9c",
+  "event_blob_sha": "8114826527eab538d72cfca44ed4e49d35c98cc5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fc8b4359a1be1c6a3061/thumbnail.png",
+  "image_sha256": "46b455151464edb6dbcf9e239cc5f1c1e6012bd7fce6bea0d1cef4147a00a30f",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8114826527eab538d72cfca44ed4e49d35c98cc5",
+    "text_lines": [
+      "バスケまとめ",
+      "12/07",
+      "試合結果",
+      "当日のEFF",
+      "19:05時点",
+      "B.PREMIER 公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fc8b4359a1be1c6a3061/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261207.html",
+        "scope": "記事の内容・日付・時刻・留保の唯一の根拠（source.txtと併用）",
+        "source_blob_sha": "8114826527eab538d72cfca44ed4e49d35c98cc5"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fc8b4359a1be1c6a3061/source.txt",
+        "scope": "記事本文の根拠。複数選手を扱う当日集計、2026-12-07 19:05 JST時点、B.PREMIERの公式記録は未確定。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=39442",
+        "image_url": "https://www.bleague.jp/files/user/roster/2725/2026-27/39442_03.png",
+        "scope": "古河ウェスリー選手の容姿確認のみ。外部ページの成績等は画像の内容に使用しない。公式写真は貼り付けない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで確認。黒#151A18×ライム#CCF43B、太い文字、手描きインク・ブラシの絵柄のみ参照。名前・成績は流用しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Documents/Codex/2026-10-25/claude-2026-10-25/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "scope": "手順書指定フォルダにはA画像がなかったため、Notion正本に記載された元の保存場所の同名v3画像をview_imageで確認。今回は黒×ライム案を使用。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "scope": "画像生成・検品ルール。人物選択は今回の本人指示を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "古河 ウェスリー",
+        "selection": "ランダム",
+        "selection_pool": "固定原稿に登場する重複を除いた13選手",
+        "selection_method": "Python secrets.choiceで1回抽選",
+        "reason": "複数選手のポジション別集計で、単独の主役を特定できないため。ランダムに選んだ選手の氏名・成績・出場・活躍を画像の文字には記載しない。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=39442",
+        "official_image_url": "https://www.bleague.jp/files/user/roster/2725/2026-27/39442_03.png",
+        "reference_viewed": true,
+        "appearance_observed": "黒い巻き毛、丸みのある髪のシルエット、縦長の卵形の輪郭、細めのアーモンド形の目、丸みのある鼻先、薄い口ひげと短い顎のひげ、長い首と肩の体格を公式写真で確認。",
+        "final_likeness_check": "最終画像と公式写真の髪型・輪郭・目鼻・口元を目視照合。顔はインク画として描かれ、写真風ではない。",
+        "scene": "ボールを持って踏み出すプレー姿のイメージ。実際の試合の特定場面、出場や活躍の再現を主張しない。",
+        "jersey": "無地のターコイズ色。チーム・リーグ・スポンサーのロゴ、文字、背番号は入れない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished landscape 16:9 PNG thumbnail, preferably 1920x1080 or 2048x1152, for the Japanese basketball news site バスケまとめ. This is a brand new design.\nVisual style: approved black-and-lime sports editorial reference: near-black #151A18 background, vivid lime #CCF43B broad dry-brush slashes, warm off-white massive bold Japanese sans-serif headlines, textured hand-drawn black ink and brush hatching. A crisp illustrated poster, never photorealistic. Sparse elements and strong mobile readability. No logos.\nContent is based ONLY on the supplied fixed article: title \"12/07 試合結果・当日のEFF\", as of 2026-12-07 19:05 JST; B.PREMIER official records are still unconfirmed. Do not invent final results or imply all games are final.\nThe ONLY person is the real professional basketball player Wesley Furukawa / 古河 ウェスリー, randomly chosen among players named in the article. His official B.LEAGUE portrait was inspected solely as appearance reference. Draw him recognizably, not a fictional player. Appearance: a young adult man with light-medium warm tan skin, thick dark black curly hair forming a soft rounded, slightly tall silhouette, long oval face with tapered jaw and rounded chin, warm narrow almond-shaped dark eyes, medium-dark softly arched brows, a medium broad nose with rounded tip, full lips, very faint thin moustache and sparse short chin stubble, no full beard, long neck and strong athletic shoulders. Match these distinctive features and the inspected official portrait. His uniform is a plain sleeveless turquoise basketball jersey with dark trim and plain dark shorts, with absolutely NO text, NO numbers, NO logos, NO sponsor marks.\nComposition: oversized headline occupying the left 55%, a dynamic three-quarter-view illustration of Furukawa on the right 45%, leaning forward into a driving step, holding an orange basketball close to his right hip with his right hand and balancing naturally with his left arm. His face, both hands and the whole ball must be visible within the canvas. Frame approximately from upper thigh up; keep head clear of the frame and all important features comfortably inset. His eyes look forward toward open court. Energetic diagonal brush strokes suggest movement behind him. This is a generic imagined basketball movement, NOT a reconstruction or photograph of a specific actual game or decisive play. No other players, no scoreboard, no hoop necessary.\nExact visible text, and ONLY this text:\n1. Small header top left: \"バスケまとめ\"\n2. Large lime date below header: \"12/07\"\n3. Largest off-white heavy Japanese headline: \"試合結果\"\n4. Smaller but prominent off-white subheadline: \"当日のEFF\"\n5. Two legible qualifier lines near lower left, with plenty of breathing room:\n\"19:05時点\"\n\"B.PREMIER 公式記録確定待ち\"\n6. Clearly legible small footer along the bottom, separated from art:\n\"イラスト（AI生成）｜イメージ\"\nKeep wording exactly, including EFF and B.PREMIER. Do not show any player's name or personal stats, playing-time claims or praise. No score, no ranking, no \"TOP3\", no claims of completion. No borrowed wording, dates, scores or player likenesses from the approved style samples. No watermarks, no league/team logos, no pasted official photo, no photographic textures. Safe 5% margins for all lettering. Hands anatomically coherent, one thumb and four fingers each where visible, no fused/extra fingers or limbs. The face should remain identifiable within the ink illustration. Make the result polished and uncluttered.",
+      "revision": "Edit this generated basketball thumbnail with ONE targeted layout correction. Keep every word, date, qualifier, AI disclosure, exact text spelling, fonts, palette, ink-and-brush style, identity, facial features, plain turquoise uniform and basketball unchanged.\nThe top of the real player Wesley Furukawa's curly hair is clipped by the canvas. Reduce the entire player AND basketball together by about 10 percent and reposition them within the right half so his COMPLETE hair silhouette and both hands and complete basketball are safely inside the canvas, with at least 45 pixels of visible background above his hair. Keep his dynamic drive pose and coherent anatomy. It is fine for the shorts/upper thighs to meet the lower edge. Do not crop or alter any lettering. Do not fill the new headroom with extra curls. Preserve the current 16:9 landscape dimensions, and the distinct real person's likeness.\nExact text must remain: バスケまとめ / 12/07 / 試合結果 / 当日のEFF / 19:05時点 / B.PREMIER 公式記録確定待ち / イラスト（AI生成）｜イメージ.\nNo player name or player statistic; no logos, jersey letters or numbers; no additional people. This remains a clearly hand-drawn illustrative image, not a real game reconstruction. Output exactly one finished PNG."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 1,
+      "revision_reason": "初稿で髪の上端が少し見切れていたため、人物とボールを縮小し上部の余白を確保。",
+      "final_candidate_path": "/Users/genjo/.codex/generated_images/01a24ffc-be5d-7a61-b807-ae6348df750b/exec-2d90d7ff-7300-4690-b153-fc5fa7a0696f.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fc8b4359a1be1c6a3061/generated.png",
+      "format": "PNG",
+      "width": 1671,
+      "height": 941,
+      "sha256": "46b455151464edb6dbcf9e239cc5f1c1e6012bd7fce6bea0d1cef4147a00a30f",
+      "inspection": "最終生成画像を実際に表示して目視確認。日付・時刻・EFF・B.PREMIER・公式記録確定待ち・AI表記を確認。人物の頭、両手、ボールは見切れなし。指や腕の不自然な増減なし。名前・個人成績・スコア・ロゴ・公式写真の貼付なし。",
+      "api_or_cli_used": false,
+      "ready_executed": false,
+      "published_or_sent": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T10:15:57.891590+00:00",
+  "publication_approved": false
+}
