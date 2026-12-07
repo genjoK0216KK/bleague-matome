@@ -1,0 +1,94 @@
+{
+  "id": "04ea4624e35efa9844d7",
+  "article_path": "article-daily-20261019.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261019.html",
+  "source_commit": "",
+  "source_blob_sha": "b7d9371b90c63abc74e5944dfbaaca1defca8f50",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9e5edcfc1902812c053bdb4d4286f19912589b25dcbca717689b04bb515d1880",
+  "last_observed_blob_sha": "b7d9371b90c63abc74e5944dfbaaca1defca8f50",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04ea4624e35efa9844d7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04ea4624e35efa9844d7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T22:43:55.733324+00:00",
+  "creation_event_id": "f64f1c778602ff38791f",
+  "event_blob_sha": "c5426e5a372fa79ac231f99a05f725c7d7144345",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/04ea4624e35efa9844d7/thumbnail.png",
+  "image_sha256": "8fecb3bf8ed632d833cd28e10dae0657d7d232e29c432bb7b9902cacec03eddf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b7d9371b90c63abc74e5944dfbaaca1defca8f50",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.19",
+      "A東京",
+      "東地区単独首位",
+      "千葉J 今季ホーム初白星",
+      "渡邊雄太 22得点",
+      "記事掲載情報｜最新記録は公式で確認",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04ea4624e35efa9844d7/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261019.html",
+        "used_facts": [
+          "記事公開日2026.10.19",
+          "A東京が東地区単独首位",
+          "千葉Jが今季ホーム初白星",
+          "渡邊雄太22得点"
+        ],
+        "source_qualifier": "本文の『最新・正確な記録は必ずB.LEAGUE公式サイトでご確認ください』を『記事掲載情報｜最新記録は公式で確認』として保持。試合日は10月17日で、画像の日付は記事公開日。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04ea4624e35efa9844d7/source.txt",
+        "verification": "固定HTMLと見出し、採用した成績、今季・ホームの条件を突合。関連記事、PV、外部ページの成績は採用していない。"
+      },
+      {
+        "role": "承認済みスタイル参照のみ。記事内容の根拠ではない。",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "verification": "view_imageで確認。黒とライム、太い日本語、インク・ブラシ表現のみを参照。参照画像の選手、成績、構図は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "渡邊雄太",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・リード・千葉Jの節で22得点の中心選手として扱われるため。ランダム選出ではない。",
+        "source_title": "千葉ジェッツ公式 選手プロフィール 渡邊雄太",
+        "source_url": "https://chibajets.jp/team/players/detail/id=22936?PlayerID=51000428",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120720/files/user/roster/704/2026-27/51000428_01.jpg",
+        "reference_viewed": true,
+        "observed_features": "黒い中程度の長さの髪と分け目、黒いヘッドバンド、縦長の輪郭、横長の目と眉、鼻筋、厚めの唇、ひげのない顔、長い手足を確認。",
+        "illustration_note": "公式写真は容姿の参照のみ。写真を貼り付けず、ロゴ・スポンサー・背番号のない赤いウェアの手描きドライブ姿として新規生成。実際の試合の特定場面の再現ではない。最終画像で髪、ヘッドバンド、輪郭、目鼻、ひげのない顔を目視照合。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story\nCreate exactly ONE finished Japanese basketball news thumbnail as an original hand-drawn illustration, wide 16:9, preferably 1792x1024 or 1920x1080, PNG, minimum width 1000px. This is a new artwork.\n\nSTYLE: Match the approved style inspected in this conversation: near-black #151A18 background, vivid lime #CCF43B energetic dry-brush swashes, bold off-white Japanese headlines, expressive hand-ink contours and hatching, sparse editorial sports-poster design. Not photorealistic. No 3D. Keep the gritty ink illustration handsome and highly readable at small size. Do not carry over the reference sample's player, score, date, or lettering.\n\nSUBJECT: Exactly one real player, Yuta Watanabe (渡邊雄太), based on the official Chiba Jets profile portrait inspected in this conversation. His observed appearance: Japanese adult man, very tall lean long-limbed athletic build, long oval face and subtly angular jaw, straight narrow eyes with nearly horizontal eyebrows, straight medium-width nose, full softly shaped lips, clean-shaven face, black medium-length gently wavy hair with a central/side part and volume above a black headband. The hair forms soft arcs at the temples and over the headband; no beard, no moustache. The headband must be completely blank. Preserve those observed facial features instead of drawing a generic player. Black and ivory ink rendering of skin with natural facial proportions. Plain unbranded red basketball singlet with ivory edging, no words, numbers, emblems, sponsor marks or team/league logos anywhere on clothing.\n\nPOSE/COMPOSITION: A dynamic original driving/dribbling pose at the RIGHT 42% of the poster, visible from head to mid-thigh, torso leaning diagonally forward, head turned three quarters toward the viewer so facial likeness is clear, eyes looking toward the play. One orange basketball under his LEFT hand as he drives, right forearm angled naturally ahead. Both hands anatomically plausible, five fingers per hand, no extra limbs. Keep entire head, hands and basketball inside the frame. This is a generic illustration inspired by the article, NOT a reconstruction of a documented play. No opponent, no arena photograph, no fabricated actual-game moment. Composition must differ from the approved reference's overhead shooting pose.\n\nLAYOUT: Text on the LEFT 58%, large, deliberate hierarchy. Header small. Main A Tokyo news block occupies upper and middle left. Chiba Jets news and the depicted player's stat are grouped together in a clearly separated lower-left block so Watanabe's affiliation with Chiba is unambiguous. Player remains visibly separate from the A Tokyo headline. Lime dry-brush accents behind/around the right-side player and a single underline, avoid background clutter. All type is crisp, heavy Japanese gothic, no distorted or missing characters. At least 5% safe margin. The last two footnotes must be legible and completely inside the canvas.\n\nRENDER ONLY THIS EXACT TEXT (verbatim):\nSmall header:\n「バスケまとめ」\n「2026.10.19」\nMain headline, large:\n「A東京」\n「東地区単独首位」\nSecondary block, medium:\n「千葉J 今季ホーム初白星」\n「渡邊雄太 22得点」\nSmall source qualifier:\n「記事掲載情報｜最新記録は公式で確認」\nFooter:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nCONTENT GROUNDING: The fixed manuscript source.html and source.txt say A Tokyo became the sole East leader, Chiba J earned its first HOME win of this season, and Yuta Watanabe scored 22 points. Keep 今季 and ホーム qualifiers intact. The manuscript states latest accurate records should be checked with the official league site; retain the small qualifier above. Do not add other scores, numbers, claims, team logos, league logos, sponsor text, signatures, watermarks, photos, portraits of any other person, or new words. Output exactly one finished thumbnail.",
+      "correction": "Edit the attached finished thumbnail. Make ONE targeted correction to FRAMING ONLY: reduce the entire illustrated player and his basketball to about 90% of their current size, around their shared center, so his full hairstyle has at least 40 pixels of dark background above it and every fingertip and the entire ball have at least 45 pixels of margin from the right edge. The bottom may still deliberately crop at mid-thigh. Keep the body, head, hands and ball together, preserve the pose and the real player Yuta Watanabe's identity. Keep exactly the same canvas dimensions and near-16:9 aspect ratio.\n\nEverything else must stay visually and semantically unchanged: all Japanese text, all digits, date, exact wording, font weight, line breaks, text positions and hierarchy, black #151A18 / lime #CCF43B design, unbranded plain red uniform, hand-drawn ink aesthetic, source qualifier, and both AI/imagination footnotes. Do not crop the canvas. Do not introduce new details, people, logos, sponsors, letters or numbers. The photo is not part of the artwork. This remains an illustrative imagined play and never a documentary photograph.\n\nRetain every text exactly:\nバスケまとめ\n2026.10.19\nA東京\n東地区単独首位\n千葉J 今季ホーム初白星\n渡邊雄太 22得点\n記事掲載情報｜最新記録は公式で確認\nイラスト（AI生成）\n成績をもとにしたイメージ"
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generation_count": 1,
+      "correction_count": 1,
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a252b0-b5c3-7f12-b87e-cdaea1392c91/exec-905a0466-4260-42fb-a651-b1e9ef709e35.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/04ea4624e35efa9844d7/generated.png",
+      "final_review": "修正前は頭上と右端の指の余白不足。1回の修正後、頭・両手の5指・ボールが枠内にあること、文字と注記に欠けがないことを実画像で確認。下辺の太もものトリミングは意図した構図。公式写真・チームロゴ・リーグロゴ・スポンサー文字なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T22:50:45.434999+00:00",
+  "publication_approved": false
+}

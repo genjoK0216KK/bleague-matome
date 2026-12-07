@@ -1,0 +1,92 @@
+{
+  "id": "f69d78881623771ac343",
+  "article_path": "article-games-20261018.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261018.html",
+  "source_commit": "",
+  "source_blob_sha": "17ebf3881e564cedc38b24921b945d974ec80f58",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a6c04cf5ce66f674f8ce920a287737852f61d689c287e325628ca4f311b0e3de",
+  "last_observed_blob_sha": "17ebf3881e564cedc38b24921b945d974ec80f58",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T22:43:56.614703+00:00",
+  "creation_event_id": "ce335988cdf6496559cb",
+  "event_blob_sha": "b00ccda796512de10eace7d7759b0e8127c71d20",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f69d78881623771ac343/thumbnail.png",
+  "image_sha256": "4cafeeb59c1ccf5979adda6586e21520b6e5c4cc2b05885a7fdf1ce99ff0cce0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "17ebf3881e564cedc38b24921b945d974ec80f58",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.18",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "公式EFF・公式登録ポジションで集計",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261018.html",
+        "source_blob_sha": "17ebf3881e564cedc38b24921b945d974ec80f58",
+        "usage": "本文・タイトル・試合日・当日EFFの集計条件の根拠。記事URLの現行本文は参照せず、指定の固定HTMLを使用。"
+      },
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/source.txt",
+        "usage": "固定本文の全文を確認。本文は複数試合と各リーグ各ポジションのTOP3を同列に掲載しており、単独の主役選手は定まらない。公式EFFを優先し、資料取得時点の公式登録ポジションで集計する点を画像に反映。個別試合のスコア、成績数値、順位、出場・活躍の説明は画像に掲載しない。"
+      },
+      {
+        "role": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い見出し、インクとブラシの画風のみ参照。作例の選手・日付・数字は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ティム・ソアレス（Tim Soares）",
+        "selection": "ランダム",
+        "selection_reason": "本文に単独で最も大きく扱われる選手がいないため、固定本文のTOP3表に登場する重複除去後24選手からsecrets.choiceでランダムに1人選択。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/selection.json",
+        "source": "茨城ロボッツ公式プロフィール",
+        "url": "https://www.ibarakirobots.win/team/players/detail/id=25048?PlayerID=51000278",
+        "image_url": "https://ibarakirobots.bl.kuroco-img.app/v=1790071777/files/user/images/player/2026-27/player11.jpg",
+        "additional_official_source": "https://www.ibarakirobots.win/news/20260609_01_team/",
+        "additional_official_image": "https://ibarakirobots.bl.kuroco-img.app/v=1780662718/files/user/images/news/2025-26/24991/soares_profile.jpg?1=",
+        "reference_checked": "公式ページと公式プロフィール写真2点を取得し、view_imageで目視確認。容姿の参照だけに使用し、公式写真をサムネに貼り付けていない。",
+        "features": "短い細かな巻き毛、短いサイド、広めの額、はっきりした眉、やや厚い唇、目立つ耳、卵形から面長の輪郭、口元と顎の短いひげ、長い首と広い肩。",
+        "depiction": "無地ユニフォームでボールを両手で保持し切り込むプレー姿の手描きイラスト。特定試合・特定プレーの再現ではない。画像中に選手名、チーム名、個人成績、出場・活躍の記載なし。",
+        "visual_qa": "生成画像を実見し、短い巻き毛・輪郭・眉・唇・短いひげが参照と整合すること、写真風ではないこと、ロゴとスポンサー文字がないことを確認。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: バスケまとめ記事サムネイル。完成画像を1枚だけ作る。横長16:9（1792×1008px程度、長辺1000px以上）、PNG、不透明背景。\nPrimary request: 2026年10月18日の「試合結果・当日のEFF」を紹介する、日本語のスポーツ編集イラスト。黒 #151A18 × ライム #CCF43B × アイボリーの承認済みテイスト。太い日本語見出しと手描きのインク・ドライブラシ、画面を走る躍動感、少ない要素。写真のようにはしない。\n\nSubject: 実在するティム・ソアレス（Tim Soares）ただ1人を描く。本人の公式プロフィール写真を制作者が目視確認済みで、その容姿を次のとおり反映：短いダークブラウンの細かい巻き毛、頭頂に小さなカールがまとまり両サイドは短い。額は広め、はっきりした眉、茶色の目、直線的で幅のある鼻、やや厚い唇。面長と卵形の中間の輪郭、しっかりした丸い顎、口の周りと顎に短い薄いひげ、目立つ耳。長い首と広い肩、非常に背が高く引き締まった体格。肌は中間的なタン色だが、イラストでは温かいアイボリーと墨のハッチングで表す。架空の別選手にしない。ひげを長くせず、髪を直毛や長髪にしない。\n描写は完全に手描きインク画へ描き起こす。公式写真の切り貼り、トレース風の写実画像にはしない。ユニフォームは無地のアイボリーと黒、少量のライム。チームロゴ、リーグロゴ、スポンサー文字、メーカー記号、選手名、背番号を一切入れない。\n\nScene: 右側約45%にソアレスのダイナミックなピボットからドライブするプレー姿。腰を低くし、上体を斜めにひねり、オレンジのバスケットボール1個を腰の近くで両手でしっかり保持。顔は左前方へ向けた斜め正面でよく見える。両腕と両手、すべての指、ボールは画面内に収める。人物は太もも付近から上の構図で、頭とボールに十分な余白を取る。背景は抽象的なライム色の横方向のブラシ軌跡のみで、他の選手・観客・実際の会場は描かない。顔は黒く潰さず読めるように。これは一般的なバスケットボール動作のイメージであり、10/18の特定プレーを再現した絵ではない。\n\nComposition: 左約55%を文字のために確保。上に小さなサイト名と日付、中央に大きく2行の見出し、下に説明と注記。大きく重い日本語ゴシック。右の人物・ボールが文字にかからない。外周5%は安全余白。主見出しはスマートフォンでも読める。見出しの白・ライムと黒背景で明快なコントラスト。広告のような追加コピーや装飾は不要。\n\nText（以下のみ、正確に読みやすく印字する）:\n小さなサイト名: 「バスケまとめ」\nその下の日付: 「2026.10.18」\n最大の見出し（白）: 「試合結果」\n次の大きな見出し（ライム）: 「当日のEFF」\nその下の中サイズの説明: 「リーグ別・ポジション別TOP3」\n小さい説明: 「公式EFF・公式登録ポジションで集計」\n最下部、読める大きさで: 「イラスト（AI生成）」 と 「イメージ」\n\nContent constraints: この日の複数試合と各部門の集計を紹介する全体サムネ。ソアレスは本文登場選手からランダムに選ばれたイメージ役であり、主役・最優秀選手・当日の特定の活躍を示すものではない。選手名、所属チーム名、個人成績、出場・活躍を断定する言葉、スコア、順位を人物に付けない。「成績をもとにしたイメージ」にはせず指定どおり単に「イメージ」と表示。文字と数字は上のリスト以外には一切追加しない。架空選手、追加の人物、公式写真、ロゴは不可。",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f69d78881623771ac343/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "sha256": "4cafeeb59c1ccf5979adda6586e21520b6e5c4cc2b05885a7fdf1ce99ff0cce0",
+      "qa_method": "内蔵生成ツールが表示した完成画像を目視。全テキストと日付、本文の集計条件、公式写真との容姿、手と指、ボール、顔と文字の見切れ、AI生成とイメージ表記を確認。その後PNGの全チャンクCRC、展開可能性、16:9近似・長辺1000px以上、保存前後のバイト一致、固定HTMLのblob SHA一致を検証。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T22:53:57.706938+00:00",
+  "publication_approved": false
+}

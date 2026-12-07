@@ -1,0 +1,78 @@
+{
+  "id": "eb6963f044ef0ffa3482",
+  "article_path": "article-results-one-next-20261018.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261018.html",
+  "source_commit": "",
+  "source_blob_sha": "4f261924eb0cf1cb85a26125a238be025dca0ee1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3012b64e7ca22bf9dda5d0e7fef748dc3173baa3c436a2abd1f6314978518c33",
+  "last_observed_blob_sha": "4f261924eb0cf1cb85a26125a238be025dca0ee1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb6963f044ef0ffa3482/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb6963f044ef0ffa3482/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-07T22:43:57.395885+00:00",
+  "creation_event_id": "16c41e36cd7ed6c3dfd3",
+  "event_blob_sha": "9d1abcafbe97d33197a5cd3fd3228a2b852bf91a",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/eb6963f044ef0ffa3482/thumbnail.png",
+  "image_sha256": "8ddbeff019677c4307b6f8e2694c471c092ed5a14dfc8f9d352fce6e0fe9a79c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4f261924eb0cf1cb85a26125a238be025dca0ee1",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.18",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "B.PREMIER・B.ONE",
+      "B.NEXTは試合なし",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb6963f044ef0ffa3482/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261018.html",
+        "note": "固定HTMLのみを本文の根拠とした。ファイルのblob SHAを依頼値と照合済み。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb6963f044ef0ffa3482/source.txt",
+        "note": "10/18の試合結果、当日の公式EFFによるリーグ別・ポジション別TOP3、B.NEXT試合なしを照合。今季平均や予想の表現を使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マイケル・フィリップス",
+        "selection": "ランダム",
+        "reason": "日付別の試合結果と複数リーグ・ポジションの順位を並列に扱う記事で、単独の主役を特定できないため。固定HTMLの選手欄から重複を除いた24名を対象にrandom.SystemRandom().choiceで抽選。",
+        "selection_pool_size": 24,
+        "source": "京都ハンナリーズ公式プロフィール",
+        "url": "https://hannaryz.jp/team/players/detail/id=24804?PlayerID=51000639",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120713/files/user/roster/699/2026-27/51000639_01.jpg",
+        "supplementary_reference": {
+          "source": "京都ハンナリーズ公式 契約締結発表",
+          "url": "https://hannaryz.jp/news/detail/id=24568",
+          "image_url": "https://hannaryz.bl.kuroco-img.app/v=1782281276/files/user/202606241507_2.png"
+        },
+        "appearance_verified": "公式プロフィール写真と契約発表写真をダウンロードしてview_imageで実見。短い黒髪、濃い眉、目鼻、厚めの唇、輪郭、薄い口ひげ・顎ひげを参照し、生成後も照合。",
+        "usage": "公式写真は容姿確認専用。写真を貼り込まず、手描きのインク・ブラシによるプレー姿のイラストを新規生成。人物名・背番号・個人成績・出場や活躍を示す文言は画像に入れていない。",
+        "scene": "ボールを両手で確保するイメージ。特定の実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 pixels or larger equivalent. It is for バスケまとめ, article dated October 18, 2026. A bold, polished hand-drawn ink and dry-brush sports illustration, immediately recognizable as illustration, not photographic. Match the approved black/lime reference aesthetic already viewed: near-black #151A18, electric lime #CCF43B, ivory typography, scratchy brush textures and sparse dynamic lime strokes. Do not reuse any names, results or numbers from the style references.\n\nSUBJECT: The only person is the real basketball player Michael Phillips (マイケル・フィリップス), randomly selected from names in the fixed article. Use his official Kyoto Hannaryz appearance observed in the profile photograph: young adult, athletic tall broad-shouldered build, warm medium tan skin, very short close-cropped black hair with a neat straight hairline and tight sides, thick dark eyebrows, deep almond-shaped dark eyes, oval face with a defined tapered jaw, moderately broad straight nose, full lips, almost clean-shaven with very faint chin and upper lip stubble. Faithfully draw these facial features in ink, do not copy or paste the official photograph. His face must remain legible with light and warm ivory planes. No generic substitute player.\n\nCOMPOSITION: Confident asymmetrical editorial layout: large headline block on the left 55-58 percent, Michael Phillips on the right in a dynamic three-quarter rebounding pose, torso twisting, both hands securing one orange basketball near and slightly above his right shoulder, elbows naturally bent, looking toward the ball with a focused expression. Full head, both hands and whole ball comfortably inside the canvas, with distinct anatomically plausible fingers gripping opposite sides of the ball. Lower body may be intentionally cropped at upper thighs, but never cut wrists, ball or head. Plain dark teal and ivory basketball uniform, entirely unbranded with NO crest, sponsor letters, team/league logo, numbers or player name. Sparse diagonal lime brush marks behind him, dark empty background, no crowd or other people. This is a conceptual play illustration, not a recreation of a specific actual game moment. Do not depict an identifiable opponent, scoreboard, venue or winning shot.\n\nTEXT: Render ONLY these exact Japanese / Latin strings with impeccable spelling, each once. Large heavy Japanese gothic lettering with strong thumbnail readability, generous safe margins (at least 4 percent), absolutely no overlap with player or hands:\nsmall masthead top left: 「バスケまとめ」\ndate just below: 「2026.10.18」\ndominant huge ivory headline: 「試合結果」\nsecond dominant huge lime headline: 「当日のEFF」\nmedium supporting line below headline: 「リーグ別・ポジション別TOP3」\nsmaller scope line: 「B.PREMIER・B.ONE」\nsmall but clear qualifier: 「B.NEXTは試合なし」\nbottom left footer, high contrast and clearly readable: 「イラスト（AI生成）」\nfooter alongside: 「イメージ」\n\nSOURCE LIMITS: Fixed article source.html and source.txt only establish article statements. It covers that date's results and league/position TOP3 using official game EFF for players with playing time, not season averages or predictions; B.NEXT had no games. Do not print any individual player name, appearance/participation/achievement claim, score, statistic or rank beside the randomly chosen illustrated player. TOP3 is the article category, not a claim that the pictured player was first or a star. Do not add sensational copy, unsupported results, reference-template scores, watermark or extra words. The two footer strings must remain present.\nOutput one finished PNG thumbnail.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。新規生成1回、修正0回。API・CLI画像生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-07T22:56:37.146423+00:00",
+  "publication_approved": false
+}
