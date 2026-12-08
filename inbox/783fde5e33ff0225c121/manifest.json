@@ -1,0 +1,112 @@
+{
+  "id": "783fde5e33ff0225c121",
+  "article_path": "article-daily-20261208.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261208.html",
+  "source_commit": "",
+  "source_blob_sha": "67c00447f11a05aa14cf98009d5bc0e512090fdc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "43cdc2ac350627a815923f144a252c9506b81a1d55a9829fb96333674e89a7ca",
+  "last_observed_blob_sha": "67c00447f11a05aa14cf98009d5bc0e512090fdc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/783fde5e33ff0225c121/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/783fde5e33ff0225c121/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T10:18:12.610807+00:00",
+  "creation_event_id": "29b84f3201b4144a0694",
+  "event_blob_sha": "67c00447f11a05aa14cf98009d5bc0e512090fdc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/783fde5e33ff0225c121/thumbnail.png",
+  "image_sha256": "56f538c487a221b00255ab94da06b0385bb6c9f63dcadc53e776a73a032351ce",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "67c00447f11a05aa14cf98009d5bc0e512090fdc",
+    "text_lines": [
+      "バスケまとめ",
+      "12/7 試合結果",
+      "A東京 90-60 A千葉",
+      "30点差",
+      "の要因を検証",
+      "2点シュートとミスの差",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/783fde5e33ff0225c121/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261208.html",
+        "claims_used": [
+          "12月7日の試合結果：A東京90対60 A千葉",
+          "30点差",
+          "本文の分析対象：2点シュートとターンオーバーの差"
+        ],
+        "qualifiers_preserved": "点差の要因を検証する記事として表現。特定選手の個人成績・出場・活躍は画像に記載していない。実際のプレー場面の再現ではなく『イメージ』と明記。予測やニュービル選手の出場状況・影響の未確認情報は見出しに使用しない。"
+      },
+      {
+        "type": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/783fde5e33ff0225c121/source.txt"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒×ライム、太い日本語文字、インク・ブラシの絵柄のみ参照。選手・名前・成績は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ライアン・ロシター",
+        "selection": "ランダム",
+        "selection_reason": "チーム全体の試合結果・複数選手と指標を扱う記事のため、本文に登場する8選手から選定。",
+        "selection_method": "Python random.Random('783fde5e33ff0225c121').choice(selection_pool)",
+        "selection_pool": [
+          "キヨンテ・ジョンソン",
+          "小酒部泰暉",
+          "ラクラン・オルブリッチ",
+          "安藤周人",
+          "アレックス・デイビス",
+          "デレク・パードン",
+          "ライアン・ロシター",
+          "D.J.ニュービル"
+        ],
+        "reference_source": "アルバルク東京公式 選手紹介",
+        "reference_url": "https://www.alvark-tokyo.jp/player_lp/ryan_rossiter/",
+        "photo_urls": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441642/files/user/_/player_lp/2026-27/ryan_rossiter/images/bg_section_01_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441642/files/user/_/player_lp/2026-27/ryan_rossiter/images/img_01.jpg"
+        ],
+        "visual_review": "公式ページの写真を取得しview_imageで確認。茶色いウェーブ髪、額にかかるカール、縦長で角のある輪郭、目鼻、短い口ひげ・あごひげ、長身の体格を参照。修正版を公式写真と見比べて確認。",
+        "usage": "容姿の参考のみ。写真の貼り付け・写真風描写・ロゴ・スポンサー・背番号なし。画像内に選手名・個人成績・出場・活躍の記載なし。ボールを両手で持って踏み込む一般的なプレーのイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 × 864 pixels (or higher-resolution exact 16:9), full bleed. It must be an unmistakable hand-drawn ink-and-brush illustration, NOT photographic, and all typography must be correctly rendered Japanese.\n\nAPPROVED STYLE: near-black green #151A18 background, acidic lime #CCF43B dry-brush energy strokes, warm ivory #F4F1E8 lettering and illustrated skin highlights, small orange basketball accent. Bold Japanese gothic display type, expressive ink hatching, rough paint grain, strong contrast, very few elements. An editorial sports poster with a clear quiet left text column and an energetic figure on the right; avoid the standard arms-up shooting pose. No glossy digital photorealism.\n\nSUBJECT: Exactly one real athlete, Ryan Rossiter (ライアン・ロシター), as an illustration. The identity is based on his official Alvark Tokyo 2026-27 player introduction photograph which has been visually reviewed: tall lean-muscular 206cm build; light skin rendered ivory and charcoal; medium-short tousled wavy dark brown hair with loose curved curls falling across a broad high forehead and short sides, NOT shaved, not a crew cut; elongated angular oval face, slightly deep-set eyes under strong brown eyebrows, prominent straight moderately long nose, defined cheekbones and jaw, slightly prominent ears, short brown beard concentrated along jaw/chin and a short mustache. Hair, eyes, nose and facial hair must be recognizable and carefully drawn, with readable face highlights, not a black silhouette. Reference source for appearance only: https://www.alvark-tokyo.jp/player_lp/ryan_rossiter/ (official photograph bg_section_01_sp.jpg). Do not reproduce or paste any photographic pixels. Do not draw any other people or anonymous background players.\n\nPOSE AND COMPOSITION: Right 43% of the image, a lively three-quarter view from head to just below knees, stepping forward in a low athletic stance and twisting his shoulders, holding a single orange basketball firmly with both hands at waist-to-chest height as he pivots and looks across the court. Strong diagonal line from bent knee to shoulders; face visible. Two anatomically plausible arms and two clearly drawn hands naturally wrapping opposite sides of the ball, no extra digits or fingers. Entire head, both hands and complete ball inside canvas with comfortable margins. Plain black sleeveless basketball jersey with ivory side piping, plain black shorts. Absolutely no names, numbers, team wordmarks, sponsor text, emblems, league logos, brand logos or badges on clothing or ball. Abstract lime brush marks and a faint court arc behind him, no crowd, no scoreboards, no arena identity. This is a generic imagined basketball action, NOT a reconstruction of an actual game moment and NOT a claim that this player produced the game's result.\n\nTYPESET EXACTLY these strings, and no other text:\nTop left small masthead: \"バスケまとめ\"\nUnder masthead small date/context: \"12/7 試合結果\"\nUpper middle-left clear score line, keeping both team labels attached to their scores: \"A東京 90-60 A千葉\"\nMain left headline in two tight lines: \"30点差\" (very large lime brush-like type) then \"の要因を検証\" (large ivory bold gothic).\nSmaller supporting line under the headline: \"2点シュートとミスの差\"\nBottom left in a clear readable ivory footer: \"イラスト（AI生成）\"\nBottom right in a clear readable ivory footer: \"イメージ\"\n\nText area must not overlap the face, hands or ball. Keep generous 5% safe margins for all text, no text touching or cropped by edges. Make the score and headline legible as a thumbnail. \"30点差\" is the TEAM score difference, not an individual's points. The subject was randomly selected from players named in the fixed article, so NEVER print his name, individual stats, appearance or performance claims. Exact digits: 12/7, 90-60, 30, 2. The fixed article is the sole content basis: Alvark Tokyo beat Altiri Chiba 90-60 on December 7; the article examines the 30-point gap and differences in two-point shooting and turnovers. Do not mention injury details, predictions, qualifiers as settled facts, or unsupported individual achievements. No extra captions, no logos, no copied reference article names or numbers.\n\nCORRECTION 1 (only revision):\nEdit image 1, the existing basketball thumbnail, once. Image 2 is ONLY an appearance reference of the real athlete Ryan Rossiter from his official player introduction; never paste any part of that photograph into the artwork.\n\nFix the player portrait and framing on the right: uniformly scale the illustrated athlete and his held basketball down enough (about 10 percent) and shift down so that his ENTIRE head and hair have at least 45 pixels of empty background above, and both hands and the full ball fit comfortably inside the canvas. Keep the athletic pivot pose with two hands on the ball, readable face, plain unbranded black uniform, and the same hand-drawn ink/crosshatching style. Improve likeness to image 2: slightly shorter and less voluminous tousled brown waves, loose curls over the forehead, elongated oval face, prominent straight nose, slightly deep-set eyes, short light beard/stubble on the jaw and chin with short moustache, NOT a thick bushy beard. No other player.\n\nKeep the entire left typography, the exact wording, score, layout, sizes, black #151A18 and lime #CCF43B palette, orange basketball, brush strokes, and bottom labels exactly unchanged. Do not crop or change the aspect ratio; keep the landscape approximate 16:9 size at least 1536px wide. Preserve every text string:\nバスケまとめ\n12/7 試合結果\nA東京 90-60 A千葉\n30点差\nの要因を検証\n2点シュートとミスの差\nイラスト（AI生成）\nイメージ\nNo other text, no names, individual statistics or jersey numbers, no logo, no sponsors, no photographic rendering. This is a generic imagined basketball action, never a reconstruction of the actual game. Deliver exactly one final edited PNG.",
+    "generator": {
+      "name": "built-in image_gen.imagegen",
+      "mode": "built_in",
+      "initial_generation_count": 1,
+      "revision_count": 1,
+      "final_tool_output_path": "/Users/genjo/.codex/generated_images/01a25529-327e-7f40-b0c9-0945136ab9b4/exec-551386c0-6ea6-4cbe-8964-f3475f2f21dc.png",
+      "saved_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/783fde5e33ff0225c121/generated.png",
+      "revision_reason": "初稿の頭頂部の見切れを修正し、公式写真に合わせ髪・ひげの描写を調整。",
+      "qa_evidence": {
+        "text_and_numbers": "最終画像で全8行、12/7、90-60、30点差、2点シュートを目視し固定原稿と照合。",
+        "source_qualifiers": "『の要因を検証』『イメージ』を確認。実際の特定場面、個人成績、活躍、出場、予測的中の断定なし。",
+        "likeness_or_no_named_person": "実在のライアン・ロシター選手1名。公式写真と髪型・輪郭・目鼻・短いひげを比較。架空選手・他の選手なし。",
+        "layout": "頭頂部と顔、両手、ボール、全ての文字が画面内。指と腕の形、文字と顔・ボールの非重複、黒×ライムの可読性を確認。下半身の意図的なトリミングのみ。",
+        "ai_label": "下部の『イラスト（AI生成）』『イメージ』を実画像で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T10:22:21.534911+00:00",
+  "publication_approved": false
+}
