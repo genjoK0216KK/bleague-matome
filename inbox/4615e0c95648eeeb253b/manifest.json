@@ -1,0 +1,106 @@
+{
+  "id": "4615e0c95648eeeb253b",
+  "article_path": "article-analysis-osaka-20261208.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-osaka-20261208.html",
+  "source_commit": "",
+  "source_blob_sha": "556089bee520e5f49de25697570adf92fecde96b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2e7d50f77ba95a133c6fc93f18d87c919f688ca615945a07f1a1ca623ddb26ad",
+  "last_observed_blob_sha": "556089bee520e5f49de25697570adf92fecde96b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4615e0c95648eeeb253b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4615e0c95648eeeb253b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T03:54:30.749663+00:00",
+  "creation_event_id": "63807ea8ec2a40940bed",
+  "event_blob_sha": "556089bee520e5f49de25697570adf92fecde96b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4615e0c95648eeeb253b/thumbnail.png",
+  "image_sha256": "b9fc4d682787ad4359507bc993e0deda1a0e06db6e892c436a0b65e03ba3ec62",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "556089bee520e5f49de25697570adf92fecde96b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.08",
+      "大阪エヴェッサ",
+      "直近5試合",
+      "0勝5敗",
+      "リバウンドの強み",
+      "得点につながらず",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4615e0c95648eeeb253b/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-osaka-20261208.html",
+        "use": "本文内容の根拠。固定HTMLのblob SHAを生成前後で照合。公開記事は本文の根拠に使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4615e0c95648eeeb253b/source.txt",
+        "use": "見出し・日付・直近5試合0勝5敗、および攻撃リバウンドの強みが得点につながっていないという要点の照合。順位・率は画像に載せず、各チーム直近5試合比較／相手や日程を未調整という留保を超える主張をしていない。"
+      },
+      {
+        "type": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒・ライム、太い日本語、インク・ブラシの画風のみ参照。見本の人物・数値・名前は持ち越していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐藤武",
+        "selection": "ランダム",
+        "selection_method": "secrets.choice from 7 named players; persisted selection",
+        "selection_candidates": [
+          "ヴォーディミル・ゲルン",
+          "木下誠",
+          "ディー・ジェイ・ステフェンズ",
+          "チュクゥディエベレ・マドゥアバム",
+          "ソン・ギョチャン",
+          "ジェイムズ・パルマー・ジュニア",
+          "佐藤武"
+        ],
+        "selection_reason": "本文はチーム全体の分析で主役選手を1人に絞れないため、本文に名前がある7選手から抽選。",
+        "official_source": "https://www.evessa.com/news/detail/id=24807",
+        "official_source_title": "大阪エヴェッサ公式：佐藤武選手 契約締結（新規）",
+        "official_portrait_url": "https://evessa.bl.kuroco-img.app/v=1790246087/files/user/news/2026-27/satou_gosei.png",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=51000365",
+        "reference_scope": "容姿の確認のみ。記事内容・画像の見出しや数値は固定原稿のみが根拠。",
+        "visual_reference_checked": true,
+        "features_observed": "黒く厚みのある波状の前髪と短いサイド、やや縦長で幅のある輪郭、直線的な眉と細めの目、丸みのある顎、ひげなし、厚い肩周り。公式写真を目視し、イラスト化された顔の特徴と照合。",
+        "depiction": "ロゴ・スポンサー・名前・背番号のない黒と赤のウェアで、ボールを持ちドライブする姿のイラスト。写真は貼り付けず、特定の試合場面・出場・復帰を示さない。本文の負傷情報と無関係なプレーのイメージ。ランダム選出のため画像内に氏名・個人成績・活躍の表記なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, as a PNG. This is a new artwork, not a photograph.\n\nStyle: match the approved black/lime basketball thumbnail shown earlier in this conversation: deep green-black #151A18 background, fluorescent lime #CCF43B brush sweeps, warm ivory type, hand drawn ink hatching and coarse dry brush texture, very bold Japanese headlines, a small number of clear elements. Do not copy any names, dates, scores or athlete from that style sample.\n\nSubject: one real professional player, Takeshi Sato (佐藤武), as seen in the official Osaka Evessa portrait shown immediately above. He was randomly selected from the names in the supplied team-analysis article. His likeness is essential: young Japanese man, stocky muscular shoulders, fair warm skin, dense black wavy bowl-shaped hair with a forward fringe and close sides, slightly elongated broad oval face, straight dark eyebrows, narrow dark eyes, medium broad straight nose, gently rounded jaw, small closed neutral mouth, completely clean shaven. Draw these specific observed facial features, not a generic fictional athlete. No other people. Hand-drawn illustrated face with expressive ink lines, never photorealistic.\n\nComposition: dramatic low lateral driving pose occupying the RIGHT 43% of the canvas; torso leaning forward, face clearly visible in three-quarter frontal view looking left toward the court, an orange basketball held firmly with his left hand near his hip as his other arm naturally bends for balance. This is an imagined basketball movement, not a reconstruction of a match or a claim of his participation. Show the body from head to upper thighs with intentional lower-body crop, keep head, both hands and entire basketball safely inside frame. Anatomically coherent shoulders, arms, wrist joints and five fingers per hand. Plain black basketball jersey with subtle red piping, NO logos, NO sponsors, NO numbers, NO names or letters on uniform. Brush marks imply momentum diagonally behind the athlete. No hoop, scoreboard, other players, team mascots or extraneous icons.\n\nTypography: left 57% is a clean reading area, separate from player. All Japanese must be precisely spelled, highly legible, fully within a 5% safe margin. Strong hierarchy. Exact visible text, ONLY these lines:\nTop small label: 「バスケまとめ」\nTop small date: 「2026.12.08」\nTeam title in bold ivory: 「大阪エヴェッサ」\nMedium heading: 「直近5試合」\nDominant giant score line: 「0勝5敗」\nSecondary editorial line 1: 「リバウンドの強み」\nSecondary editorial line 2: 「得点につながらず」\nBottom footer, clear and readable: 「イラスト（AI生成）｜イメージ」\n\nMake the 0 and 5 fluorescent lime, with 勝 and 敗 ivory, arranged as one highly legible giant line. The secondary lines should be substantially smaller so the design stays uncluttered. Keep generous spacing and avoid text touching the player. No quotation brackets in the rendered text.\n\nFactual limits: the headline describes Osaka TEAM results, not the pictured player's personal results. Fixed article reports Osaka 0 wins 5 losses in its most recent five games and strong offensive rebounding not translating to scoring. Do not add ranks, percentages, personal performance, player name, participation claim, injury/return claim, specific game score, opponent or unsupported result. Preserve the exact AI-generated illustration footer. All official photos are likeness references only; do not paste, trace photographically or reuse official photographic pixels. No team/league logos, no watermark other than the requested footer.",
+      "correction": "Edit the attached generated thumbnail. Make ONE targeted layout correction only: shrink the complete illustrated player together with his ball uniformly to about 86% of the current size, and reposition this entire subject in the RIGHT half so there is at least 55 pixels of clear background above the complete top of his hair and at least 55 pixels to the right of his complete hand and ball. The head, all hair, both hands, fingers, and complete orange ball must be fully inside the canvas. Keep the intentional upper-thigh/body crop at the bottom. Preserve Takeshi Sato's specific facial likeness, dark wavy bowl-shaped haircut, clean-shaven face, pose, black/red blank jersey, all anatomy and the hand-drawn ink style. Preserve the full 16:9 canvas at least 1500 pixels wide. Preserve the LEFT typography, wording, line breaks, date, colors, hierarchy and layout exactly; do not change any text. The exact text is: バスケまとめ / 2026.12.08 / 大阪エヴェッサ / 直近5試合 / 0勝5敗 / リバウンドの強み / 得点につながらず / イラスト（AI生成）｜イメージ. Extend black #151A18 background and lime #CCF43B brush strokes naturally wherever shrinking the subject exposes background. Do not add anything else. No logos, sponsor text, player name, jersey numbers, or photographs."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "corrections": 1,
+      "correction_reason": "初稿は頭頂部と右側の手が画面端に近く、人物とボールを縮小して余白を確保。",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a25406-680e-78b1-add8-dc9ec3a0493b/exec-ec93d457-a1aa-4bda-96fb-5a5479bc61c4.png",
+      "output_file": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "png_sha256": "b9fc4d682787ad4359507bc993e0deda1a0e06db6e892c436a0b65e03ba3ec62",
+      "qa_method": "生成画像を実際に表示して目視確認。修正版の全文字、日付、チームの0勝5敗と直近5試合の範囲、公式容姿に基づく顔、頭・両手・ボールの見切れ、指の形、ロゴなし、イラスト（AI生成）とイメージ表記を確認。",
+      "qa_at": "2026-12-08T14:04:27.171161+09:00",
+      "ready_executed": false,
+      "published": false,
+      "externally_sent": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T05:04:37.116258+00:00",
+  "publication_approved": false
+}

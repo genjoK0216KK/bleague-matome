@@ -1,0 +1,79 @@
+{
+  "id": "13d5813ab67137b4ddae",
+  "article_path": "article-daily-20261208.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261208.html",
+  "source_commit": "",
+  "source_blob_sha": "1bd698cde37d85cbf5b60b324c2e4cf091181fc6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "92cb676ae1d17ce2c2599f001728e485d2c3bc4a33cd2a7b2f25f18355497aea",
+  "last_observed_blob_sha": "1bd698cde37d85cbf5b60b324c2e4cf091181fc6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/13d5813ab67137b4ddae/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/13d5813ab67137b4ddae/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T03:24:25.450065+00:00",
+  "creation_event_id": "145a13cce89344844dc1",
+  "event_blob_sha": "1bd698cde37d85cbf5b60b324c2e4cf091181fc6",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/13d5813ab67137b4ddae/thumbnail.png",
+  "image_sha256": "0d47c732afb92191f70abbf06e5b0dd430d1cb97d3cb2794038fc9a6071c4190",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1bd698cde37d85cbf5b60b324c2e4cf091181fc6",
+    "text_lines": [
+      "バスケまとめ",
+      "A東京 快勝",
+      "90–60",
+      "A東京 vs A千葉",
+      "30点差の要因を検証",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/13d5813ab67137b4ddae/source.html",
+        "role": "固定本文。A東京がA千葉に90対60で勝利し、30点差の要因を分析する記事であることを確認。記事に記載された事実のみを画像の文字に使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/13d5813ab67137b4ddae/source.txt",
+        "role": "固定本文の文章版。スコア、勝敗、30点差、分析記事という位置づけを照合。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "安藤周人",
+        "selection": "ランダム",
+        "selection_reason": "チームの勝敗・スタッツ比較が主題で、単独選手を本文の主役に絞れないため、本文に名前が出る7選手から無作為選出。",
+        "selection_method": "Python random.Random('13d5813ab67137b4ddae').choice(candidate_names)",
+        "candidate_names": [
+          "キヨンテ・ジョンソン",
+          "小酒部泰暉",
+          "ラクラン・オルブリッチ",
+          "安藤周人",
+          "アレックス・デイビス",
+          "デレク・パードン",
+          "ライアン・ロシター"
+        ],
+        "official_profile": "https://www.alvark-tokyo.jp/player_lp/shuto_ando/",
+        "appearance_references": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/bg_section_01_sp.jpg"
+        ],
+        "reference_inspection": "公式プロフィールの顔写真とプレー写真をダウンロードし、view_imageで目視確認。黒の短髪、短いサイドと横に流す前髪、太めの眉、切れ長の目、頬から顎の輪郭、ひげのない顔を参照。容姿参照のみ。公式写真を成果物に貼り付けていない。",
+        "image_inspection": "生成画像を実際に目視確認。短い黒髪、太い眉、切れ長の目、頬・顎と目鼻の特徴がイラストとして反映されている。単独の実在選手がドリブルする構図。両手とボールを確認。公式写真、ロゴ、スポンサー文字なし。",
+        "portrayal": "特定の試合場面の再現ではないプレーのイメージ。画像には選手名・個人成績・出場・活躍の主張を入れていない。",
+        "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE final editorial thumbnail for the Japanese basketball news website バスケまとめ. Landscape 16:9, preferably 1792×1024 or 1920×1080, at least 1000 pixels wide. Opaque PNG.\n\nScene / composition: Energetic hand-drawn ink-and-dry-brush sports editorial artwork. Very dark charcoal #151A18 background, vivid lime #CCF43B diagonal brush streaks, warm ivory text and figure highlights, orange ball. Large, sharply legible Japanese headline dominates the left 56%, real player occupies the right 44%. Sparse confident layout, comparable to the approved black-and-lime basketball poster observed in this conversation. Do not carry over any old player name, score, date, or shooting pose from that reference.\n\nSubject: ONE real athlete, Shuto Ando (安藤周人), as an illustrated playing-pose likeness, not a fictional athlete. His appearance has been visually checked on the official Alvark Tokyo profile https://www.alvark-tokyo.jp/player_lp/shuto_ando/ and its 2026-27 portrait. Preserve: short straight black hair with close tapered sides and a textured side-swept fringe, broad angular oval face, full cheeks and sturdy square jaw, straight thick eyebrows, narrow dark almond eyes with slightly hooded lids, medium straight nose, small closed mouth, clean-shaven chin and upper lip, athletic broad shoulders. Adult Japanese man. Use bold black, grey and ivory ink linework, minimal warm skin tone, clear individualized face, absolutely not a photograph or photorealistic rendering.\nPose: a strong low driving dribble in three-quarter view, torso leaning diagonally forward, eyes looking upcourt, one hand resting naturally on the upper side of the orange basketball mid-dribble, other forearm bent naturally for balance. Head, face, hands and the entire ball visible within safe margins; frame the body from head through upper thighs. Plain dark basketball jersey with a small red piping accent and ivory brush highlights, no text, no number, no marks. Anatomy must be believable: exactly two arms and hands, natural fingers and joints.\nOnly this player; no anonymous background players. The pose is a general imagined basketball play, not a reconstruction of an actual game moment.\n\nText must be exactly these strings, with no other text:\nTop-left small publication label: \"バスケまとめ\"\nUpper-left large bold ivory: \"A東京 快勝\"\nMiddle-left largest lime numerals: \"90–60\"\nBelow the score in medium ivory: \"A東京 vs A千葉\"\nLower-left bold ivory: \"30点差の要因を検証\"\nBottom-left readable small ivory: \"イラスト（AI生成）\"\nAlongside the AI label: \"イメージ\"\nUse heavy Japanese Gothic lettering, clean clear glyphs, make score immediately readable at thumbnail size. Keep every character and footnote at least 60 pixels from edges, allow breathing room, no collision with athlete.\n\nContent grounding: The provided fixed article reports Alvark Tokyo beat Altiri Chiba 90–60, a 30-point margin, and examines contributing factors. These are team results only. Ando was randomly selected from players named in the article because the team comparison is the main subject. Do NOT put his name, personal score, playing time, performance claims, praise, or any implication that he personally scored 90, 60 or 30 points. Do not say forecast hit, decisive play, buzzer beater, or claim a real photographed moment. \"イメージ\" and \"イラスト（AI生成）\" must remain clearly readable.\nNo team or league logos, no sponsors, no official photo compositing, no brand on ball or jersey, no copyright watermark, no additional dates, statistics, badges, charts or decorative text.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。API・CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T05:00:35.430729+00:00",
+  "publication_approved": false
+}
