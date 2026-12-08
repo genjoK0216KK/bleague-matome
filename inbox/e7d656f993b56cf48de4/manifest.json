@@ -1,0 +1,82 @@
+{
+  "id": "e7d656f993b56cf48de4",
+  "article_path": "article-daily-20261017.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261017.html",
+  "source_commit": "",
+  "source_blob_sha": "9f2de27b1936b6ca20a3182af85dfad5c781c134",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a82d2a6c2e8c7dd5f7e1051d6ba0bd5c551acac2be03f393c86c5783ba82993e",
+  "last_observed_blob_sha": "9f2de27b1936b6ca20a3182af85dfad5c781c134",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7d656f993b56cf48de4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7d656f993b56cf48de4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T21:18:40.102479+00:00",
+  "creation_event_id": "023bf0987be4fa1d9444",
+  "event_blob_sha": "deb32291da41230805ebb4cbb6414e15cda126bf",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e7d656f993b56cf48de4/thumbnail.png",
+  "image_sha256": "6f3608691460110526ae2361592fe7d02ccf2431867e5d2f5046e5b78863af3e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9f2de27b1936b6ca20a3182af85dfad5c781c134",
+    "text_lines": [
+      "バスケまとめ",
+      "名古屋D",
+      "開幕5連勝",
+      "2026年10月16日時点の報道",
+      "中東泰斗",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7d656f993b56cf48de4/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261017.html",
+        "use": "本文の根拠。名古屋Dの開幕5連勝は報道時点の情報であり、最新成績とは表現しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7d656f993b56cf48de4/source.txt",
+        "use": "本文の根拠。主役の中東泰斗と、2026年10月16日時点の報道という留保を照合。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "目視した承認済みの黒・ライム、太い文字、インクとブラシの作風のみ。参照画像の記事情報は転用しない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=7085?PlayerID=8516",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120906/files/user/roster/729/2026-27/8516_01.jpg",
+        "use": "人物の容姿確認のみ。外部ページの成績や記事情報は本文根拠に追加しない。公式写真の貼り付けなし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "中東泰斗",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出しと独立節で扱われ、新HCの信頼と本人の意欲が記事の中心であるため。ランダム選出ではない。",
+        "reference_source": "名古屋ダイヤモンドドルフィンズ公式選手プロフィール",
+        "reference_url": "https://nagoya-dolphins.jp/team/players/detail/id=7085?PlayerID=8516",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120906/files/user/roster/729/2026-27/8516_01.jpg",
+        "reference_viewed": true,
+        "appearance": "黒髪の中央付近の分け目、額の両側へ流れる前髪、やや縦長で顎へ絞られる輪郭、細めの目、直線的な鼻、ひげなしを公式画像で目視確認し、イラストへ反映。",
+        "depiction": "赤い無地のユニフォームでドリブルする想像上のプレー姿。実際の試合場面・個人成績の再現ではない。チームロゴ、リーグロゴ、スポンサー文字、背番号は描かない。",
+        "final_visual_check": "修正後画像で髪型・輪郭・目鼻・ひげなしを参照写真と比較。人物の顔、両手、ボール、見出しと注記が見切れず、手指と姿勢に明らかな破綻がないことを目視確認。"
+      }
+    ],
+    "prompt": "[Initial generation]\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape about 16:9, ideally 1600x900 or larger. It is a new illustration for バスケまとめ.\n\nArticle facts are restricted to the supplied fixed source: Nagoya Diamond Dolphins are REPORTED to have started with five straight wins as of 2026-10-16. The article focuses on Taito Nakahigashi (中東泰斗), and the new head coach's trust in him. Do not invent a game score, individual performance, a specific match, or a decisive play.\n\nArt direction: match the approved black/lime reference seen in this conversation: deep near-black #151A18 background, brilliant lime #CCF43B brush strokes, very bold Japanese headline, cream white lettering, rough hand-inked editorial sports illustration, energetic dry-brush marks, spare composition. The reference's old player, names, scores and dates MUST NOT appear.\n\nSubject: only ONE real player, Taito Nakahigashi (中東泰斗), visibly recognizable from the official club profile photograph inspected in this conversation. Likeness details: Japanese man, tall lean athletic build, medium-length black hair with an off-center/near-center part and two curved swept curtain sections exposing the middle of the forehead, some length at the sides and nape, oval slightly elongated face with a defined tapered jaw, straight dark eyebrows, narrow almond-shaped dark eyes, straight medium nose, full relaxed lips, clean-shaven with no moustache or beard. His face must be clearly lit, fully visible and expressive, rendered with strong ink contours and restrained tonal shading; do not turn him into a generic stock player. Do not reproduce or paste the official photograph.\nClothing: plain vermilion-red sleeveless basketball jersey and shorts with thin dark edging. Absolutely no team logo, league logo, sponsor, wordmark, number, or branded shoes.\n\nComposition: text on the LEFT 56%; player on the RIGHT 44%, leaning diagonally forward in an energetic driving/dribbling pose, three-quarter view with face clearly visible toward the viewer. Ball under his right hand around hip height, within frame; left arm naturally balancing. Show head, torso, both arms/hands and upper legs. Keep the ball, fingers and face clear of all type. Anatomically plausible joints and fingers. This is an imagined basketball motion, not a documentary recreation of any actual game. Abstract sweeping lime brush marks behind the player, no crowd, no extra people, no court markings, no logos.\n\nRender ONLY this exact Japanese text, carefully spelled:\n1. Top-left small masthead: 「バスケまとめ」\n2. Large left heading: 「名古屋D」\n3. Main largest line below it: 「開幕5連勝」 — the 5 is especially large and lime, preserve this exact meaning as a TEAM record.\n4. Immediately under the headline, visible smaller cream text: 「2026年10月16日時点の報道」 — this qualifier MUST be readable, not hidden in the footer.\n5. Lower-left secondary player label: 「中東泰斗」\n6. Bottom-left footer: 「イラスト（AI生成）」\n7. Beside/below the AI footer: 「成績をもとにしたイメージ」\n\nUse crisp heavy Japanese gothic typography and restrained rough texture. Keep at least 5% safe margins around all type, head, hands, and ball. Use strong hierarchy and mobile thumbnail legibility. The image must look unmistakably hand-drawn, never photographic or photorealistic. Do not copy a team/league logo or the photo pixels. No additional text or claims.\n\n[One permitted correction: margins]\nEdit the supplied thumbnail with ONE targeted layout correction: increase the safe margins so the player's complete hair and head are fully inside the canvas with at least 45 pixels of dark background above the highest hair at this 1672x941 size. The current hair touches/crops at the top edge. Slightly scale down and reposition the complete existing design within the same 16:9 canvas as needed so all lettering, face, both hands, ball and AI label remain at least about 40 pixels from the image edges. It is fine for the upper legs to extend off the bottom.\nPreserve EVERYTHING ELSE: the same recognizable real Taito Nakahigashi likeness, clean-shaven face, center-parted black hair, dynamic dribble pose, anatomically plausible hands, red unbranded uniform, black #151A18 and lime #CCF43B ink/brush art style, orange ball, hierarchy, color, and readable source qualifier. Do NOT change the wording or add any text, number, logo, sponsor, people, photography, or claim.\nKeep these exact text strings without omission or alteration:\nバスケまとめ\n名古屋D\n開幕5連勝\n2026年10月16日時点の報道\n中東泰斗\nイラスト（AI生成）\n成績をもとにしたイメージ\nReturn one finished PNG about 16:9 and at least 1000 pixels wide.",
+    "generator": "Built-in image_gen.imagegen only; 1 initial generation and 1 layout-margin correction. Final PNG 1672x941. No API/CLI fallback, publishing, sending, git operation, or thumbnail_queue.py ready.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T21:26:04.203155+00:00",
+  "publication_approved": false
+}

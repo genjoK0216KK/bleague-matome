@@ -1,0 +1,124 @@
+{
+  "id": "892e55e3c74b4ebdcba5",
+  "article_path": "article-results-one-next-20261017.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261017.html",
+  "source_commit": "",
+  "source_blob_sha": "f90fbabc03e2bb8a9098998fc6c2b8e53411a513",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1f8ebc7f7015e1a81fc6c8ce5e00a11cd13f9df103c65cb1bafaab1b50991653",
+  "last_observed_blob_sha": "f90fbabc03e2bb8a9098998fc6c2b8e53411a513",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/892e55e3c74b4ebdcba5/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/892e55e3c74b4ebdcba5/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T21:18:42.789776+00:00",
+  "creation_event_id": "627d5eb2839b3cd27c7d",
+  "event_blob_sha": "243098923cafb41a60ebf2437aa6d6f2e94a945f",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/892e55e3c74b4ebdcba5/thumbnail.png",
+  "image_sha256": "cf80cd1007188ac5bf06feb9af7c23f254d3a6b5c9bb146fa63d77fa89ea6e94",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f90fbabc03e2bb8a9098998fc6c2b8e53411a513",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.17",
+      "試合結果",
+      "当日EFF TOP3",
+      "リーグ別・ポジション別",
+      "B.PREMIER / B.ONE",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/892e55e3c74b4ebdcba5/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261017.html",
+        "title": "10/17 試合結果・当日のEFF",
+        "used_facts": [
+          "試合日2026.10.17",
+          "試合結果",
+          "当日のEFF・ポジション別TOP3",
+          "B.PREMIERとB.ONE"
+        ],
+        "qualifiers": [
+          "公式記録確定後の出場時間がある選手の公式EFFをリーグ別・ポジション別に集計。今季平均や予想ではない。",
+          "登録ポジションは資料取得時点のもの。試合当日の起用位置を断定しない。",
+          "B.NEXTはこの日試合なし。画像の対象リーグ表示から除外。",
+          "同率は同順位。公式配信EFFを使用し内訳再計算で置き換えない。個人順位・数値は画像に載せない。",
+          "資料取得2026-10-18 16:55〜17:00 JST。PV取得日時は試合日や本文根拠に使用しない。"
+        ],
+        "verified_blob_sha": "f90fbabc03e2bb8a9098998fc6c2b8e53411a513"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/892e55e3c74b4ebdcba5/source.txt",
+        "role": "本文の根拠（固定文章・HTMLと照合）"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "瀬川 琉久",
+        "romanized_name": "Riku Segawa",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手の一覧で、本文の主役を1人に絞れないため。本文の順位表に掲載された重複を除く23名から選出。",
+        "selection_method": "Python random.Random(int('892e55e3c74b4ebdcba5',16)).choice(本文のtbody内strongの選手名を出現順に重複除去したリスト)",
+        "reference_source": "千葉ジェッツ公式選手プロフィール",
+        "reference_url": "https://chibajets.jp/team/players/detail/id=23241?PlayerID=51000467",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120815/files/user/roster/704/2026-27/51000467_01.jpg",
+        "reference_viewed": true,
+        "appearance_notes": "公式プロフィール写真を実際に表示して確認。黒〜濃茶のセンター分け、カーブした前髪、耳まわりの短い側部、ひげなし、若い卵形の輪郭、暗色の眉と切れ長の目、まっすぐな鼻、唇の形をイラストに反映。",
+        "depiction": "無地のユニフォームで低い姿勢からドリブルするイメージ。実在の試合場面の再現ではない。名前・背番号・個人成績・出場や活躍を示す文言は画像に入れていない。",
+        "official_photo_usage": "容姿の参照のみ。公式写真の貼付・チームやリーグのロゴ・スポンサー文字の使用なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nAsset type: one Japanese basketball editorial thumbnail for バスケまとめ, landscape 16:9, target 1792x1024 or 1536x864, at least 1000 pixels wide. Create ONE complete finished PNG design, opaque background.\n\nPrimary request:\nCreate a striking, highly legible black-and-lime thumbnail for the fixed article \"10/17 試合結果・当日のEFF\", game date 2026-10-17. Its subject is daily game results and official EFF top-three lists by league and registered position. It is a multi-player overview, not an individual player's feature.\n\nReference roles, already visually inspected in this conversation:\n- The black/lime approved Culver illustration is STYLE REFERENCE ONLY: near-black #151A18, electric lime #CCF43B, warm ivory letters, strong Japanese typography, handmade ink strokes, scratchy crosshatching and a few energetic brush marks. Do NOT carry over its player, text, date, number 38 or score.\n- The ivory Faison illustration is supplementary INK STYLE REFERENCE ONLY. Do NOT copy its identity, words, numbers or achievements.\n- The official Chiba Jets portrait of Riku Segawa shown most recently is IDENTITY REFERENCE ONLY. Re-draw this real person's features from scratch in expressive ink. Never paste the photo, never reproduce its logos, sponsor lettering, red uniform graphics or number. Official image source: https://bleague.bl.kuroco-img.app/v=2026120815/files/user/roster/704/2026-27/51000467_01.jpg\n\nSubject:\nExactly ONE real player, Riku Segawa / 瀬川琉久, selected randomly from players named in the fixed article. His identity must resemble the official reference: young Japanese adult male, straight dark brown-black hair parted near the center with thick curved curtain fringes, longer softly rounded top, short sides around ears, clean-shaven, youthful oval face, broad jaw narrowing gently to rounded chin, straight dark brows, almond shaped dark eyes, straight compact nose, defined softly full lips, athletic lean shoulders. Retain the distinctive center parted hair and facial proportions, avoid generic short spiky hair, avoid beard. Serious focused expression. Draw him in a dynamic forward leaning low dribble drive, three quarter front view, face clearly visible, torso twisting slightly and knees bent. One orange basketball directly under his right palm, physically coherent fingers and wrist. His other arm balances the drive naturally. Only two arms and anatomically plausible hands. Unbranded ivory basketball jersey and shorts with black shadows, NO jersey number, names, text, badges, manufacturer/team/league/sponsor logos. Recognizable illustrated human, never photorealistic. This is a conceptual basketball illustration, NOT a reconstruction of any actual game moment and NOT a claim about his participation or performance.\n\nComposition:\nText occupies the left 55-58%; player occupies right 42-45%, rendered large from head to mid thigh with a deliberate lower thigh crop; both hands and the basketball completely inside the frame. Do not clip hair, fingers, ball or lettering. Face unobstructed and sufficiently large to recognize. Use low sweeping lime ink strokes following the dribble movement, rather than repeating the shooting pose from the style sample. Few elements, no audience, no second person, no scoreboards or team insignia. Keep type separate from face and ball. At least 4% safe outer margins for text, with a distinct calm footer.\n\nExact visible text, and no other words or numbers:\nSmall masthead: \"バスケまとめ\"\nDate below it: \"2026.10.17\"\nLargest ivory Japanese headline: \"試合結果\"\nSecond strong headline in lime: \"当日EFF TOP3\"\nSupporting scope line in ivory: \"リーグ別・ポジション別\"\nSmall scope line: \"B.PREMIER / B.ONE\"\nFooter, high contrast, clearly readable: \"イラスト（AI生成）｜イメージ\"\n\nText and editorial constraints:\nSpell every Japanese character correctly. TOP3 means the article's lists by league and position, never a displayed rank for the drawn player. Do not print the player's name, score, points, appearances, achievements, jersey number, or any other individual statistic. No invented result, clutch-shot claim, superlative or performance caption. Keep 'リーグ別・ポジション別' adjacent to '当日EFF TOP3' so its scope is clear. Do not imply B.NEXT had games; only B.PREMIER / B.ONE are listed here. Footer MUST contain exactly イラスト（AI生成） and イメージ.\nStyle: visibly hand-drawn ink and dry brush sports editorial illustration; controlled hatching, strong silhouettes, nonphotographic expressive line work, textured but not muddy. Warm ivory and black skin shading, lime accents, orange ball. Preserve the reference likeness within illustration style. No logos, no official photo fragments, no watermarks.",
+      "revision": "Use case: precise-object-edit.\nEdit the provided generated basketball thumbnail only. One targeted correction: improve the player's framing and safety margins. Preserve the same Riku Segawa likeness, distinctive center-parted dark hair, clean-shaven youthful face, forward low dribbling pose, two hands, single orange ball, unbranded ivory uniform, all typography and black/lime dry-brush illustration style.\n\nThe current player's hair touches the top edge and the ball is too close to the bottom. Uniformly scale down the entire player AND ball to about 86% of their current size and reposition together inside the right half. Leave a clearly visible dark gap of at least 40 pixels above the complete hair silhouette, at least 35 pixels below the whole ball, and at least 35 pixels between the rightmost hand and right canvas edge. Do not distort or cut any fingers, head, or ball. A deliberate lower-thigh crop at the bottom remains acceptable. Keep the same aspect ratio and large resolution. Fill newly uncovered areas with simple near-black background and restrained lime brush texture. No extra people or objects.\n\nKeep the complete text on the left and footer unchanged, sharp and accurately spelled:\nバスケまとめ\n2026.10.17\n試合結果\n当日EFF TOP3\nリーグ別・ポジション別\nB.PREMIER / B.ONE\nイラスト（AI生成）｜イメージ\n\nDo not print player names, jersey numbers, individual statistics, scorelines or logos. Keep the source illustration nonphotographic and clearly a conceptual image, not an actual game scene. Produce ONE final corrected PNG."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "revision_count": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a25792-32d3-7e12-934b-533d8ea2210f/exec-a1682fd9-23e2-4c95-abdb-42a16a124470.png",
+      "final_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/892e55e3c74b4ebdcba5/generated.png",
+      "native_final_output": "/Users/genjo/.codex/generated_images/01a25792-32d3-7e12-934b-533d8ea2210f/exec-f8fb435f-bc5a-441e-ab60-fb0addce3137.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cf80cd1007188ac5bf06feb9af7c23f254d3a6b5c9bb146fa63d77fa89ea6e94",
+      "style_references": [
+        {
+          "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+          "viewed": true,
+          "usage": "承認済み黒×ライムの色・書体・手描きインク表現のみ。氏名・数値・構図を転用しない。"
+        },
+        {
+          "path": "/Users/genjo/Documents/Codex/2026-10-25/claude-2026-10-25/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+          "viewed": true,
+          "usage": "補助のインク表現参照。OPERATIONS指定のautomation側にはA画像が無かったため、Notion正本記載の既存保存先で確認。"
+        }
+      ],
+      "qa_evidence": {
+        "method": "内蔵生成ツールの出力画像とview_imageによる目視確認。PNGヘッダーの実寸と元HTMLのblob SHAを別途確認。",
+        "text_and_numbers": "画像上の見出し・2026.10.17・TOP3・2リーグ名を固定原稿と照合。選手名や個人成績の数字はない。",
+        "source_qualifiers": "当日EFF、リーグ別・ポジション別、B.PREMIER / B.ONEを明記。個人の活躍や特定の試合の瞬間を断定する表現はない。",
+        "likeness_or_no_named_person": "実在の瀬川琉久選手。公式写真と比べ、中央付近で分けた黒髪、ひげのない若い顔の輪郭と目鼻口をイラスト表現で確認。人物名の表示はない。",
+        "layout": "初稿は髪上端とボール下部が端に近かったため不合格。1回の修正後は頭・両手・ボールが枠内に収まり、右手でボールを扱う指と手首のつながり、もう片方の手、文字の独立・余白・可読性を確認。下半身は意図的なイラストのフェード処理。",
+        "ai_label": "下部にイラスト（AI生成）とイメージの表記があることを目視確認。"
+      },
+      "ready_executed": false,
+      "published": false,
+      "external_delivery": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T21:35:58.446340+00:00",
+  "publication_approved": false
+}

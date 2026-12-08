@@ -1,0 +1,154 @@
+{
+  "id": "994091711b82cabb515d",
+  "article_path": "article-games-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "1244741bf2fcf9067bc227f9a14f67103a47674a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1eb04893f1d35e6e7b67b408429ef48c93a92064e9d4d82c3f929504341a5ba1",
+  "last_observed_blob_sha": "1244741bf2fcf9067bc227f9a14f67103a47674a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/994091711b82cabb515d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/994091711b82cabb515d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T21:18:39.240844+00:00",
+  "creation_event_id": "d36133273297c564c8b2",
+  "event_blob_sha": "1244741bf2fcf9067bc227f9a14f67103a47674a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/994091711b82cabb515d/thumbnail.png",
+  "image_sha256": "2465b918630922d59bebed023e127a9408a833ca813aeb99577e673e4fd4dc11",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1244741bf2fcf9067bc227f9a14f67103a47674a",
+    "text_lines": [
+      "バスケまとめ",
+      "12/09",
+      "B.ONE",
+      "試合予定",
+      "公式記録確定待ち",
+      "2026.12.09 06:17 JST時点",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "files": [
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/994091711b82cabb515d/source.html",
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/994091711b82cabb515d/source.txt"
+        ],
+        "article_url": "https://basuke-matome.jp/article-games-20261209.html",
+        "verified_blob_sha": "1244741bf2fcf9067bc227f9a14f67103a47674a",
+        "evidence": "固定本文では2026-12-09 06:17 JST時点でB.ONEの12試合すべてが試合前。EFF・ポジション別TOP3・最高の手札は全試合の公式記録確定待ち。選手名は本文にない。見出しのベスト5を確定済みの成績として扱わず、本文の試合予定と留保を採用。記事URLのライブ本文や外部の試合結果を本文根拠にしていない。"
+      },
+      {
+        "role": "generation_and_qa_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "override": "人物を特定できない場合も、最新の依頼に従って本文登場チームの現役選手をランダムに選出。注記は「イラスト（AI生成）」「イメージ」。"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true,
+        "usage": "黒#151A18×ライム#CCF43B、太い和文、手描きのインク・ブラシ。参考画像の選手名・日付・得点・スコアは流用しない。"
+      },
+      {
+        "role": "official_current_roster_appearance_only",
+        "url": "https://gambarous.jp/team/players/",
+        "usage": "本文登場チームの徳島ガンバロウズの現役選手一覧を確認。記事内容・試合結果・出場の根拠には使わない。"
+      },
+      {
+        "role": "official_player_profile_appearance_only",
+        "url": "https://gambarous.jp/team/players/detail/id=46547?PlayerID=42617",
+        "image_url": "https://gambarous.jp/files/rcms_conv_webp/files/user/52-AOYAMA2.jpg_1789521481.webp?v=1789521501",
+        "visually_inspected": true,
+        "usage": "公式プロフィール写真の髪型・輪郭・目鼻・ひげの有無・体格だけを容姿資料として参照。写真の貼付け、ロゴ、スポンサー文字は使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "青山晃也",
+        "romanized_name": "Teruya Aoyama",
+        "team": "徳島ガンバロウズ",
+        "selection": "ランダム",
+        "reason": "固定本文には選手名がなく、特定選手の主役を絞れないため、指定優先順の第2段階「本文に出てくるチームの現役選手」から選んだ。",
+        "selection_method": {
+          "algorithm": "Python random.Random('994091711b82cabb515d')。本文掲載順の24チームからchoiceで徳島、同一乱数器の次のchoiceで公式一覧12選手から青山晃也。",
+          "team_pool": [
+            "東京Z",
+            "岩手",
+            "青森",
+            "鹿児島",
+            "山形",
+            "福井",
+            "埼玉",
+            "岐阜",
+            "立川",
+            "東京U",
+            "横浜EX",
+            "福岡",
+            "新潟",
+            "奈良",
+            "金沢",
+            "愛媛",
+            "FE名古屋",
+            "越谷",
+            "徳島",
+            "静岡",
+            "香川",
+            "岡山",
+            "熊本",
+            "八王子"
+          ],
+          "player_pool": [
+            "佐藤 誠人",
+            "塚本 雄貴",
+            "テイブリオン・ドーソン",
+            "アイザック・バッツ",
+            "オリバー・シュウ",
+            "綱井 勇介",
+            "鶴田 美勇士",
+            "西田 公陽",
+            "河野 圭佑",
+            "ラポラス・アイヴァナーカス",
+            "青山 晃也",
+            "森山 修斗"
+          ]
+        },
+        "official_profile_url": "https://gambarous.jp/team/players/detail/id=46547?PlayerID=42617",
+        "official_photo_url": "https://gambarous.jp/files/rcms_conv_webp/files/user/52-AOYAMA2.jpg_1789521481.webp?v=1789521501",
+        "observed_features": "中央付近で分けた黒髪、額が見える前髪、細めの目、まっすぐな眉と鼻筋、やや縦長の輪郭としっかりした顎、ひげなし、肩と腕のしっかりした体格。",
+        "depiction": "本人の特徴を反映した手描きのドリブル姿。特定の試合場面の再現ではない。無地のユニフォームで、氏名・背番号・成績・当日の出場や活躍は画像に記載しない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / Japanese sports editorial thumbnail.\nCreate exactly ONE final PNG thumbnail, landscape 16:9, preferably 2048 x 1152 pixels (at least 1000 pixels wide). Opaque background.\n\nSTYLE: Match the approved black/lime basketball thumbnail already shown in this conversation: near-black #151A18, electric lime #CCF43B, warm off-white, rough hand-drawn ink contours, confident brush strokes, paper-grain texture and small splashes. High-energy graphic editorial illustration, clearly hand drawn and NOT photographic. Keep few elements and strong readability at thumbnail size. Do NOT copy the old reference's player, wording, score or date.\n\nREAL PERSON: Draw ONE real current basketball player, Teruya Aoyama / 青山晃也 of Tokushima Gambarous, based on the official portrait already visually inspected and shown in this conversation. The official image is appearance reference ONLY; never paste, trace photographically, or reuse any photo pixels. Key observed features: young adult Japanese man, straight black medium-short hair with an off-center middle part and smooth separated curtain-shaped front locks exposing the central forehead; tapered side hair over upper ears; dark straight moderately thick eyebrows; narrow almond eyes; straight medium-width nose; closed thin lips; longish oval face with sturdy jaw and rounded-square chin; clean shaven with no mustache or beard; strong shoulders and athletic arms. Preserve those recognizable facial features in expressive ink drawing, not a generic invented player. Neutral concentrated expression. Plain off-white and charcoal basketball jersey and shorts with a few lime edge accents. Absolutely no team/league/sponsor logos, wordmarks, jersey number, player name, badges, tattoo inventions, or branded ball.\n\nCOMPOSITION: Vary the approved reference composition. Put the player on the LEFT 43 percent of the canvas, shown from head to mid-thigh, moving diagonally forward in a low athletic driving stance, torso leaning and turning slightly toward the center, head raised looking forward, one hand visibly contacting the upper side of a single orange basketball at waist height in a dynamic dribble. Other arm bent naturally for balance. Both arms anatomically correct, every visible finger plausible, no extra limbs. Head, both hands, and whole basketball entirely within frame with comfortable margins. Do not cover the face with the ball. Sweeping lime ink brush behind the player suggests motion; abstract background only, no crowd, opponents, hoop, scoreboards or actual-match setting. This is an imagined generic play illustration, not a recreation of any real December 9 play or evidence of the player's participation.\n\nTEXT: Right 52 percent stays uncluttered near-black with bold readable Japanese sans-serif type and a clear vertical hierarchy. Render ONLY these exact text lines:\n1. Top small off-white: \"バスケまとめ\"\n2. Upper right very large lime date: \"12/09\"\n3. Under date, medium off-white plain typography, NOT a logo: \"B.ONE\"\n4. Main title below, huge bold off-white: \"試合予定\"\n5. Beneath title, a lime horizontal brush strip with dark bold text: \"公式記録確定待ち\"\n6. Smaller but legible off-white line below: \"2026.12.09 06:17 JST時点\"\n7. Bottom margin, one clear off-white annotation line: \"イラスト（AI生成）　イメージ\"\n\nCONTENT BASIS: The frozen article lists December 9 B.ONE fixtures, all pregame as of 2026-12-09 06:17 JST; official results/EFF/TOP3/best-five have not been finalized. The player was randomly selected from an article-mentioned team's current official roster, not featured in the text. Therefore no individual names, performance claims, participation claims, player stats, winners, scores, ranking, Best 5, TOP3, or unsupported assertions anywhere. Text comes only from this specification. Do not reproduce any text from either reference image.\nLAYOUT QA: Keep all text inside a 5-percent safe margin, no clipped glyphs, readable disclaimer and timestamp, no text/face overlap. Exact Japanese spelling and digits. Preserve visible AI labeling. Output one polished finished image.\n\n--- Actual revision prompt (one permitted correction) ---\nEdit this thumbnail once to fix ONLY framing and safe margins. Preserve exactly the same real-person identity (Teruya Aoyama), face, hair, expression, dribbling pose, basketball, ink illustration style, black/lime/ivory palette, every Japanese text string, date, timestamp, disclaimer and hierarchy. The current top of the hair and left elbow touch or cross the image border, and the rightmost title is too close to the right edge. Recompose by scaling the figure down about 12 percent and placing him comfortably inside the left half, leaving at least 45 pixels of dark/brush background above ALL hair and to the left of ALL arms. The whole head, both elbows, both hands and basketball must be visible. Only the thighs may continue through the bottom edge intentionally. Keep the face recognizable, not smaller than necessary. Scale/reposition the right text block as needed to leave at least 55 pixels on the right edge and 45 pixels above/below the text. All text remains large and readable. Preserve exactly these strings: バスケまとめ / 12/09 / B.ONE / 試合予定 / 公式記録確定待ち / 2026.12.09 06:17 JST時点 / イラスト（AI生成）　イメージ. No new text, names, logos, jersey numbers, stats, objects or people. Make one finished landscape 16:9 PNG, at least 1000 pixels wide. This is an imagined illustration, not an actual game scene.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "correction_count": 1,
+      "final_source_file": "/Users/genjo/.codex/generated_images/01a25785-ea51-7630-b178-db747fde22b4/exec-55c81cba-1027-4ed5-bbb1-f093094a8338.png",
+      "final_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/994091711b82cabb515d/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "2465b918630922d59bebed023e127a9408a833ca813aeb99577e673e4fd4dc11",
+      "inspection_method": "生成ツールが表示した初稿と修正版の実画像を目視。公式プロフィール画像はview_imageで確認し、最終図の顔・髪・ひげの有無と照合。",
+      "first_pass": "文字・留保・容姿・AI表記は確認。頭頂部と左端の腕の余白不足のためlayoutを不合格とし、1回だけ修正。",
+      "final_visual_qa_notes": {
+        "text_and_numbers": "全7行を目視。12/09、2026.12.09、06:17、B.ONE、日本語見出しが固定原稿と整合。選手名・個人成績・スコアなし。",
+        "source_qualifiers": "「試合予定」「公式記録確定待ち」「2026.12.09 06:17 JST時点」「イメージ」を目視。未確定の結果や出場を断定していない。",
+        "likeness_or_no_named_person": "青山晃也の公式写真と照合し、黒髪の分け目、目鼻、縦長の輪郭、顎、ひげなしの特徴を確認。実在選手をイラスト化している。画像内の氏名なし。",
+        "layout": "修正版の頭頂部、左右の肘、両手、ボールは画内。手指・腕の接続に目立つ破綻なし。脚の下端のみ意図したトリミング。見出し・日時・注記の見切れなし。ロゴや写真貼付けなし。",
+        "ai_label": "下部の「イラスト（AI生成）」「イメージ」を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T21:23:11.711763+00:00",
+  "publication_approved": false
+}
