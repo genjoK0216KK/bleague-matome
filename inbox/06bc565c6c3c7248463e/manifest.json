@@ -1,0 +1,122 @@
+{
+  "id": "06bc565c6c3c7248463e",
+  "article_path": "article-daily-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "363357866a8623decb181a00dfed1e726e5e2374",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1254388054b35a3840f6ed94a4c36b30176c5f6229e40df683dcd3badf4aecb6",
+  "last_observed_blob_sha": "363357866a8623decb181a00dfed1e726e5e2374",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06bc565c6c3c7248463e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06bc565c6c3c7248463e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T23:22:51.235787+00:00",
+  "creation_event_id": "59d1c0262e7c315b894b",
+  "event_blob_sha": "363357866a8623decb181a00dfed1e726e5e2374",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/06bc565c6c3c7248463e/thumbnail.png",
+  "image_sha256": "2ad1b16e674d2eabad16324833e20c4dc435b8ba0f624d15812e21a79f3f291e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "363357866a8623decb181a00dfed1e726e5e2374",
+    "text_lines": [
+      "バスケまとめ",
+      "試合前予測 / 独自分析",
+      "群馬 × 三遠",
+      "守備か、",
+      "得点力か",
+      "1試合平均で比較",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定版HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06bc565c6c3c7248463e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261209.html",
+        "blob_sha": "363357866a8623decb181a00dfed1e726e5e2374",
+        "evidence": "群馬と三遠の2連戦を前に、1試合平均の攻守を比較。『群馬は守備、三遠は得点力が鍵』は予測・独自分析。"
+      },
+      {
+        "role": "本文の唯一の根拠（固定版テキスト）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06bc565c6c3c7248463e/source.txt",
+        "evidence": "選手名の記載なし。画像は群馬対三遠の試合前比較に限定し、選手個人の成績・出場・活躍を記載しない。"
+      },
+      {
+        "role": "制作手順",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "人物を特定できない記事については、今回の本人指示の実在選手ランダム選択を優先。"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "inspection": "view_imageで実見。黒×ライム、太い日本語文字、インクとブラシを参照。人名・数値は転用しない。"
+      },
+      {
+        "role": "現在の所属・抽選候補確認のみ。記事本文の根拠には不使用",
+        "url": "https://g-crane-thunders.jp/team/players/",
+        "checked_on": "2026-12-09"
+      },
+      {
+        "role": "現在の所属・抽選候補確認のみ。記事本文の根拠には不使用",
+        "url": "https://www.neophoenix.jp/team/players/",
+        "checked_on": "2026-12-09"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "淺野 ケニー",
+        "team": "群馬クレインサンダーズ",
+        "selection": "ランダム",
+        "selection_reason": "固定本文には選手名がないため、本文の主な対戦チームの現行公式選手一覧から1人ずつ選択。",
+        "random_method": "Python random.Random('06bc565c6c3c7248463e')。公式一覧の掲載順12名から1回目のchoiceで選択。",
+        "profile_url": "https://g-crane-thunders.jp/roster/players/detail/kenny-asano",
+        "portrait_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375660/files/user/images/roster/players/detail_2027/kenny-asano/fv.jpg",
+        "reference_inspection": "公式プロフィールからリンクされた写真を取得し、view_imageで目視確認。",
+        "observed_features": "短い金色の細かいカール、暗い刈り上げ、太い眉、幅のある鼻と唇、角張った輪郭、控えめな顎のひげ、がっしりした肩。",
+        "depiction": "画面中央寄りの黒・黄の無地ウェアで守備姿勢。顔・髪の主要特徴を最終画像で確認。"
+      },
+      {
+        "name": "兪 龍海",
+        "team": "三遠ネオフェニックス",
+        "selection": "ランダム",
+        "selection_reason": "固定本文には選手名がないため、本文の主な対戦チームの現行公式選手一覧から1人ずつ選択。",
+        "random_method": "同じRandomインスタンスで、三遠公式一覧の掲載順13名から2回目のchoiceで選択。",
+        "profile_url": "https://www.neophoenix.jp/team/players/detail/id=17055?PlayerID=5100000025",
+        "portrait_url": "https://neophoenix.bl.kuroco-img.app/v=1789115422/files/user/2026-27/player/phx2627_HP_profile_player_15.jpg",
+        "reference_inspection": "公式プロフィールからリンクされた写真を取得し、view_imageで目視確認。",
+        "observed_features": "暗い根元と金色のハイライトがある波打つ髪、額に落ちる毛束、面長の輪郭、細い目、直線的な鼻、ひげのない顔。",
+        "depiction": "画面右側の赤い無地ウェアでボールを守る姿勢。顔・髪の主要特徴を最終画像で確認。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nAsset type: one finished Japanese basketball editorial thumbnail for バスケまとめ. Generate a single opaque PNG, landscape 16:9, preferably 1536×864 or larger (width at least 1000 px).\n\nCONTENT AUTHORITY: Only the supplied fixed article states that Gunma vs San-en is an upcoming two-game matchup and compares team offense and defense per game. This is a preview / independent analysis, not a result. Do not invent scores, winners, player performance, participation, or actual match events. No player names anywhere in the artwork.\n\nSTYLE REFERENCE: The viewed B-culver-black-lime-v3.png is a visual style reference only: deep black-green #151A18, vivid lime #CCF43B, ivory lettering, broad energetic dry-brush strokes, ink hatching and sparse splashes, large strong Japanese typography. Do not copy its player, name, date, score or numbers. Make the artwork unmistakably hand-drawn editorial illustration, never photographic.\n\nPERSON REFERENCE: Exactly two REAL players, chosen randomly from the two article clubs' current official rosters. These are the two portrait reference images viewed in this conversation; use them only to understand facial appearance, never paste or reproduce photo pixels.\n1. Kenny Asano / 淺野ケニー, Gunma. Official https://g-crane-thunders.jp/roster/players/detail/kenny-asano and its official 2026-27 portrait. Close-cropped tightly curled bleached-blond top with dark roots, short dark faded sides; brown skin; strong straight dark eyebrows, deep-set almond eyes, broad nose, full lips, defined angular jaw, almost clean shaven with only subtle chin stubble. Muscular broad shoulders. Plain dark basketball jersey with muted warm-yellow edging, no numbers, words or logos.\n2. Tatsumi Yu / 兪龍海, San-en. Official https://www.neophoenix.jp/team/players/detail/id=17055?PlayerID=5100000025 and its official 2026-27 portrait. Light skin, tousled medium-length wavy blond-highlighted hair with dark roots and loose parted locks falling onto the forehead; long oval face with defined cheeks and jaw, straight nose, dark narrow almond eyes, fuller lower lip, clean shaven. Athletic tall build. Plain deep-red jersey, no numbers, words or logos.\n\nCOMPOSITION: New dynamic one-on-one concept, not a recreation of an actual game. Reserve the left 48% for very legible typography. On the right, two clearly distinguishable three-quarter-view figures from head to upper thighs: Asano slightly behind and nearer center, leaning into a balanced defensive stance with one open hand extended; Yu in the right foreground, body turning toward Asano while protecting one orange basketball near his waist in a controlled driving pose. Both faces must be clearly visible and identifiable by the reference features. Similar heights. Draw anatomically coherent arms, hands and fingers, clean separation between bodies, no extra limbs. Keep heads, hands and ball fully within the canvas, with safe margins. Lower thigh crop may be intentional. Use one diagonal lime brush band behind the players, with minimal background detail; no crowd, hoop, scoreboard, or extra players. Facial shading should be ink illustration with readable ivory highlights and subtle natural skin tone, not photorealistic shading.\n\nTEXT: Render ONLY the following Japanese text, exactly. Arrange:\n- Top left, modest brand text: 「バスケまとめ」\n- Just below, a compact but clearly readable label: 「試合前予測 / 独自分析」\n- Main matchup title on left, bold ivory: 「群馬 × 三遠」\n- Biggest dramatic lime headline beneath, two lines: 「守備か、」 then 「得点力か」\n- Small ivory supporting line below headline: 「1試合平均で比較」\n- Bottom left footer, safely inset and readable: 「イラスト（AI生成）」 then 「イメージ」 on the same baseline separated by generous spacing.\n\nDo not print the quotation marks or this prompt. Preserve the exact kanji, punctuation and parentheses. Do not add dates or numbers other than the 1 in 1試合. No personal names, statistics, attendance claims or achievements. No team logos, league logo, sponsor text, brand marks on clothes or ball, watermarks, or photos. Keep thumbnail hierarchy clear at small display sizes.",
+      "correction": "Edit this existing basketball thumbnail. Make exactly ONE targeted layout correction: the rightmost basketball and the rightmost hand are clipped by the right canvas edge. Keep the canvas landscape 1672×941 (approximately 16:9). Keep ALL Japanese text, lettering, spelling, exact wording, text placement, palette, ink-brush style, and both real-player identities unchanged. Preserve Asano's blond tight curls / dark fade and facial features, and Yu's blond-highlighted wavy hair / clean-shaven face and facial features. Keep the same dynamic matchup concept and logo-free uniforms. In the right-hand illustration region, scale the two players and ball down together by approximately 12 percent, anchored near the horizontal center of that illustration region, so both heads, all hands, fingers, and the ENTIRE round orange basketball are fully within the image, with at least 45 pixels of background margin from the right border and at least 25 pixels above the heads. The complete rightmost hand and wrist must be shown naturally with anatomically correct fingers. Intentional lower-thigh crops at the bottom remain acceptable. Reconstruct the black/lime brushed background where needed. Do not move the text, add any new text, numbers, names, logos, or people. Do not change the footer 「イラスト（AI生成）」 「イメージ」. This remains an illustrative imagined matchup, not an actual documented game scene."
+    },
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "corrections": 1,
+      "initial_rejected_reason": "初稿は右端でボールと手が見切れたため不採用。",
+      "final_output": "generated.png",
+      "final_size_px": [
+        1672,
+        941
+      ],
+      "final_review": "修正版を実際に見て全ての表示文字、手指、ボールの全周、顔の特徴、ロゴなし、非写真表現、AIとイメージの注記を確認。2人のプレーはイメージであり、実在の試合場面の再現や出場予告ではない。個人成績と選手名を画像に入れていない。",
+      "article_qualifiers": "『試合前予測 / 独自分析』を明示。数値成績、順位、勝敗は画像に掲載しない。『1試合平均で比較』はチーム分析にかかる。",
+      "source_of_final_png": "/Users/genjo/.codex/generated_images/01a257f7-906e-7b60-9067-d2a6530bc825/exec-a71e17d6-706c-4645-8c76-c1105260eb8f.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T23:26:35.248336+00:00",
+  "publication_approved": false
+}

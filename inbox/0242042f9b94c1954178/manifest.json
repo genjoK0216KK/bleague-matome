@@ -1,0 +1,109 @@
+{
+  "id": "0242042f9b94c1954178",
+  "article_path": "article-results-one-next-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "1569aed675f4c55d65f58b77f67528e44b6f69a4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fa675776e7040ce53e9a1664b006d77a34a81358f2b6cfc0ea564ba3fcd8cbf7",
+  "last_observed_blob_sha": "1569aed675f4c55d65f58b77f67528e44b6f69a4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0242042f9b94c1954178/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0242042f9b94c1954178/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-08T23:22:51.794499+00:00",
+  "creation_event_id": "56f2feffefffd79eacc6",
+  "event_blob_sha": "1569aed675f4c55d65f58b77f67528e44b6f69a4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0242042f9b94c1954178/thumbnail.png",
+  "image_sha256": "979b4012f41b8c3bb5387eb0ca4c4670f71ec594d1df965767e34149e57b4e7b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1569aed675f4c55d65f58b77f67528e44b6f69a4",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.09｜B.ONE",
+      "今季平均EFFで選ぶ",
+      "登録選手の",
+      "ベスト5",
+      "本日の対戦クラブが対象",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0242042f9b94c1954178/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261209.html",
+        "use": "本文の根拠。固定版SHAを生成前後に照合。対象日2026-12-09、B.ONE、対象試合の登録選手から今季平均EFFでベスト5を選ぶ試合前記事。出場確定ではなく、当日公式記録は確定待ち。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0242042f9b94c1954178/source.txt",
+        "use": "固定HTMLと合わせて見出し・日付・選出範囲・留保を確認。本文の根拠はこの2ファイルのみ。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認した黒×ライム、太い日本語、手描きインクの承認済み作例。作例の選手・成績は不使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://tubc.tokyo/team/players/detail/id=60151?PlayerID=12648",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120608/files/user/roster/2725/2026-27/12648_01.jpg",
+        "use": "ジョーダン・フェイゾンの公式プロフィール写真をダウンロードしview_imageで実見。容姿のみを参照し、外部ページの成績は本文情報として使用していない。写真の貼付・合成はしていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョーダン・フェイゾン",
+        "selection": "ランダム",
+        "selection_method": "本文は複数選手を扱うベスト5・サブ5で単独主役を絞れないため、本文に名前のある10選手からPython random.SystemRandom().choiceで1名を抽選。結果を再抽選せず採用。",
+        "candidate_names": [
+          "レイナルド・ガルシア",
+          "トレイ・ボイド",
+          "タッカー・ヘイモンド",
+          "ユージーン・フェルプス",
+          "ジョーダン・フェイゾン",
+          "アンソニー・クレモンズ",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジョーダン・ハミルトン",
+          "ケビン・ラーセン",
+          "グレゴリー・エチェニケ"
+        ],
+        "reference_source": "東京ユナイテッドバスケットボールクラブ公式プロフィール（B.LEAGUE配信画像）",
+        "reference_url": "https://tubc.tokyo/team/players/detail/id=60151?PlayerID=12648",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026120608/files/user/roster/2725/2026-27/12648_01.jpg",
+        "visually_checked_traits": [
+          "ごく短く刈った髪",
+          "丸みのある頭部と縦長の輪郭",
+          "口ひげにつながる濃い顎ひげ",
+          "広めの鼻と落ち着いた目元",
+          "大柄で肩幅のある体格"
+        ],
+        "depiction": "単独でドライブする概念的なプレー姿のインク画。特定の実際の試合場面の再現ではない。",
+        "image_text_restrictions": "氏名・背番号・個人成績・出場や活躍の断定は画像に入れていない。注記は『イラスト（AI生成）』『イメージ』。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail, wide landscape 16:9, preferably 1792×1024 or 1920×1080, at least 1000 pixels wide. The artwork must be visibly hand-drawn, not photorealistic.\n\nApproved visual direction: near-black #151A18 background, acid-lime #CCF43B brush accents, ivory type, bold Japanese gothic headlines with rough ink textures, dramatic black-and-white ink sports portrait with a small orange basketball accent. Spare, powerful editorial layout like the approved black-and-lime thumbnail shown in the conversation. Do NOT reuse the sample player's face, name, date, points, or score. Do not copy official photos into the artwork.\n\nArticle meaning: a PRE-GAME editorial selection of five registered players from the clubs scheduled for December 9, 2026, based on season-average EFF, B.ONE only. This is NOT today's game results, NOT confirmed lineups, NOT an achievement claimed for the pictured individual. Only the supplied text below should appear. No invented facts or statistical numbers.\n\nSubject: exactly one REAL basketball player, Jordan Faison (ジョーダン・フェイゾン), selected randomly from the 10 names in the supplied article. His official Tokyo United/B.LEAGUE profile has just been visually inspected: adult Black man, very closely cropped black hair with a rounded close-shaven scalp silhouette; oval head, slightly long face, broad straight nose, dark deep-set almond-shaped eyes, moderately full lips, a dense well-defined full black beard along jaw and chin connected to a short moustache; strong shoulders, powerful tall big-man build. Match those observed facial traits in a high-contrast monochrome ink illustration. Face should stay large and readable, facing almost front in a gentle three-quarter view, concentrated expression. No hair twists, no tall afro, no clean-shaven face, no fictional player.\nPose: an energetic driving basketball move with torso leaning forward and turning, right hand controlling an orange basketball low beside the hip, left forearm balancing naturally. Show enough upper legs to communicate motion. This is a conceptual action illustration, not a recreation of an actual game. Make the ball and BOTH hands fully visible inside the frame, anatomically natural fingers. A plain ivory basketball jersey and shorts with dark edging and no text, number, crest, sponsor or manufacturer logo.\n\nLayout: headline block occupies the left 56 percent; the player dominates the right 44 percent without crossing any text. Keep at least 4 percent safe margins for every text line. An energetic sweeping lime brush arc behind the figure gives movement; avoid busy background objects. Main title 'ベスト5' is by far the largest lettering, with the 5 in lime. Above it the smaller line '登録選手の'. Below the main title, clearly readable qualification lines, not tiny fine print. Footer sits at lower left with generous safe margin. Player face, ball, and hands must not be cropped or covered. No additional people or silhouettes.\n\nText (verbatim; render each exact string ONCE, with no additional words):\nsmall masthead: 「バスケまとめ」\nsmall date/category: 「2026.12.09｜B.ONE」\nmedium kicker: 「今季平均EFFで選ぶ」\nlarge heading first line: 「登録選手の」\nlargest heading second line: 「ベスト5」\nreadable subline: 「本日の対戦クラブが対象」\nreadable qualification: 「出場確定ではありません」\nfooter: 「イラスト（AI生成）｜イメージ」\n\nNo player name anywhere in the image. No personal performance, points, EFF values, appearance claims, win/loss, club logo or league logo. B.ONE is plain text only, not a logo. Preserve the exact Japanese qualifiers and AI label. Finish as one polished publication-ready PNG, full canvas opaque.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "images_generated": 1,
+      "corrections": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "979b4012f41b8c3bb5387eb0ca4c4670f71ec594d1df965767e34149e57b4e7b",
+      "qa_method": "生成画像と保存元PNGを実際に表示して目視確認。文字・数値、出場未確定と今季平均の留保、公式写真に基づく容姿、手の形と文字/顔/ボールの見切れ、AI注記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-08T23:29:49.175585+00:00",
+  "publication_approved": false
+}
