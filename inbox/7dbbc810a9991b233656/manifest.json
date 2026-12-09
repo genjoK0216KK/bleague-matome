@@ -1,0 +1,78 @@
+{
+  "id": "7dbbc810a9991b233656",
+  "article_path": "article-daily-20261016-2.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261016-2.html",
+  "source_commit": "",
+  "source_blob_sha": "7dbfb1cb5bffc6385f17169ec8e292194a5a749a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c53ad87cabe767537fc0ba9dded8f4d3a45ecc97bb6e1117be6c291d788dfc2f",
+  "last_observed_blob_sha": "7dbfb1cb5bffc6385f17169ec8e292194a5a749a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7dbbc810a9991b233656/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7dbbc810a9991b233656/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:54.793406+00:00",
+  "creation_event_id": "22ff1860c43e25e2f267",
+  "event_blob_sha": "7dbfb1cb5bffc6385f17169ec8e292194a5a749a",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7dbbc810a9991b233656/thumbnail.png",
+  "image_sha256": "3c4e7f83a76e2c078c7111f8a0c957727848fe3c7720c40ba8d0097147718711",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7dbfb1cb5bffc6385f17169ec8e292194a5a749a",
+    "text_lines": [
+      "バスケまとめ",
+      "報道まとめ",
+      "河村勇輝",
+      "次の進路は？",
+      "Gリーグか、日本復帰か",
+      "2026.10.16時点｜所属は未発表",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7dbbc810a9991b233656/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261016-2.html",
+        "article_date": "2026-10-16",
+        "notes": "固定HTMLのblob SHAをPython hashlibで照合。本文は河村勇輝の次の所属が記事時点で公式未発表と明記。関連記事・外部記事は本文根拠に使用していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7dbbc810a9991b233656/source.txt",
+        "notes": "見出し、主役、進路の候補、記事時点の留保を確認。PV・取得時刻を記事日付として扱っていない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "notes": "view_imageで目視確認。黒×ライム・太い日本語・インクとブラシのイラスト表現のみ参照。元の選手名・成績・日付は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "本文の主役",
+        "selection_reason": "記事タイトル、リード、本文各節が河村選手の今後の進路を中心に扱っているため。ランダム選出ではない。",
+        "reference_source": "日本オリンピック委員会（JOC）公式・パリ2024選手プロフィール",
+        "reference_url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/kawamurayuki.html",
+        "image_url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/images/kawamurayuki.webp",
+        "reference_local_path": "/private/tmp/7dbbc810a9991b233656-kawamura-joc.webp",
+        "reference_use": "容姿の確認のみ。写真をダウンロードしview_imageで目視。外部プロフィールの所属・成績は記事内容の根拠に使用していない。公式写真の貼付けなし。",
+        "appearance_checked": "黒い短髪と分け目、卵形の輪郭、ひげなし、眉と切れ長の目、鼻・口・耳の形を参照。生成したイラストの顔を比較確認。",
+        "scene": "ロゴ・背番号・スポンサー文字のないユニフォームでドリブルするイメージ。特定の実際の試合や確定したプレー場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 2048×1152 (16:9), an original illustration for バスケまとめ.\n\nSource scope: the frozen article dated 2026-10-16 is about Yuki Kawamura's possible next destination. It does NOT confirm his next team. Do not add statistics, claims, a game result, or a confirmed transfer. This is an imagined basketball movement, not a reconstruction of any real match.\n\nVisual references already inspected: the approved black-and-lime v3 basketball thumbnail is the STYLE reference only (do not reuse its player, statistics, names, or date). The JOC official portrait of 河村勇輝 / Yuki Kawamura is the FACIAL APPEARANCE reference only, never paste or reproduce the photograph. His recognizable appearance: young adult Japanese man, clean shaven, compact athletic guard physique, short straight black hair with a natural off-center part and softly swept fringe, visible forehead, rounded oval face that narrows at chin, natural fairly straight eyebrows, dark almond-shaped eyes, prominent rounded ears, straight medium nose and modest mouth. Render his actual facial character carefully in expressive ink, not a generic or imaginary athlete.\n\nComposition: spacious left 55% typography area; right 45% a large dynamic three-quarter figure of Yuki Kawamura leaning forward and dribbling, face clearly visible looking toward the open court, torso twisting slightly. A single orange basketball under his right hand near hip/thigh level; ball fully in frame, credible five-finger hands and two arms. Frame from head through upper thighs, intentional lower body crop only. Plain off-white basketball jersey with dark outlines, no team name, no number, no logo, no sponsors. No other people, no scoreboard, no specific arena. Abstract sweeping lime brush marks behind the figure convey motion.\nStyle: obviously hand-drawn editorial sports illustration, bold black ink contours, dry brush hatching, textured paper edges, expressive monochrome skin shading in ivory and charcoal. NOT photographic, NOT 3D, NOT photoreal. Keep face readable and not lost in heavy black. Few large strong elements.\nPalette: near-black #151A18 background, vivid lime #CCF43B headline and sparse brush accents, warm ivory #F7F4E9 text and player, orange basketball as the only other color.\n\nTEXT: reproduce only these exact Japanese strings. Use legible heavy Japanese gothic display lettering, natural correct kanji, strong spacing, NO warped glyphs.\nTop-left small masthead: \"バスケまとめ\"\nNearby small category: \"報道まとめ\"\nLeft upper main title in large ivory: \"河村勇輝\"\nLeft center largest headline in lime, dominant: \"次の進路は？\"\nBelow main headline, medium ivory: \"Gリーグか、日本復帰か\"\nBelow that, clearly readable qualifier in a modest clean horizontal inset: \"2026.10.16時点｜所属は未発表\"\nBottom-left footer, readable with generous safe margins: \"イラスト（AI生成）\"\nAdjacent footer: \"イメージ\"\n\nAll text and the ball must be comfortably inside the canvas, with at least 5% side margins. Footer must be complete, unobscured and readable. Do not include any other text, watermark, logos, copied official photos, statistics, player accomplishments, or transfer confirmation. Maintain editorial restraint and the clear uncertainty of the frozen article.\n\nONE PERMITTED CORRECTION — FRAMING ONLY\nEdit this existing basketball thumbnail with ONE targeted layout correction.\nPreserve the same Yuki Kawamura identity, facial features, dribbling pose, hands, plain unbranded uniform, ball, hand-drawn ink style, black/ivory/lime/orange palette, background and ALL existing Japanese typography verbatim. Do not add anything.\nCorrect only the framing of the athlete-and-ball group: reduce the figure and ball together slightly and reposition inward so the entire top of the hair has at least 35 pixels of dark background above it, the rightmost elbow and arm have at least 30 pixels of dark background before the right edge, and the orange ball stays completely visible. The intentional thigh crop at the bottom is fine. Keep the athlete visually large and the face recognizable. The figure should not overlap any text.\nKeep the existing text exactly: バスケまとめ / 報道まとめ / 河村勇輝 / 次の進路は？ / Gリーグか、日本復帰か / 2026.10.16時点｜所属は未発表 / イラスト（AI生成） / イメージ.\nKeep the entire landscape approximately 16:9 image and all labels legible. No team logos, sponsor text, league logos, photos, new wording, new numbers or invented game scenes.",
+    "generator": "Built-in image_gen.imagegen only. One initial generation and one framing correction; final corrected image selected. No image API, CLI generation, new paid service, git operation, publication, external delivery, or thumbnail_queue.py ready.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T17:06:15.164152+00:00",
+  "publication_approved": false
+}

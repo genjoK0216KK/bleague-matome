@@ -1,0 +1,128 @@
+{
+  "id": "f7b3cb9c7758cf587bd3",
+  "article_path": "article-daily-20261015.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261015.html",
+  "source_commit": "",
+  "source_blob_sha": "45399400ddfd6ba0895e74142c10e8ccac558d94",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a09efe8751d246e2fd7609763903b7fd789db6f2da31cbd94694eefe08561486",
+  "last_observed_blob_sha": "45399400ddfd6ba0895e74142c10e8ccac558d94",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f7b3cb9c7758cf587bd3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f7b3cb9c7758cf587bd3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:54.253864+00:00",
+  "creation_event_id": "acb5ee0860e6554d6a25",
+  "event_blob_sha": "45399400ddfd6ba0895e74142c10e8ccac558d94",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f7b3cb9c7758cf587bd3/thumbnail.png",
+  "image_sha256": "2b8a31a16c3133b80926f6b1c3c2e369a4dce939a804ded5920af1277050b88a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "45399400ddfd6ba0895e74142c10e8ccac558d94",
+    "text_lines": [
+      "バスケまとめ",
+      "2025-26シーズン決算",
+      "Bリーグ全体の営業収入",
+      "初の",
+      "1,000億円超",
+      "B1〜B3クラブ＋リーグの合計",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f7b3cb9c7758cf587bd3/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261015.html",
+        "role": "本文の根拠。Git blob形式のSHA-1を保存直前に再計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f7b3cb9c7758cf587bd3/source.txt",
+        "role": "本文の根拠。2025-26シーズン、B1〜B3クラブとリーグの合計営業収入1,013億円、初の1,000億円超。クラブ単独904億円とは区別。"
+      },
+      {
+        "type": "qualifier_review",
+        "role": "原稿のクラブ別順位・金額の報道一致範囲、アリーナ収入内訳未確認の留保を確認。画像はリーグ全体の合計だけを扱い、クラブ別金額や因果関係、内訳は記載しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで実見。黒×ライム、太い日本語文字、手描きインク・ブラシの作風だけ参照。旧選手・旧数値は不使用。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールを確認。人物選定と注記は最新の本人指定を優先。白地A参照は指定場所に存在せず、実在する黒×ライムB参照を採用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ディー・ジェイ・ホグ",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく、決算が主題。本文に登場するチームの現役選手から選ぶ規則に従った。",
+        "selection_method": "secrets.choice: 本文に登場するアルバルク東京の公式選手一覧に掲載された実在選手12人から1人（ロボットCUE7は除外）",
+        "candidate_pool": [
+          "ディー・ジェイ・ホグ",
+          "大倉颯太",
+          "テーブス海",
+          "中村浩陸",
+          "安藤周人",
+          "ザック・バランスキー",
+          "キヨンテ・ジョンソン",
+          "飯田遼",
+          "平岩玄",
+          "ライアン・ロシター",
+          "ラクラン・オルブリッチ",
+          "小酒部泰暉"
+        ],
+        "sources": [
+          {
+            "url": "https://www.alvark-tokyo.jp/team/players/",
+            "role": "公式の現役選手一覧と抽選候補確認。本文情報の補強には使用しない。"
+          },
+          {
+            "url": "https://www.alvark-tokyo.jp/player_lp/dj_hogg/",
+            "role": "公式選手プロフィール。現在の所属と容姿参照。"
+          },
+          {
+            "url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441913/files/user/_/player_lp/2026-27/dj_hogg/images/kv_sp.jpg",
+            "role": "公式肖像写真をダウンロードしview_imageで容姿を実見。修正時に顔の参照専用として使用。画像内に写真・ロゴ・スポンサー文字の貼り付けなし。"
+          },
+          {
+            "url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441913/files/user/_/player_lp/2026-27/dj_hogg/images/bg_section_01_pc.jpg",
+            "role": "公式のプレー写真をview_imageで実見し、体格と髪・ひげを確認。場面は再現しない。"
+          }
+        ],
+        "appearance_observed": "短く細かい濃茶の巻き髪、短いサイド、額が見える生え際、太い眉、濃い目、縦長寄りの顔、鼻筋、口ひげと顎に沿う短いひげ、長身の体格。",
+        "image_treatment": "ドライブ中に両手でボールを保持するイメージの手描きイラスト。氏名・背番号・成績・出場・活躍の記載なし。特定の試合場面の再現ではない。",
+        "visual_qa": "最終画像を公式写真と比較し、短い巻き髪、眉、鼻、輪郭、ひげを確認。1回の修正で髪の高さと頭上余白を調整。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly one finished Japanese basketball news thumbnail, landscape 16:9, ideally 1792x1024 or 1920x1080, PNG, width above 1000 px.\nApproved visual direction: editorial hand-drawn ink and energetic dry-brush illustration, deep black #151A18, acid lime #CCF43B, warm off-white, small orange basketball accent. Bold Japanese typography, few elements, powerful clear hierarchy, sharp readable text. Match the spirit of the black/lime ink-brush reference seen in this conversation, but make a new composition. Do NOT copy its athlete, name, date, points or score.\nComposition: LEFT 40 percent an athletic basketball player moving dynamically diagonally forward in a low driving step, gathering an orange basketball securely with both hands near his waist. Face in three-quarter view, clearly readable, gaze forward/up toward the right. Body and ball stay inside frame; lower legs may disappear into a deliberate brush fade above the footer. RIGHT 60 percent is reserved for large clean typography; no overlap between text and player. Diagonal lime brush strokes behind the athlete, minimal background.\nSubject is the real current Alvark Tokyo player D.J. Hogg / ディー・ジェイ・ホグ, NOT an invented player. We visually inspected his official 2026-27 profile portrait at https://www.alvark-tokyo.jp/player_lp/dj_hogg/ and its kv_sp.jpg: light-medium warm skin, short dark-brown tightly curly hair with closely cut sides and a subtly recessed/rounded hairline, thick dark eyebrows, deep brown eyes, longish oval face, straight defined nose, dark moustache connected to neatly trimmed short beard along the jaw and chin, pronounced jaw, very tall broad-shouldered athletic build. Preserve these recognizable features in expressive hand-drawn ink and ivory/lime shading, face well lit rather than blacked out. Plain sleeveless charcoal basketball uniform, restrained off-white highlights and thin dark red trim. No logos, sponsor words, brand marks, team marks, jersey number or player name anywhere.\nThis is an imagined generic play pose, NOT a reconstruction of an actual game, scoring event, victory or performance. The player was selected randomly from a team named in the article, so the text must NOT attribute revenue, statistics, an appearance or an achievement to him.\nArticle-content source is only the supplied fixed manuscript: 2025-26 season B1-B3 club plus league operating revenue first exceeds 1000 oku yen, reaching 1013 oku yen. Do not make any other factual claims. Do not depict money, trophies, stock charts, spectators, other athletes, mascots, logos, official photos or a photograph-like face.\nRender ONLY these exact Japanese text lines, with the hierarchy below:\nSmall top header: 「バスケまとめ」\nSmall contextual line: 「2025-26シーズン決算」\nMedium headline: 「Bリーグ全体の営業収入」\nLarge lead-in: 「初の」\nDominant largest headline: 「1,000億円超」\nSmaller but legible scope qualifier under headline: 「B1〜B3クラブ＋リーグの合計」\nClearly readable bottom footer, on clean dark strip: 「イラスト（AI生成）｜イメージ」\nDo not print the Japanese quotation marks. Ensure no missing/extra glyphs and preserve the comma in 1,000. A strong heavy Japanese gothic type treatment for the headline, lime for the dominant numeric headline, off-white for most other text. Keep all text at least 60 px away from edges and footer fully readable. The scope qualifier must clearly associate the financial number with combined clubs and league, never with the player. Anatomically correct hands and two arms, natural fingers gripping the ball. Fully illustrated editorial poster, no photorealism, no official photo pasted into artwork.\n\nONE PERMITTED REVISION\nEdit image 1 (the generated 16:9 Japanese basketball revenue thumbnail). Image 2 is the official D.J. Hogg portrait and is ONLY a facial likeness reference; do not paste its pixels, photograph, text, logos or sponsor marks into the illustration.\nMake just one focused correction: bring the illustrated athlete's head/facial likeness closer to D.J. Hogg in image 2. His hair is SHORT low tightly curled dark-brown hair, not a high curly puff or high-top; reduce crown hair height by about 50%, with closely cropped sides, natural rounded slightly recessed hairline, more visible forehead. Keep the thick eyebrows, dark brown eyes, straight nose, neatly trimmed connected moustache and short beard. Match the face shape and restrained short beard in the portrait. Continue rendering everything as hand-drawn ink/brush art, NOT photorealism.\nLeave a clear small dark margin above the complete hair silhouette (about 30px at this resolution) by reducing hair height and slightly moving the head downward if needed. Keep the head anatomically attached to the body. Do not change the rest of the composition, driving/gathering pose, ball, hands, clothing, palette, layout or the exact Japanese text. Keep the player an illustration of real D.J. Hogg, not another or generic player.\nPreserve every existing text line exactly: バスケまとめ / 2025-26シーズン決算 / Bリーグ全体の営業収入 / 初の / 1,000億円超 / B1〜B3クラブ＋リーグの合計 / イラスト（AI生成）｜イメージ\nNo player name, no jersey number, no player statistics, no official photos, no logos. Same landscape approx16:9 PNG with width greater than1000px.\n",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a25bbe-1174-70f0-bec1-8d04a5601ce7/exec-a389ec3e-06d9-4f51-bb13-af117ee7ae24.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "final_sha256": "2b8a31a16c3133b80926f6b1c3c2e369a4dce939a804ded5920af1277050b88a",
+      "qa_method": "最終画像を実見。全文字と数値、対象シーズン、合計対象、人物の顔の特徴、両手とボール、頭上余白、文字の見切れなし、AIとイメージ表記を確認。左腕・脚の画面端は動きのある構図のトリミング。顔・両手・ボール・全文字は確認可能。",
+      "publication": "not_performed",
+      "queue_ready": "not_run"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T17:02:42.837519+00:00",
+  "publication_approved": false
+}

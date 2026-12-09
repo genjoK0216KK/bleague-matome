@@ -1,0 +1,97 @@
+{
+  "id": "b05630a7b2799485b0c9",
+  "article_path": "article-games-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "807e4c36fc2405507fed973c59c158d0b2d01f20",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "764b5d3f14a00a9b7023652d364e43f99cf9508585cc64822893e9bda6bac8e5",
+  "last_observed_blob_sha": "807e4c36fc2405507fed973c59c158d0b2d01f20",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:52.481728+00:00",
+  "creation_event_id": "abfc77d7fab1967afba4",
+  "event_blob_sha": "807e4c36fc2405507fed973c59c158d0b2d01f20",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b05630a7b2799485b0c9/thumbnail.png",
+  "image_sha256": "c5abcce86abcd25628d0a22cf277e4603a543bdd1d9bb917596372fdefa7d5ee",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "807e4c36fc2405507fed973c59c158d0b2d01f20",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.09｜B.ONE",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-games-20261209.html",
+        "verified_blob_sha": "807e4c36fc2405507fed973c59c158d0b2d01f20"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "used_facts": [
+          "試合日2026.12.09",
+          "B.ONEの試合結果",
+          "当日の公式EFF・ポジション別TOP3"
+        ],
+        "qualifiers_reviewed": "当日TOP3は全試合の公式記録確定後、出場時間のある選手の公式EFFによるリーグ別・ポジション別集計。兼任ポジションは各部門対象。ポジションは公式登録で当日の起用を断定しない。今季平均や予想ではない。画像では個人の順位・成績、最高の手札やカードの点を記載していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "目視確認した承認済みスタイル参照のみ。選手・氏名・日付・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ウィリアム・アルティノ",
+        "selection": "ランダム",
+        "selection_reason": "複数選手を表形式で扱う日次結果記事で、本文の主役を1人に絞れないため。固定原稿の当日EFF TOP3表に名前がある重複除外13選手からPython secrets.choiceで1人を抽選。",
+        "selection_evidence": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/selection.json",
+        "official_profile_url": "https://r-zephyr.com/team/players/detail/id=22492?PlayerID=51000691",
+        "official_roster_url": "https://r-zephyr.com/team/players/",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120923/files/user/roster/753/2026-27/51000691_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/artino-official-reference.jpg",
+        "reference_viewed": true,
+        "observed_features": "短いダークブラウンの刈り込み、長めの四角い輪郭、濃い眉、青灰色の目、通った鼻、口ひげとつながった濃いあごひげ、明るい肌、長身で肩幅のある体格。",
+        "likeness_review": "生成画像を公式写真と照合し、短髪・眉・目鼻・輪郭・濃いひげの特徴を維持していることを目視確認。写真の貼り付けはなく、手描きインク調。",
+        "depiction": "両手でボールを確保して体をひねる一般的なプレーのイメージ。実際の試合の特定場面の再現ではない。選手名・背番号・個人成績・出場や活躍の記載なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1920x1080 pixels (at least 1000 pixels wide). It must be a flat finished image, not a mockup.\n\nDesign reference: the approved black/lime ink-and-brush thumbnail viewed in this conversation (B-culver-black-lime-v3.png) is a STYLE reference only. Match its bold readable Japanese typography, charcoal black #151A18 background, electric lime #CCF43B brush strokes, off-white text, rough hand-painted ink hatching and few strong elements. Do not copy that sample's player, name, statistics, score, date, uniform, or composition.\n\nSubject identity reference: the official roster portrait of William Artino / ウィリアム・アルティノ viewed in this conversation, from https://r-zephyr.com/team/players/detail/id=22492?PlayerID=51000691 and its official photo https://bleague.bl.kuroco-img.app/v=2026120923/files/user/roster/753/2026-27/51000691_01.jpg .\nDepict THIS real basketball player as a recognizable hand-drawn illustration. Observed facial features to preserve: very short dark-brown buzz cut close to scalp, slightly receding temples, long rectangular face, broad angular jaw, full dense dark beard connected to moustache, thick straight dark eyebrows, light blue-gray eyes, straight prominent nose, fair skin, very tall strong broad-shouldered build. Do not depict the player in the style reference. Do not paste the official photograph; no photographic rendering.\n\nComposition: player dominates LEFT 48% of frame, from thighs to head, torso twisting diagonally after gathering a rebound, both hands firmly holding a single orange basketball near his upper chest, elbows spaced naturally. Face in clear three-quarter view, open and legible, not obscured by ball or shadows. This is a generic basketball action IMAGINATION, not a reconstruction of any actual game or a claimed moment from this article. Plain sleeveless basketball uniform in dark ink and ivory with restrained blue accents, absolutely no lettering, number, logos, emblems or sponsors. No other players. Both hands and basketball entirely within frame; anatomically coherent shoulders, elbows and fingers. Only lower legs may naturally extend beyond the bottom crop. Lime diagonal brush energy behind figure, minimal background, no crowd, no arena photograph, no scoreboard.\nRIGHT 49% contains editorial typography, sufficient clear negative space, no illustration overlapping text. Keep at least 5% safe margins. The large headline is off-white; 当日のEFF is lime. All exact Japanese typography must be crisp, intentional and professionally typeset; the ink texture should never destroy character shapes. The smallest required label must remain readable.\n\nText (verbatim, these are the ONLY words allowed):\nSmall masthead: 「バスケまとめ」\nDate/scope: 「2026.12.09｜B.ONE」\nLargest headline: 「試合結果」\nSecond headline: 「当日のEFF」\nSupporting line directly beneath it: 「ポジション別TOP3」\nBottom clear footer: 「イラスト（AI生成）」 and 「イメージ」\n\nArticle grounding: the fixed manuscript says 12/09 match results and daily official EFF rankings by position for B.ONE. This multi-player daily recap has no unique single star; Artino was randomly chosen from named players. Do NOT put his name, individual performance, statistics, number, participation claim or achievement in the image. No scores, no superlatives, no claim this action occurred on this date. This footer must say exactly イメージ, not 成績をもとにしたイメージ.\nAvoid: photorealism, photographic cutouts, team logos, league logos, sponsor marks, jersey text, extra captions, watermarks, fictional player identity, tiny crowded tables, excessive decoration, misspelled Japanese, clipped text, extra fingers, duplicate limbs.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "api_or_cli": false,
+      "original_output": "/Users/genjo/.codex/generated_images/01a25bb6-349f-7593-abd4-e7d4b004aa2c/exec-b1e0902b-ebaa-483e-ba61-a79ac14c04c6.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b05630a7b2799485b0c9/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "qa_method": "内蔵生成結果の画像表示およびview_imageで目視検品。文字・数値・留保・容姿・顔やボールの見切れ・手の形・ロゴなし・AI表記を確認。画像の加工なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T16:53:02.607403+00:00",
+  "publication_approved": false
+}
