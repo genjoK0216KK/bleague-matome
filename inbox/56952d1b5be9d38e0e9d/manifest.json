@@ -1,0 +1,79 @@
+{
+  "id": "56952d1b5be9d38e0e9d",
+  "article_path": "article-games-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "475ca5123e94c03bd9f3619e9100158a63839dcb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5153110afdd2fa10826d7d2eb5738d69ca3780c151bee34d5fda057bfdcfd5b7",
+  "last_observed_blob_sha": "475ca5123e94c03bd9f3619e9100158a63839dcb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/56952d1b5be9d38e0e9d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/56952d1b5be9d38e0e9d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T10:09:47.365662+00:00",
+  "creation_event_id": "1b47647e9b2dbb4a6e54",
+  "event_blob_sha": "475ca5123e94c03bd9f3619e9100158a63839dcb",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/56952d1b5be9d38e0e9d/thumbnail.png",
+  "image_sha256": "aab35eb840a01253fd850f5e489dd6f4085c1cc8d8500d322d56695b71945d41",
+  "width": 1659,
+  "height": 948,
+  "brief": {
+    "source_blob_sha": "475ca5123e94c03bd9f3619e9100158a63839dcb",
+    "text_lines": [
+      "バスケまとめ",
+      "12/09 試合結果",
+      "公式記録の",
+      "確定待ち",
+      "2026.12.09 19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/56952d1b5be9d38e0e9d/source.html",
+        "role": "固定版の本文根拠。見出し・試合日・2026-12-09 19:05 JST時点で公式記録未確定という留保と登場選手を確認。HTMLのblob SHAを指定値と照合。",
+        "article_url": "https://basuke-matome.jp/article-games-20261209.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/56952d1b5be9d38e0e9d/source.txt",
+        "role": "固定版の文章根拠。HTMLと照合。当日の実績未確定と今季平均EFFの区別を確認。外部の試合情報や成績は画像の根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ユージーン・フェルプス",
+        "romanized_name": "Eugene Phelps",
+        "selection": "ランダム",
+        "selection_method": "本文では複数選手が同等に掲載され主役を絞れないため、本文に名前のある10選手からPython secrets.choiceで等確率に1名を選択。抽選結果はselection.jsonに保存。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=27051",
+        "official_photo_url": "https://www.bleague.jp/files/user/roster/719/2026-27/27051_03.png",
+        "reference_scope": "公式資料は容姿確認にのみ使用。写真の貼り込みはなし。",
+        "observed_features": "短い黒い縮れ毛、広い輪郭、太い眉、やや奥まった目、丸く幅のある鼻、口ひげにつながる濃く厚い黒ひげ、厚い肩と腕、両腕のタトゥー。公式写真と完成画像を目視して特徴の対応を確認。",
+        "depiction": "無地のユニフォームでボールを両手に持って切り込むイラスト。特定試合の実際の場面を再現したものではない。",
+        "text_policy": "氏名・所属・成績・出場・活躍は画像内に記載せず、『イラスト（AI生成）』『イメージ』を明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 1792 x 1024 pixels, approximately 16:9, PNG, opaque background. This is a new original hand-drawn illustration for バスケまとめ, not a photograph.\nArt direction: match the approved black-and-lime sports editorial style previously inspected: almost-black #151A18, vivid lime #CCF43B, ivory typography, bold hand-inked cross-hatching and dry-brush strokes, energetic yet sparse, high contrast. Do NOT reuse any player name, score, date, portrait or statistics from the style sample.\nSubject: exactly one REAL basketball player, Eugene Phelps (ユージーン・フェルプス), drawn recognizably from the official B.LEAGUE profile photograph that was inspected. Appearance: tall, heavily built muscular Black adult man with broad shoulders and powerful upper arms; medium-brown skin translated into ivory/black ink shading; short tightly curled black hair, slightly higher temples, broad oval face, thick straight eyebrows, slightly hooded eyes, broad rounded nose, very full dense rounded black beard connected to a thick moustache, strong cheeks. Preserve the distinctive full beard and short afro. Subtle tattoo-like dark ink patterns on both arms are consistent with the reference. Do not substitute a generic thin player or a clean-shaven face.\nComposition: left 56% is clean typography, right 44% is a dynamic three-quarter view of Phelps powering diagonally forward with a bent-knee drive, gripping ONE orange basketball at chest-to-waist height with BOTH hands, torso turning and face visible. Three-quarter figure cropped deliberately around mid-thigh is fine; head, ball, both hands and elbows all fully inside canvas with safe margins. Plausible anatomy, each hand anatomically natural, no extra fingers or limbs. Plain ivory sleeveless jersey and dark shorts, unbranded, no lettering, no number, no team logos, no sponsor marks. Lime diagonal dry brush behind him adds motion. No other people, no crowd, no scoreboard, no arena details, no photorealism, no cut-and-pasted photographic material.\nTypography: very bold perfectly readable Japanese Gothic type with subtle brush texture, preserve text exactly, high contrast, strong editorial hierarchy, 70 px minimum safe padding. The main qualifier 確定待ち is the most visually prominent, in vivid lime; it must not be lost or placed in tiny text. Player must never overlap text.\nText to render, ONLY these exact lines, no other words:\n「バスケまとめ」 small top-left\n「12/09 試合結果」 large ivory line beneath\n「公式記録の」 large ivory\n「確定待ち」 largest lime headline\n「2026.12.09 19:05 JST時点」 smaller but legible below main headline\n「イラスト（AI生成）」 clearly readable footer at bottom left\n「イメージ」 clearly readable beside the AI label.\nEditorial constraints: the fixed article states ALL games' official records were awaiting confirmation as of 2026-12-09 19:05 JST. Do not imply final results, player participation, player success or a specific actual play. Phelps was chosen randomly from equally featured players named in that fixed article; do not display his name, team, statistics, or claims of appearance or performance. This is a conceptual play illustration. No league/team logos or official photos in the output. Make a polished compelling restrained thumbnail with few elements.\n\nSINGLE CORRECTION PROMPT:\nEdit this generated thumbnail with exactly one targeted layout correction. Keep the same landscape aspect ratio and resolution, ALL existing Japanese text, numbers, date, spelling, exact line arrangement, typography, black-and-lime colors, orange basketball, recognizable real Eugene Phelps appearance, full black beard, short curly hair, original hand-drawn ink-and-brush illustration style. Change ONLY the scale/framing of the illustrated basketball player and the ball held in his hands: shrink the entire player-and-ball group by about 10% around an anchor at the bottom center of that group, so there is at least 50 pixels of dark/brush background above his hair and at least 55 pixels of background between his RIGHTMOST ELBOW and the right canvas edge. Preserve the driving pose and face, and keep both hands and all fingers anatomically coherent. The lower thighs may remain intentionally cropped by the bottom edge. Keep all text untouched, and do not let the figure overlap the typography. Do not add any text, names, statistics, logos, sponsors, photos or extra people. Existing text must remain exactly: バスケまとめ / 12/09 試合結果 / 公式記録の / 確定待ち / 2026.12.09 19:05 JST時点 / イラスト（AI生成） / イメージ. The illustration is conceptual, not a reconstruction of a specific game.",
+    "generator": {
+      "tool": "image_gen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a25a47-dac5-7472-a1e1-6f8918ea91c4/exec-14b17002-e59d-447b-9ada-3c9ff12e77e0.png",
+      "final_format": "PNG",
+      "width": 1659,
+      "height": 948,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "qa_method": "初回と修正後の画像を実際に目視。文字・日付・時刻、未確定の留保、公式写真に対応する人物の特徴、頭と肘の余白、両手の形、文字の見切れ、ロゴがないこと、AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T10:14:11.415605+00:00",
+  "publication_approved": false
+}

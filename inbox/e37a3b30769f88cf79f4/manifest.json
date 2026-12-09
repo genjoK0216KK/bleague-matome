@@ -1,0 +1,122 @@
+{
+  "id": "e37a3b30769f88cf79f4",
+  "article_path": "article-results-one-next-20261209.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261209.html",
+  "source_commit": "",
+  "source_blob_sha": "bf79e8f2c9ba8229c96480b811fcafef772a5222",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5153110afdd2fa10826d7d2eb5738d69ca3780c151bee34d5fda057bfdcfd5b7",
+  "last_observed_blob_sha": "bf79e8f2c9ba8229c96480b811fcafef772a5222",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e37a3b30769f88cf79f4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e37a3b30769f88cf79f4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T10:09:47.928100+00:00",
+  "creation_event_id": "570b216cef6d46241aa8",
+  "event_blob_sha": "bf79e8f2c9ba8229c96480b811fcafef772a5222",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e37a3b30769f88cf79f4/thumbnail.png",
+  "image_sha256": "d465c45a26d2d314d711b9893d7f2633fbabd8631ac1f5669d00fd7c007b609f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "bf79e8f2c9ba8229c96480b811fcafef772a5222",
+    "text_lines": [
+      "バスケまとめ",
+      "12/09 試合結果",
+      "公式記録",
+      "確定待ち",
+      "B.ONE",
+      "2026.12.09 19:05 JST時点",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e37a3b30769f88cf79f4/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261209.html",
+        "use": "本文の根拠。固定版の見出し、日付、B.ONE、公式記録の確定待ち、試合状態の基準時刻19:05 JST。Gitコマンドを使わずblob SHAを計算して指定値と一致確認。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e37a3b30769f88cf79f4/source.txt",
+        "use": "本文の根拠。固定HTMLと照合。当日の成績は未確定。今季平均の表と当日成績を混同せず、選手名・成績・出場の断定を画像に記載しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒×ライム、手描きインク、太い日本語、少ない要素。人物名・数値・ポーズは流用しない。"
+      },
+      {
+        "type": "procedure",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。最新依頼の実在選手必須、ランダム選出時の注記、ready禁止、外部送信禁止を優先。"
+      },
+      {
+        "type": "workflow_context",
+        "url": "https://app.notion.com/p/3fea07aafd1281bba76cd2e781ec5953",
+        "use": "案件の文脈のみ参照。記事本文や選手成績の根拠に使用せず。"
+      },
+      {
+        "type": "official_appearance",
+        "url": "https://www.koshigaya-alphas.com/team/players/detail/id=47607?PlayerID=51000280",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120817/files/user/roster/745/2026-27/51000280_01.jpg",
+        "use": "公式プロフィール写真を取得してview_imageで容姿を確認。容姿参照のみ。公式写真を貼り込まず、ロゴ、背番号、スポンサー文字を描かない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンソニー・クレモンズ",
+        "romanized_name": "Anthony Clemmons",
+        "selection": "ランダム",
+        "selection_reason": "記事の中心は複数試合の公式記録確定待ちで、単独の主役選手を絞れないため、本文に名前が出ている10選手から1人を選出。",
+        "selection_method": "Python random.Random('e37a3b30769f88cf79f4').choice(names)。namesは固定本文のベスト5、サブ5の掲載順。",
+        "selection_pool": [
+          "レイナルド・ガルシア",
+          "トレイ・ボイド",
+          "タッカー・ヘイモンド",
+          "ユージーン・フェルプス",
+          "ジョーダン・フェイゾン",
+          "アンソニー・クレモンズ",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジョーダン・ハミルトン",
+          "ケビン・ラーセン",
+          "グレゴリー・エチェニケ"
+        ],
+        "official_profile": "https://www.koshigaya-alphas.com/team/players/detail/id=47607?PlayerID=51000280",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026120817/files/user/roster/745/2026-27/51000280_01.jpg",
+        "visually_checked_features": "頭皮に沿って後方へ編んだ細いコーンロウと短い側頭部、縦長の輪郭、高い額、深い目元、太い眉、幅のある鼻、厚い唇、口ひげと顎下が長めの濃いひげ、がっしりした体格。",
+        "depiction": "左側に低いドリブル姿の手描きイラスト。架空の選手ではない。特定の実際の試合場面の再現ではなく、当日出場や活躍を示さない。選手名、成績、背番号は表示しない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1920x1080 or comparable resolution over 1000 px. It must look like an energetic hand-drawn ink / dry-brush editorial poster, never a photograph or photo collage.\n\nCONTENT BASIS (fixed manuscript only): article title is 「12/09 試合結果（公式記録の確定待ち）」. B.ONE official records are still unconfirmed as of 2026-12-09 19:05 JST. No final scores or actual individual game achievements are established. Do not invent any game result, stat, opponent, appearance or actual play.\n\nREAL PERSON: illustrate Anthony Clemmons, randomly selected from the article's 10 named players, as a nonliteral basketball image. His name must NOT appear anywhere. His appearance was visually checked in his official Koshigaya Alphas roster portrait: https://www.koshigaya-alphas.com/team/players/detail/id=47607?PlayerID=51000280 and its photo https://bleague.bl.kuroco-img.app/v=2026120817/files/user/roster/745/2026-27/51000280_01.jpg .\nObserved likeness: adult male with dark brown skin; compact, athletic strong guard build; elongated oval/rectangular face, high forehead; very close-to-scalp slim cornrow braids swept backwards in parallel rows with clearly visible scalp partings, very short/faded sides; dark deep-set eyes, fairly straight strong eyebrows; broad straight nose; full lips; connected neat moustache and a dense full black beard, close along cheeks with fuller tapered length below the chin. Preserve these recognisable traits in hand-inked illustration. Do not depict a generic short-afro player or a fictional athlete. No other human figures.\n\nSTYLE: approved visual language is charcoal black #151A18, electric lime #CCF43B and warm ivory. Bold Japanese headline, expressive black ink outlines, coarse crosshatching, dry brush speed strokes, a few lime paint streaks; restrained and sophisticated, few elements. Strong contrast at thumbnail size. Illustration fully drawn, no pasted official photograph and no photographic skin texture.\n\nCOMPOSITION: player occupies the LEFT 42%, heading occupies the RIGHT 54% with safe 5% margins. Show Clemmons in a dynamic forward-leaning low dribble, knees bent, head up looking towards the right, basketball under one hand. Three-quarter view that keeps face, hair and beard clearly visible. Orange basketball is a handheld/dribbling prop. Show two anatomically coherent arms and normal natural hands/fingers, no duplicated limbs. Generic ivory sleeveless basketball uniform with charcoal shadow and a very small lime trim. Completely plain uniform with NO lettering, NO number, NO team logo, NO sponsor, NO league logo, NO brand mark. The figure may intentionally crop at lower thigh near the bottom margin, while face, head, ball and hands stay fully inside the canvas. A diagonal lime brush swash behind him suggests movement, not a literal match. Avoid court details, audience, scoreboard, winner celebration and basketball hoop.\n\nTYPOGRAPHY: clean very heavy Japanese Gothic, print-quality legible characters, no faux glyphs, with the main qualifier as large and visually prominent as the title. Right aligned block internally left-aligned. Exact visible text only, each item appears once:\nsmall top-right publication label: 「バスケまとめ」\nmedium date/title: 「12/09 試合結果」\nlarge white line: 「公式記録」\nlargest lime line: 「確定待ち」\nsmall plain white text: 「B.ONE」\nsupporting time line in clear ivory: 「2026.12.09 19:05 JST時点」\nbottom footer, clearly readable on a quiet black area with ample padding: 「イラスト（AI生成）／イメージ」\n\nNo additional text. No player names, no performance numbers, no individual achievement or appearance claims, no scores. Do not add text from any other reference. This is an illustrative image, not reconstruction of a real match. Keep the exact Japanese wording and retain the full qualifier and timestamp. Deliver only one finished design.\n\nSINGLE ALLOWED CORRECTION\nEdit this existing thumbnail only to correct framing and outer safe margins. Keep the exact same single real player Anthony Clemmons, his close cornrow braids, full tapered beard, recognisable face, dynamic low-dribble pose, hand-drawn ink style, black #151A18 / lime #CCF43B / ivory palette, plain unbranded numberless uniform, and every existing Japanese text character and date. Preserve the hierarchy, player on the left, headline on the right. Do not add any person or other content.\n\nThe initial version has the ball-side hand's outer little finger pressed against/cropped by the LEFT edge, and the ball is near the left and bottom edges. Pull the entire composition back about 9 percent and reframe it within an expanded charcoal background so there is comfortable 4-5 percent outer safe padding. Entire head, both hands including ALL fingertips, and the ENTIRE basketball MUST be completely inside the canvas with at least 40 px breathing space at the left and bottom. Keep the full headline and footer fully inside with ample margins as well. Cropping at the lower thigh of the player is acceptable; cropping any hand, finger, ball or head is not. Keep hands anatomically natural, five fingers per hand. Do not duplicate fingers. Keep body, arms and ball connected coherently.\n\nOutput one finished PNG, approximately 16:9, width at least 1600 px. The exact visible text remains:\nバスケまとめ\n12/09 試合結果\n公式記録\n確定待ち\nB.ONE\n2026.12.09 19:05 JST時点\nイラスト（AI生成）／イメージ\n\nNo other text, no stats, no player names, no scores, no logos. This is an image, not a recreation of a real play.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "corrections": 1,
+      "api_or_cli": false,
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a25a4b-df37-79a0-a3ae-515a06b84c47/exec-6889b0c2-bba3-4e4a-ba67-77576b528dfb.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e37a3b30769f88cf79f4/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d465c45a26d2d314d711b9893d7f2633fbabd8631ac1f5669d00fd7c007b609f",
+      "correction_reason": "初回候補は画面左端で指の見切れ懸念があったため、構図に余白を追加。最終画像では頭、両手の全指、ボール全体が画面内。",
+      "qa_notes": {
+        "text_and_numbers": "最終画像を実際に見て7つの文字列を確認。12/09、2026.12.09、19:05 JST時点が固定原稿と一致。成績・スコア・選手名なし。",
+        "source_qualifiers": "『公式記録』『確定待ち』を大きく明記し、19:05 JST時点の留保とイメージ注記を保持。当日の成績・出場・勝敗の断定なし。",
+        "likeness_or_no_named_person": "実在のアンソニー・クレモンズを描写。公式写真のコーンロウ、輪郭、眉・目・鼻、濃いひげの特徴を最終画像と視覚比較。名前は文字として非掲載。",
+        "layout": "最終生成画像を実視。頭、両手、全指、ボールの見切れなし。左右各手は5本の自然な指、腕の接続も整合。文字と顔の干渉なし。下腿方向の意図的な人物トリミングのみ。黒×ライムの手描き調、ロゴ・写真貼り込みなし。",
+        "ai_label": "画面右下に『イラスト（AI生成）／イメージ』が読み取れることを実視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T10:17:50.666198+00:00",
+  "publication_approved": false
+}
