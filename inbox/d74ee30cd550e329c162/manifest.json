@@ -1,0 +1,108 @@
+{
+  "id": "d74ee30cd550e329c162",
+  "article_path": "article-daily-20261210.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261210.html",
+  "source_commit": "",
+  "source_blob_sha": "3af7d7df476d647d5a8390fcae554c3ce89773a2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "127cbd4a2fd125638b2f397c0b0bc9528d7c9c963253b8d51e34b15145466f67",
+  "last_observed_blob_sha": "3af7d7df476d647d5a8390fcae554c3ce89773a2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d74ee30cd550e329c162/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d74ee30cd550e329c162/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T23:17:53.457884+00:00",
+  "creation_event_id": "510dc46a9e118059ad8a",
+  "event_blob_sha": "3af7d7df476d647d5a8390fcae554c3ce89773a2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d74ee30cd550e329c162/thumbnail.png",
+  "image_sha256": "930184471074d953e111917b335d057c9c90fe7eba2ff874154d5ee5f7c11a26",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "3af7d7df476d647d5a8390fcae554c3ce89773a2",
+    "text_lines": [
+      "バスケまとめ",
+      "試合前予測",
+      "北海道",
+      "vs A東京",
+      "得点と守りを比較",
+      "12/12・13 2連戦",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_body_only",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261210.html"
+      },
+      {
+        "role": "article_body_only",
+        "path": "source.txt"
+      },
+      {
+        "role": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true
+      },
+      {
+        "role": "style_reference_unavailable_not_used",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "note": "指定場所にファイルがないため、確認できた黒×ライムの承認済み参照を使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "松崎裕樹",
+        "team": "レバンガ北海道",
+        "selection": "ランダム",
+        "selection_reason": "本文に個人名がないチーム比較記事。本文登場チームの公式現役選手一覧から作業IDをseedに1名ずつ疑似乱数で選択。",
+        "selection_method": "Python random.Random('d74ee30cd550e329c162'); Hokkaido 14名からchoice、次にAlvark Tokyoの人間の現役選手12名からchoice。",
+        "roster_url": "https://www.levanga.com/team/players/",
+        "reference_url": "https://www.levanga.com/team/players/detail/id=22502?PlayerID=51000227",
+        "photo_url": "https://bleague.bl.kuroco-img.app/v=2026121007/files/user/roster/702/2026-27/51000227_01.jpg",
+        "reference_viewed": true,
+        "appearance": "黒いセンターパート気味の髪、前髪のカーブ、ひげのない幅のある卵形の輪郭、やや厚いまぶた、太い眉、厚めの唇。",
+        "usage": "容姿と所属の参照のみ。公式写真を画像へ貼り付けない。名前・成績・出場・活躍は画像に記載しない。"
+      },
+      {
+        "name": "ラクラン・オルブリッチ",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_reason": "同上。ロボットCUE7を除外した公式現役選手一覧から選択。",
+        "roster_url": "https://www.alvark-tokyo.jp/team/players/",
+        "reference_url": "https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/",
+        "photo_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/kv_sp.jpg",
+        "reference_viewed": true,
+        "appearance": "茶色のセンターパートの波打つ髪、こめかみのカール、長めの角張った輪郭、太い眉、まっすぐ目立つ鼻、薄茶の口ひげとごく薄いあごのひげ。",
+        "usage": "容姿と所属の参照のみ。公式写真を画像へ貼り付けない。名前・成績・出場・活躍は画像に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one Japanese basketball article thumbnail, landscape 16:9, 1536×864 or larger, opaque PNG.\nCreate a polished, entirely hand-drawn ink-and-brush editorial sports illustration with bold Japanese typography. Follow the approved black-and-lime reference already shown: near-black #151A18 background, electric lime #CCF43B brush swashes, warm ivory typography, bold expressive black ink contours and halftone/crosshatch shading, sparse composition. No photorealism.\nArticle context, for the text only: Hokkaido versus Alvark Tokyo, December 12 and 13 two-game series, pregame prediction / independent analysis comparing team scoring and defense. It is NOT a result report.\nLayout: left 48% is a clean, high-contrast typography area. Right 52% shows TWO REAL players in one energetic imagined basketball matchup, three-quarter figures framed to the upper thighs. Do not copy any photo into the artwork. Keep both distinct faces large, visible, and recognizable. Keep all heads, hands, fingers and the ball inside the canvas with generous margins. Text must never cover faces/hands.\nSubject 1 in foreground: Hiroki Matsuzaki of Levanga Hokkaido, based on the official portrait shown. Japanese adult man, athletic broad build, clean-shaven oval-to-square face, broad jaw, slightly heavy-lidded dark eyes, straight substantial eyebrows, straight nose, full lips, short-to-medium black hair parted near the center into curved curtains with exposed forehead and a slightly longer forelock. Plain lime basketball jersey and shorts, absolutely no numbers, writing, emblems or sponsors. Leaning forward into a drive, one hand visibly controlling a single orange basketball at waist height, other arm bent naturally.\nSubject 2 at far right and slightly behind: Lachlan Olbrich of Alvark Tokyo, based on the official portrait shown. Taller athletic adult man, fair skin, brown eyes, thick eyebrows, prominent straight nose, longer angular face, wavy medium-length dark-brown center-parted hair curled around his temples, a distinctive light-brown moustache and only faint jaw stubble. Plain charcoal jersey and shorts with a small red edge trim, absolutely no numbers, writing, emblems or sponsors. Bending in a defensive stance toward Matsuzaki, with one arm raised in an anatomically clear open-hand contest, no body collisions. Do not make him clean-shaven. Faces must match these two real subjects, never invent a generic third player.\nThis action is a conceptual illustration only: do not claim it depicts an actual game, confirmed appearance, scoring play or decisive moment. No arena signage, scoreboard, real venue, photographic background, or logos.\nText (verbatim, only these strings; maintain crisp, correct Japanese):\ntop-left small: \"バスケまとめ\"\nsmall lime badge beneath it: \"試合前予測\"\nmain headline, two very large bold lines: \"北海道\" and \"vs A東京\"\nsupporting line below headline: \"得点と守りを比較\"\ndate strip: \"12/12・13 2連戦\"\nbottom-left readable disclosure, clear and separated from art: \"イラスト（AI生成）｜イメージ\"\nNo player names, personal statistics, jersey numbers, scores, extra headlines, or copied text/numbers from the style reference. The disclosure must be fully legible. No team logo, league logo, sponsor logo or watermark. Two anatomically sound real adult players only. The ball is only a player's prop. Deliver exactly one complete final thumbnail.\n\nRevision 1 (only correction performed):\nEdit this thumbnail with ONE targeted layout correction only: the brown-haired, moustached defender at the far right is too close to the top edge. Scale ONLY that defender down slightly, around 92%, anchoring his lower body in place, so the complete outline of his hair has at least 30 pixels of dark background above it and his raised hand remains fully visible. Preserve his face and identity as Lachlan Olbrich, moustache and hair, his pose, the brushwork and jersey. Keep the other player Hiroki Matsuzaki, the basketball, every Japanese text string, all type sizes and positions, disclosure, date, composition, palette, background and 16:9 canvas exactly unchanged. Do not add any text, names, numbers, logos or people. Keep it a hand-drawn illustration. Return exactly one PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 2,
+      "corrections": 1,
+      "status": "passed",
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "930184471074d953e111917b335d057c9c90fe7eba2ff874154d5ee5f7c11a26"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "最終生成画像を実見。北海道／vs A東京／得点と守りを比較／12/12・13 2連戦を固定HTML/TXTと照合。選手名・成績・出場・活躍の文字、試合スコア、参照画像由来の数値はない。",
+      "source_qualifiers": "試合前予測とイメージの明記を実見。試合結果や実際の対戦場面の再現とは表現していない。記事の要点・日付の根拠は固定原稿2ファイルのみ。",
+      "likeness_or_no_named_person": "公式写真と最終画像を目視比較。松崎裕樹の黒い分け目のある髪・ひげのない輪郭・目鼻、オルブリッチの茶色の波打つ髪・口ひげ・長めの輪郭を確認。実在2選手を描画。写真の貼付けや写真風表現はない。",
+      "layout": "修正1回で右側選手の頭上に余白を確保。両者の顔、見える手の形と指、ボール、見出しと注記を実見。文字や顔・手・ボールの見切れなし。胴体・脚の画端でのトリミングは意図した構図。チーム・リーグ・スポンサーのロゴなし。PNG 1672×941、約16:9。PNG全チャンクCRCと保存前後SHA-256一致を確認。",
+      "ai_label": "最終画像左下に「イラスト（AI生成）｜イメージ」が判読できることを実見。"
+    }
+  },
+  "prepared_at": "2026-12-09T23:21:43.652651+00:00",
+  "publication_approved": false
+}
