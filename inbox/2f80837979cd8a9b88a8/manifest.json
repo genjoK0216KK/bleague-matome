@@ -1,0 +1,60 @@
+{
+  "id": "2f80837979cd8a9b88a8",
+  "article_path": "article-daily-20261016.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261016.html",
+  "source_commit": "",
+  "source_blob_sha": "eecbda3266b6c33cdf7abbc0c0fe98be1d1727ed",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1faef5ff6fc148f503f329932b777fac8b3324df8fffb7bfc9b8a78a618cf8df",
+  "last_observed_blob_sha": "eecbda3266b6c33cdf7abbc0c0fe98be1d1727ed",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2f80837979cd8a9b88a8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2f80837979cd8a9b88a8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:55.424744+00:00",
+  "creation_event_id": "4059e9522d9cc800c0e8",
+  "event_blob_sha": "eecbda3266b6c33cdf7abbc0c0fe98be1d1727ed",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2f80837979cd8a9b88a8/thumbnail.png",
+  "image_sha256": "0e7f5a433c13ce337047c01901c9152d4ff061cb150a418fb0d1fc503a130070",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "eecbda3266b6c33cdf7abbc0c0fe98be1d1727ed",
+    "text_lines": [
+      "バスケまとめ",
+      "長崎ヴェルカ",
+      "EASL初陣は",
+      "黒星",
+      "長崎 83–98 釜山KCC",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2f80837979cd8a9b88a8/source.html",
+      "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2f80837979cd8a9b88a8/source.txt"
+    ],
+    "person_reference": [
+      {
+        "name": "馬場雄大",
+        "selection": "ランダム",
+        "selection_reason": "主役は長崎ヴェルカのチーム結果で、単独の主役選手を特定できないため。本文に名前が出る長崎の選手（馬場雄大、熊谷航）からPython random.SystemRandom().choiceで選択。",
+        "official_profile_url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577",
+        "official_portrait_url": "https://bleague.bl.kuroco-img.app/v=2026120921/files/user/roster/2488/2026-27/12577_01.jpg",
+        "reference_scope": "公式プロフィール写真を目視で参照し、髪型、輪郭、ひげのない顔、目鼻をイラストへ反映。公式写真の貼付・ユニフォームのロゴ・スポンサー文字は使用しない。",
+        "observed_features": "黒髪、短いサイドと横へ流す長めのトップ、細めの目、まっすぐな眉、縦長の輪郭と細くなる顎、ひげなし。",
+        "illustration_context": "ドリブルで前進するプレーのイメージ。実際の試合場面、出場、活躍を示すものではない。画像に選手名・個人成績は掲載していない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nCreate exactly ONE finished Japanese basketball news thumbnail as a PNG, landscape 16:9, 1536×864 pixels or larger. This is a new illustration, not a photo or a photo collage.\n\nSTYLE REFERENCE: the approved black/lime thumbnail already inspected in this conversation (B-culver-black-lime-v3.png). Use its visual language only: charcoal black #151A18, vivid lime #CCF43B, off-white, bold Japanese headline, expressive hand-drawn ink and dry-brush strokes, energetic but few elements. Do not carry over its player, headline, date or statistics.\n\nSUBJECT: exactly one REAL player, Yudai Baba (馬場雄大), selected randomly from the Nagasaki players named in the article. Render recognizable stylized likeness based on the official Nagasaki Velca roster portrait inspected in this conversation. Features: straight dark hair, short at sides with medium voluminous top swept to his right and a slightly off-center part; no headband; clean shaven, narrow eyes with straight brows, high cheekbones, relatively long oval face and tapered jaw, straight nose, distinct medium-full lips, tall lean muscular build. Keep the face detailed enough to identify him in an ink drawing; do not create a generic or fictional athlete. The official photograph is appearance reference ONLY: do not paste it, reproduce its jersey branding, or replicate its static portrait pose.\n\nCOMPOSITION: fresh dynamic composition with the athlete on the LEFT 42% of the canvas, in a low forward-driving basketball dribble with bent knees and a three-quarter upper-body view. Face turned enough toward viewer that facial features remain readable, focused expression. His right hand naturally guiding an orange basketball near waist/thigh level, left arm bent naturally for balance. Show anatomically credible hands, arms, shoulders and ball interaction; only two arms and two hands. Figure from head through bent upper legs, with deliberate lower-leg crop only at bottom. Keep face, hands and ball inside the canvas. Plain dark sleeveless uniform with off-white ink highlights and subtle blue tones, no name, no numbers, no logos, no sponsor text. Hand-drawn brush illustration, not photographic. Abstract lime brush streaks behind him express movement; no other people, no identifiable arena or recreated game scene.\n\nTEXT DESIGN: right half has clean black negative space with huge compact Japanese type. Clear visual hierarchy, all text readable, generous margins (5% safe area). The publication label small at top-right. Headline is strongest element: team name in off-white, next line white, and 黒星 in large lime. Under the headline, a simple clean team-score strip, fully unambiguous about score order. Do not imply a personal performance. Use ONLY the following exact text, each listed line appears once:\n「バスケまとめ」\n「長崎ヴェルカ」\n「EASL初陣は」\n「黒星」\n「長崎 83–98 釜山KCC」\n「イラスト（AI生成）」\n「イメージ」\n\nFooter labels must both be clearly readable at bottom on solid black with padding, not obscured by player or brushwork. Text rendering must be exact, no extra words, dates, badges, letters or watermarks. Do not render the player's name anywhere.\n\nSOURCE SCOPE: article fixed source says Nagasaki Velca lost its EASL debut to Busan KCC 83–98. The illustration is a conceptual play image, not a reconstruction of any actual play or evidence that this player appeared or performed in that game. Individual stats unconfirmed. Do not add individual points, assists, participation, victory gesture, buzzer-beater, tournament logo, team logo, sponsor logo, league logo, official photograph or photorealism. Do not include the article's 62 points since that belongs to an unnamed opponent duo, not this illustrated player.\n\n--- 実施した唯一の修正プロンプト ---\nEdit the existing generated thumbnail. Make ONE targeted correction: improve the safe margins so no head, elbow, hand or ball is cut off.\n\nPreserve the exact same single real athlete Yudai Baba, recognizable face, dynamic forward dribble, drawing style, colors, all Japanese wording, score order, footer and overall left-athlete/right-headline layout. The official portrait already viewed is an appearance reference only.\n\nScale the entire player and basketball down about 12% and reposition them slightly right and down. Leave at least 4% canvas margin above ALL of the hair and to the LEFT of the player's elbow and the ball, while preserving the dynamic pose. All five fingers per hand, the hands themselves, the elbow, hair and basketball must be visible, with no extra limbs. Lower legs may be deliberately cropped at the bottom. Keep the athlete's clean-shaven face, narrow eyes, straight eyebrows, long oval face and side-swept short dark hair. No logos, no numbers or jersey letters.\n\nGive the right text group 4% margin from the right edge. Preserve all text verbatim:\nバスケまとめ\n長崎ヴェルカ\nEASL初陣は\n黒星\n長崎 83–98 釜山KCC\nイラスト（AI生成）\nイメージ\n\nFooter text stays clear and unobstructed, fully within the bottom safe area. Do not add any text, dates, player names or statistics. Keep the landscape approximately 16:9 PNG dimensions at least 1536 pixels wide. This remains a conceptual hand-drawn illustration and never a photo or actual-game reconstruction.",
+    "generator": "image_gen.imagegen（内蔵画像生成）。生成1回、余白の修正1回。API・CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T17:09:40.187010+00:00",
+  "publication_approved": false
+}

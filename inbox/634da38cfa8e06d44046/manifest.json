@@ -1,0 +1,93 @@
+{
+  "id": "634da38cfa8e06d44046",
+  "article_path": "article-daily-20261017-3.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261017-3.html",
+  "source_commit": "",
+  "source_blob_sha": "000433327fce65221a805b6b47909926ee5e9fd7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8665d68d5eeb0a907d6daedf20475e567bdfee7ea134deeca835e535182b9426",
+  "last_observed_blob_sha": "000433327fce65221a805b6b47909926ee5e9fd7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/634da38cfa8e06d44046/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/634da38cfa8e06d44046/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:57.239489+00:00",
+  "creation_event_id": "ceca32fcdfb800074853",
+  "event_blob_sha": "ff38827ca564ab58a6d5d51bfdfb42dbee952330",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/634da38cfa8e06d44046/thumbnail.png",
+  "image_sha256": "267fee41e6261052b8c0631f93621d7da607420cb882b08dfdea867fc00f8d56",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "000433327fce65221a805b6b47909926ee5e9fd7",
+    "text_lines": [
+      "バスケまとめ",
+      "デンソーアイリス",
+      "WBLA",
+      "2026へ",
+      "大会：10/20〜25　インド開催",
+      "2026.10.17時点｜各試合日時・配信情報は未確認",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/634da38cfa8e06d44046/source.html",
+        "url": "https://basuke-matome.jp/article-daily-20261017-3.html",
+        "use": "本文根拠。デンソーアイリスのWBLA2026出場、大会開催期間10月20〜25日、インド開催。各試合日時・会場と配信情報は原稿の検索範囲で未確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/634da38cfa8e06d44046/source.txt",
+        "use": "固定HTMLと見出し・本文・日付・留保を照合。外部記事の情報は追加していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで目視した承認済みの絵柄。人名・成績は持ち越さない。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://iris.denso.com/player/",
+        "use": "本文登場チームの現役選手からのランダム選出に使用。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://iris.denso.com/player/?no=33",
+        "image_urls": [
+          "https://iris.denso.com/files/2026/player/33/list.jpg",
+          "https://iris.denso.com/files/2026/player/33/detail.png"
+        ],
+        "use": "容姿確認だけに使用。公式写真・ロゴ・スポンサー文字は成果画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岡田 真那美",
+        "team": "デンソーアイリス",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名がなく、チームが主役のため、本文登場チームの公式現役選手15人から1人を抽選。",
+        "selection_method": "Python secrets.randbelow(15)、公式一覧順の0始まりindex=13。抽選の詳細はselection.json。",
+        "reference_url": "https://iris.denso.com/player/?no=33",
+        "reference_images": [
+          "https://iris.denso.com/files/2026/player/33/list.jpg",
+          "https://iris.denso.com/files/2026/player/33/detail.png"
+        ],
+        "observed_features": "公式写真2点をview_imageで確認。黒い首元までのレイヤーボブ、薄めの前髪、外にはねる襟足、丸みのある幅広い輪郭と頬、細めの目、直線的な眉、丸い鼻先、しっかりした肩周り。",
+        "illustration": "前進するドリブルのイメージ。特定の実際の試合や本人の大会出場を表すものではない。",
+        "visual_check": "髪型・輪郭・目鼻・体格を画像で照合。プレー姿のインク画で、個人名・個人成績・出場を断定する文字はない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story. Create exactly ONE finished Japanese basketball news thumbnail, wide 16:9, requested 1792x1008 pixels, opaque PNG.\nArticle content source is ONLY the provided fixed local source.html/source.txt: Denso Iris to participate in WBLA 2026, tournament Oct 20–25 in India. Individual match dates and broadcast information unconfirmed in the article dated 2026.10.17. Do not add any facts, player participation, achievements, scores, or specific game events.\n\nSTYLE: Match the approved black/lime sports editorial reference visible in the conversation: deep ink-black #151A18 background, vivid acid lime #CCF43B sweeping brush strokes, off-white heavy Japanese sans-serif headings, hand-drawn black ink hatching, rough brush edges, sparse elegant layout, strong contrasts. Illustrative printmaking/editorial art, absolutely not photographic. Do not carry over any reference headline, player's name or numbers.\n\nSUBJECT: Exactly one REAL women's basketball player, Manami Okada / 岡田真那美, selected randomly from Denso Iris official current roster. Draw her as a recognizable hand-inked illustration using these visually verified official profile characteristics, not an invented player: Japanese woman, athletic strong build with broad shoulders, softly rounded broad oval face, full cheeks and slightly square rounded chin, dark narrow almond eyes, straight dark eyebrows, short rounded nose, naturally small-to-medium mouth, no beard, straight black neck-length layered bob with wispy full bangs falling over the forehead, side hair framing both cheeks and ends flicking outward at the nape. Actual appearance was checked at https://iris.denso.com/player/?no=33 and official photos https://iris.denso.com/files/2026/player/33/list.jpg and https://iris.denso.com/files/2026/player/33/detail.png. Use the appearance only. Do NOT paste or reproduce the photograph, its standing pose, or its uniform typography.\n\nPOSE: A dynamic fictional basketball illustration of Okada in a low driving dribble stance, three-quarter frontal view, knees bent and torso leaning into motion, looking forward-left. Show the face clearly. Her right hand is above an orange basketball dribbling near her right knee; her left arm bent naturally to balance. Two arms, two legs, natural wrists and five anatomically plausible fingers on each visible hand. No other players or audience faces. Blank off-white sleeveless basketball jersey and shorts with charcoal ink shadows and a narrow lime edge, with NO logos, NO brands, NO words, NO jersey number. Unbranded orange ball with plausible black seams. This is a generic imagined play, not a depiction of any actual WBLA game. No arena signage or identifiable arena.\n\nLAYOUT: Left 58% for type with generous 5% outer margins, player in right 42% occupying the right half from upper-mid to near bottom. Keep the entire head, both hands, ball and pose readable; do not let the figure obscure text. Lime speed brush strokes behind the player should provide direction and rhythm. Main text emphatic and easy to read at thumbnail size. There is no need for a hoop or flag. Small but legible editorial footnotes in clean off-white along bottom left. Avoid crowded dashboards or boxes.\n\nRender ONLY these exact text lines, with correct Japanese glyphs and punctuation:\nTop-left small masthead: 「バスケまとめ」\nLeft main heading, bold off-white: 「デンソーアイリス」\nLeft largest hero heading, vivid lime, may split into two lines as 「WBLA」 then 「2026へ」 for strong hierarchy.\nSupporting off-white line: 「大会：10/20〜25　インド開催」\nSmall date/qualifier footnote: 「2026.10.17時点｜各試合日時・配信情報は未確認」\nBottom readable label: 「イラスト（AI生成）　イメージ」\n\nThe visible lettering must NOT contain 岡田真那美, MANAMI, OKADA, any other player's name, personal statistics, claims of her participation or performance, or source URLs. No team logo, league logo, sponsors, brand marks, watermark or official photographs. All lettered content should be sharp and intact.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。生成1回、修正0回。PNG 1672×941px。API・CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T17:16:19.449379+00:00",
+  "publication_approved": false
+}

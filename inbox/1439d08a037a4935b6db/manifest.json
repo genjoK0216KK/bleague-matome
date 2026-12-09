@@ -1,0 +1,97 @@
+{
+  "id": "1439d08a037a4935b6db",
+  "article_path": "article-daily-20261017-2.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261017-2.html",
+  "source_commit": "",
+  "source_blob_sha": "5a5defc39b6de383a05e9e5caf5d2da9c0164cfa",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8df0d732825ae8a1cd9a9ebc14e2ab2af7b9addfdaa7921583d3a1de7b6eed09",
+  "last_observed_blob_sha": "5a5defc39b6de383a05e9e5caf5d2da9c0164cfa",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1439d08a037a4935b6db/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1439d08a037a4935b6db/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-09T16:49:56.354122+00:00",
+  "creation_event_id": "52184bd002874d8426a5",
+  "event_blob_sha": "1a7de143a853903501424160f4d10a7e6d6ae906",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1439d08a037a4935b6db/thumbnail.png",
+  "image_sha256": "5c7bad89fb45c3ea66949d4d0a40e4f2138d9fde5592645f3c75924de7c8963a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5a5defc39b6de383a05e9e5caf5d2da9c0164cfa",
+    "text_lines": [
+      "バスケまとめ",
+      "東京Z",
+      "トーマスと",
+      "基本合意",
+      "ウォルターズはIL登録",
+      "2026.10.16 発表時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1439d08a037a4935b6db/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261017-2.html",
+        "usage": "記事本文の根拠。HTMLのblob形式SHA-1を計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1439d08a037a4935b6db/source.txt",
+        "usage": "見出し・IL登録・基本合意の留保・発表時点の根拠。本文の根拠はこの固定TXTと固定HTMLのみ。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒・ライム、太字日本語、手描きインクとブラシのみ参照。参照画像の名前・成績・日付は継承しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ディション・トーマス",
+        "romanized_name": "Dischon Thomas",
+        "selection": "本文の主役",
+        "selection_reason": "記事タイトル・リードに登場し、後半の主節、プロフィール表、GMコメント、Q&Aで詳しく扱われる新戦力の選手。ランダム選出ではない。描く人物はこの1人のみ。",
+        "reference_source": "アースフレンズ東京Z公式「ディション・トーマス選手（新規）基本合意のお知らせ」の本人紹介写真",
+        "page_url": "https://eftokyo-z.jp/news/261016-1",
+        "image_url": "https://eftokyo-z.bl.kuroco-img.app/v=1792122395/files/user/2026-27_Thomas.jpg",
+        "inspected_local_reference": "/tmp/1439d08a037a4935b6db-thomas-official.jpg",
+        "reference_usage": "公式写真をview_imageで実見し、容姿だけを参照。記事の内容・時点・数値の根拠には使わない。写真の貼付や公式ロゴの使用なし。",
+        "observed_features": "短く密な丸いアフロ、広い額と眉上のしわ、濃い眉、目鼻、厚い唇、短い口ひげと顎・輪郭のひげ、幅のある肩。",
+        "depiction": "無地のウェアでボールを持って踏み込むプレーのイメージ。特定試合や東京Zでの出場場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nAsset type: Japanese basketball news thumbnail, one finished horizontal PNG, 2048x1152 (16:9).\n\nCreate a completely new editorial illustration in the approved black-and-lime ink-brush style shown in the reference thumbnail earlier in this conversation. Near-black #151A18 background, electric lime #CCF43B broad dry-brush arc, warm ivory lettering, orange basketball. Sparse, bold, highly legible Japanese typography. Do not carry over any player, statistics, date, or score from the style reference.\n\nSubject: exactly ONE real basketball player, Dischon Thomas (ディション・トーマス), the main subject of the incoming-player section of the supplied article. Use the official Tokyo Z portrait previously viewed ONLY to guide his likeness; DO NOT paste, trace a photographic cutout, or reproduce the photo. He has a dense short rounded black afro with textured curls and wider volume at the sides, broad forehead with visible horizontal brow creases, strong eyebrows, dark almond-shaped eyes, broad nose, full lips, short moustache, close beard around jaw and chin, sturdy cheeks, and powerful broad athletic shoulders. Make these recognizable in a visibly hand-drawn black/ivory ink illustration with expressive hatching and brush shadows.\n\nScene: an invented, generic basketball action illustration, NOT a depiction of any actual game, debut, achievement or confirmed Tokyo Z appearance. Show Thomas on the RIGHT 43% of the canvas in a dynamic low forward drive, knees bent, torso leaning, eyes looking forward, an orange basketball controlled in front of his lower torso by anatomically natural hands. Face large and unobscured. Three-quarter body to knees is fine, complete head, hands and ball in frame. Plain dark sleeveless basketball jersey and shorts with ivory edge trim; NO logos, NO sponsor marks, NO brand marks, NO jersey text or number. Keep hand anatomy believable, no extra fingers or limbs. Strong diagonal gesture, different from the raised-arm shooting pose of the style reference.\n\nLayout: clean LEFT 57% text block, safe margins at least 70px; no text overlaps player or ball. Small publication label at upper left. Three bold headline lines, with 基本合意 the largest in lime. Supporting line below in ivory. Small date above footer. Footer annotation readable with strong contrast. Keep all copy within frame.\n\nText verbatim, with no other text:\nSmall header: 「バスケまとめ」\nHeadline line 1: 「東京Z」\nHeadline line 2: 「トーマスと」\nHeadline line 3: 「基本合意」\nSupporting line: 「ウォルターズはIL登録」\nDate note: 「2026.10.16 発表時点」\nBottom footer: 「イラスト（AI生成）｜イメージ」\n\nContent constraint: The article reports only an agreement in principle with Thomas, not a finalized signing or confirmed playing date. Preserve the qualifier 「基本合意」 prominently. Walters is mentioned only in the supporting IL line and is NOT depicted. No injury drawing, scores, performance statistics, claims of playing or winning, invented dates, badges, team or league logos, watermarks, or photorealism. An illustration only.\n\nONE PERMITTED REVISION\nEdit Image 1, the generated black/lime Japanese thumbnail. Image 2 is the official photo of Dischon Thomas and is ONLY a likeness reference; never paste or reproduce the photograph.\nMake ONE targeted correction to the illustrated player's head and framing: shorten his currently over-tall coiled hair into the SHORT dense rounded afro visible in Image 2, with tight small curls, modest side volume, and approximately the same hair-to-face proportion as the official reference. Ensure the ENTIRE head and hair are within the canvas, with at least 55 pixels of dark negative space above the highest hair at full output size. Slightly reduce or reposition the player if necessary for that clearance. Preserve his broad forehead, expressive eyebrows, dark eyes, wide nose, full lips, short moustache and short jaw/chin beard from Image 2 in the ink drawing.\nKeep everything else unchanged: the low driving pose, body, hands and orange basketball, right-side player placement, black/ivory hand-drawn illustration, lime brush background, plain unbranded jersey, exact layout and all existing Japanese text. Preserve the exact strings: バスケまとめ; 東京Z; トーマスと; 基本合意; ウォルターズはIL登録; 2026.10.16 発表時点; イラスト（AI生成）｜イメージ. No text additions. No logos, jersey numbers, photography or game claims.\nReturn ONE finished horizontal PNG in the same approximately 16:9 aspect ratio, ideally 2048x1152, width at least 1000 pixels.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "correction_count": 1,
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a25bc8-4249-7b60-9865-f4773d3a0735/exec-1bace4ae-0f78-46dc-9454-ad86e04ebb8a.png",
+      "selected_candidate": "/Users/genjo/.codex/generated_images/01a25bc8-4249-7b60-9865-f4773d3a0735/exec-c7186518-1357-4770-b562-28ae05e0dd1c.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1439d08a037a4935b6db/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "initial_issue": "頭頂部の見切れと公式写真より高すぎる髪型を確認したため、1回だけ修正。",
+      "final_visual_inspection": {
+        "text_and_numbers": "表示文字7行を目視で照合。東京Z、トーマス、基本合意、ウォルターズはIL登録、2026.10.16の各文字・数値が固定原稿に一致。不要な成績やスコアなし。",
+        "source_qualifiers": "「基本合意」と「2026.10.16 発表時点」を明示。正式契約・出場・復帰・勝利等の断定なし。「イメージ」を表示。",
+        "likeness_or_no_named_person": "公式写真と修正版を目視比較。短い丸いアフロ、額、眉、鼻、唇、口ひげ・顎ひげ、体格の特徴を反映したトーマス選手1人のイラスト。写真調ではない。",
+        "layout": "修正版で頭頂部の余白を確認。顔・手・ボール・全テキストが画面内。下半身は意図的な膝付近のトリミング。手に明らかな余剰指・四肢なし。文字と人物の重なりなし。チーム・リーグ・スポンサーのロゴなし。",
+        "ai_label": "左下の「イラスト（AI生成）｜イメージ」を目視確認。"
+      },
+      "delivery_scope": "ローカル成果物の保存のみ。ready、git操作、公開、外部送信は実行していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-09T17:13:20.639657+00:00",
+  "publication_approved": false
+}
