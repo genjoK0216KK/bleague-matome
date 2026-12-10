@@ -1,5 +1,11 @@
 {
- "pending": {},
+ "pending": {
+  "506633": "2026-12-11",
+  "506634": "2026-12-11",
+  "506635": "2026-12-11",
+  "506636": "2026-12-11",
+  "506637": "2026-12-11"
+ },
  "published": [
   "2026-10-12",
   "2026-10-17",
@@ -31,16 +37,6 @@
   "2026-12-07"
  ],
  "days": {
-  "2026-12-03": {
-   "state": "no_games",
-   "games_total": 0,
-   "games_ready": 0,
-   "players": null,
-   "holds": [],
-   "excluded": [],
-   "content_as_of": "2026-12-04 20:06 JST",
-   "source": "data/match_articles/article-games-20261203.json"
-  },
   "2026-12-04": {
    "state": "ready",
    "games_total": 6,
@@ -108,8 +104,59 @@
    "players": null,
    "holds": [],
    "excluded": [],
-   "content_as_of": "2026-12-10 19:29 JST",
+   "content_as_of": "2026-12-11 03:07 JST",
    "source": "data/match_articles/article-games-20261210.json"
+  },
+  "2026-12-11": {
+   "state": "held",
+   "games_total": 5,
+   "games_ready": 0,
+   "players": null,
+   "holds": [
+    {
+     "key": "506633",
+     "home": "A千葉",
+     "away": "仙台",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506634",
+     "home": "信州",
+     "away": "大阪",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506635",
+     "home": "三遠",
+     "away": "群馬",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506636",
+     "home": "京都",
+     "away": "神戸",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506637",
+     "home": "島根",
+     "away": "琉球",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    }
+   ],
+   "excluded": [],
+   "content_as_of": "2026-12-11 03:07 JST",
+   "source": "data/match_articles/article-games-20261211.json"
   }
  },
  "definition": {
