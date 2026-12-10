@@ -1,0 +1,95 @@
+{
+  "id": "1e9771b5710b405aee1c",
+  "article_path": "article-daily-20261017-4.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261017-4.html",
+  "source_commit": "",
+  "source_blob_sha": "dff44dfa19cfaea1789f52d787206f3e61aea99c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "39f75558039deca84c2cd1ab2fdfee8eec44bad4d0acfe42dada270c1cbd616c",
+  "last_observed_blob_sha": "dff44dfa19cfaea1789f52d787206f3e61aea99c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e9771b5710b405aee1c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e9771b5710b405aee1c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T18:15:04.368220+00:00",
+  "creation_event_id": "15fe2eb6294525c92c1d",
+  "event_blob_sha": "5b6d873bed27f95fa94a6404ec97f0887ec42814",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1e9771b5710b405aee1c/thumbnail.png",
+  "image_sha256": "317ab4e269c8e0e34321e563ec3c9e44c0ed359ed8c428f42fff0f74e88a3de7",
+  "width": 1659,
+  "height": 948,
+  "brief": {
+    "source_blob_sha": "dff44dfa19cfaea1789f52d787206f3e61aea99c",
+    "text_lines": [
+      "バスケまとめ",
+      "八村塁",
+      "プレシーズン最終戦",
+      "16得点",
+      "後半に巻き返し",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261017-4.html",
+        "use": "本文内容の根拠。HTMLのblob SHAをgitを使わず計算し指定値との一致を確認。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "source.txt",
+        "use": "八村塁、プレシーズン最終戦、16得点、後半に持ち直したことを照合。外部記事は内容の根拠に使用していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒とライム、太い見出し、手描きインク表現のみ参照。選手名や成績は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村塁",
+        "selection": "本文の主役",
+        "source": "NBA公式プロフィール",
+        "url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "local_reference": "reference/rui-hachimura-official.png",
+        "reference_checked": true,
+        "use": "公式写真をview_imageで実見し容姿だけ参照。写真の貼付やロゴ転用なし。",
+        "appearance": "短く刈った黒髪、幅のある卵形の輪郭、丸みのある鼻先、太い眉、薄い口ひげ、顎とフェイスラインの短いひげ、厚い唇、発達した肩。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: Japanese basketball news article thumbnail, ONE finished landscape image, 1792×1024 or another close 16:9 resolution at least 1000 pixels wide.\nPrimary request: Create an editorial illustrated thumbnail about Rui Hachimura (八村塁) scoring 16 points in a preseason final game. Only the supplied exact text below may appear. This is a conceptual illustration, NOT a reconstruction of an actual play.\n\nStyle: Approved black-and-lime editorial sports style: deep near-black #151A18 background, vivid lime #CCF43B dry-brush swashes, very large bold white Japanese typography, textured handmade ink and scratchy brushwork. Limited elements, premium graphic sports poster. Restrained off-white and gray for the illustrated player, orange basketball as small contrasting prop. Not photorealistic; clearly hand-drawn ink illustration. No team logo, league logo, sponsors, trademarks, badges, watermarks, or pasted photographs.\n\nSubject: ONE real player, Rui Hachimura, selected because he is the main subject of the supplied article. His appearance has been checked against the official NBA headshot at https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png . Preserve his recognizable features: very short tightly textured black hair with close-trimmed sides and gently squared hairline, broad oval face tapering to a rounded strong chin, thick low dark eyebrows, slightly almond-shaped dark eyes, broad nose with rounded tip, full lips, faint thin mustache and neat short beard along chin/jaw, muscular neck and broad athletic shoulders. Render these features in expressive ink, with a focused neutral face. Do not draw a generic fictional player or another athlete. Plain sleeveless off-white/black basketball jersey, no lettering, no logo, no number.\n\nComposition: Approximately 16:9 landscape. Left 54 percent is clean typography and dark negative space; right 46 percent is a dynamic three-quarter view of Hachimura driving forward while controlling an orange basketball at waist level. Head turned slightly toward the viewer so likeness is legible. Torso angled diagonally, shoulders active; ball naturally connected to his hand as a prop. Use a waist-up-to-mid-thigh athletic composition; keep his entire head, elbows, visible hands and ball inside the canvas with margins. Anatomically sound arms/hands, natural fingers without extra digits or fused fingers. Lime brush motion sweeps behind him. No opponent, hoop, crowd, scoreboard, court signage or specific arena. Do not reuse the raised shooting pose of the approved style example. No text may overlap face, hands, or basketball.\n\nExact text and hierarchy, all spelled correctly:\nSmall masthead top left: 「バスケまとめ」\nLarge bold white player name on left upper middle: 「八村塁」\nClear medium-size white qualifier immediately above the main number: 「プレシーズン最終戦」\nLargest central-left element: 「16得点」 with 16 in very large lime brush numerals and 得点 in bold white. The qualifier must stay clearly associated with the number.\nBelow the main number, medium bold white: 「後半に巻き返し」\nSmall but readable white footer at bottom left, two separate lines with generous bottom/side padding:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nNo additional words, names, numbers, dates, scores, performance claims, team names, slogans, or decoration resembling logos. Do not include corner quote brackets around the rendered text. All text must be intact and comfortably inside canvas. Maintain generous 5 percent safe margins. Keep footer readable at full resolution. The image is a symbolic performance illustration, never a claim to depict a real specific scoring sequence.\n\n[修正1回目・最終]\nUse case: identity-preserve.\nEdit Image 1, the existing black/lime Japanese basketball thumbnail. Image 2 is the official NBA headshot of Rui Hachimura, used ONLY to correct his illustrated likeness. Do not paste the photo and do not copy any jersey logo, lettering or sponsor from Image 2.\n\nMake one targeted correction: redraw ONLY the illustrated player's head/face/hair in Image 1 to match the actual Rui Hachimura in Image 2 more accurately. His hair must be very short, closely cropped black textured hair with close-trimmed sides and low volume, following the reference. REMOVE the tall coiled/curly hairstyle. Soften the exaggerated frown, keep recognizable broad oval face, dark almond-shaped eyes with low eyebrows, broad rounded nose, full lips, faint mustache and neat short chin/jaw beard. Focused neutral athletic expression. Keep the head angle and painted ink style of Image 1. Match the official headshot's facial proportions, do not substitute a generic player. No photorealism.\n\nKeep EVERYTHING ELSE unchanged: canvas dimensions and 16:9-ish landscape framing; black #151A18 and lime #CCF43B palette; dynamic driving pose; body, hands and ball; brush texture; plain unbranded uniform; entire layout. Preserve all exact existing text and its placement:\nバスケまとめ\n八村塁\nプレシーズン最終戦\n16得点\n後半に巻き返し\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nDo not add or remove any text, numbers, names, logos, or subjects. Preserve correct hands and the full basketball in frame. Keep footnotes readable. This is a conceptual illustrated scene, not an actual game's reconstruction. Output ONE finished PNG at the same high resolution.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "corrections": 1,
+      "status": "passed",
+      "output_file": "generated.png",
+      "width": 1659,
+      "height": 948,
+      "sha256": "317ab4e269c8e0e34321e563ec3c9e44c0ed359ed8c428f42fff0f74e88a3de7",
+      "initial_output": "/Users/genjo/.codex/generated_images/01a2613f-fabf-7133-80f5-1e0e796b69bf/exec-628b872b-af79-46f0-9162-b506268ca9f3.png",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2613f-fabf-7133-80f5-1e0e796b69bf/exec-3eca55de-c929-4b2d-af0f-1904c2eabf74.png",
+      "correction_reason": "初回候補の髪が公式プロフィールより長かったため、公式画像を参照した編集で短い髪と顔立ちを修正。",
+      "visual_qa_notes": {
+        "text_and_numbers": "最終生成画像を実見。7つのtext_linesが正しく描かれ、16得点・後半に巻き返しが固定原稿と一致。別記事の文字や成績なし。",
+        "source_qualifiers": "16得点の直上にプレシーズン最終戦を明示。報道上の全3戦最多・過去最高等は見出しに採用していない。イメージ注記があり実際の特定場面を断定しない。",
+        "likeness_or_no_named_person": "八村塁1人。公式写真と照合し短髪、幅のある輪郭、鼻、目、唇、短い口ひげと顎ひげを確認。写真風でなく手描きのイラスト。ロゴやスポンサー表記なし。",
+        "layout": "黒×ライム、太い左見出し、右側のドライブ姿。文字・頭・両手・ボールが画面内。手指の明らかな増殖や融合なし。下半身は意図したフレーミング。約16:9、幅1659px。",
+        "ai_label": "左下にイラスト（AI生成）と成績をもとにしたイメージを視認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T18:44:29.684740+00:00",
+  "publication_approved": false
+}
