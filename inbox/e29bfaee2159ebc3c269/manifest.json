@@ -1,0 +1,98 @@
+{
+  "id": "e29bfaee2159ebc3c269",
+  "article_path": "article-analysis-ryukyu-20261210.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261210.html",
+  "source_commit": "",
+  "source_blob_sha": "61e557884dcbf03d16220dc1a6d79236431a58e5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ca0ac7ef85dc839ee52bab45ae3ea650574d679dd9cbd42f1c4f09d94f2cccc8",
+  "last_observed_blob_sha": "61e557884dcbf03d16220dc1a6d79236431a58e5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e29bfaee2159ebc3c269/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e29bfaee2159ebc3c269/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T03:19:23.643705+00:00",
+  "creation_event_id": "89269bb055c4408865da",
+  "event_blob_sha": "61e557884dcbf03d16220dc1a6d79236431a58e5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e29bfaee2159ebc3c269/thumbnail.png",
+  "image_sha256": "af347c760228d764cc179f889c9b7815d33418a3ece918697eb2aac8df6faa90",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "61e557884dcbf03d16220dc1a6d79236431a58e5",
+    "text_lines": [
+      "琉球｜直近5試合",
+      "2勝3敗",
+      "第3Qに課題",
+      "対象：11/7〜11/18",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e29bfaee2159ebc3c269/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261210.html",
+        "role": "本文の根拠。固定HTMLを読んでblob SHAを照合。公開URLの本文は参照していない。",
+        "support": [
+          "琉球の直近5試合は2勝3敗。",
+          "対象は11月7日から11月18日まで。",
+          "第3クォーターの失点が課題。"
+        ],
+        "qualifiers": "シーズン通算成績ではなく指定5試合のチーム成績。順位比較は相手の強さ・日程未調整だが、画像には順位・リーグ比較を載せていない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e29bfaee2159ebc3c269/source.txt",
+        "role": "HTMLと併せて読んだ固定原稿。選手候補5名もこの本文から抽出。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認。黒#151A18、ライム#CCF43B、太い日本語、インクとブラシのスタイルのみ参照。既存画像の人物・成績・名前は流用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026101908/files/user/roster/701/2026-27/26914_01.jpg",
+        "role": "選手の実在確認と容姿のみ参照。公式写真は完成画像に貼り付けていない。外部の成績は本文や画像の根拠に使っていない。"
+      }
+    ],
+    "person_reference": {
+      "name": "ジャック・クーリー",
+      "selection": "ランダム",
+      "selection_reason": "チームを主役にした分析記事で、本文中に登場する5選手からPython secrets.choiceで1名を抽選。",
+      "candidates": [
+        "ジャック・クーリー",
+        "大浦颯太",
+        "キーファー・ラベナ",
+        "デイビッド・ヌワバ",
+        "松脇圭志"
+      ],
+      "reference_source": "琉球ゴールデンキングス公式選手プロフィール",
+      "reference_url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+      "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026101908/files/user/roster/701/2026-27/26914_01.jpg",
+      "appearance_verified_by": "公式プロフィールの写真を取得し、view_imageで実見。",
+      "observed_features": "短い濃茶の髪を横分け、短いサイド、横に流したトップ。幅のある四角い輪郭、比較的まっすぐな鼻、細めの目、薄い唇、角張った顎と短い無精ひげ、幅広の肩とがっしりした体格。",
+      "depiction": "ボールを両手で保持し、体をひねって次の動きに備える1人のプレー姿。実際の試合場面の再現ではなくイメージ。無地のユニフォーム、ロゴ・スポンサー・背番号なし。",
+      "random_selection_text_policy": "画像に選手名、個人成績、出場、活躍の記載なし。成績は琉球のチーム成績として表示。注記は『イラスト（AI生成）』『イメージ』。",
+      "visual_review": "生成PNGを実見し、髪型、顔の輪郭、鼻・目・短いひげ、体格を公式参照と照合。顔、両手、ボールに破綻や不自然な見切れなし。"
+    },
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1600x900 or 1536x864, at least 1000 pixels wide. This is a NEW original illustration, not a photograph.\nArt direction: approved black-and-lime basketball editorial style: very dark green-black #151A18 background, electric lime #CCF43B dry-brush slashes, warm ivory bold Japanese typography, hand-inked expressive cross-hatching and coarse brush textures. Sparse, premium, high contrast, bold and readable at thumbnail size. Do not carry over any player name, number, score, or text from other designs.\nSubject: exactly ONE real basketball player, JACK COOLEY, represented as an editorial hand-drawn illustration. His official Ryukyu Golden Kings profile was visually checked: light skin, broad and solid athletic build, wide shoulders, short dark brown hair with a neat side part and side-swept top, closely cropped sides, broad rectangular face, relatively straight prominent nose, narrow light eyes under fairly straight brows, thin lips, squared chin with SHORT LIGHT STUBBLE on the jaw and upper lip (no full thick beard). Preserve those recognizable facial traits; do not invent a generic player or copy the player from a style reference.\nOutfit: plain ivory basketball singlet with narrow dark navy edging, plain matching shorts. Absolutely no team or league logos, no sponsors, no badges, no jersey lettering, no jersey number.\nAction and framing: on the RIGHT about 43% of the image, a powerful 3/4 view of Cooley moving laterally after gathering a basketball, knees bent and torso twisting, ball securely held at chest/waist level in both hands, head and unobstructed face looking upcourt toward the left. Crop naturally around mid-thigh, keep head, ball, both hands and elbows fully inside the canvas. Anatomically convincing two arms, two hands, fingers curling around the ball; no extra limbs. Orange ball as a prop held by the player. Dynamic brush arcs suggest movement. No other human figures, no hoop necessary, no depicted opponent, no arena signage, no scoreboard. This is a generic imagined basketball action, NOT a recreation of a real match, not a turnover or missed shot or winning play.\nTypography on LEFT 56%, clean comfortable spacing and generous edge margins:\nTop kicker in medium ivory bold Japanese: \"琉球｜直近5試合\"\nMain very large electric lime brush-bold: \"2勝3敗\"\nBelow it very large ivory bold Japanese: \"第3Qに課題\"\nBelow main headline, smaller but still legible ivory: \"対象：11/7〜11/18\"\nBottom-left footer on a clear dark background, legible and unclipped: \"イラスト（AI生成）\"\nBeside that footer, clearly separated: \"イメージ\"\nRender EXACTLY these six strings, accurately, with no other text. Keep the original forms of 琉球, 勝, 敗, 第, 課題 and the full-width parentheses. Do not include the player's name, personal statistics, appearance claims, or individual achievements anywhere.\nFactual basis only: the supplied fixed article is a Ryukyu team analysis of the five games from November 7 to November 18, with a 2-3 record and a third-quarter problem. These are TEAM facts only, never the illustrated player's personal statistics. Do not add a date, ranking, extra number, league-wide claim or any other fact. All artwork must be visibly ink/brush illustration, not photorealistic.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built_in",
+      "images_generated": 1,
+      "corrections": 0,
+      "photo_compositing": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T03:22:12.228415+00:00",
+  "publication_approved": false
+}
