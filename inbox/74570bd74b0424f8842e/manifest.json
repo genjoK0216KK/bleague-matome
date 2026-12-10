@@ -1,0 +1,102 @@
+{
+  "id": "74570bd74b0424f8842e",
+  "article_path": "article-daily-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "573b29720db4ad48890bb0710af0c953115a1b96",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "10ab716771985d848dc8ec0eeed5a4cb834b1fdba130d3f817aec0508857b861",
+  "last_observed_blob_sha": "573b29720db4ad48890bb0710af0c953115a1b96",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74570bd74b0424f8842e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74570bd74b0424f8842e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T23:18:25.029575+00:00",
+  "creation_event_id": "28db8316316159917bd5",
+  "event_blob_sha": "573b29720db4ad48890bb0710af0c953115a1b96",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/74570bd74b0424f8842e/thumbnail.png",
+  "image_sha256": "5dc28c97dd7b70a411f5e1bf5cd78768e6a6b37439afb30583edb73a07df8261",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "573b29720db4ad48890bb0710af0c953115a1b96",
+    "text_lines": [
+      "バスケまとめ",
+      "試合前予測",
+      "三遠 vs 群馬",
+      "主力2人",
+      "離脱",
+      "津屋・デイビス",
+      "堅守の群馬に挑む",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74570bd74b0424f8842e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261211.html",
+        "usage": "本文根拠。固定HTMLのblob SHAを指定値と照合。記事見出し・主力2人の離脱・群馬戦への展望を使用。外部記事から本文情報を追加していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74570bd74b0424f8842e/source.txt",
+        "usage": "本文根拠。HTMLと文章を読み、試合前予測であること、津屋一球・テレンス・デイビスの離脱を照合。勝敗や出場・復帰を確定する表現は使用しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い日本語文字、インク・ブラシの描画のみ参照。参考画像の選手名・成績は使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "津屋一球",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトルと主力2人離脱の節で中心的に扱われる2人のうち1人。ランダム選出ではない。",
+        "official_page": "https://www.neophoenix.jp/news/detail/id=25003",
+        "official_image": "https://neophoenix.bl.kuroco-img.app/v=1777560454/files/user/2025-26_28_tsuya.jpg",
+        "reference_inspected": true,
+        "appearance": "中央付近で分けた短い黒髪、額、直線的な眉と目、幅のある輪郭、ひげのない顔を公式写真と比較。",
+        "illustration": "ドリブル姿の象徴的イラスト。実際の試合場面・群馬戦への出場を示すものではない。公式写真を貼り付けず、ロゴと背番号を省略。"
+      },
+      {
+        "name": "テレンス・デイビス",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトル・離脱の節・予測の理由で中心的に扱われる2人のうち1人。ランダム選出ではない。",
+        "official_page": "https://www.neophoenix.jp/news/detail/id=25197",
+        "official_image": "https://neophoenix.bl.kuroco-img.app/v=1783323901/files/user/2025-26_7_davis.jpg",
+        "reference_inspected": true,
+        "appearance": "短く縮れた黒髪、黒いヘッドバンド、濃い肌、広い鼻、厚い唇、短い口ひげと顎ひげを公式掲載写真と比較。",
+        "illustration": "ボールを構えるプレー姿の象徴的イラスト。実際の試合場面・群馬戦への出場を示すものではない。公式写真を貼り付けず、ロゴと背番号を省略。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1792x1024 or preferably 1920x1080, at least 1000 pixels wide. This is a new image, not an alteration of an official photo.\nStyle: approved editorial black-and-lime sports illustration. Near-black #151A18 background, bright lime #CCF43B brush sweeps, ivory white bold Japanese typography, expressive hand-inked hatching and dry-brush texture. Orange basketballs used only as held props. Minimal flat background, strong hierarchy, no photorealism.\nContent is a PRE-GAME ANALYSIS of San-en vs Gunma, emphasizing that San-en's Kazuma Tsuya and Terence Davis are absent with injuries. Do not imply either player will play this matchup. No result, score, prediction of a certain winner, stat, calendar date, logo or extra text.\n\nLayout: left roughly 55 percent is exceptionally clear oversized Japanese typography. Right 45 percent contains exactly two recognizable real athletes, presented as two separate overlapping editorial action vignettes, NOT opponents facing each other, NOT an actual match or reconstructed moment. Keep both faces large enough to recognize and unobscured. No crowd, arena, hoop, scoreboard or background people. Their lower bodies can fade in brush texture above the footer. Protect hands, faces, balls and text from crop.\n\nReal people and appearance guidance from official San-en profile material viewed for this task:\n1. Terence Davis: dark brown skin, athletic muscular build, short tightly curled black hair, a plain black headband, broad oval face with strong jaw, broad nose, full lips, light mustache and close short chin/jaw facial hair. Draw on the right in a generic basketball shooting preparation pose, both hands naturally supporting one orange ball near upper chest/head height, face fully visible. Plain unbranded red basketball jersey with dark piping; plain black compression sleeve on left arm if used. Do not copy the Kings/NBA uniform or any photograph.\n2. Kazuma Tsuya: light Japanese complexion, short thick black hair parted near center and swept down to both sides with forehead visible, straight dark eyebrows, dark almond-shaped eyes, clean-shaven, straight nose, broad angular jaw and compact closed lips. Draw slightly behind and left of Davis within the right illustration zone, in a forward leaning dribbling motion with one orange ball and one naturally spread hand. Plain unbranded red jersey. Distinct from Davis, exactly two arms per person and anatomically clear hands.\nThese two players are the named main subjects in the fixed article title and injury section, not random selections. Treat the poses as conceptual images of their basketball identities; headline must clearly say they are absent.\n\nExact visible text only, typeset cleanly and accurately:\nTop-left small white label: \"バスケまとめ\"\nImmediately below a compact outlined lime badge: \"試合前予測\"\nMain upper-left headline, large white: \"三遠 vs 群馬\"\nCentral-left largest headline, lime, broken into these TWO lines:\n\"主力2人\"\n\"離脱\"\nSupporting line below, white, comfortably legible: \"津屋・デイビス\"\nLower-left white subheadline: \"堅守の群馬に挑む\"\nFull-width footer, white on clean dark band with safe margin and sufficiently large to read:\n\"イラスト（AI生成）｜成績をもとにしたイメージ\"\n\nTypography must remain within the canvas with at least 55px margin on all sides; illustrations must not cover lettering. In the exact headline the number is Arabic 2. No other numbers. Emphasize the first two headline blocks; do not overload. Both illustrated athletes should have detailed identifiable face shapes while remaining clearly hand-drawn ink illustrations. Uniforms without letters, numbers, sponsor marks, team crests, league logos or brand symbols. No real official photograph pasted in. No injury scene, medical devices, bandages, celebration or claims of real action. Deliver a polished, vivid, visually balanced single thumbnail.\n\nONE CORRECTION:\nEdit the first input image, the generated Japanese basketball thumbnail. This is the ONE final correction. Preserve all current Japanese wording EXACTLY, all left-hand typography, the black #151A18 and lime #CCF43B brush style, red plain unbranded jerseys, footer label, and 16:9 canvas. Do not add any new words, logos, stats or people.\n\nInput roles:\nImage 1: edit target, current generated thumbnail.\nImage 2: official Kazuma Tsuya portrait, for face/hair identity ONLY. Never paste this photo.\nImage 3: official Terence Davis action photo, for face/hair identity ONLY. Never paste this photo or copy any logo.\n\nCorrect the right-side two-person illustration:\n- Reduce and reposition the action vignettes enough that BOTH basketballs, ALL hands, both heads and elbows are fully inside the canvas, with at least 65 pixels of breathing room on the top and right. The rightmost ball and supporting left hand must be completely visible. Keep the footer unobstructed. Lower torso may end naturally behind the footer.\n- Precisely refine Tsuya's likeness from image 2: shorter black center-parted hair closer to the scalp with less long hanging fringe, broad straight jaw, wider less pointed face, relatively straight small eyes, medium straight eyebrows, clean-shaven face, compact straight closed mouth. Keep a dribbling pose, face visible, hand naturally contacting orange ball.\n- Precisely refine Davis's likeness from image 3: short tightly curled black hair above a plain black headband, no long spikes, broad oval face, full lips, broad rounded nose, dark brown skin, short subtle mustache and close chin hair; do not enlarge beard. Athletic strong shoulders. Keep a basketball shot preparation pose with one ball in both hands; hands with five anatomically natural fingers, fully visible.\nExactly these two actual athletes as drawn ink illustrations. Maintain their separate conceptual action vignettes, same team, not playing against each other, not a real match reconstruction. Main headline '主力2人 離脱' already explains they are unavailable.\nKeep all existing exact text unchanged:\nバスケまとめ\n試合前予測\n三遠 vs 群馬\n主力2人\n離脱\n津屋・デイビス\n堅守の群馬に挑む\nイラスト（AI生成）｜成績をもとにしたイメージ\n\nMake just this final revised single thumbnail, preserve the excellent readable editorial design.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a26240-36b2-7703-859f-44ba08d56fda/exec-6da3d68c-0c48-44c0-aba5-0f33d71efc55.png",
+      "correction_reference_images": [
+        "/Users/genjo/.codex/generated_images/01a26240-36b2-7703-859f-44ba08d56fda/exec-73c30d27-7cbe-4a35-b401-2b6cddd7de5e.png",
+        "/tmp/basuke-74570bd74b0424f8842e-refs/tsuya-reference.jpg",
+        "/tmp/basuke-74570bd74b0424f8842e-refs/davis-reference.jpg"
+      ],
+      "review": "初稿の右端のボール・手の見切れと顔の特徴を1回だけ修正。最終画像を実見し、全文字、唯一の数値2、試合前予測の留保、2人の顔、手の形、顔・ボール・手の非欠損、文字の重なりがないこと、AI生成とイメージの注記を確認。",
+      "unused_style_reference": "A-faison-ivory-v3.pngは指定フォルダに存在せず、存在して実見できた承認済みB案を使用。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T23:21:57.032363+00:00",
+  "publication_approved": false
+}
