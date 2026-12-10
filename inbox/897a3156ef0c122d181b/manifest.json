@@ -1,0 +1,95 @@
+{
+  "id": "897a3156ef0c122d181b",
+  "article_path": "article-daily-20261210.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261210.html",
+  "source_commit": "",
+  "source_blob_sha": "5d493c3f1c9654f07a0206adf84dad9729cfbca2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "daee49289216db1a03dfe52ada108ee71ff462760725a395b595681fec371ea1",
+  "last_observed_blob_sha": "5d493c3f1c9654f07a0206adf84dad9729cfbca2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/897a3156ef0c122d181b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/897a3156ef0c122d181b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T10:17:11.250332+00:00",
+  "creation_event_id": "017ef58f374b4625ed8f",
+  "event_blob_sha": "5d493c3f1c9654f07a0206adf84dad9729cfbca2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/897a3156ef0c122d181b/thumbnail.png",
+  "image_sha256": "d69603cb053d74e1e579388534fceaf25fcfc52820ee02ebb14021f5e6ad4f90",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5d493c3f1c9654f07a0206adf84dad9729cfbca2",
+    "text_lines": [
+      "バスケまとめ",
+      "試合前予測 / 独自分析",
+      "得点の北海道",
+      "守りのA東京",
+      "12/12・13　2連戦",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/897a3156ef0c122d181b/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261210.html",
+        "verified_blob_sha": "5d493c3f1c9654f07a0206adf84dad9729cfbca2",
+        "use": "本文の根拠。12月12日・13日の2連戦、北海道の得点とA東京の守りの比較。試合前予測／独自分析の留保を画像にも明記。記事URLは取得せず固定HTMLを使用。"
+      },
+      {
+        "type": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/897a3156ef0c122d181b/source.txt",
+        "use": "固定本文をHTMLと照合。個人名が出ていないため本文内チームの公式現役選手一覧から各1名をランダム抽選。"
+      },
+      {
+        "type": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒#151A18×ライム#CCF43B、太い日本語、インク・ブラシのスタイル参照のみ。参照画像の固有名詞・成績は転用しない。"
+      },
+      {
+        "type": "roster_only",
+        "url": "https://www.levanga.com/team/players/",
+        "use": "北海道の公式掲載選手14名からPython secrets.choiceで1名を抽選。成績は本文根拠として利用しない。"
+      },
+      {
+        "type": "roster_only",
+        "url": "https://www.alvark-tokyo.jp/team/players/",
+        "use": "A東京の公式掲載の人間の選手12名からPython secrets.choiceで1名を抽選。ロボットCUE7は除外。成績は本文根拠として利用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョン・ハーラー",
+        "team": "レバンガ北海道",
+        "selection": "ランダム",
+        "selection_method": "本文に個人名がないため、本文に出るチームの公式選手一覧14名からsecrets.choiceで抽選。",
+        "source": "https://www.levanga.com/team/players/detail/id=19128?PlayerID=51000296",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026120818/files/user/roster/702/2026-27/51000296_01.jpg",
+        "reference_review": "公式プロフィール写真をダウンロードしてview_imageで実見。短い茶髪の横流し、長めで角のある輪郭、まっすぐな鼻、薄めの唇、ひげなし、広い肩幅を参照。修正時に写真を容姿の参照として入力し、写真自体は合成していない。",
+        "image_role": "ライム色の無地ユニフォームでボールを保持する選手。実際の試合の再現ではなくイメージ。画像に名前・個人成績・出場や活躍の断定・背番号なし。"
+      },
+      {
+        "name": "安藤周人",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_method": "本文に個人名がないため、本文に出るチームの公式選手一覧の人間の選手12名からsecrets.choiceで抽選。",
+        "source": "https://www.alvark-tokyo.jp/player_lp/shuto_ando/",
+        "official_image": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/kv_sp.jpg",
+        "additional_official_image": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/bg_section_01_sp.jpg",
+        "reference_review": "公式選手紹介の顔写真とプレー写真をダウンロードしてview_imageで実見。横を短くした黒髪、斜めに流す前髪、太めの眉、切れ長の目、頬と顎の輪郭、ひげなしを参照。修正時に公式顔写真を容姿の参照として入力し、写真自体は合成していない。",
+        "image_role": "黒色の無地ユニフォームで守る選手。実際の試合の再現ではなくイメージ。画像に名前・個人成績・出場や活躍の断定・背番号なし。"
+      }
+    ],
+    "prompt": "初回生成で使用したプロンプト:\nCreate ONE finished Japanese basketball editorial thumbnail, PNG, landscape 16:9, ideally 1792x1024 or 1920x1080 and at least 1000 pixels wide. This is a new original illustration, not a photograph.\n\nUse case: illustration-story. Asset type: thumbnail for バスケまとめ, a pregame analytical article about Hokkaido vs Alvark Tokyo, two games on December 12 and 13. ONLY the following article facts are to be communicated: Hokkaido and A Tokyo will play two games; the article compares Hokkaido's scoring and A Tokyo's defense; this is pregame prediction / independent analysis. No match result or player-performance claim.\n\nArt direction: approved sports-poster aesthetic with very dark green-black #151A18 ground, vivid lime #CCF43B, warm ivory ink, hand-drawn black ink contour and expressive dry-brush strokes, restrained halftone, striking oversized Japanese heavy Gothic typography, extremely readable at thumbnail size. Similar energy to the previously viewed black-and-lime approved basketball thumbnail; do not reuse its player, name, date, or numbers. Sparse bold design with generous text margins.\n\nComposition: text block occupies the left 48 percent. On the right, a dynamic close three-quarter basketball one-on-one encounter featuring exactly TWO REAL recognizable players, neither invented nor generic. John Harrar of Levanga Hokkaido is the taller powerful ball carrier, moving to the right with bent knees, torso angled, holding one orange basketball securely in two hands near his waist. Shuto Ando of Alvark Tokyo faces him in a lower defensive slide with a raised open hand and his other arm extended; realistic joint angles and five fingers on every fully visible hand. The two faces must be well lit in ivory ink and clearly readable, neither obscured by the ball, text or arms. Frame from heads to upper legs with all hands and ball inside safe margins. This is a freely composed symbolic matchup, NOT a recreation of a real game or a decisive shot. No hoop is needed. One broad diagonal lime brush behind the athletes gives motion; quiet solid dark ground beneath the text and footer.\n\nLikeness reference observations from official team profile photographs, used ONLY to guide original drawing:\n1) JOHN HARRAR / ジョン・ハーラー: 205cm, broad shoulders, strong tall build. Light skin, short dark-brown straight hair neatly swept to one side with shorter tapered sides, no headband, a clean-shaven long angular face with broad squarish forehead, defined jaw and chin, straight medium-long nose, close-set light eyes under fairly straight brows, thin lips. Keep his individual angular features. Simple lime sleeveless basketball jersey with black edging, no words, no number, no marks.\n2) SHUTO ANDO / 安藤周人: 190cm, muscular athletic build shorter than Harrar. Japanese man, short dense black hair with the sides closely cut and textured hair swept diagonally across the upper forehead; dark almond-shaped eyes, thick dark brows, oval-to-square broad face with firm cheeks and jaw, straight nose, clean-shaven, defined lips. Simple black sleeveless jersey with ivory piping, no words, no number, no marks.\nRender both as expressive hand-drawn ink illustrations with intentional hatching, not photorealistic, not photographic cutouts, not anime generic faces. The official photos must not be pasted into this artwork.\n\nExact visible text, and no other text:\nSmall top-left masthead: \"バスケまとめ\"\nSmall but easily readable tag beneath: \"試合前予測 / 独自分析\"\nVery large two-line main headline on the left:\n\"得点の北海道\"\n\"守りのA東京\"\nThe first line ivory with 北海道 in lime; second line ivory with A東京 in lime. Preserve Japanese characters exactly and keep words unbroken.\nSupporting date line below the main headline, strong and readable: \"12/12・13　2連戦\"\nBottom-left footer on clean dark background: \"イラスト（AI生成）\"\nImmediately adjacent footer: \"イメージ\"\nThe AI label and イメージ must remain fully visible and legible; do not substitute 成績をもとにしたイメージ.\n\nConstraints: All type has generous spacing from canvas edges, no clipping or distorted letters. No individual player names, player stats, player availability or activity claims in the artwork. No score, no predicted winner, no other number. No team logo, no league logo, no sponsor lettering, no branded ball markings, no watermarks. No extra players or silhouettes. Keep the background simple, only two players and one held basketball.\n\n修正1回目（最終候補）で使用したプロンプト:\nEdit image 1 into the FINAL SINGLE basketball thumbnail. Correct the anatomy and crowded composition while preserving its exact text, black #151A18 / lime #CCF43B / ivory hand-drawn ink-brush design, 16:9 1672x941 or larger landscape output.\nReference roles: image 1 is the edit target; image 2 is the official reference photograph of John Harrar for facial likeness only; image 3 is the official reference portrait of Shuto Ando for facial likeness only. NEVER paste these photographs into the output, never transfer their names, sponsor text, ball markings, jersey numbers or logos. Both players must remain unmistakably hand-drawn ink illustrations.\n\nRequired corrections:\n- The defender in the black jersey currently has anatomically ambiguous extra arms/hands. Redraw his arms with EXACTLY TWO shoulders and TWO arms belonging to him, but show ONLY ONE hand clearly: his near arm bends naturally at its elbow in a defensive guard with an open palm at chest height (exactly five fingers), while his far arm is fully hidden behind his own torso/the ball carrier. REMOVE the extra extended lower arm and hand near the date and footer entirely, with no remnant. Do not add a disembodied raised hand. Trace the visible shoulder -> upper arm -> elbow -> forearm -> wrist -> palm continuously. John Harrar's TWO hands hold the SINGLE basketball and both are fully in frame.\n- Move and slightly scale down the entire pair of players so they fit in the right 48% with a clear separation from all headline lettering; NO overlap of any arm, jersey or brush with any text. All glyphs in \"守りのA東京\", including 京, must be fully visible. All of the ball and every visible finger must be within the image with at least 35px of breathing room on the right. Keep full heads inside canvas; legs may naturally crop below the thigh at the bottom. No extra people.\n- Harrar is the taller broad-shouldered player in plain lime. Match photo 2: short neat side-swept dark brown hair, clean-shaven elongated angular face, straight nose, fairly thin lips, squarish forehead and defined chin; do not exaggerate into a generic comic strongman.\n- Ando is the shorter player in plain black. Match photo 3: short side-cut textured black hair swept diagonally, thick fairly straight brows, dark almond eyes, rounded-square jaw/cheeks, clean-shaven. Facial anatomy must resemble the reference while retaining obvious drawn ink and hatching.\n- Keep exact original wording but ensure spacious layout and safe edge margins. You may make the masthead and analysis tag smaller to give the main headline and athletes more room. Make all Japanese text fully legible, without crop, occlusion, extra marks or misspelling:\n\"バスケまとめ\"\n\"試合前予測 / 独自分析\"\n\"得点の北海道\"\n\"守りのA東京\"\n\"12/12・13　2連戦\"\n\"イラスト（AI生成）\"\n\"イメージ\"\nAll seven text lines/groups must be preserved verbatim. Footer is high-contrast ivory on clear dark background. Use the date as the only numeric content; no player names, jersey numbers or stats.\n\nThe encounter is an imagined pregame illustration, not an actual documented scene. No photorealism, official photograph cutouts, logos, jersey lettering, sponsors, scoreboard, extra ball, extra hand, extra limb, or player performance statement. The final artwork must have just the two real players, one held ball, expressive lime brush strokes, and the seven text groups above.",
+    "generator": "内蔵 image_gen__imagegen。初回1回、修正1回。最終画像1672×941pxのPNG。初稿の腕の不自然さ・文字と人物の接触・ボールの見切れを修正し、最終候補を画像として実見。API/CLI生成・新課金・git操作・ready・公開・外部送信なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T10:21:28.935131+00:00",
+  "publication_approved": false
+}
