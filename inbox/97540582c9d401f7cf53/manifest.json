@@ -1,0 +1,86 @@
+{
+  "id": "97540582c9d401f7cf53",
+  "article_path": "article-games-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "58030cb900ffb8baa631ce58c162184300b0296f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ea324b2d0a8dcaed83b33cae38acc8e0a94a22cee8716879005da08673e5f1a6",
+  "last_observed_blob_sha": "58030cb900ffb8baa631ce58c162184300b0296f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97540582c9d401f7cf53/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97540582c9d401f7cf53/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T18:15:00.572806+00:00",
+  "creation_event_id": "29c39f36d6d7bab62aca",
+  "event_blob_sha": "58030cb900ffb8baa631ce58c162184300b0296f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/97540582c9d401f7cf53/thumbnail.png",
+  "image_sha256": "5ed89f724d94b5021f093e6b63fecc2979750351675c04b39112a8bb2b8eee52",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "58030cb900ffb8baa631ce58c162184300b0296f",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.11",
+      "今季平均EFFで選ぶ",
+      "登録選手の",
+      "ベスト5",
+      "リーグ別・試合前データ",
+      "出場未確定",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97540582c9d401f7cf53/source.html",
+        "role": "本文の根拠（固定版HTML）。記事名・対象日・リーグ別の登録選手の今季平均EFF選出・出場未確定の留保。",
+        "sha256": "051238168c2db306e5625e4129048842218adc90c380303d8d1054c3059d4316"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97540582c9d401f7cf53/source.txt",
+        "role": "本文の根拠（固定版文章）。HTMLとの内容照合。"
+      },
+      {
+        "url": "https://basuke-matome.jp/article-games-20261211.html",
+        "role": "対象記事の識別用。公開ページの本文は根拠に使わず、指定の固定版HTML/TXTだけを使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。本人の今回指定を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。旧見出し・名前・成績は転用していない。"
+      },
+      {
+        "url": "https://trains.co.jp/team/players/detail/id=19000",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121103/files/user/roster/749/2026-27/51000434_01.jpg",
+        "role": "公式プロフィール写真による容姿確認のみ。外部の成績・試合情報は本文根拠に使用しない。写真を完成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "平 凌輝",
+        "selection": "ランダム",
+        "selection_reason": "記事は複数選手のリーグ別比較で単独の主役を絞れないため、固定HTMLに登場する20選手からPython secrets.choiceで1人を無作為選出。",
+        "candidate_count": 20,
+        "source": "東京八王子ビートレインズ公式 選手プロフィール",
+        "url": "https://trains.co.jp/team/players/detail/id=19000",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121103/files/user/roster/749/2026-27/51000434_01.jpg",
+        "reference_viewed": true,
+        "features_observed": "短い茶色の立ち上がった髪、短く刈った側頭部、広めの卵形から四角形の輪郭、丸みのある顎、細めの目、直線的な眉、ひげなし。",
+        "depiction": "ドライブする姿のインク・ブラシ画。実際の試合場面の再現ではなくイメージ。名前・背番号・成績・出場・活躍を画像の文字にしていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nAsset type: Japanese basketball article thumbnail, one single finished landscape PNG, 1600×900 or larger exact 16:9, opaque background.\nCreate one original hand-inked sports editorial illustration with bold Japanese typography. Match the approved style visible earlier: near-black #151A18, electric lime #CCF43B, ivory-white lettering, energetic dry brush marks, modest ink speckling, strong contrast, few elements. This is a NEW thumbnail, not an edit or a copy of any older headline.\n\nContent: December 11 pregame selection of registered players, using season-average EFF, separately within each league. It does not confirm participation. The illustration is a conceptual image, NOT a reconstruction of a real play or evidence of a performance. Do not include scores, individual stats, winners, player names, jersey numbers, team names or logos.\n\nSubject: Exactly one REAL basketball player, Ryoki Taira / 平 凌輝, chosen randomly from names in the supplied article. Draw his recognizable likeness based on the official portrait that was just viewed, but entirely as an original ink-and-brush illustration: young adult Japanese man, broad oval-to-rectangular face, sturdy jaw with slightly rounded chin, short dark brown hair with warmer brown tousled spiky top and closely trimmed dark sides, mostly straight thick eyebrows, narrow almond-shaped dark eyes, straight medium nose with rounded tip, small straight mouth, clean shaven, solid athletic shoulders and arms. Preserve these specific face features and natural proportions, no invented substitute player. Do NOT copy or paste the portrait. No photorealism.\n\nComposition: Right 44% contains the athlete in a dynamic low driving pose, torso turned three-quarter toward the viewer, knees bent, right hand controlling one orange basketball close to hip level as he drives, left arm bent for balance. Face unobscured and large enough for likeness inspection. Both visible hands anatomically plausible, correct fingers, no extra limbs. Cropping at mid-thigh is intentional; keep face, hair, ball and hands fully within safe margins. Plain ivory-and-black basketball jersey and shorts with thin lime edging, absolutely no numbers, lettering, emblems or sponsor marks. Sweeping diagonal lime brush strokes behind him imply energy, no literal venue or opponents. Editorial text is separately grouped on the left 54%; do not overlap lettering with hands or ball. Keep the footnote on clear flat dark background, 5% safe edge margins throughout.\n\nTypography: Japanese ultra-bold gothic display with handmade energy, clean legible glyphs. The largest headline is “ベスト5” in lime. All the following visible text must appear EXACTLY, with no additional wording:\nTop small: “バスケまとめ”\nDate: “2026.12.11”\nMedium line: “今季平均EFFで選ぶ”\nMain white line: “登録選手の”\nMain largest lime line: “ベスト5”\nSupporting line: “リーグ別・試合前データ”\nProminent small qualifier in white: “出場未確定”\nBottom footnote, clearly legible: “イラスト（AI生成）／イメージ”\n\nThe headline describes the article's analysis, never attribute best-five membership, an appearance, a stat or an achievement to the randomly selected pictured player. No player caption. The last footnote is mandatory. Render a polished publish-ready thumbnail with balanced whitespace, very bold hierarchy, true illustrative ink texture, no team or league logos, no watermark.\n\nSINGLE CORRECTION PROMPT\nUse case: identity-preserve.\nEdit image 1, the Japanese black and lime basketball thumbnail. Image 2 is ONLY an official identity reference for Ryoki Taira (平 凌輝), not an image to paste or reuse.\nMake one localized correction to the illustrated athlete's likeness and fit within frame. Keep all Japanese text, numbers, date, exact lettering, text layout, background, brush palette, plain unbranded uniform, orange basketball, and pose unchanged.\nHis current drawn hair is far too long and voluminous and touches the top edge. Closely match the face and hair of image 2 in original hand-ink illustration: very short dark sides, compact short tousled/spiky warm-brown top, exposed forehead, no long floppy fringe. Natural mostly straight eyebrows rather than dramatic thick angled eyebrows. Match the reference's broad oval/rectangular face, soft sturdy jaw, slightly rounded chin, narrower eyes, straight medium nose, and short straight mouth; clean-shaven. Keep sturdy athletic proportions but do not caricature the muscle definition. His identity should clearly resemble the actual referenced player while remaining hand-drawn, not photographic.\nReposition or scale the athlete alone slightly if needed so the entire top of the compact hair stays at least 35 pixels inside the top edge and both hands and the ball remain fully in frame. No text overlap. The intentional mid-thigh crop can remain.\nDo not introduce team logo, sponsor text, jersey number, player name, extra people, trophies, or individual stats. Do not copy any red uniform, logos, symbols or photographic pixels from image 2. Retain exactly the existing mandatory footnote “イラスト（AI生成）／イメージ”. Retain “出場未確定”.\nReturn a single corrected 16:9 landscape PNG at the same or higher dimensions.",
+    "generator": "内蔵 image_gen.imagegen のみ。初回生成1回、容姿と頭頂部余白の修正1回。API・CLIによる生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T18:18:40.055762+00:00",
+  "publication_approved": false
+}

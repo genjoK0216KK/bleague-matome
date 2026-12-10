@@ -1,0 +1,83 @@
+{
+  "id": "490af1fc510f32814939",
+  "article_path": "article-daily-20261015-2.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261015-2.html",
+  "source_commit": "",
+  "source_blob_sha": "b0147d7443740bb6fbd07ef833fc9de370356b81",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "81d5bb0430d4a4ced70427218385bd7da7a87c532a2843f7550144ff45e87184",
+  "last_observed_blob_sha": "b0147d7443740bb6fbd07ef833fc9de370356b81",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/490af1fc510f32814939/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/490af1fc510f32814939/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-10T18:15:02.014012+00:00",
+  "creation_event_id": "4bd2b804f7c9527e2145",
+  "event_blob_sha": "b0147d7443740bb6fbd07ef833fc9de370356b81",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/490af1fc510f32814939/thumbnail.png",
+  "image_sha256": "ecd1ccda064ede6de98ea220328f3e7f729252186e887d740537162a2c163288",
+  "width": 1660,
+  "height": 948,
+  "brief": {
+    "source_blob_sha": "b0147d7443740bb6fbd07ef833fc9de370356b81",
+    "text_lines": [
+      "アルバルク東京｜EASL開幕戦",
+      "9人の",
+      "全員バスケ",
+      "快勝",
+      "A東京 113–78 サウスゴビ",
+      "スコア・経過は現地報道に基づく",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/490af1fc510f32814939/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261015-2.html",
+        "note": "固定版。本文の事実・スコア・9人体制・留保の根拠。HTMLのGit blob SHA-1をgitコマンドなしで照合済み。"
+      },
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/490af1fc510f32814939/source.txt",
+        "note": "固定版文章。記事内容の根拠はこのファイルとsource.htmlのみ。原稿のリンク先・現行記事は本文の根拠として使用していない。"
+      },
+      {
+        "role": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視。黒#151A18・ライム#CCF43B、太い日本語文字、インクとブラシ。参照の人物・氏名・成績は転用しない。"
+      },
+      {
+        "role": "person_appearance_only",
+        "url": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki/",
+        "note": "クラブ公式プロフィール。容姿の確認のみ。記事本文の事実・試合成績には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "小酒部泰暉",
+        "selection": "ランダム",
+        "selection_reason": "記事の中心はアルバルク東京の全員バスケ。本文でプレーに言及された小酒部泰暉・ジョンソンの2選手からPython secrets.choiceで選出。欠場と明記されたテーブス海・平岩玄は抽選対象から除外。",
+        "source": "アルバルク東京公式 小酒部泰暉 選手紹介",
+        "url": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki/",
+        "official_images": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441681/files/user/_/player_lp/2026-27/osakabe_taiki/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441681/files/user/_/player_lp/2026-27/osakabe_taiki/images/bg_section_01_sp.jpg"
+        ],
+        "appearance_observed": "公式画像2点を取得しview_imageで目視。黒い直毛と眉にかかる前髪、ひげのない顔、卵型で顎に向けて細くなる輪郭、暗い目、直線的な鼻筋、引き締まった体格を確認。",
+        "depiction": "1人の動きのあるバスケットボールイラスト。公式写真を貼り付けず、無地のユニフォームを描画。選手名・背番号・個人成績・出場や活躍の文言なし。具体的な試合場面の再現ではない。",
+        "final_visual_check": "生成画像を実見し、黒い前髪・ひげなし・輪郭と目鼻の特徴を照合。頭部・両手・指先・ボールの見切れなし。チーム、リーグ、スポンサーのロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim)\nUse case: ads-marketing. Create ONE finished Japanese basketball editorial thumbnail, PNG, exactly 1792 x 1024 pixels (approximately 16:9), opaque background.\n\nPrimary request: a striking hand-drawn ink-and-brush illustrated thumbnail for an article about Alvark Tokyo's EASL opening-game team victory. Match the approved black-and-lime style of the B-culver-black-lime-v3 reference shown earlier: deep charcoal #151A18, lime #CCF43B, warm ivory, vigorous dry-brush ink, bold Japanese type, very few visual elements. Do NOT copy any player or any text from that style example.\n\nSubject: exactly ONE real player, Taiki Osakabe (小酒部泰暉), chosen at random from named players because the article focuses on the team. His current official Alvark Tokyo profile photos were visually inspected: https://www.alvark-tokyo.jp/player_lp/osakabe_taiki/ . Draw his specific likeness: young adult Japanese man, clean-shaven, straight glossy black hair with a dense tapered fringe reaching the eyebrows, a few separated strands across the forehead, ears partly exposed, oval face narrowing to a defined but not exaggerated chin, narrow dark eyes, straight medium-width nose, closed thin-to-medium lips, lean muscular basketball build. No beard, no curls, no shaved head, no generic invented face. Preserve these features in a hand-rendered ink illustration. Use a plain unbranded ivory basketball jersey and shorts with charcoal shadows, no name, no number, no logo, no sponsors.\n\nComposition: Put the illustrated player in the LEFT 39 percent, three-quarter action view, full head clearly visible, body leaning dynamically forward while controlling a single orange basketball near hip height with one hand, other arm naturally bent for balance, athletic movement with anatomically correct hands. A generic imagined basketball movement, NOT a reconstruction of any play from the game. Avoid a hoop, an opponent, crowd faces, scoreboards, actual arena details. Energetic sweeping lime brush strokes behind the athlete. The RIGHT 56 percent is an uncluttered typography area. Large punchy headline, oversized team score, clean hierarchy. Keep all text and both hands away from the edges; 5 percent safe margins. Player may be artistically cropped below mid-thigh, but do not cut head, hands or ball.\n\nExact visible Japanese text and hierarchy; include ONLY these lines:\nTop-right small bold heading: \"アルバルク東京｜EASL開幕戦\"\nMain headline, two lines in very large heavy Japanese gothic, ivory and lime: \"9人の\" then \"全員バスケ\"\nNext, bold medium-large word: \"快勝\"\nBelow, clearly labeled team score in bold: \"A東京 113–78 サウスゴビ\"\nSmall but legible editorial qualifier near the lower right: \"スコア・経過は現地報道に基づく\"\nBottom footer, clearly legible, unobstructed: \"イラスト（AI生成）｜イメージ\"\n\nContent constraints: 113–78 is a TEAM score, not a player's score. Nine available players and the team victory are supported by the fixed manuscript. Do not add Osakabe's name, jersey number, appearance claim, personal achievements or statistics anywhere in the image. The illustration is merely an image of basketball, not proof he performed this action in that game. No additional date, no points labels, no 38, no Culver, no Sendai/Kobe, no B.LEAGUE logo, no team logo, no brand marks. No photographs or photorealistic rendering, no pasted official photography. Render everything as a unified editorial ink illustration. All Japanese text must be exactly correct and legible.\n\nSINGLE CORRECTION PROMPT (verbatim)\nEdit this existing Japanese basketball thumbnail. Make ONE targeted layout correction only: move and scale the entire illustrated Taiki Osakabe player and his basketball together so the full hair silhouette, both hands with all fingertips, and the entire basketball are fully inside the canvas. Reduce the figure to about 88% of its present size within the LEFT 43% of the canvas and shift it slightly RIGHT and DOWN. Leave at least 45 pixels of dark or lime background above his highest hair and at least 45 pixels to the left of the ball and outermost finger. Preserve the same recognizable face, straight dense black fringe, clean-shaven likeness, pose, plain unbranded jersey, hand anatomy, ink-and-brush style, charcoal/lime/ivory/orange palette and basketball. The lower thighs may remain artistically cropped at the bottom.\nKeep the complete RIGHT-side typography, layout, and ALL Japanese text exactly unchanged, including 9人の / 全員バスケ / 快勝, the team score A東京 113–78 サウスゴビ, the header アルバルク東京｜EASL開幕戦, the qualifier スコア・経過は現地報道に基づく, and the footer イラスト（AI生成）｜イメージ. No player name, no number on jersey, no logos, no photos, no extra text.\nOutput ONE opaque PNG with the same approximately 16:9 landscape aspect ratio, high resolution, at least 1600 pixels wide. This is an imagined illustration, not a reconstruction of a game.",
+    "generator": "Built-in image_gen.imagegen only. Initial generation plus one correction for player/ball margins. Final PNG copied without pixel edits. No paid API/CLI fallback.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-10T18:25:06.123757+00:00",
+  "publication_approved": false
+}
