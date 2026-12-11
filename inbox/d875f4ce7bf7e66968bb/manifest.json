@@ -1,0 +1,93 @@
+{
+  "id": "d875f4ce7bf7e66968bb",
+  "article_path": "article-results-one-next-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "5b8276b72cf0ee1a2b04e4c5e07be8c623820153",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "65a4d34d1f30626e208f19b35c6432e635e521aa1d1499426c05e347507ae93d",
+  "last_observed_blob_sha": "5b8276b72cf0ee1a2b04e4c5e07be8c623820153",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d875f4ce7bf7e66968bb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d875f4ce7bf7e66968bb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T13:11:05.112155+00:00",
+  "creation_event_id": "7c4c4c08f0a77ab0d8f7",
+  "event_blob_sha": "5b8276b72cf0ee1a2b04e4c5e07be8c623820153",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d875f4ce7bf7e66968bb/thumbnail.png",
+  "image_sha256": "a332dbe1d94f5d6ead1254ad2288cf429c848529b8705431d35f4e0d6528d4cb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5b8276b72cf0ee1a2b04e4c5e07be8c623820153",
+    "text_lines": [
+      "バスケまとめ",
+      "12/11",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261211.html",
+        "scope": "本文の根拠。HTML内canonicalは article-games-20261211.html。指定の固定版を採用。blob SHA一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "source.txt",
+        "scope": "見出し・日付・当日のEFF・リーグ別ポジション別TOP3。最高の手札のカード点・個人成績は画像に使用しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで目視。黒・ライム・太い文字・手描きインクのみ参照し、旧選手・数字を転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "山本 楓己",
+        "selection": "ランダム",
+        "selection_reason": "記事は日次結果と複数選手の部門別比較。唯一の主役を定められないため、本文EFF表に掲載された重複なし25選手からsecrets.choiceで1回抽選。選択記録はselection.json。",
+        "source": "B.LEAGUE公式選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000322",
+        "image_url": "https://www.bleague.jp/files/user/roster/749/2026-27/51000322_03.png",
+        "local_reference": "person-reference-yamamoto.png",
+        "visually_inspected": true,
+        "appearance": "金色の短いトップを中央付近で分けた髪、黒い根元と短いサイド、暗い眉、切れ長の目、すっきりした卵形の輪郭、ひげなし。",
+        "usage": "容姿の参照のみ。写真の貼付なし。選手名・個人成績・背番号・チーム名・ロゴを画像へ載せない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: one editorial basketball article thumbnail for バスケまとめ.\nCreate exactly ONE finished landscape raster image, 1920 x 1080 pixels, 16:9, opaque PNG. The article is a daily round-up of game results and position-specific EFF top-three lists for December 11. Its source is the supplied fixed manuscript. Do not invent individual achievements.\n\nSTYLE: approved editorial style is near-black #151A18 background, electric lime #CCF43B diagonal dry-brush accents, warm off-white bold Japanese typography, textured hand-drawn ink and expressive brush hatching. Orange only for the basketball. Restrained, strong contrast, few visual elements. Illustration unmistakably hand-drawn, NOT a photograph, NOT photorealistic. Use generous edge margins.\n\nSUBJECT: the only person is real professional basketball player Fuki Yamamoto (山本楓己), randomly selected from the manuscript's named players. His official current B.LEAGUE portrait was visually inspected: https://www.bleague.jp/files/user/roster/749/2026-27/51000322_03.png . Carefully preserve these observed facial features: young adult Japanese man, lean athletic build, smooth clean-shaven face, tapered oval face with defined cheekbones and gently squared chin, straight dark eyebrows, almond-shaped dark eyes, straight medium nose, medium mouth; short golden-blond top hair parted near the middle and swept to either side with dark roots and very dark closely trimmed sides. Do not substitute a generic different player. His expression here is focused and composed, recognizable likeness through ink drawing. His sleeveless jersey and shorts are entirely plain, off-white with dark ink shadows and narrow lime edge accents, NO team logos, sponsor names, lettering, player name, or number.\n\nCOMPOSITION: left 55% is a clean type block; right 45% contains Yamamoto in an energetic low driving dribble, torso leaning forward, head raised looking towards the lane, knees bent, basketball clearly beneath his right palm at hip/thigh height, left arm naturally bent to protect the ball. Three-quarter view with face clearly readable. Keep entire head, both hands, basketball and upper legs comfortably inside the frame; crop only low legs if needed. Two arms, two hands, correct realistic hand anatomy, five fingers per hand, no extra joints. Bright lime brush sweep behind the athlete, a few sparse ink flecks and speed marks; no opponent, no hoop, no crowd, no scoreboard or event-specific court. This is a conceptual basketball motion, NOT a recreation or evidence of an actual game moment.\n\nTEXT: render ONLY the following exact Japanese strings, clearly spelled, with strong typographic hierarchy and no additional text:\nTop-left modest masthead: \"バスケまとめ\"\nBelow masthead a medium lime date: \"12/11\"\nMain huge off-white bold headline: \"試合結果\"\nBelow it a large lime bold second headline: \"当日のEFF\"\nA smaller off-white subline: \"ポジション別TOP3\"\nBottom-left legible footer, within ample safe margin: \"イラスト（AI生成）\"\nBeside that footer: \"イメージ\"\n\nDo not render Yamamoto's name, any player's name, statistics, scoring, playing-time or performance claims, team names, game scores, league names or logos, fake watermarks, or stray characters. The TOP3 refers to the article's league-and-position-specific lists, not a claim about this randomly illustrated player's ranking. Avoid any podium, medal, rank badge, or visual implication that the illustrated player is the overall number one. No source photo pixels or copied official photo appear in the final image. Generate the complete artwork and all type in the built-in image generator.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "output_file": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "original_output_path": "/Users/genjo/.codex/generated_images/01a2653c-cd92-70c0-99a6-749ad5401f17/exec-d42a088b-4a4e-4274-ad6e-9ba6460df34a.png",
+      "sha256": "a332dbe1d94f5d6ead1254ad2288cf429c848529b8705431d35f4e0d6528d4cb",
+      "post_processing": "none; copied original PNG bytes"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_evidence": {
+      "text_and_numbers": "生成画像を目視。バスケまとめ、12/11、試合結果、当日のEFF、ポジション別TOP3、イラスト（AI生成）、イメージが読める。選手名・個人成績・試合スコアの記載なし。",
+      "source_qualifiers": "固定原稿の日次試合結果・当日のEFF・ポジション別TOP3という範囲に限定。今季平均、総合順位、カード点やアプリ合計点への読み替えなし。ランダム選手のプレーをイメージと明記し、実試合の特定場面を断定しない。",
+      "likeness_or_no_named_person": "公式プロフィール写真と生成画像を目視比較。山本楓己の金色で中央付近から分けた髪、暗いサイド、暗い眉、目鼻、輪郭、ひげのない顔立ちをインクイラストで反映。写真貼付なし。",
+      "layout": "生成画像を目視。頭・両手・ボールと全文が枠内。ドリブル姿勢と両手の指に明らかな破綻なし。下脚の意図的なトリミングのみ。黒とライムの約16:9、1672×941px。ロゴ・スポンサー・背番号なし。",
+      "ai_label": "生成画像の下部にイラスト（AI生成）およびイメージが明瞭に表示されていることを目視確認。"
+    }
+  },
+  "prepared_at": "2026-12-11T13:16:38.650396+00:00",
+  "publication_approved": false
+}
