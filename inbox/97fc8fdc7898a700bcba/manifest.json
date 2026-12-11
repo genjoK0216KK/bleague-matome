@@ -1,0 +1,122 @@
+{
+  "id": "97fc8fdc7898a700bcba",
+  "article_path": "article-daily-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "7eeb95daf780b2a900b98d547f4bf547169b6705",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ffad98907e122543456f6cbce39efc7310d90ef50f193293b89cad0c504e8854",
+  "last_observed_blob_sha": "7eeb95daf780b2a900b98d547f4bf547169b6705",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97fc8fdc7898a700bcba/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97fc8fdc7898a700bcba/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T03:15:35.522857+00:00",
+  "creation_event_id": "a046bf1038cef2d83ea2",
+  "event_blob_sha": "7eeb95daf780b2a900b98d547f4bf547169b6705",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/97fc8fdc7898a700bcba/thumbnail.png",
+  "image_sha256": "71f56483cc0b7a467053af206a1f4ed225f3d1a6965bf697a2c025554d8dd60f",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7eeb95daf780b2a900b98d547f4bf547169b6705",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.11",
+      "三遠vs群馬",
+      "2連戦を予測",
+      "群馬がやや優位",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "sole_article_content_basis",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97fc8fdc7898a700bcba/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261211.html",
+        "blob_sha_verified": true
+      },
+      {
+        "role": "sole_article_content_basis",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/97fc8fdc7898a700bcba/source.txt",
+        "evidence": [
+          "三遠ネオフェニックスと群馬クレインサンダーズが、12月11日と13日に2連戦を行います。",
+          "試合前予測 / 独自分析",
+          "予測は、2試合とも接戦です。群馬がやや優位とみます。"
+        ],
+        "qualifiers_preserved": "試合結果ではなく試合前予測。予測を見出しに明記し、対戦場面はイメージと表示。ランダム選出選手の出場・活躍・個人成績を断定しない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_reviewed": true,
+        "usage": "黒#151A18、ライム#CCF43B、太い日本語見出し、手描きインク・ブラシ。参照画像の選手名・数値は不使用。"
+      },
+      {
+        "role": "official_likeness_only",
+        "url": "https://www.neophoenix.jp/team/players/detail/id=20742?PlayerID=51000236",
+        "image_url": "https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_14.jpg",
+        "visually_reviewed": true
+      },
+      {
+        "role": "official_likeness_only",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "visually_reviewed": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "湧川颯斗",
+        "team_in_fixed_source": "三遠ネオフェニックス",
+        "selection": "ランダム",
+        "selection_reason": "チーム同士の試合前比較で単独の主役を定めず、各チームの本文登場選手から抽選。原稿が負傷離脱と明記する選手は、今回の対戦イメージの候補から除外。",
+        "selection_method": "Python random.Random('97fc8fdc7898a700bcba').choice を三遠、群馬の順に1回ずつ実行。三遠候補=['ワース・スミス','リヴァース怜央','湧川颯斗']",
+        "reference_source": "三遠ネオフェニックス公式プロフィール",
+        "reference_url": "https://www.neophoenix.jp/team/players/detail/id=20742?PlayerID=51000236",
+        "reference_image_url": "https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_14.jpg",
+        "observed_features": "短めのウェーブした黒髪、太い眉、切れ長の目、やや縦長の輪郭としっかりした顎、ひげなし。公式写真と最終イラストを目視比較。",
+        "depiction": "赤い無地ユニフォームでボールを守りながらドライブするイメージ。選手名・背番号・個人成績は画像に入れていない。"
+      },
+      {
+        "name": "スタンリー・ジョンソン",
+        "team_in_fixed_source": "群馬クレインサンダーズ",
+        "selection": "ランダム",
+        "selection_reason": "本文に名前がある群馬の選手から抽選。負傷を明記された辻直人選手は今回の対戦イメージ候補から除外。",
+        "selection_method": "同じ乱数生成器の2回目の choice。群馬候補=['細川一輝','スタンリー・ジョンソン']",
+        "reference_source": "群馬クレインサンダーズ公式プロフィール",
+        "reference_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "reference_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "observed_features": "短いアフロと短い側頭部、太い眉、幅のある輪郭、厚めの唇、短い口ひげと顎ひげ、筋肉質な肩腕。公式写真と最終イラストを目視比較。",
+        "depiction": "黒とライムの無地ユニフォームで守備姿勢を取るイメージ。選手名・背番号・個人成績は画像に入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1920x1080 pixels. This is an ORIGINAL illustration, not a photograph or a recreation of any real play.\n\nReference roles: The earlier black-and-lime thumbnail is STYLE REFERENCE ONLY: charcoal #151A18, vivid lime #CCF43B, ivory white, large heavy Japanese typography, rough hand-drawn ink / dry-brush texture. Do not copy its player, text, dates, numbers or results. The two official player portraits just shown are LIKENESS REFERENCES ONLY. Do not paste, trace photographic pixels, or reproduce the portrait composition, logos, sponsors, jersey lettering, jewelry or numbers.\n\nSubjects: exactly TWO REAL basketball players: Hayato Wakugawa (湧川颯斗) and Stanley Johnson (スタンリー・ジョンソン). They were randomly selected from players named in the fixed article. Do not print their names or individual achievements, stats or attendance claims anywhere.\nWakugawa likeness: the Japanese man in the last official reference photo, young adult, clean shaven, dark thick eyebrows, slightly long oval face and firm tapered jaw, straight nose, almond-shaped dark eyes, thick medium-short dark wavy hair loosely parted with a few brownish highlights. Lean, tall athletic build.\nJohnson likeness: the Black man in the other official portrait, dark skin, broad angular face, full lips, strong thick eyebrows, short textured afro with tapered sides, neat short mustache plus chin/jaw beard. Muscular shoulders and arms. The two men are nearly equal in height, Johnson more muscular. Preserve recognizable face shapes, hairstyles and facial hair from the official portraits in clearly drawn ink illustration.\n\nScene and composition: left 48% for uncluttered editorial text; right 52% for a dynamic imagined one-on-one matchup, knees-up. Wakugawa nearer the middle, in a plain muted red sleeveless basketball kit with black edging, leaning forward in a ball-protecting drive while holding ONE orange basketball low at his side. Johnson farther right in a plain dark jersey with lime edging, defensive stance with one arm extended toward the ball and the other raised. Keep both faces visible in three-quarter view, focused expression. Plausible anatomy with two arms each, natural hands and finger placement, clear separation of bodies. No extra people. Keep faces, heads, ball and hands entirely within the canvas. Allow only deliberate lower-leg cropping. This is a generic conceptual basketball scene, with no actual match outcome or specific scoring play being asserted.\nBackground: mostly charcoal, a few expressive lime diagonal brush sweeps behind the players and a fine ivory floor arc; minimal elements. Draw figures in ivory/black expressive ink with restrained jersey color and orange basketball. Bold designed illustration, visible ink contours and hatching, not photorealistic, not a photographic cutout.\n\nTypography, exact visible text ONLY:\nTop-left small brand: 「バスケまとめ」\nBelow brand, modest date: 「2026.12.11」\nMain headline, large heavy ivory Japanese gothic: 「三遠vs群馬」\nNext main headline, large heavy lime Japanese gothic: 「2連戦を予測」\nSmaller supporting line, clearly in the prediction context: 「群馬がやや優位」\nBottom-left clearly legible note: 「イラスト（AI生成）」\nNext to that note: 「イメージ」\nRender the quoted content without corner quotation marks. The prediction qualifier 「予測」 must be prominent and easily read. Exact Japanese spelling, no missing characters. Use generous margins, strong typographic hierarchy, leave enough breathing room, never overlap text and figures. Footnote at least 28 px at this resolution.\n\nConstraints: Article-content basis is ONLY the supplied fixed source.html/source.txt: San-en vs Gunma is a two-game pregame prediction and the article's prediction is Gunma slightly favored. Do not add any new facts, final scores, win claims, performance numbers, player names, attendance promises or source text copied from references. No team logo, league logo, sponsor mark, brand logo on gear, jersey number, photographic material, watermark, frame, panels, inset photo, or extra text. Keep the AI label and 「イメージ」 legible. Deliver exactly one complete thumbnail.\n\nONE CORRECTION PROMPT\nEdit image 1, the completed black/lime Japanese thumbnail. Image 2 is Hayato Wakugawa's official face reference; image 3 is Stanley Johnson's official face reference. The official images are reference-only and no photographic pixels, logos, sponsors or jersey lettering may appear in the result.\n\nMake this ONE final QA correction pass:\n1. Fix the right-side illustration framing. Johnson's raised hand is cut off at the top. Recompose the two players slightly smaller or lower on the RIGHT, keeping EVERY fingertip of the raised hand entirely inside the frame with at least 35 pixels of clear margin. Keep the hand at a natural human size with exactly five anatomically plausible digits, connected wrist and arm. Keep the other hands, ball, faces, and heads fully inside too. The figures should remain dynamic and substantial. Lower-leg cropping is fine. Preserve a clear 1-on-1 drive-and-defense pose and one orange basketball.\n2. Correct Wakugawa's likeness (red kit) toward official reference image 2: a somewhat fuller oval face, stronger broader jaw/chin, less pointed chin, smaller narrower natural eyes instead of manga eyes, straight fuller nose and thick natural eyebrows, clean-shaven, short thick wavy dark hair loosely parted. Do not draw a generic anime young man. Match the specific adult athlete's face. Keep Johnson's recognizable face, short textured afro, mustache and short jaw/chin beard matching image 3.\nPreserve the current dry-brush ink illustration treatment, charcoal #151A18 / lime #CCF43B / ivory palette with muted red kit and orange ball. Keep the figures clearly hand-drawn, never photographic.\n\nPreserve ALL existing text and its spelling and relative layout exactly:\nバスケまとめ\n2026.12.11\n三遠vs群馬\n2連戦を予測\n群馬がやや優位\nイラスト（AI生成）\nイメージ\n\nDo not add names, numbers, jersey numbers, brands, logos, sponsors, statistics, performance claims, outcomes, watermarks or any other text. Keep the AI label and イメージ fully legible at the bottom. Keep landscape approximately 16:9 and resolution over 1000 pixels wide. Do not make a collage or include the reference portraits. Deliver exactly one complete corrected thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a26319-5a5d-7361-ad44-c4db06736e82/exec-51a6ad3c-8729-4b0d-91d1-034a33373fea.png",
+      "output_file": "generated.png",
+      "qa_method": "実際に表示された初稿・修正版を目視確認。初稿の上端で切れた手と湧川選手の顔立ちを1回修正後、再検品。",
+      "qa_observations": {
+        "text_and_numbers": "7つの文字列を目視照合。日付と2連戦は固定本文に一致。選手名・成績・得点・背番号なし。",
+        "source_qualifiers": "大きな『予測』と『イメージ』で、試合結果・実際の場面との誤認を防ぐ。『群馬がやや優位』は固定原稿の予測を保持。",
+        "likeness_or_no_named_person": "湧川颯斗とスタンリー・ジョンソンの公式容姿資料を確認し、最終画像の髪型・輪郭・目鼻・ひげを比較。写真貼り付け、架空選手、ロゴ、スポンサー文字なし。",
+        "layout": "約16:9。見出しと人物が読める配置。顔・頭・ボール・全ての手が画面内。指・腕の接続を目視確認。下脚は意図したトリミング。",
+        "ai_label": "下部に『イラスト（AI生成）』『イメージ』が読み取れる。"
+      },
+      "width": 1671,
+      "height": 941
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T03:19:52.832617+00:00",
+  "publication_approved": false
+}
