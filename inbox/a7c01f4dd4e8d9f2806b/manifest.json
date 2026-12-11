@@ -1,0 +1,73 @@
+{
+  "id": "a7c01f4dd4e8d9f2806b",
+  "article_path": "article-daily-20261014-2.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261014-2.html",
+  "source_commit": "",
+  "source_blob_sha": "eafadd3b4764e0820b9634ffe01e420842d97993",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e8c0877bfd8c32087fe2429f706fbf7c344616932c05dc7ed3d58b9ceb0da7f3",
+  "last_observed_blob_sha": "eafadd3b4764e0820b9634ffe01e420842d97993",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7c01f4dd4e8d9f2806b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7c01f4dd4e8d9f2806b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T19:41:30.185982+00:00",
+  "creation_event_id": "faee15b0709e60c47085",
+  "event_blob_sha": "eafadd3b4764e0820b9634ffe01e420842d97993",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a7c01f4dd4e8d9f2806b/thumbnail.png",
+  "image_sha256": "d857b97a67f6dbbe069557abf5b245f37748f3d610884539a9948d4ac198f9a5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "eafadd3b4764e0820b9634ffe01e420842d97993",
+    "text_lines": [
+      "バスケまとめ",
+      "青森ワッツ",
+      "ブレイクフィールド",
+      "罰金10万円",
+      "出場停止なし",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7c01f4dd4e8d9f2806b/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261014-2.html",
+        "usage": "固定版本文。見出し、選手名、罰金10万円、出場停止なしの根拠。HTMLのblob SHAをhashlibで照合済み。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7c01f4dd4e8d9f2806b/source.txt",
+        "usage": "固定版本文の照合。本文の内容はこのTXTとHTMLだけを根拠とした。詳細な反則内容は不明という留保を維持し、反則や退場場面は描かず一般的なプレー姿とした。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い日本語見出し、インクとブラシの表現のみ参照し、名前・日付・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイミン・ブレイクフィールド",
+        "selection": "本文の主役",
+        "selection_reason": "記事の見出しと本文が、本人への罰金と出場停止なしの発表を中心に扱っている。",
+        "source": "青森ワッツ公式・本人インタビュー内のPROFILE写真",
+        "source_url": "https://aomori-wats.jp/news/detail/id=21097",
+        "image_url": "https://aomori-wats.jp/files/user/004_%E3%82%B8%E3%82%A7%E3%82%A4%E3%83%9F%E3%83%B3%E3%83%BB%E3%83%96%E3%83%AC%E3%82%A4%E3%82%AF%E3%83%95%E3%82%A3%E3%83%BC%E3%83%AB%E3%83%89_8_%E8%85%95%E7%B5%84%E3%81%BF.jpeg.JPG",
+        "verification": "公式ページのPROFILEに紐付いた写真を取得しview_imageで実見。短い黒い巻き毛、短い側頭部、面長の輪郭、眉・鼻・唇、口ひげと顎ひげ、肩幅を確認して生成指示に反映。完成画像も目視比較済み。写真そのものは完成画像に使用していない。",
+        "depiction": "1人のボール運びのイラスト。実際の山形戦や反則・退場の再現ではない。無地のユニフォーム、ロゴ・スポンサー・番号なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly one finished Japanese basketball news thumbnail, landscape 16:9, ideally 1600×900 px (minimum width 1000 px), opaque PNG. This is a fresh original editorial illustration, not a photograph.\n\nArt direction: approved basketball-thumbnail style: near-black #151A18 background, acid lime #CCF43B dry-brush ink strokes, off-white very bold Japanese sans serif headlines, hand-drawn expressive ink and brush illustration. Restrained palette, few elements, high thumbnail readability, bold black-and-white ink shading, no photorealistic rendering. Use a new dynamic composition, not the reference's raised-arms jump shot.\n\nSubject: ONE real player, Jaemyn Brakefield / ジェイミン・ブレイクフィールド, the main subject of the supplied article. Base his likeness on the officially reviewed Aomori Wat's profile portrait: short closely textured black curls, slightly rounded top with short tapered temples, oval/long face, pronounced cheekbones, strong brow, straight broad nose, full lips, thin moustache and a distinct short chin goatee with sparse side beard, medium-dark skin, tall broad-shouldered muscular build. Keep these specific recognizable facial traits, do not substitute an imaginary athlete. Draw him on the right 42% of the canvas in a dynamic forward-driving basketball stance, three-quarter face visibly turned toward the viewer's left, torso leaning slightly forward. His anatomical LEFT hand naturally controls an orange basketball at hip height as he advances; the other arm balances naturally. Hands and fingers anatomically plausible, no extra fingers or limbs. Plain sleeveless uniform and plain shorts rendered mostly black/ivory, with a very restrained blue edge if helpful. Completely remove team logos, sponsors, player numbers, league logos and all uniform lettering. Face, hand and basketball stay entirely inside canvas. Natural cropping at thigh level is acceptable.\n\nThis action is a generic basketball-play illustration only, not a recreation of the reported game, foul, ejection or any specific real moment. Do not draw contact, aggression, a referee, an opponent, penalties in action, police, money, trophy, scores or a photographed arena. No implied misconduct beyond the exact reported headline.\n\nComposition: left 58% dedicated to editorial type. Small brand at upper left, then small team name, clearly readable single-line player surname, a dominant headline with the number 10 especially large, then a clearly legible secondary line stating there is no suspension. On the right, lime brush diagonals behind the player create motion without obscuring his face or hands. Broad calm black area behind text. Minimum 4% outer safe margins. The typography should look professionally designed with tidy spacing; no overlapping text and illustration. Bottom left disclosure is smaller but clearly readable, not cut off.\n\nRender EXACTLY these Japanese text strings, and no other text:\nTop-left small: 「バスケまとめ」\nTeam label: 「青森ワッツ」\nName line, bold off-white: 「ブレイクフィールド」\nDominant headline: 「罰金10万円」 with 10 in vivid lime, remaining headline in ivory or lime for maximum clarity.\nSecondary headline, prominent and unambiguous: 「出場停止なし」\nBottom disclosure: 「イラスト（AI生成）　イメージ」\n\nFacts for context ONLY from fixed source.html/source.txt: a 100,000-yen fine was announced for Brakefield, with no suspension. Detailed foul actions are unknown, hence the neutral generic-play illustration. Do not add any statistic, date, score, or claim. Do not import text, other players' names, or performance numbers from the style reference.",
+    "generator": "OpenAI built-in image_gen (image_gen.imagegen). 1 initial generation, 0 correction calls. No API/CLI generation. Output PNG 1672×941, opaque; visually inspected before copying to generated.png.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T19:49:39.389245+00:00",
+  "publication_approved": false
+}

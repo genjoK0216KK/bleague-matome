@@ -1,0 +1,113 @@
+{
+  "id": "c3e5081d0cd8eab41839",
+  "article_path": "article-daily-20261014-3.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261014-3.html",
+  "source_commit": "",
+  "source_blob_sha": "4fe6cd407435e5133e3c2c18bd18f74682d31718",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "205fc8939cff0cedabd3b304fcdb9327f9ea3b96b0f71d74510f3a2f546e94ec",
+  "last_observed_blob_sha": "4fe6cd407435e5133e3c2c18bd18f74682d31718",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c3e5081d0cd8eab41839/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c3e5081d0cd8eab41839/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T19:41:30.845754+00:00",
+  "creation_event_id": "91f9976912d57dc12004",
+  "event_blob_sha": "4fe6cd407435e5133e3c2c18bd18f74682d31718",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c3e5081d0cd8eab41839/thumbnail.png",
+  "image_sha256": "d0f1f32ca5d78973b8272e006859d3cabf3c1087e2cd60e4b70a960401c16791",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4fe6cd407435e5133e3c2c18bd18f74682d31718",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.13",
+      "河村勇輝",
+      "クリッパーズから",
+      "ウェイブ発表",
+      "開幕ロスター入りならず",
+      "今後の所属先は正式発表未確認",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠・固定HTML",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c3e5081d0cd8eab41839/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261014-3.html",
+        "blob_sha_verified": true
+      },
+      {
+        "role": "本文の根拠・固定テキスト",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c3e5081d0cd8eab41839/source.txt",
+        "used_content": "河村勇輝、クリッパーズからウェイブ発表。開幕ロスター入りならず。記事日付2026.10.13。今後の所属先の正式発表は未確認。",
+        "qualifier_handling": "所属先の正式発表未確認を画像に明記。サンディエゴへの加入やNBA復帰を確定として表現しない。"
+      },
+      {
+        "role": "容姿参照のみ・NBA公式プロフィール",
+        "url": "https://www.nba.com/player/1642530/bio",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642530.png",
+        "visually_inspected": true
+      },
+      {
+        "role": "容姿参照のみ・JOC公式プロフィール",
+        "url": "https://www.joc.or.jp/athletes/yukikawamura/index.html",
+        "image_url": "https://www.joc.or.jp/assets/kawamurayuki.webp",
+        "visually_inspected": true
+      },
+      {
+        "role": "承認済みスタイル参照",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true,
+        "usage": "黒×ライム、太い日本語見出し、インクとブラシ。選手名・成績・対戦情報は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "本文の主役",
+        "selection_reason": "見出し、リード、契約解除と今後の見通しが一貫して河村勇輝を主役として扱っている。",
+        "reference_sources": [
+          {
+            "publisher": "NBA",
+            "url": "https://www.nba.com/player/1642530/bio",
+            "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642530.png"
+          },
+          {
+            "publisher": "日本オリンピック委員会（JOC）",
+            "url": "https://www.joc.or.jp/athletes/yukikawamura/index.html",
+            "image_url": "https://www.joc.or.jp/assets/kawamurayuki.webp"
+          }
+        ],
+        "observed_features": "黒い短髪と分け目、少し立った頭頂部、丸みのある頬と細い顎、暗いアーモンド形の目、ほぼ直線の眉、ひげなし。公式写真を実際に閲覧し、生成画像の輪郭・髪型・目鼻を目視比較した。",
+        "depiction": "無地のユニフォームでドリブルする一人のプレー姿。本人の特徴を寄せた手描き風イラスト。特定の試合場面の再現ではない。公式写真の貼り付け・写真風表現・チームやリーグやスポンサーのロゴはない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: バスケまとめの日本語記事サムネイル。1枚だけ。横長16:9、1792×1024程度以上、できれば正確な16:9の1920×1080。全てを一枚の完成PNGに描く。\nPrimary request: 河村勇輝のクリッパーズからのウェイブ発表という固定原稿に対応する編集イラスト。架空選手ではなく実在の河村勇輝を描く。これは実際の試合の特定場面の再現ではなく、一般的なドリブルのイメージ。\nStyle: 承認済み黒×ライムのスポーツ編集ポスターの特徴を踏襲。背景#151A18、鮮やかなライム#CCF43B、白。太い日本語ゴシック見出し、力強い黒インク線、荒い手描きブラシ、わずかな紙の質感、ハーフトーン。完全なイラストで写真風にしない。文字の可読性が最優先。\nComposition: 左約58%に見出し、右約42%に一人の河村勇輝。前傾して低く重心を落とし、右手でオレンジのバスケットボールを押しながら前進するダイナミックなドリブル姿、膝上までの3/4ビュー。顔は十分大きく、視線は進行方向、集中した表情。頭、顔、ボール、両手を完全に画面内に収める。白と黒のインクで人物を表現し、背景には斜めのライム色ブラシを2本ほど。左の文字とは重ならない。余白は外周60px以上。下部の注意書きは暗い平坦な帯の中に置いて読みやすくする。余計な選手、観客、コートの詳細、ロゴは描かない。\nLikeness reference observations: NBA公式 https://www.nba.com/player/1642530/bio の公式ヘッドショット https://cdn.nba.com/headshots/nba/latest/1040x760/1642530.png と JOC公式 https://www.joc.or.jp/athletes/yukikawamura/index.html の顔写真を人間が見て確認済み。容姿のみの参照。河村勇輝は小柄で引き締まった日本人男性。若々しい、やや横幅のある卵型の顔、丸みのある頬から細い顎へ続く輪郭。暗いアーモンド形の目、太すぎないほぼ直線の眉、小さめの鼻、はっきりした耳。ひげ、口ひげはない。黒い短髪、頭頂部は少し長くふわっと立ち、軽い分け目と額に向かう数本の前髪、横は短く整える。顔を汎用的な別人やアニメの美少年へ変えず、本人らしい輪郭・目鼻を優先。無地の白・濃紺のバスケットボールジャージ、番号なし、チーム名なし、ロゴなし、スポンサーなし。公式写真を貼り込まない。\nText (verbatim, Japanese, no other text):\n上部の小さな白字: 「バスケまとめ」 その下に「2026.10.13」\n左上の大きな白字: 「河村勇輝」\nその下の中サイズ白字: 「クリッパーズから」\n最も大きいライム色の太字: 「ウェイブ発表」\nその下の白字: 「開幕ロスター入りならず」\n下部の小さくても明瞭な白字: 「今後の所属先は正式発表未確認」\n最下部の読める白字: 「イラスト（AI生成）」  少し間隔をあけて「成績をもとにしたイメージ」\nSource constraints: 文字の根拠は固定原稿 source.html と source.txt のみ。今後のGリーグ移籍を確定として示さない。未来の所属や復帰を断定しない。参照デザインの選手名、得点、対戦カードを持ち込まない。スコア、数値成績、背番号、試合の勝敗を追加しない。ボールには文字も商標も描かない。手と指の自然な解剖、両腕が身体に正しくつながること。スペルを正確に。",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "use_case": "illustration-story",
+      "generation_count": 1,
+      "revision_count": 0,
+      "transparent_background": false,
+      "original_output": "/Users/genjo/.codex/generated_images/01a266a7-7221-7983-9d7d-631621c18558/exec-aef8f64a-7078-4186-8825-ea886b54cbdf.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c3e5081d0cd8eab41839/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d0f1f32ca5d78973b8272e006859d3cabf3c1087e2cd60e4b70a960401c16791",
+      "inspection": "生成結果を実際に表示して確認。日本語、日付、未発表の留保、人物の顔と両手、文字と人物の配置、AI表記を検品。PNGの形式・寸法と固定HTMLのGit blob SHAをローカルで計算して確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T19:52:09.593160+00:00",
+  "publication_approved": false
+}

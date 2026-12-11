@@ -1,0 +1,78 @@
+{
+  "id": "b3f2c24d41f78913dd5c",
+  "article_path": "article-results-one-next-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "237b67deccf8081f797c1a1fd4298a4944b1d78e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0cacbc42f893b95d5cd91918c784f6b138d38aaad6f3ee9f0741d3ab34af2812",
+  "last_observed_blob_sha": "237b67deccf8081f797c1a1fd4298a4944b1d78e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T19:41:29.548256+00:00",
+  "creation_event_id": "620d19a7f654f476026a",
+  "event_blob_sha": "237b67deccf8081f797c1a1fd4298a4944b1d78e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b3f2c24d41f78913dd5c/thumbnail.png",
+  "image_sha256": "d456ec71d6cfb8bace74a7dd524450b50dd730dd32a57f579a2fffeffc44102c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "237b67deccf8081f797c1a1fd4298a4944b1d78e",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.12",
+      "今季平均EFFで選ぶ",
+      "ベスト5",
+      "リーグ別・登録選手から選出",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261212.html",
+        "blob_sha_verified": true
+      },
+      {
+        "role": "本文の唯一の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/source.txt",
+        "basis": "対象日2026-12-12。対象試合の登録選手から今季平均EFFでリーグ別にベスト5を選出。出場確定ではなく、当日の実績ランキングとは別集計。公式記録は確定待ち。"
+      },
+      {
+        "role": "承認済みスタイル参照のみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true,
+        "usage": "黒#151A18・ライム#CCF43B、太い日本語見出し、インク・ブラシ。参照画像の人物・名前・日付・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンソニー・クレモンズ",
+        "selection": "ランダム",
+        "selection_method": "本文のB.PREMIER・B.ONEのベスト5とサブ5に記載された20人からPython secrets.choiceで一様に1人を抽選。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/selection.json",
+        "source_title": "越谷アルファーズ公式 選手プロフィール",
+        "source_url": "https://www.koshigaya-alphas.com/team/players/detail/id=47607?PlayerID=51000280",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026120919/files/user/roster/745/2026-27/51000280_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b3f2c24d41f78913dd5c/references/anthony-clemmons-official.jpg",
+        "visually_inspected": true,
+        "observed_features": "後方へ編み込んだコーンロウ、短い側頭部、長めの卵形の輪郭、太い眉、しっかりした鼻・唇、口ひげと顎を覆う黒いひげ、筋肉質な肩。",
+        "depiction": "ドライブ中のプレー姿を描いたイメージ。特定の試合場面の再現ではない。写真は容姿の確認だけに用い、最終画像には貼り付けていない。無地のユニフォーム。選手名、背番号、個人成績、出場・活躍の断定、チーム・リーグ・スポンサーロゴなし。",
+        "qa_observation": "公式写真と生成画像を見比べ、編み込み、顔の輪郭、眉・目鼻・唇、ひげを確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: illustration-story\nAsset type: ONE finished Japanese basketball editorial thumbnail, landscape PNG, 1920 x 1080 pixels (16:9), at least 1000 pixels wide.\n\nPrimary request: Create a finished illustrated thumbnail for バスケまとめ about the December 12, 2026 pre-game best-five selection based on season-average EFF, separately by league and from registered players. The only article facts to print are the exact text specified below. No results have been finalized; no player's appearance in a game is confirmed.\n\nVisual reference roles: The black-and-lime approved thumbnail already viewed (B-culver-black-lime-v3.png) is a STYLE reference ONLY: bold Japanese headline, rough ink and dry-brush texture, very few elements, black #151A18, lime #CCF43B, warm ivory, orange basketball. Do not carry over its player, pose, names, score, numbers or date. The official portrait already viewed from https://bleague.bl.kuroco-img.app/v=2026120919/files/user/roster/745/2026-27/51000280_01.jpg is an APPEARANCE reference ONLY for Anthony Clemmons. Do not paste the photo, trace the portrait pose, reproduce the uniform branding, or create a photographic look.\n\nSubject: Exactly one REAL player: Anthony Clemmons, drawn recognizably as a muscular adult male basketball guard. Appearance observed in his official portrait: tightly braided black cornrows running back from the forehead, close-cut sides, dark brown skin, strong broad eyebrows, focused dark eyes, medium-broad nose, full lips, an elongated oval face with a full neatly shaped black beard and connected mustache, athletic broad shoulders. Preserve these specific facial features. Use a plain sleeveless ivory basketball jersey and shorts with black shading and subtle lime trim, with absolutely NO logo, team name, league mark, sponsor text, number or player name. This is an imagined generic basketball action illustration of the real player, NOT a recreation of a specific game or a claim that he played on the date.\n\nComposition: Place the player on the RIGHT 42 percent, shown in a strong low driving stance, torso leaning forward, one hand contacting the top/side of a single orange basketball during a low controlled dribble, the other arm naturally bent for balance. Face visible in three-quarter view, eyes focused forward, no hand hiding the face. Crop intentionally around upper shins if necessary but keep head, arms, both hands and ball entirely within the frame. Correct anatomy with two arms, two hands and natural fingers. Dynamic ink contours, visibly hand-drawn hatching, expressive brush shading; NOT photorealistic. Diagonal lime brush streaks behind him suggest motion. No other people, crowd, hoop, scoreboard, badges or panels.\n\nTypography and layout: LEFT 55 percent is clean, readable headline space. Solid black field behind all letters, ivory and lime high contrast. The largest line is 「ベスト5」 with a large lime 5. Bold condensed Japanese sans serif mixed with rough brush emphasis, no malformed Japanese glyphs. Keep generous safe margins on all four sides; no text overlap with the figure. Small qualifier must remain genuinely legible. Brand at upper left; date directly below. Restrained editorial hierarchy with ample spacing.\n\nText (verbatim, print ONLY these seven lines, all must be spelled exactly):\nバスケまとめ\n2026.12.12\n今季平均EFFで選ぶ\nベスト5\nリーグ別・登録選手から選出\n出場確定を示す選出ではありません\nイラスト（AI生成）　イメージ\n\nPlace the last line along the bottom margin clearly visible. The preceding disclaimer line is just above it and readable, never obscured. No player names, player-specific numbers, statistics, starting-lineup assertions, match scores, victories or claims of actual game performance. No watermarks or official logos. One image only.\n\nSINGLE CORRECTION PROMPT:\nEdit this existing thumbnail with ONE composition correction only. Preserve its entire design, exact Japanese text, typography, black #151A18 / lime #CCF43B palette, hand-ink style, and recognizable Anthony Clemmons appearance (braided cornrows, long oval face, full beard, muscular build) and low dribbling pose. The basketball is currently clipped at the bottom edge and the player's hair and right elbow are too close to edges. Scale the entire player AND basketball together down to approximately 88 percent of their current size, place this unit within the right 48 percent of the canvas, and adjust slightly upward so that the COMPLETE circular orange basketball has at least 35 pixels of background beneath it. Give the hair at least 35 pixels of clear space above and the outer elbow at least 35 pixels of clear space on the right. Keep both hands complete with five natural fingers each. Intentional cropping of lower legs at the bottom remains acceptable. Extend the existing black-and-lime brush background to fill freed space. Do not shrink, rewrite, reposition, obscure or delete any text. Do not add any text, logos, marks, figures or objects. Do not change face identity. Keep the same landscape aspect ratio approximately 16:9, at least 1000px wide, PNG output.\nThe exact existing seven text lines to preserve are:\nバスケまとめ\n2026.12.12\n今季平均EFFで選ぶ\nベスト5\nリーグ別・登録選手から選出\n出場確定を示す選出ではありません\nイラスト（AI生成）　イメージ",
+    "generator": "内蔵 image_gen.imagegen のみ。初回生成1回＋構図修正1回。初回のボール下端の見切れを修正し、修正画像を目視検品して採用。API・CLI課金・外部生成なし。最終PNG 1672×941px（約16:9）。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T19:47:09.794026+00:00",
+  "publication_approved": false
+}
