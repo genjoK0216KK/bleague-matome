@@ -1,0 +1,89 @@
+{
+  "id": "bbf6449cfaaa3e4afd4b",
+  "article_path": "article-analysis-hokkaido-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-hokkaido-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "f9fc190dd1faf414849e7bbed20cdcb01cc6497e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "baeaa7c542f525523f2fdc83ec7f0cd92b9801704ced7dd9c2bec81a755f7a3d",
+  "last_observed_blob_sha": "f9fc190dd1faf414849e7bbed20cdcb01cc6497e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T03:22:47.844420+00:00",
+  "creation_event_id": "9a0324c7bbd4c75d0945",
+  "event_blob_sha": "f9fc190dd1faf414849e7bbed20cdcb01cc6497e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bbf6449cfaaa3e4afd4b/thumbnail.png",
+  "image_sha256": "3942536cb74206f1af82a7e13fb638de0f6d0987727d2771ab9df6facb1bbf13",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f9fc190dd1faf414849e7bbed20cdcb01cc6497e",
+    "text_lines": [
+      "レバンガ北海道",
+      "直近5試合のチーム分析",
+      "ペイント内で稼ぐ",
+      "失点が重い",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-hokkaido-20261211.html",
+        "use": "本文内容の根拠。原稿のblob SHAを生成前後に照合。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/source.txt",
+        "use": "見出しはチーム全体の直近5試合に限定。ペイント内で稼ぐ一方、相手にも同じ場所を破られているという記述に基づく。順位・個人成績・特定の試合場面は画像に記載していない。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://www.levanga.com/team/players/detail/id%3D22503",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026111817/files/user/roster/702/2026-27/51000406_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/references/gary-clark-official.jpg",
+        "use": "容姿確認のみ。公式写真をサムネへ貼り付けず、本文の成績・内容の根拠には使用していない。"
+      },
+      {
+        "type": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒・ライム、太い日本語見出し、手描きのインク・ブラシ表現のみ参照。選手・文字・成績・シュート構図は持ち越していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ゲイリー・クラーク",
+        "selection": "ランダム",
+        "selection_method": "チーム分析記事で単独の主役に絞れないため、本文に登場する富永啓生・ジョン・ハーラー・ゲイリー・クラークの3人からPython secrets.choiceで抽選。選出後の引き直しなし。",
+        "official_profile_url": "https://www.levanga.com/team/players/detail/id%3D22503",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026111817/files/user/roster/702/2026-27/51000406_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbf6449cfaaa3e4afd4b/references/gary-clark-official.jpg",
+        "observed_features": "公式プロフィール写真をview_imageで目視。短い黒髪、縦長の輪郭、眉・目鼻、口ひげと顎のひげ、肩と腕の体格・タトゥーを確認し、生成後にイラストの特徴と照合。",
+        "depiction": "両手でボールを保持して前傾するプレー姿のイラスト。特定の実際の試合場面の再現ではない。無地のライム色ユニフォーム。選手名・個人成績・出場・活躍を示す文字はなし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE polished Japanese basketball editorial thumbnail, wide landscape 16:9, 1600x900 pixels or larger, opaque PNG.\n\nArt direction: match the approved black-and-lime thumbnail already viewed in this conversation (B-culver-black-lime-v3.png): dark ink black #151A18, vivid lime #CCF43B, warm ivory, energetic hand-drawn brush marks, bold Japanese display typography, sparse confident composition. Use its visual style only, never its text, player, numbers, or shooting pose. This is a new thumbnail for a team analysis of Levanga Hokkaido's last five games.\n\nSubject: exactly ONE real basketball player, Gary Clark (ゲイリー・クラーク), based on the official profile portrait already viewed in this conversation. Faithfully preserve his observed short close-cropped black hair, dark brown skin represented in ink tones, broad forehead, strong eyebrows, slightly deep-set almond eyes, broad nose, full lips, short moustache, close beard along jaw and defined chin goatee, long oval/rectangular face, muscular shoulders, tattooed arms. Do NOT replace with a generic invented athlete. Fully hand-drawn ink and dry-brush illustration, not a photograph, photomontage, or photorealism. Plain lime basketball uniform with dark trim; completely omit jersey lettering, numbers, team/league/sponsor logos. Tattoos can be abstract ink shading, no readable tattoo lettering.\n\nComposition: a dynamic low driving move on the RIGHT 43% of the image, Gary leaning forward with bent knees and ball gathered firmly in BOTH hands near his waist/hip, three-quarter torso, face turned enough toward camera to see likeness clearly, focused expression. Natural hand anatomy and plausible grip, two arms and two hands. Orange basketball is only a prop held by Gary. Keep face, hands and ball fully inside image, comfortable edge margin. Crop at lower thighs if useful. No other people or silhouettes. Do not show a decisive shot or any identifiable actual game moment. Minimal abstract diagonal lime brush strokes behind the player, no detailed arena or scoreboard.\n\nLEFT 57% is a clean text block, all text safely inset 5% of canvas, readable at thumbnail size. Typography: heavy Japanese gothic with a little print texture; exact characters. No text overlaps face, hands or ball.\nText (verbatim), with this hierarchy:\ntop, medium bold ivory: \"レバンガ北海道\"\nbelow, compact lime tag with dark text: \"直近5試合のチーム分析\"\nmain headline, huge ivory, one line: \"ペイント内で稼ぐ\"\nsecond main line, huge lime: \"失点が重い\"\nbottom-left, clearly legible ivory small caption: \"イラスト（AI生成）\"\nnext to that caption: \"イメージ\"\n\nContent scope: the headline describes TEAM performance over the last five games, not Gary Clark individually. Gary was randomly selected from players mentioned in the fixed article. Do NOT print his name, scoring, appearances, achievements, jersey number, any rankings, other numerical stats, score, date or matchup. Do not import any content from the approved style reference. Do not claim this artwork recreates a real game. No other text, signatures, logos or watermarks.\nReturn just one finished thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "generated_source": "/Users/genjo/.codex/generated_images/01a2631f-f30b-7a02-a9b6-94fac9b5276f/exec-14498ea0-7b31-4c19-bac6-dd0dbcf35837.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T03:25:19.518659+00:00",
+  "publication_approved": false
+}
