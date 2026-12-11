@@ -1,0 +1,100 @@
+{
+  "id": "26488f3aea3629cb9e2d",
+  "article_path": "article-games-20261014.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261014.html",
+  "source_commit": "",
+  "source_blob_sha": "294be3593953c837509cd70af965aa473a1d69fd",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1847237751f168f6f00184f423ccc46a68cd9524fafccf29c94059e6193e3765",
+  "last_observed_blob_sha": "294be3593953c837509cd70af965aa473a1d69fd",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26488f3aea3629cb9e2d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26488f3aea3629cb9e2d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T19:41:32.762683+00:00",
+  "creation_event_id": "924bbc29cbe792186a6f",
+  "event_blob_sha": "294be3593953c837509cd70af965aa473a1d69fd",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/26488f3aea3629cb9e2d/thumbnail.png",
+  "image_sha256": "4bf004f8aaa92d2e525be18a9263fc04c73dfd95a8c8641d6e1202d07cc44285",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "294be3593953c837509cd70af965aa473a1d69fd",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.14｜B.ONE",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別 TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26488f3aea3629cb9e2d/source.html",
+        "role": "本文根拠・固定HTML",
+        "article_url": "https://basuke-matome.jp/article-games-20261014.html",
+        "sha256": "c5f355ac26053e2a87db3649022c63ba92b6687f2613f65ed1a0d04c7ffd6460"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26488f3aea3629cb9e2d/source.txt",
+        "role": "本文根拠・固定文章",
+        "sha256": "1847237751f168f6f00184f423ccc46a68cd9524fafccf29c94059e6193e3765",
+        "used_facts": [
+          "試合日2026年10月14日",
+          "B.ONEの試合結果",
+          "当日の公式EFFによるリーグ別・ポジション別TOP3"
+        ],
+        "qualifiers_preserved": "今季平均・予想・全選手総合順位ではなく当日・ポジション別の集計。選手個人の数値や順位を画像には掲載していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照のみ。人物・選手名・日付・成績は持ち越していない。",
+        "visually_reviewed": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "シャキール・ハインズ",
+        "english_name": "Shaquille Hines",
+        "selection": "ランダム",
+        "selection_pool": "固定原稿の当日EFF表に登場する12名の重複を除いた選手",
+        "selection_method": "Python標準ライブラリsecrets.choiceで1名を無作為選択",
+        "selection_context": "日別試合結果と複数ポジションのTOP3を扱う記事で、特定の1人を主役としていないため。",
+        "official_profile_url": "https://orangevikings.jp/team/players/detail/id=13453?PlayerID=5100000050",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026121203/files/user/roster/723/2026-27/5100000050_01.jpg",
+        "reference_provider": "愛媛オレンジバイキングス公式選手プロフィール",
+        "reference_local_path": "/private/tmp/26488f3aea3629cb9e2d-hines-official.jpg",
+        "reference_usage": "公式写真を目視で確認し、容姿の参照にのみ使用。写真自体・チームロゴ・スポンサー文字は完成画像に使用していない。",
+        "visually_reviewed": true,
+        "observed_features": "短い黒髪、広い額、縦長の輪郭、角張った顎、口ひげと顎ひげ、長い腕と引き締まった体格。",
+        "depicted_scene": "無地ユニフォームでボールを両手に持ち、体をひねって切り込むプレー姿のイラスト。特定の実際の試合場面の再現ではない。",
+        "image_text_restrictions": "選手名、背番号、所属名、個人成績、出場・活躍の説明を掲載しない。注記は「イラスト（AI生成）」「イメージ」。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nAsset type: One finished Japanese basketball article thumbnail, landscape 16:9, 1536×864 pixels or larger at the same ratio. Make exactly ONE image.\nPrimary request: Create an editorial hand-drawn ink-and-brush sports thumbnail for the supplied frozen article titled \"10/14 試合結果・当日のEFF\". The only article facts to display are the date 2026.10.14, B.ONE match results, that day's EFF, and position-specific TOP3. The image is a conceptual illustration, never a recreation of an actual game.\nVisual references already inspected in this conversation: the black-and-lime approved B-culver-black-lime-v3 graphic is STYLE ONLY. Do not carry over its player, pose, name, scores, or date. The official Ehime Orange Vikings roster portrait of Shaquille Hines is LIKENESS ONLY. Do not paste, trace as a photo, or include any photographic pixels or branded jersey graphics.\nSubject: Draw exactly one real basketball player, Shaquille Hines (シャキール・ハインズ), as an expressive fully hand-drawn ink illustration. This player was selected at random among players named in the article; do not print his name, his jersey number, team name, personal statistics, ranking, achievements or participation claims. Preserve the inspected official portrait's likeness: dark brown skin represented by rich charcoal ink and warm ivory highlights, short dense black closely cropped afro with a neat flat/rounded top and square hairline, high broad forehead, long angular face and jaw, moderately prominent ears, deep-set focused eyes, broad nose, full lips, a thin moustache and neatly trimmed connected chin goatee rather than a thick full beard. Tall lean muscular build with long arms; subtle illustrated tattoo patterns on upper arms. Do not substitute the player from the style sample.\nScene and pose: Right half of composition shows Hines in a dynamic low driving stride, torso twisting diagonally toward the left, head turned three-quarter front so his face is clearly visible, securely gathering one orange basketball with both hands at waist height. Upper body and thighs are shown, with a deliberate lower-thigh crop; keep head, elbows, both hands and the whole basketball safely within the frame. Anatomically correct arms and hands, exactly two arms and two hands. No extra players. This is a generic action image with no identifiable arena, scoreboard, opponent, hoop or game-winning moment.\nOutfit: Plain unbranded ivory basketball jersey and shorts with charcoal shadow and small lime trim. No letters, numbers, logos, sponsor marks or recognizable league/team insignia anywhere on the outfit or ball.\nStyle/medium: Premium Japanese sports editorial poster, confident hand-inked contours, rough brush shading, sparse screen-print grain, a few assertive diagonal lime brush sweeps behind the player, high contrast, few elements, not photorealistic, no 3D rendering. Match the approved reference's black #151A18, electric lime #CCF43B and warm off-white palette; the only small extra color is orange for the ball.\nComposition: Left 56 percent is clear typography space, right 44 percent is the player. Set generous outer margins at least 55px, strong readable hierarchy, crisp Japanese type with subtly distressed ink edges, no overlaps between face/hands/ball and text. Main headline should read instantly at mobile thumbnail size. Footer sits on a quiet dark strip with ample bottom padding.\nText (verbatim, render each exactly once; no other text):\nSmall masthead at upper left: \"バスケまとめ\"\nDate/category line: \"2026.10.14｜B.ONE\"\nLarge bold off-white headline: \"試合結果\"\nLarge bold lime second headline: \"当日のEFF\"\nSmaller bold off-white supporting line: \"ポジション別 TOP3\"\nClearly legible bottom-left disclosure: \"イラスト（AI生成）\"\nBeside it, with spacing: \"イメージ\"\nConstraints: TOP3 refers only to the position-specific daily EFF article summary, not to the illustrated player's rank. Do not assert season averages, overall MVP, best player, a score, a win, a player's performance or actual participation through text. Do not reproduce the style reference's old text or player. Use only the exact text above. No photography, no logos, no fake watermark.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/26488f3aea3629cb9e2d/generated.png",
+      "original_file": "/Users/genjo/.codex/generated_images/01a266b0-aa6e-7b20-ad31-abf23d137431/exec-99c32802-40ad-41a1-beac-cb51eca839da.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "bytes": 2671757,
+      "sha256": "4bf004f8aaa92d2e525be18a9263fc04c73dfd95a8c8641d6e1202d07cc44285",
+      "validation": "完成画像を実際に表示して目視検品。文字・数字、当日およびポジション別の範囲、参照人物の容姿、両手とボールおよび文字の見切れ、AI生成とイメージの注記を確認。PNG署名、全チャンクCRC、寸法、縦横比も確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T20:02:28.339131+00:00",
+  "publication_approved": false
+}

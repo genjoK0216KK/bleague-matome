@@ -1,0 +1,100 @@
+{
+  "id": "240ac15bca62dc5caacc",
+  "article_path": "article-daily-20261017-5.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261017-5.html",
+  "source_commit": "",
+  "source_blob_sha": "5413a1e642b76d5976b9d5bae085417237ff5ba7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "949f396b72d2be7808c65a4ffb1848da8a726c3cfbf18b44557682690851b280",
+  "last_observed_blob_sha": "5413a1e642b76d5976b9d5bae085417237ff5ba7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T19:41:32.241626+00:00",
+  "creation_event_id": "0fc9686d4dd7bb531477",
+  "event_blob_sha": "013eb3ae55ec4ee9e0bc1e037d646bf34463418f",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/240ac15bca62dc5caacc/thumbnail.png",
+  "image_sha256": "0492c8cdb54504632d990647c0317d9bcda69bed819cd16591e0792fd03abedf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5413a1e642b76d5976b9d5bae085417237ff5ba7",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.17 記事",
+      "Bリーグ",
+      "オールスター2027",
+      "ファン投票",
+      "スタート",
+      "11/19 全出場選手 発表予定",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261017-5.html",
+        "used_for": "本文内容、記事日付、ファン投票開始、11月19日の全出場選手発表予定。関連記事や外部の本文は内容の根拠として使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/source.txt",
+        "used_for": "本文の要点・日付・留保を照合。候補者一覧の詳細は未確認とあるため、描いた人物の選出・出場を断定しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "used_for": "実画像を確認し、黒×ライム、太い日本語、手描きインク・ブラシの画風を参照。人物名・成績・ポーズは引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "player_name": "富樫勇樹",
+        "selection": "ランダム",
+        "selection_reason": "本文には選手名・特定クラブ名がないため、B.LEAGUEの現役選手から選ぶ順序を適用。公式の千葉ジェッツ選手一覧15名からSystemRandomで1名を抽選。選ばれたインデックスは1（0始まり）。",
+        "selection_record_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/selection.json",
+        "official_roster_url": "https://chibajets.jp/team/players/",
+        "official_profile_url": "https://chibajets.jp/team/players/detail/id=9633?PlayerID=9055",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026121122/files/user/roster/704/2026-27/9055_01.jpg",
+        "local_reference_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/references/togashi-official.jpg",
+        "photo_visually_inspected": true,
+        "appearance_observed": "中央寄りで分けて左右に流した黒髪、額が見える、あごへ細くなる卵形の輪郭、細めの目、まっすぐな眉、薄い口ひげとあご中央の短いひげ、引き締まった体格。",
+        "usage": "公式写真は容姿参照のみ。完成画像に写真を貼り付けていない。氏名・背番号・成績・出場・選出を画像に記載せず、無地ウェアのドリブル姿をイメージとして描いた。",
+        "retrieved_on": "2026-12-12"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: バスケまとめの日本語記事サムネイル。横長16:9、2048×1152 px、PNG、1枚のみ。\nPrimary request: Bリーグのオールスター2027ファン投票開始の記事を表す、力強い手描きスポーツエディトリアル・イラスト。内容は2026年10月17日の固定原稿に基づく。描く人物は実在の富樫勇樹1人のみで、無名の架空選手に置き換えない。ただし投票記事の挿絵としてランダムに選んだ人物であり、オールスター選出や出場、活躍を示す絵ではない。\nReference roles: 確認済みのB-culver-black-lime-v3.pngは黒×ライム、太い日本語、手描きインクとブラシの画風だけを参照する。元画像の選手、文言、数字、ポーズを引き継がない。確認済みの千葉ジェッツ公式プロフィール写真は富樫勇樹の顔・髪・体格だけの参照。写真そのものを貼ったり加工して流用せず、一から描いたイラストにする。\nSubject likeness: 富樫勇樹（Yuki Togashi）、日本人男性の実在バスケットボール選手、コンパクトで引き締まった体格。公式写真で確認した特徴は、耳付近までの黒い髪を中央寄りで分け、左右に流した少し波のあるカーテン状の髪、額が見える、細めのアーモンド形の目、まっすぐな眉、すっきりした鼻、卵形であごへ少し細くなる輪郭、薄い口ひげとあご中央の小さな短いひげ、自然な真剣な表情。顔は十分大きく、特徴が認識できる3/4正面顔。汎用的なアニメ顔・別の選手の顔にしない。\nScene and composition: 左側約55%に大きな文字、右側約45%に富樫勇樹の膝上までのダイナミックなドリブル姿。身体をやや前傾し、片手でオレンジのボールを腰の横へコントロールし、もう片手は自然にバランスをとる。顔と両手とボールを完全にフレーム内に収め、指と関節は自然な人体として描く。抽象的な勢いのある斜めのライムのブラシを背後に使う。具体的な試合会場、相手、スコアボード、観客、表彰、実際の試合の決定的瞬間は描かない。人物が主役で、ボールは小道具。\nStyle/medium: 写真風ではない、荒い墨の線と手描きハッチング、白黒の人物、洗練されたスポーツ雑誌の見出し。元参照と同じ程度の写実的な顔の特徴を持つインク画。背景は黒 #151A18、強いライム #CCF43B と生成り白、オレンジ色はボールだけ。ユニフォームは無地の白黒のバスケットボールウェア。チームロゴ、リーグロゴ、スポンサー文字、背番号、選手名は一切描かない。\nText and hierarchy: 以下の文言を日本語で正確に、文字の欠け・重複・誤字なしに描く。見出しは非常に太く明快な日本語ゴシック、ライムのブラシ下線。すべて上下左右5%以上の余白内に置き、人物と文字を重ねない。文字は以下だけ：\n上部に小さく「バスケまとめ」\nその下に小さく「2026.10.17 記事」\n中見出し「Bリーグ」\n中見出し「オールスター2027」\n最大の見出しを2段で「ファン投票」「スタート」\n下の補足「11/19 全出場選手 発表予定」\n下端に読みやすい小さな白文字「イラスト（AI生成）」「イメージ」\nConstraints: 「発表予定」の予定を必ず残す。記事日付を明示し、現在投票受付中の告知のようにしない。選手名、成績、選出・出場の断定、推薦、候補という文字は入れない。未確認の投票候補者一覧や選手の出場を示す描写を足さない。スコア、追加数字、追加コピー、ロゴ、写真、透かしを足さない。1枚の完成サムネイルのみ。",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built_in",
+      "image_count": 1,
+      "generation_attempts": 1,
+      "revision_count": 0,
+      "original_output_path": "/Users/genjo/.codex/generated_images/01a266ad-e3ef-7212-82ad-49991b7cbf69/exec-dc796394-9005-4757-82e4-eac3373c8f2b.png",
+      "saved_output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/240ac15bca62dc5caacc/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0492c8cdb54504632d990647c0317d9bcda69bed819cd16591e0792fd03abedf",
+      "visual_inspection": {
+        "method": "生成結果の画像を実際に目視。ローカルPNGもview_imageで開いて確認。",
+        "text_and_numbers": "全表示文言を目視照合。2026.10.17、2027、11/19は固定原稿と一致。参照画像の数字の持ち越しなし。",
+        "source_qualifiers": "発表予定の予定と記事日付を確認。氏名・成績・選出・出場の断定なし。イメージ注記あり。",
+        "likeness_or_no_named_person": "公式写真と比較し、髪の分け目・黒髪・目鼻・輪郭・口ひげとあごひげを確認。富樫勇樹を描いたインク画で、画像内の選手名表記はなし。",
+        "layout": "約16:9。顔、両手、ボール、文字の見切れなし。手指・関節に明らかな破綻なし。ロゴやスポンサー文字なし。",
+        "ai_label": "下端のイラスト（AI生成）とイメージを目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T19:59:43.630553+00:00",
+  "publication_approved": false
+}
