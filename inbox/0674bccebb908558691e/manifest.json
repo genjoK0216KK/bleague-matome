@@ -1,0 +1,73 @@
+{
+  "id": "0674bccebb908558691e",
+  "article_path": "article-daily-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "a3c36c3e1988fd67e1eda738b3a083be1db08364",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7a0668e276c08d6261731a34979675aa91eb8110666bb7d3db7adb43bd930436",
+  "last_observed_blob_sha": "a3c36c3e1988fd67e1eda738b3a083be1db08364",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0674bccebb908558691e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0674bccebb908558691e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T23:18:51.703918+00:00",
+  "creation_event_id": "75185294d6a14fbd73a0",
+  "event_blob_sha": "a3c36c3e1988fd67e1eda738b3a083be1db08364",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0674bccebb908558691e/thumbnail.png",
+  "image_sha256": "085e3403838c653383692292a6065d8665e7999de7b0d8c98d3519f6630e1699",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a3c36c3e1988fd67e1eda738b3a083be1db08364",
+    "text_lines": [
+      "試合前予測 / 独自分析",
+      "広島 vs 三河",
+      "鍵は",
+      "ゴール下",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0674bccebb908558691e/source.html",
+        "role": "固定版の記事本文。試合前予測 / 独自分析、広島対三河、ペイントエリアの攻防、出場可否は当日発表待ちという留保の根拠。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0674bccebb908558691e/source.txt",
+        "role": "固定版の文章。本文中のコフィ・コーバーン、ガードナーの記述とゴール下の見どころを照合。本文根拠はこの2ファイルのみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コフィ・コーバーン",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿で広島の中心として挙げられ、三河のセンターとの攻防が注目点となっているため。",
+        "official_source": "https://www.bleague.jp/roster_detail/?PlayerID=51000216",
+        "official_photo": "https://www.bleague.jp/files/user/roster/721/2026-27/51000216_03.png",
+        "reference_use": "公式プロフィール写真をダウンロードしてview_imageで目視確認。容姿の参照だけに使用し、公式写真の画素は完成画像へ貼り付けていない。",
+        "observed_features": "短い縮れ毛とサイドの刈り上げ、高い額、幅広い鼻、厚い唇、薄い口ひげと顎ひげ、大柄な体格。",
+        "depiction": "前方の白・オレンジ系無地ユニフォーム。ボールを両手で保持するプレーのイメージ。実際の試合や出場確定の再現ではない。"
+      },
+      {
+        "name": "ダバンテ・ガードナー",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の三河側のゴール下の主役2名のうち、先に具体的に取り上げられる選手として採用。対戦記事の両チームから1名ずつ描く構成。",
+        "official_source": "https://go-seahorses.jp/team/players/detail/id=14186?PlayerID=&Year=1202",
+        "official_photo": "https://go-seahorses.bl.kuroco-img.app/v=1789089105/files/user/team/player/2026-27/54_blue.jpg",
+        "reference_use": "公式プロフィール写真をダウンロードしてview_imageで目視確認。容姿の参照だけに使用し、公式写真の画素は完成画像へ貼り付けていない。",
+        "observed_features": "上部から後頭部にまとめた短い編み髪、濃く丸いあごひげと口ひげ、太い眉、幅広い鼻、厚みのある体格。",
+        "depiction": "後方の黒・青系無地ユニフォーム。片手を上げる守備のイメージ。実際の試合や出場確定の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nAsset type: one Japanese basketball editorial thumbnail for the fixed article about a Hiroshima vs Mikawa pre-game preview. Create ONE finished landscape PNG, 1792x1024 or 1920x1080, approximately 16:9, minimum width 1000 pixels.\n\nPrimary request: a punchy hand-drawn ink and dry-brush sports editorial illustration, following the viewed approved black/lime reference's bold Japanese type, limited elements, rough ink texture and vivid diagonal brush energy. It must look like an illustration, not a photograph. Deep charcoal #151A18 backdrop, acid lime #CCF43B headlines and brush strokes, warm off-white highlights, a single orange basketball.\n\nSubjects: exactly TWO REAL basketball players, Kofi Cockburn and Davante Gardner, with recognizable individual features from their official profile reference photos viewed in this conversation. Do not invent generic athletes. Cockburn: exceptionally tall and broad muscular frame, dark brown skin interpreted in monochrome ink, short tight black curls with faded sides, high forehead, broad nose, full lips, a thin moustache and short chin goatee, clear relatively un-bearded cheeks; simple plain off-white/orange-accent basketball jersey. Gardner: shorter but very thick powerful build, medium dark brown skin interpreted in monochrome ink, short black braids/twists gathered in small knots on top and toward the back, high hairline, thick full rounded black beard and moustache, broad nose, strong brows; plain dark jersey with subtle blue edging. No numbers, words, sponsors, team logos or league logos on either jersey. Do not reproduce or paste official photographic pixels.\n\nComposition: an expressive imagined post-up matchup filling the RIGHT 52% of the frame. Cockburn in three-quarter view pivots with the orange ball firmly cradled in both hands at chest height, his shoulders angled dynamically; Gardner beside and slightly behind him contests with one arm raised and a visible open hand, other arm in a plausible low defensive position. Both faces must be large, distinct, readable and unobscured, eyes focused on the play. Accurate hands, plausible joint angles, no fused limbs. Crop deliberately at mid-thigh or waist, do not clip faces, hands or the ball. Abstract diagonal lime brushwork behind the players hints at movement. No hoop or detailed court needed. This is a conceptual illustration of possible inside play, NOT a recreation of an actual game event or guaranteed lineup.\n\nLEFT 48% is clean negative space for extremely bold, crisp, properly spelled Japanese typography. Use a carefully aligned editorial hierarchy with generous safe margins; no overlap with players.\nExact text and hierarchy:\n1. small but clearly legible upper-left kicker: 「試合前予測 / 独自分析」\n2. large off-white line: 「広島 vs 三河」\n3. medium off-white line: 「鍵は」\n4. biggest focal headline, vivid lime brush-style bold typography: 「ゴール下」\n5. bottom-left clear off-white disclosure on solid dark background: 「イラスト（AI生成）｜イメージ」\nRender only the quoted text, without the Japanese quotation marks. Do not add player names, scores, standings, statistics, dates, brand labels, English captions, signatures or any other text. All Japanese text must be exact, especially 「試合前予測」 and 「イラスト（AI生成）」. The disclosure must be fully visible, crisp and comfortably readable with padding.\n\nFactual framing: The fixed article is a pre-game prediction and independent analysis, identifying inside play as a key to Hiroshima vs Mikawa. It names Cockburn as central for Hiroshima and Gardner as one of Mikawa's centers. Actual availability is not guaranteed. Do not imply a completed game, a win, a decisive shot, a specific result or verified encounter. Keep the words 「試合前予測 / 独自分析」 and 「イメージ」 prominent enough to preserve this framing.\n\nOverall look: premium editorial brush poster, compact and forceful, few colors, energetic physical tension, recognizable ink portraits, readable at thumbnail size, clean precise Japanese headline, no photorealism, no watermark, no official insignia.\n\nONE ALLOWED CORRECTION PROMPT\nEdit this existing thumbnail with one narrowly targeted correction: Gardner's raised hand at the upper right currently has fingertips cut off by the top canvas edge. Reposition and, if needed, slightly reduce ONLY the right-side two-player illustration together so that ALL FIVE fingers of that raised open hand are completely inside the canvas with at least 40 pixels of dark/brush background above the highest fingertip. Keep the arm anatomically connected, plausible, and keep both players' faces, the orange ball and both ball-holding hands fully visible. The open palm has exactly five fingers, not extra fingers. The lower defensive hand must remain plausible and visible. It is fine for the figures' lower bodies to remain deliberately cropped below the waist.\n\nPreserve the exact canvas aspect ratio and resolution. Preserve the characters' distinct likenesses: Kofi Cockburn at front with short tight curls, faded sides, thin moustache and chin goatee and exceptionally large powerful body; Davante Gardner behind him with short gathered braids/twists, full thick rounded beard and stocky powerful body. Preserve the plain orange/off-white and dark/blue-edged jerseys with NO logos, sponsor words, numbers or insignia. Preserve the non-photographic hand-drawn ink/brush style, black #151A18 and lime #CCF43B palette, composition and the text positions.\n\nAll existing Japanese text must remain crisp and EXACTLY unchanged:\n試合前予測 / 独自分析\n広島 vs 三河\n鍵は\nゴール下\nイラスト（AI生成）｜イメージ\n\nNo new text. No other design changes. The only intended change is safe framing around the entire raised hand.",
+    "generator": "OpenAI built-in image_gen.imagegen (tools.image_gen__imagegen). Initial generation 1 + correction 1. No API/CLI fallback. Final PNG 1672x941. Approved style reference viewed: /Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png. Initial candidate had raised fingertips clipped; corrected candidate visually inspected and passed. Final image SHA-256: 085e3403838c653383692292a6065d8665e7999de7b0d8c98d3519f6630e1699.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T23:22:20.232401+00:00",
+  "publication_approved": false
+}
