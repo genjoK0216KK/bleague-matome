@@ -1,0 +1,101 @@
+{
+  "id": "a354ba0a9c46348f5ae9",
+  "article_path": "article-results-one-next-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "9f35b7f4ee0ac4713eb1cec4fce3e71d21c88711",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1fd5094e47c4bf0bb39deeca0ffc7d2a953dbeea0188280aacfa694516190670",
+  "last_observed_blob_sha": "9f35b7f4ee0ac4713eb1cec4fce3e71d21c88711",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a354ba0a9c46348f5ae9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a354ba0a9c46348f5ae9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T10:06:53.244622+00:00",
+  "creation_event_id": "602d3ff98d7d55345de7",
+  "event_blob_sha": "9f35b7f4ee0ac4713eb1cec4fce3e71d21c88711",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a354ba0a9c46348f5ae9/thumbnail.png",
+  "image_sha256": "f865dd80b84f8c48415edd7f6b042f021bac9b7bead4d3f450ee976abde1736d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9f35b7f4ee0ac4713eb1cec4fce3e71d21c88711",
+    "text_lines": [
+      "バスケまとめ",
+      "12/11 試合結果",
+      "公式記録の",
+      "確定待ち",
+      "2026.12.11 19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a354ba0a9c46348f5ae9/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261211.html",
+        "use": "本文の根拠。見出し・対象日・19:05 JST時点の公式記録未確定という留保、およびランダム選出候補の選手名を確認。保存直前に指定blob SHAとの一致を再確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a354ba0a9c46348f5ae9/source.txt",
+        "use": "本文の根拠。全試合の公式記録確定待ち、当日成績未掲載、今季平均の選出は出場確定ではないことを確認。画像には当日スコア・選手成績を掲載しない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://tachikawa-dice.tokyo/team/players/detail/id=61146?PlayerID=40134",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026110907/files/user/roster/2727/2026-27/40134_01.jpg",
+        "use": "長尾光輝選手の本人確認と容姿参照のみ。公式写真を実際に開いて確認。外部資料の成績・試合情報は本文や画像の根拠に使用しない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒 #151A18、ライム #CCF43B、太い日本語見出し、手描きインクとブラシのスタイルのみ参照。選手・名前・日付・数値は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "長尾 光輝",
+        "selection": "ランダム",
+        "selection_reason": "記事は全試合の公式記録確定待ちで特定の選手が主役ではないため、本文に名前がある20選手から1人を疑似乱数で選出。",
+        "selection_method": "Python random.Random('a354ba0a9c46348f5ae9').choice(本文登場順の20選手リスト)",
+        "selection_pool": [
+          "岡田 侑大",
+          "ジャレット・カルバー",
+          "アンジェロ・カロイアロ",
+          "ニック・ケイ",
+          "チャールズ・ジャクソン",
+          "佐々木 隆成",
+          "デイビッド・ヌワバ",
+          "ジェイク・ヴァン・タバーゲン",
+          "ケリー・ブラックシアー・ジュニア",
+          "ファーダウス・アイマク",
+          "奥田 雄伍",
+          "平 凌輝",
+          "タッカー・ヘイモンド",
+          "ジョーダン・ブラウン",
+          "ハリー・フローリング",
+          "長尾 光輝",
+          "髙岡 圭汰朗",
+          "工藤 貴哉",
+          "リース・ヴァーグ",
+          "クベマ スティーブ"
+        ],
+        "official_profile": "https://tachikawa-dice.tokyo/team/players/detail/id=61146?PlayerID=40134",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026110907/files/user/roster/2727/2026-27/40134_01.jpg",
+        "observed_features": "短く量感のある茶色の髪、上と横に流した前髪、比較的直線的な眉、細めの目、幅のある鼻、頬に厚みのある輪郭、丸みのある顎、ひげなし。修正版の顔と照合。",
+        "depiction": "低い姿勢でボールを運ぶプレー姿のイラスト。実在の試合場面の再現ではない。選手名・背番号・成績・出場・活躍の記載なし。チームとリーグのロゴ、スポンサー表示、公式写真の貼り付けなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story\nAsset type: Japanese basketball news website thumbnail, one finished raster PNG, landscape 1536 x 864 pixels (16:9), opaque background.\nPrimary request: Create one new editorial illustration for バスケまとめ. Use the previously viewed approved black/lime basketball thumbnail ONLY as a style reference: charcoal #151A18, electric lime #CCF43B, warm white, bold Japanese display typography, rough hand-inked outlines, dry brush strokes, restrained splatter. Do not reuse its player, shooting pose, names, date, statistics, or score.\nSubject and identity reference: One real player, Mitsuki Nagao / 長尾 光輝, based on the official portrait that was just viewed from https://bleague.bl.kuroco-img.app/v=2026110907/files/user/roster/2727/2026-27/40134_01.jpg (official club profile https://tachikawa-dice.tokyo/team/players/detail/id=61146?PlayerID=40134). The portrait is a likeness reference only; do not paste or reproduce a photo. Preserve his recognizable short voluminous chestnut-brown hair swept upward with a loose side part, straighter dark brows, narrow almond eyes, broad softly rectangular face, rounded jaw, straight moderately broad nose, closed lips, clean-shaven cheeks and chin. Compact muscular guard build. Clearly hand-drawn expressive ink illustration, no photorealism.\nScene and composition: Dynamic low dribbling drive, body leaning diagonally forward, head looking into open court; waist/upper-thigh crop, both arms and both hands clearly anatomically coherent. His right palm contacts the upper side of one orange basketball near hip/knee level, left arm balances to the side. Player occupies the right 45% of the image, three-quarter view with the face large enough to recognize. Keep head, hands and ball inside the frame with margins. Plain warm-white basketball jersey with charcoal shadows and narrow lime trim, absolutely no chest lettering, numbers, team logo, sponsor marks or league logo. Lime dry brush swoosh arcs behind him to communicate movement. Abstract dark backdrop, no identifiable arena, opponent, scoreboard or game reconstruction.\nEditorial scope: This is an imagined basketball illustration, NOT an actual 2026-12-11 game moment. The fixed article says all official results are still unconfirmed as of 2026-12-11 19:05 JST. The player was selected randomly from names in that article, NOT because of any performance or confirmed appearance. Do NOT put his name, statistics, appearance claim or achievement anywhere in the image.\nText (verbatim, use these seven lines only):\n「バスケまとめ」\n「12/11 試合結果」\n「公式記録の」\n「確定待ち」\n「2026.12.11 19:05 JST時点」\n「イラスト（AI生成）」\n「イメージ」\nTypography and hierarchy: On the left 55%, small white バスケまとめ at top; bold white 12/11 試合結果 below; medium-large white 公式記録の then very large electric-lime 確定待ち as the primary focal headline. Keep the two qualification lines adjacent so their full meaning is unmistakable. Below, the exact timestamp in readable warm-white sans-serif. Put イラスト（AI生成） and イメージ as readable footer labels, unobstructed and at least 4% from the canvas edges. Generous clean spacing, strong mobile-size legibility, no overlapping player with lettering. All text entirely inside frame and correctly spelled.\nConstraints: One player only, one ball held/dribbled as a prop. No other words, no real game scores, no player names or jersey numbers, no club/league logos, no photo cutouts, no trophy, no implied victory. Match approved hand-inked black/lime style, not a generic manga boy, not a photo, and preserve the real player's observed facial features.\n\nCORRECTION 1 (FINAL)\nUse case: identity-preserve\nEdit the first image, the black/lime Japanese basketball thumbnail, with one targeted correction pass. Image 1 is the edit target. Image 2 is the official portrait of the SAME real person, Mitsuki Nagao (長尾光輝), used ONLY for drawing facial likeness. Never paste the portrait itself, its blue jersey, any logos, text, numbers, or sponsor marks.\n\nPreserve the complete black/lime ink-and-brush design, every existing Japanese character and date exactly, all text positions and full legibility, the dribbling pose, single player, single orange ball, plain white/black/lime uniform, and the non-photorealistic hand-drawn medium.\n\nCorrect the right-side illustration: pull back/reduce the player-and-ball group about 15 percent and reposition within the right side so the ENTIRE hair silhouette, BOTH hands with all fingertips, and the ENTIRE basketball are fully visible, with at least 30 pixels breathing room from all image edges. A deliberate crop of legs below the thigh is fine. Keep the right palm on the ball and left balancing hand anatomically natural, five fingers per hand with no duplicated or fused digits. No overlap onto any text.\n\nAt the same time make the face and hair accurately resemble image 2: shorter compact chestnut-brown hair, lightly textured and swept upward/sideways with a loose side part, NOT long curly windswept locks; broad softly rectangular face, fuller cheeks and rounded jaw, straight moderately broad nose, relatively narrow dark almond eyes, straighter brows, neutral closed lips, no facial hair. Match the real person's facial proportions in the portrait while keeping the head in three-quarter view and sports concentration. Preserve a compact guard build rather than exaggerating muscle size.\n\nText must stay exactly:\nバスケまとめ\n12/11 試合結果\n公式記録の\n確定待ち\n2026.12.11 19:05 JST時点\nイラスト（AI生成）\nイメージ\n\nMaintain landscape approximately 16:9, at least 1536 pixels wide. No added words, no player name, no jersey number, no logos, no actual game event claim. This is an imagined editorial illustration with official results still pending.",
+    "generator": "Built-in image_gen__imagegen only; one initial generation and one correction. Final PNG 1672x941. No image-generation API or CLI used. Final image visually inspected before saving.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T10:13:42.810058+00:00",
+  "publication_approved": false
+}

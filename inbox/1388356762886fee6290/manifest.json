@@ -1,0 +1,102 @@
+{
+  "id": "1388356762886fee6290",
+  "article_path": "article-games-20261211.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261211.html",
+  "source_commit": "",
+  "source_blob_sha": "c98986901308853ce9d530bf04dd0910b04499e1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1fd5094e47c4bf0bb39deeca0ffc7d2a953dbeea0188280aacfa694516190670",
+  "last_observed_blob_sha": "c98986901308853ce9d530bf04dd0910b04499e1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1388356762886fee6290/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1388356762886fee6290/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-11T10:06:52.602752+00:00",
+  "creation_event_id": "5d1c3e3097acd6f1ea14",
+  "event_blob_sha": "c98986901308853ce9d530bf04dd0910b04499e1",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1388356762886fee6290/thumbnail.png",
+  "image_sha256": "ceb0ab95ad47957a07eaa70c2a40065ace284d75d6ae9a7a61fa378e30c926b1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c98986901308853ce9d530bf04dd0910b04499e1",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.11",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "19:05 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1388356762886fee6290/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261211.html",
+        "notes": "固定HTMLを読み、Git blob形式のSHA-1を標準ライブラリで計算して指定値との一致を確認。gitは実行していない。全試合の公式記録確定待ち、2026-12-11 19:05 JST時点。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1388356762886fee6290/source.txt",
+        "notes": "固定文章も確認。本文の内容・日付・状態はこの2つの固定原稿のみを根拠とした。選手の当日の出場や実績は示さない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "notes": "view_imageで確認。黒×ライム、太い日本語、インク・ブラシ表現を参照。選手名・成績・日付は流用していない。白地のA-faison-ivory-v3.pngは指定ディレクトリに存在しなかったため未使用。"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "url": "https://www.storks.jp/player_lp/fardaws_aimaq/",
+        "image_url": "https://storks.bl.kuroco-img.app/v=1794538834/files/user/_/player_26-27/image/260911kbs_player_lp1920x1080_00.jpg",
+        "notes": "神戸ストークス公式プロフィール写真を取得しview_imageで目視確認。容姿のみ参照し、写真・ロゴ・文字は完成画像へ貼り付けていない。外部ページの成績・記事記述は見出しに使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ファーダウス・アイマク",
+        "name_en": "Fardaws Aimaq",
+        "selection": "ランダム",
+        "selection_method": "本文は複数試合・複数選手を扱い主役を特定できないため、source.html内のstrong要素の選手20人からPython secrets.choiceで1人を抽選した。抽選結果を変更していない。",
+        "selection_pool": [
+          "岡田 侑大",
+          "ジャレット・カルバー",
+          "アンジェロ・カロイアロ",
+          "ニック・ケイ",
+          "チャールズ・ジャクソン",
+          "佐々木 隆成",
+          "デイビッド・ヌワバ",
+          "ジェイク・ヴァン・タバーゲン",
+          "ケリー・ブラックシアー・ジュニア",
+          "ファーダウス・アイマク",
+          "奥田 雄伍",
+          "平 凌輝",
+          "タッカー・ヘイモンド",
+          "ジョーダン・ブラウン",
+          "ハリー・フローリング",
+          "長尾 光輝",
+          "髙岡 圭汰朗",
+          "工藤 貴哉",
+          "リース・ヴァーグ",
+          "クベマ スティーブ"
+        ],
+        "official_profile": "https://www.storks.jp/player_lp/fardaws_aimaq/",
+        "official_image": "https://storks.bl.kuroco-img.app/v=1794538834/files/user/_/player_26-27/image/260911kbs_player_lp1920x1080_00.jpg",
+        "observed_features": "黒い後ろに流した髪・短い側頭部、太い眉、暗い目、通った鼻筋、長めの輪郭と顎、濃い口ひげ・あごひげ、頬は比較的ひげが薄い、大柄な体格。",
+        "final_check": "完成画像を目視し、髪型・目鼻・口ひげ・あごひげ・輪郭の特徴を公式写真と照合。実際の試合場面を再現したものではないプレー姿のイメージ。選手名・成績・出場・活躍を示す文字は画像に入れていない。"
+      }
+    ],
+    "prompt": "[Initial generation: verbatim prompt]\nUse case: illustration-story\nAsset type: one finished Japanese basketball news thumbnail, PNG, horizontal 16:9, 2048 x 1152 pixels.\nPrimary request: Create exactly ONE original editorial thumbnail for バスケまとめ, dated 2026.12.11. Article status: game results are awaiting official confirmation as of 19:05 JST. No score or player-performance claims.\n\nArt direction: dark charcoal green #151A18 background, electric lime #CCF43B, warm off-white typography, restrained orange basketball accent. Bold high-impact Japanese Gothic typography, hand-painted ink outlines, dry brush sweeps, subtle paper grain. Use the black-and-lime approved thumbnail style visible earlier as a style reference only; do not reuse its player, date, names or scores. Clearly drawn expressive sports illustration, never a photograph or photographic collage.\n\nSubject: exactly one REAL basketball player, Fardaws Aimaq / ファーダウス・アイマク, randomly selected from the article's named players. Use the official Kobe Storks profile portrait inspected earlier as a facial-likeness reference only. Physical features observed: very tall broad muscular build, long oval angular face, strong jaw, straight prominent nose, deep dark eyes and thick dark eyebrows; voluminous black hair swept back and upward, short tapered sides with slightly longer hair behind ears; prominent thick black moustache, pointed compact black goatee on chin, cheeks largely clean-shaven. Preserve these distinguishing features in detailed hand-drawn black/ivory ink. Plain unbranded dark sleeveless jersey and shorts, ivory brush highlights, no lettering, no numbers. No earrings during this athletic pose.\nPose: dynamic three-quarter athletic rebound-gather / pivot illustration, torso turning, head in three-quarter view looking toward the play, grasping one orange basketball firmly beside his upper torso with BOTH hands, elbows naturally bent. Both wrists and hands correctly connected; natural five-finger anatomy with sensible overlap around ball. Frame from upper thighs to above head, all head, elbows, hands and ball inside frame. This is a generic imagined basketball motion, not a recreation of an actual game or decisive moment. No other players, no arena logos, no scoreboard, no hoop needed.\n\nComposition: strong asymmetry. Left 56 percent is uncluttered text block, right 44 percent is the large kinetic player with a lime brushstroke behind him. Keep a clean dark gap between text and player. All text and labels safely inset at least 70 pixels from edges. Player and ball do not obscure any text. Very legible at small thumbnail scale.\n\nOnly the following exact visible text, no additional words, no player name, no scores:\nTop-left small masthead: 「バスケまとめ」\nBelow masthead small date: 「2026.12.11」\nMain left headline in very large off-white bold lettering: 「試合結果」\nDirectly below in large lime type, two lines:\n「公式記録の」\n「確定待ち」\nSmaller qualifier below the headline: 「19:05 JST時点」\nBottom-left clear readable label in white on dark: 「イラスト（AI生成）」\nNext to that label: 「イメージ」\n\nThe \"公式記録の 確定待ち\" qualifier must be prominent, visually inseparable from 試合結果. Do not imply a win, loss, participation, personal score, outstanding performance, or actual match scene. No team/league/sponsor/manufacturer logos, no official photograph pasted in, no watermark except the required AI disclosure. Finish as a single polished 16:9 image.\n\n[Single permitted correction: verbatim prompt]\nEdit the first input image only: it is the finished black-and-lime Japanese basketball thumbnail. The second input is the official Kobe Storks profile portrait of the real player Fardaws Aimaq, for facial likeness only, not for copying its graphics.\n\nMake one targeted correction to the illustrated player's HEAD AND HAIR: the first image currently cuts off the top of his hair. Redraw/reposition his head slightly smaller and lower, preserving natural neck anatomy, so his ENTIRE hair silhouette is at least 35 pixels below the top image boundary. All of the head must be visible. Closely match the official portrait: dark black swept-back hair with short tapered sides and controlled height, no huge shaggy mane; long oval face, broad natural cheekbones, strong jaw, dark eyes, straight prominent nose, a thick neatly shaped black moustache and compact pointed goatee, largely clean-shaven cheeks. Keep the active three-quarter head direction, attentive expression, no earring. Render likeness fully in the same ink-and-brush illustration style, not photorealistic.\n\nKeep EVERYTHING ELSE unchanged: 16:9 size, black #151A18 and lime #CCF43B design, all exact Japanese text and its positions, ball, body pose, hands, unbranded plain jersey, and the AI label. Do not add any player names, jersey numbers, logos, scores, official photographs, team text or extra people.\nExact text that must remain:\nバスケまとめ\n2026.12.11\n試合結果\n公式記録の\n確定待ち\n19:05 JST時点\nイラスト（AI生成）\nイメージ\nOutput exactly one corrected final PNG.",
+    "generator": "Built-in image_gen.imagegen only. Initial generation 1 + correction 1. Initial head/hair clipped at upper edge; corrected head/hair using official appearance reference. Final PNG visually inspected: text and date/time correct; official-records-pending qualifier retained; no score/player participation claim; likeness and hand anatomy checked; head, hands, ball and text clear of edges; AI label and image disclaimer present; no logos or pasted photographs. No API/CLI image generation, new billing, git, ready, publishing or external delivery performed.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-11T10:10:13.748612+00:00",
+  "publication_approved": false
+}
