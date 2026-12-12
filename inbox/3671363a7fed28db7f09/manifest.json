@@ -1,0 +1,105 @@
+{
+  "id": "3671363a7fed28db7f09",
+  "article_path": "article-games-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "0ddf5ed69e2ebb3ffb08eac8d5ebdb89e961c6db",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c15b4dc7b025b49856982e0a6d19fefd521f9d8df89de8cf53db2885f839dc7d",
+  "last_observed_blob_sha": "0ddf5ed69e2ebb3ffb08eac8d5ebdb89e961c6db",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3671363a7fed28db7f09/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3671363a7fed28db7f09/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T05:53:20.581888+00:00",
+  "creation_event_id": "56274513774acea51a6a",
+  "event_blob_sha": "0ddf5ed69e2ebb3ffb08eac8d5ebdb89e961c6db",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3671363a7fed28db7f09/thumbnail.png",
+  "image_sha256": "e9f6d3bded57e26d5d0918a4b14781dcd1abab0c39bff8649005487b625b64bd",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0ddf5ed69e2ebb3ffb08eac8d5ebdb89e961c6db",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.12",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "14:49 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文根拠（固定版HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3671363a7fed28db7f09/source.html"
+      },
+      {
+        "role": "本文根拠（固定版文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3671363a7fed28db7f09/source.txt"
+      },
+      {
+        "role": "制作手順のみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "承認済みスタイルのみ。view_imageで確認。旧記事の選手名・数値は不使用",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png"
+      },
+      {
+        "role": "人物容姿の参照のみ。本文や当日の成績の根拠には使用しない",
+        "url": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517"
+      },
+      {
+        "role": "公式プロフィール写真。容姿を目視確認したのみで、完成画像への貼り付けはしていない",
+        "url": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ナシール・リトル",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある20選手から Python random.SystemRandom().choice で1人を抽選。記事は複数試合と平均EFFの一覧であり単独の主役を特定できないため。",
+        "selection_pool": [
+          "デジョン・ジャロウ",
+          "マーク・スミス",
+          "ドウェイン・エバンス",
+          "ナシール・リトル",
+          "コフィ・コーバーン",
+          "齋藤 拓実",
+          "ブライアン・アンゴラ",
+          "ラウリー・アルキンズ",
+          "ザック・オーガスト",
+          "マイク・コッツァー",
+          "レイナルド・ガルシア",
+          "トレイ・ボイド",
+          "タッカー・ヘイモンド",
+          "ユージーン・フェルプス",
+          "キーガン・レコード",
+          "アンソニー・クレモンズ",
+          "保岡 龍斗",
+          "ジョーダン・ハミルトン",
+          "ブレイク・プレストン",
+          "ジョシュ・スコット"
+        ],
+        "reference_source": "佐賀バルーナーズ公式プロフィール",
+        "reference_url": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517",
+        "reference_image_url": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg",
+        "appearance_checked": "公式写真をview_imageで目視確認。短く細かなカールの黒髪、縦長で頬骨の出た輪郭、細めの目、幅のある鼻、厚めの唇、薄い口ひげと短い顎ひげ、筋肉質の肩腕を参照。生成画像でもこれらの特徴を目視照合。",
+        "depiction": "ボールを両手で保持して切り込む一般的なプレーのイメージ。実際の試合場面の再現ではない。画像内に選手名、背番号、成績、出場や活躍の記述なし。チーム・リーグ・スポンサーロゴなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail as a PNG raster image, landscape 16:9, ideally 1536 x 864 pixels or larger. Fully opaque.\n\nArt direction: match the approved black-and-lime basketball thumbnail already inspected in this conversation: charcoal-black #151A18 ground, electric lime #CCF43B, off-white typography, energetic hand-drawn ink and dry-brush marks, striking restrained editorial design, generous margins, very few elements. Do not copy the example's player, names, numbers or scores.\n\nContent basis is exclusively the supplied fixed article source.html and source.txt: December 12, 2026 games; official records still pending at 14:49 JST. No final scores or individual performance is known. Do not invent scores, ranking, appearances, decisive plays, game outcomes or claims of success.\n\nSubject: exactly one real basketball player, Nassir Little (ナシール・リトル), selected randomly from the 20 players named in the fixed article. His NAME MUST NOT appear anywhere in the image. Use the official Saga Ballooners profile portrait just inspected as appearance guidance only. Draw a fresh ink illustration; do not insert, trace or collage the photo. He has dark brown skin; very short, tightly curled black hair with close sides and a slightly higher softly flat top; an elongated oval/angular face; pronounced cheekbones; narrow almond-shaped eyes; fairly straight eyebrows; broad nose; full lips; thin short moustache and a close-trimmed short goatee/chin beard with sparse cheek hair; athletic muscular shoulders and arms, long neck. Use this specific likeness, not a generic athlete. Show simplified tattoo-like ink shading on the upper arms without readable lettering. Plain off-white/charcoal basketball kit with narrow lime trim, NO numbers, no team identifiers, no logos, no sponsors, no wordmarks.\n\nComposition: left 57 percent is clean bold typography; right 43 percent is the dynamic player in three-quarter view from head to upper thighs, leaning into a basketball drive, turning his shoulders and cradling one orange basketball securely at waist level in two anatomically natural hands, with face clearly visible. Keep entire head, both hands and ball inside safe margins. Gesture is a general illustration, not a recreation of any real match moment. No opponent, hoop, scoreboard, crowd detail, photographic arena or extra characters. Use diagonal lime brush energy behind the player but not behind the small letters.\n\nRender ONLY these exact Japanese text strings, with correct spelling and no other text:\nTop left, small bold site name: \"バスケまとめ\"\nBelow it medium: \"2026.12.12\"\nLarge off-white main title: \"試合結果\"\nProminent lime status heading, preferably in two lines but preserving all words: \"公式記録の\" and \"確定待ち\"\nBelow status in clearly legible off-white: \"14:49 JST時点\"\nBottom left in clear readable Japanese, with adequate contrast and margin: \"イラスト（AI生成）\"\nBeside that footer: \"イメージ\"\n\nMake the pending status visually as important as the main title. Big heavy Japanese gothic typography, correctly shaped glyphs; subtle brush texture only, no illegible distressed glyphs. Keep footer at least 28 pixels high on a 1536-wide canvas and every text fully visible. Make the portrait unmistakably drawn in expressive black/off-white ink with selective warm skin shadows, not photorealistic. Natural arms and exactly five fingers per hand where visible, with plausible ball grip. No official photos or sports/league/team logos in the finished image. One polished thumbnail only.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。初回生成1回、修正0回。PNG 1672x941px。公式写真の貼り付けや外部API・CLI生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T05:55:59.732643+00:00",
+  "publication_approved": false
+}
