@@ -1,0 +1,75 @@
+{
+  "id": "342dc36aaa905aeeb472",
+  "article_path": "article-stats-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "4e7f74dd97f2b1ed159f9e391e62c64ffebc0a68",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bc8a862d62aa71d539152e99e12af245beeb4046b9bfe5d713dbdbbffa417146",
+  "last_observed_blob_sha": "4e7f74dd97f2b1ed159f9e391e62c64ffebc0a68",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/342dc36aaa905aeeb472/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/342dc36aaa905aeeb472/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T12:05:41.615669+00:00",
+  "creation_event_id": "c44f2f11c7f8b4ebad2e",
+  "event_blob_sha": "4e7f74dd97f2b1ed159f9e391e62c64ffebc0a68",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/342dc36aaa905aeeb472/thumbnail.png",
+  "image_sha256": "c153f6ac26343f36dcbf5cb8d23daaa1f267f54fa972a07e0b66f18e4d3fbbcb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4e7f74dd97f2b1ed159f9e391e62c64ffebc0a68",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.12",
+      "貢献度1位",
+      "EFF 35",
+      "ドウェイン・エバンス",
+      "広島",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/342dc36aaa905aeeb472/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261212.html",
+        "use": "本文の根拠。2026年12月12日の8試合を対象とする貢献度ランキング。ドウェイン・エバンス（広島）が1位、EFF 35。HTMLのblob SHAを読み取り計算し、指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/342dc36aaa905aeeb472/source.txt",
+        "use": "本文と表示文字の照合。国籍別ランキングは未掲載という留保を確認し、画像では国籍別・シーズン全体の順位や特定の実際のプレーを主張していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで目視。黒×ライム、太い日本語、インクとブラシのスタイルのみ参照。既存の選手名・日付・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ドウェイン・エバンス",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトル・導入・貢献度TOP3で1位として中心に扱われているため。",
+        "source_name": "広島ドラゴンフライズ公式 選手プロフィール",
+        "source_url": "https://hiroshimadragonflies.com/team/players/detail/id=17251",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121221/files/user/roster/721/2026-27/33097_01.jpg",
+        "reference_local_path": "/tmp/basuke-342dc36aaa905aeeb472-evans-reference.jpg",
+        "appearance_verified": "公式ページの本人写真を取得しview_imageで確認。大きな自然なアフロ、黒いヘッドバンド、口ひげと顎を囲むひげ、面長の輪郭、目鼻と体格を参照。生成後の画像でも特徴を確認。",
+        "use": "容姿参照のみ。公式写真の貼付けなし。ロゴ・スポンサー文字・ユニフォームの番号は使用せず、プレー姿を新規イラスト化。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "初回生成で使用したプロンプト:\nUse case: ads-marketing\nAsset type: Japanese basketball article thumbnail, ONE finished PNG, landscape 16:9, 1536 x 864 pixels or larger.\nCreate an original hand-drawn editorial sports illustration and typography, following the black/lime approved style reference already viewed in this conversation. Background #151A18, electric lime #CCF43B sweeping ink brushstrokes, warm off-white type, subtle printed-paper texture. Bold Japanese gothic headline; few elements, strong hierarchy, readable on a small thumbnail.\nSubject: ONLY real basketball player Dwayne Evans II (ドウェイン・エバンス) of Hiroshima. Follow the OFFICIAL portrait viewed in this conversation as appearance reference only: a very large voluminous natural dark afro extending out to both sides, black headband at the forehead, full dark beard and moustache, long oval face, strong nose, expressive dark eyes, medium-brown skin, tall muscular build. Preserve his distinctive afro, beard, face proportions and eyes in a hand-inked illustration. Do not depict a generic or different player. Do not paste any photograph. No photorealism.\nComposition: Evans on the LEFT 45% of the image, in a dynamic low driving stance angled toward the right, torso turning, one hand naturally controlling an orange basketball at hip level, the other arm bent naturally for balance. Face clearly visible in three-quarter view, hair and hands fully inside safe margins. Show head through upper legs, with an intentional lower crop. Anatomically correct hands/fingers. Simple plain unbranded dark basketball jersey with ivory highlights; no uniform lettering, numbers, team logo, league logo, sponsor marks, or branded basketball.\nThe RIGHT 52% is reserved for typography and breathing room. A diagonal lime brush sweep behind the player supports the movement, not behind the readable text. Strong matte black negative space. This is a conceptual playing illustration, NOT a reproduction of any specific actual game moment. No hoop, opponent, arena signage, scoreboard, awards or trophy.\nText to render verbatim, no other text:\nSmall upper-right context: \"バスケまとめ\"\nNext line, medium: \"2026.12.12\"\nLarge headline: \"貢献度1位\"\nDominant largest line: \"EFF 35\" — lime 35, smaller ivory EFF; unmistakably an efficiency statistic, not points.\nMedium player name, may split at middle dot if needed but keep every character: \"ドウェイン・エバンス\"\nSmall team: \"広島\"\nBottom full-width footer, clear and readable: \"イラスト（AI生成）\"\nBeside it, separated by ample space: \"成績をもとにしたイメージ\"\nLeave 5% safe margins for all text. Match Japanese characters exactly. Do not import any old player names, 38, match scores, dates, or captions from the style reference. Do not add scoring claims. Article facts are solely the supplied fixed manuscript: December 12, 2026 daily contribution ranking; Hiroshima Dwayne Evans first, EFF 35. Do not invent a season award, league-wide season rank or decisive scoring play.\nFinish as one polished illustration thumbnail, opaque background.\n\n修正1回で使用したプロンプト:\nEdit this existing Japanese basketball thumbnail with ONE layout correction only.\nKeep the canvas landscape approximately 16:9 and at least 1536 pixels wide. Preserve all current text, Japanese glyphs, numbers, text positions, black #151A18 / lime #CCF43B palette, ink and brush illustration style, and the real Dwayne Evans II likeness (large afro, black headband, beard, facial proportions).\nScale the illustrated player AND his basketball down together to about 87% of their current size, and reposition them within the left half of the canvas so the COMPLETE top and left outlines of his afro and every fingertip have clear black/lime background around them. Leave at least 45 pixels of visible background above the hair and left of the outermost fingers, and do not let him overlap the text. Preserve the natural driving pose and anatomically correct hands. Keep the intentional lower body crop behind the footer. Repaint only newly exposed background with matching black and lime ink textures.\nKeep the exact visible text:\nバスケまとめ\n2026.12.12\n貢献度1位\nEFF 35\nドウェイン・エバンス\n広島\nイラスト（AI生成）\n成績をもとにしたイメージ\nNo logos, sponsor marks, additional players, official photo inserts, new statistics or extra words. One finished opaque PNG.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、余白を確保する修正1回。API・CLI画像生成は使用していない。最終PNG 1672×941。最終画像を目視で検品。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T12:08:58.666125+00:00",
+  "publication_approved": false
+}
