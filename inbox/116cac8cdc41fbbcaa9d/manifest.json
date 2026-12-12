@@ -1,0 +1,163 @@
+{
+  "id": "116cac8cdc41fbbcaa9d",
+  "article_path": "article-results-one-next-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "e41b4f716221f4f081d021e990386ffcc51a04cf",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4a80582f39c396d06e0e8924ebcdb01db70758dacdd1e0ed8e5e8a5bb2588e37",
+  "last_observed_blob_sha": "e41b4f716221f4f081d021e990386ffcc51a04cf",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/116cac8cdc41fbbcaa9d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/116cac8cdc41fbbcaa9d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T06:31:58.188108+00:00",
+  "creation_event_id": "d1e2045b1ba41ef69b8b",
+  "event_blob_sha": "e41b4f716221f4f081d021e990386ffcc51a04cf",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/116cac8cdc41fbbcaa9d/thumbnail.png",
+  "image_sha256": "317a73571727512942ebcbd92e0a88c1a3d6e036a3db32041d534ff1e61c2f25",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e41b4f716221f4f081d021e990386ffcc51a04cf",
+    "text_lines": [
+      "バスケまとめ",
+      "12/12",
+      "試合結果",
+      "当日のEFF",
+      "全試合の公式記録確定待ち",
+      "2026.12.12 15:29 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/116cac8cdc41fbbcaa9d/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261212.html",
+        "verified_blob_sha": "e41b4f716221f4f081d021e990386ffcc51a04cf"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/116cac8cdc41fbbcaa9d/source.txt",
+        "evidence": "見出しは12/12 試合結果・当日のEFF。各試合の状態は2026-12-12 15:29 JST時点。当日のEFFは全試合の公式記録確定待ち。"
+      },
+      {
+        "role": "現役所属・抽選対象の確認のみ。本文・成績の根拠には不使用",
+        "url": "https://www.utsunomiyabrex.com/team/players/"
+      },
+      {
+        "role": "人物の容姿と実在確認のみ。本文・成績の根拠には不使用",
+        "url": "https://www.utsunomiyabrex.com/player_lp/trey_kell_III/"
+      },
+      {
+        "role": "公式プロフィール写真。view_imageで容姿を確認。完成画像への写真貼付なし",
+        "url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789530179/files/user/lp/players/image/trey_kell_III/kv_pc.jpg"
+      },
+      {
+        "role": "承認済みスタイルのみ。選手・日付・成績は転用なし",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ・ケル III（Trey Kell III）",
+        "team": "宇都宮ブレックス",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名がなく、日別の複数試合をまとめる記事で人物の主役を絞れないため、本文登場チームを抽選し、その公式選手一覧から抽選した。",
+        "random_method": {
+          "team_seed": "116cac8cdc41fbbcaa9d",
+          "team_candidates_in_article_order": [
+            "名古屋D",
+            "佐賀",
+            "秋田",
+            "千葉J",
+            "富山",
+            "横浜BC",
+            "茨城",
+            "川崎",
+            "宇都宮",
+            "東京SR",
+            "長崎",
+            "滋賀",
+            "A東京",
+            "北海道",
+            "広島",
+            "三河",
+            "徳島",
+            "FE名古屋",
+            "八王子",
+            "立川",
+            "新潟",
+            "山形",
+            "岐阜",
+            "香川",
+            "静岡",
+            "東京Z",
+            "岡山",
+            "奈良",
+            "愛媛",
+            "横浜EX",
+            "岩手",
+            "金沢",
+            "福島",
+            "青森",
+            "越谷",
+            "埼玉"
+          ],
+          "team_result": "宇都宮",
+          "player_seed": "116cac8cdc41fbbcaa9d:player",
+          "roster_jersey_numbers": [
+            0,
+            3,
+            6,
+            7,
+            9,
+            10,
+            12,
+            13,
+            17,
+            18,
+            23,
+            24,
+            32,
+            33,
+            42
+          ],
+          "player_result": 3,
+          "implementation": "Python random.Random(seed).choice(candidates)"
+        },
+        "reference_source": "宇都宮ブレックス公式選手プロフィール",
+        "reference_url": "https://www.utsunomiyabrex.com/player_lp/trey_kell_III/",
+        "reference_image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789530179/files/user/lp/players/image/trey_kell_III/kv_pc.jpg",
+        "appearance_observed": "短く刈った黒髪とフェード、広めの卵型の輪郭、暗いアーモンド形の目、比較的まっすぐな鼻、短い口ひげ、唇下の小さなひげと顎ひげ、頬はほぼ無ひげ。",
+        "final_visual_check": "1回の修正後、公式写真に合わせた短髪・輪郭・目鼻・口ひげと顎ひげを画像で確認。本人を題材にしたインク画で、顔・両手・ボールに見切れなし。画像内に選手名・背番号・個人成績・出場や活躍を示す文言なし。実際の試合場面の再現ではなくドリブル姿のイメージ。",
+        "image_use": "容姿参照のみ。写真・チームロゴ・リーグロゴ・スポンサー文字を完成画像に使用しない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nAsset type: ONE Japanese basketball news thumbnail, landscape 16:9, target 1792x1008 or larger, PNG.\nPrimary request: Create a finished bold editorial thumbnail for the frozen 2026-12-12 バスケまとめ daily results article. Use only the exact Japanese copy below. This is an illustrative basketball scene, not a reconstruction of an actual match.\n\nReference roles: The previously viewed B-culver-black-lime-v3.png is STYLE ONLY: near-black background, lime brush strokes, forceful white Japanese lettering, hand-drawn black ink athlete. Do NOT reuse its player, text, scores or date. The previously viewed official Utsunomiya Brex portrait is APPEARANCE REFERENCE ONLY for the real player Trey Kell III (トレイ・ケル III). Do not paste, trace the photo composition, or use any photographic pixels, logos, sponsors, lettering or jersey number from it.\n\nSubject: Exactly one real adult player, Trey Kell III, drawn as a hand-inked athlete doing a dynamic low right-handed dribble, body leaning forward and knees flexed, head raised with his face clearly visible in a near-frontal three-quarter view. He is randomly selected as an illustrative subject; no statement of his participation or performance is being made. Match his short close-cropped black textured hair with faded sides and crisp hairline, broad oval face, strong cheekbones, dark almond eyes, relatively straight broad nose, short neatly shaped moustache, small soul patch and separate short chin goatee; cheeks largely clean-shaven, not a full beard. Athletic broad-shouldered build. Black short-sleeved undershirt under a plain ivory basketball jersey, dark shorts. Absolutely no badges, logos, sponsors, player name, jersey number, tattoos invented for decoration, or ball branding. Orange basketball near his hip with his dribbling hand naturally touching its upper surface. Anatomically clean hands and arms, exactly two arms, natural fingers. His free arm balances the movement. Frame from head to around knees as a deliberate editorial crop, keep head and both hands and entire ball within the canvas. Do not crop through joints.\n\nStyle and palette: Clearly drawn illustration, textured brush-and-ink, two-tone ivory and black athlete with limited warm gray skin shading, dark background #151A18, energetic lime #CCF43B drybrush diagonal accent behind athlete, one orange ball. No photorealism. Sparse, premium, high-impact sports cover. The person must be substantial and recognizable, not a tiny decorative figure. No other people, no crowd, no actual arena, no scoreboards, no hoops necessary.\n\nComposition: Left 60 percent is bold typography and clean negative space, right 40 percent contains player; subtle angled brush dynamic brings them together. No overlap of player or ball with any letters. Keep minimum 4 percent outer safe margins for all text. Keep small text sharply legible. Use thick Japanese Gothic typography with light brush texture, clean glyphs. \"12/12\" in large lime and \"試合結果\" in huge ivory should be the visual anchors. Qualifier is clearly grouped underneath in a smaller block and must not look like a confirmed EFF result.\n\nText, exactly, no additional text:\nTop left small: 「バスケまとめ」\nMain left first line large lime: 「12/12」\nMain left second line huge ivory: 「試合結果」\nBelow headline, medium ivory: 「当日のEFF」\nBelow that, readable lime text: 「全試合の公式記録確定待ち」\nSmall timestamp: 「2026.12.12 15:29 JST 時点」\nBottom left footer, clearly legible: 「イラスト（AI生成）｜イメージ」\n\nConstraints: 1 finished image only. All Japanese wording and date/time exact. The footer is mandatory. No player names or individual stats anywhere. No score, rankings, winners, claim of participation, achievement or victory; only article-level wording above. No league or team logo. No official photo in the finished artwork. Do not carry over any text or scores from the style reference.",
+      "revision_1": "Edit the first image, the existing black-and-lime 12/12 basketball thumbnail. The second image is the OFFICIAL APPEARANCE REFERENCE ONLY for the real player Trey Kell III, not artwork to insert.\n\nMake one targeted correction to the player's head and face to match Trey Kell III's official reference much more closely. His hair is a VERY SHORT close-cropped black buzz cut, low, flat rounded silhouette, with tight texture and faded sides. Remove the tall curly top. Match his broad oval jaw and cheeks, straighter subtle eyebrows, relaxed almond-shaped eyes with slightly heavier upper eyelids, straight broad nose, short neat thin moustache, tiny soul patch and compact chin goatee, largely clean-shaven cheeks. Reduce the exaggerated forehead furrows. Retain an athletic concentrated expression and the same near-frontal face angle. Render these features entirely as a hand-drawn ink illustration. Leave at least 40 pixels of clean margin above the head by slightly lowering or reducing the head/upper silhouette if necessary; do not crop the hair.\n\nKeep EVERYTHING else unchanged: exact Japanese text and numbers, typography, layout, date, timestamp, footer, black #151A18 / lime #CCF43B palette, orange ball, plain unbranded uniform, dribbling pose, hand anatomy, and illustration style. No photographic pixels, no team/league/sponsor logos, no jersey number, no player name. Do not add anything from the reference portrait's background or text. No claim of actual match participation. Preserve the landscape approximately 16:9 dimensions, at least 1000 pixels wide.\n\nExact text that must remain intact:\nバスケまとめ\n12/12\n試合結果\n当日のEFF\n全試合の公式記録確定待ち\n2026.12.12 15:29 JST 時点\nイラスト（AI生成）｜イメージ\n\nReturn exactly one corrected final image."
+    },
+    "generator": {
+      "name": "内蔵 image_gen",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a268f7-1171-77d2-a918-b076343b9c20/exec-5721af5d-e786-46c1-a86e-d7b38f46d8b7.png",
+      "final_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/116cac8cdc41fbbcaa9d/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "visual_inspection": "生成画像を実際に見て5項目を確認。文字・日付・時点・EFFの未確定留保が一致。両手の形、顔と文字の見切れ、可読性、ロゴなし、イラスト（AI生成）とイメージの注記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T06:39:58.530634+00:00",
+  "publication_approved": false
+}

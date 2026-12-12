@@ -1,0 +1,109 @@
+{
+  "id": "47bb51c8e89e701a4ade",
+  "article_path": "article-games-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "f26fbbd1ac3e3b4c3f7b8f44d28cfba980f4241b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4a80582f39c396d06e0e8924ebcdb01db70758dacdd1e0ed8e5e8a5bb2588e37",
+  "last_observed_blob_sha": "f26fbbd1ac3e3b4c3f7b8f44d28cfba980f4241b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47bb51c8e89e701a4ade/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47bb51c8e89e701a4ade/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T06:31:57.596178+00:00",
+  "creation_event_id": "307a592cef67d2b04923",
+  "event_blob_sha": "f26fbbd1ac3e3b4c3f7b8f44d28cfba980f4241b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/47bb51c8e89e701a4ade/thumbnail.png",
+  "image_sha256": "b7bc34ff52e51351758b3025a7ff78a58fda16f30eeeacd5772cdb91b3196a76",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f26fbbd1ac3e3b4c3f7b8f44d28cfba980f4241b",
+    "text_lines": [
+      "12/12",
+      "試合結果",
+      "当日のEFF",
+      "公式記録確定待ち",
+      "資料取得 2026/12/12 15:29〜15:31 JST",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47bb51c8e89e701a4ade/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261212.html",
+        "use": "記事内容の根拠。試合日2026-12-12、全試合の公式記録確定後に当日EFFを掲載、資料取得15:29〜15:31 JST。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47bb51c8e89e701a4ade/source.txt",
+        "use": "見出し・日付・取得時刻・公式記録確定待ちの留保を照合。記事の外部ページは本文根拠に使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒#151A18とライム#CCF43B、太字見出し、インク・ブラシの画風のみ参照。選手名や成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アーロン・ヘンリー",
+        "english_name": "Aaron Henry",
+        "team": "名古屋ダイヤモンドドルフィンズ",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名がないため、本文に出てくる名古屋Dの現役選手から選択。",
+        "selection_method": {
+          "pool_source": "https://nagoya-dolphins.jp/team/players/",
+          "pool_size": 13,
+          "method": "Python secrets.randbelow(13)",
+          "selected_index_0_based": 12,
+          "roster_order": [
+            "齋藤 拓実",
+            "加藤 嵩都",
+            "小澤 飛悠",
+            "アイザイア・マーフィー",
+            "張本 天傑",
+            "ライアン・ルーサー",
+            "中東 泰斗",
+            "ジェイク幸輝・ホルツ",
+            "今村 佳太",
+            "若野 瑛太",
+            "クエンティン・ミロラ・ブラウン",
+            "スコット・エサトン",
+            "アーロン・ヘンリー"
+          ]
+        },
+        "official_profile_url": "https://nagoya-dolphins.jp/team/players/detail/id=19862?PlayerID=51000268",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026121120/files/user/roster/729/2026-27/51000268_01.jpg",
+        "official_photo_viewed": true,
+        "appearance_checked": "公式プロフィール写真をview_imageで確認。短い密な黒髪、眉と目元、幅のある鼻、厚めの唇、顎下まで続く黒いひげ、筋肉質な肩・腕をイラストと照合。",
+        "usage": "写真は容姿確認の参考のみ。出力は手描き風のプレーイメージ。画像に選手名・背番号・成績・出場・活躍の主張を入れていない。実際の試合の再現とは扱わない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 2048 x 1152 pixels, opaque PNG.\nThis is a new drawing. The black/lime approved thumbnail and official Aaron Henry portrait visible in this conversation are visual references only. Do not paste either image or copy existing names, scores, logos, or layout.\n\nSUBJECT / IDENTITY: Depict the real basketball player Aaron Henry (アーロン・ヘンリー), matching the official Nagoya Diamond Dolphins roster portrait viewed above. One person only. He has dark brown skin, short dense natural black afro hair with subtly tapered sides, a longish oval/angular face, defined cheekbones, broad nose, deep-set dark eyes, full lips, a full dense black beard extending below the chin and connected mustache, muscular shoulders and arms, and visible tattoo patterning on his right arm. Preserve these facial identity cues in expressive hand-drawn ink illustration, not a generic athlete. Plain ivory basketball jersey and shorts with black trim; absolutely no team logos, league logos, sponsor words, personal name or uniform number.\nPOSE: Dynamic low driving/dribbling step, 3/4 frontal view, slight forward lean, face large and recognizable. His right hand controls one orange basketball at hip height on the viewer's left, left elbow bent naturally. Anatomically sound arms, hands and fingers. Crop lower legs intentionally at bottom, while keeping head, both hands and ball fully visible. This is an imagined basketball action illustration, NOT any real game moment or evidence of his participation/performance.\n\nDESIGN: Match the approved black/lime reference's hand-drawn sports editorial language: near-black #151A18 background, electric lime #CCF43B dry-brush streaks, warm ivory text, coarse expressive ink hatching, restricted palette and few elements, orange only for the basketball. Entire player occupies the left 44% of the frame; text block occupies right 51%. Strong diagonal lime brush sweeps sit behind player, leaving clean black negative space behind all text. Energetic but controlled, exceptional thumbnail legibility. Heavy bold Japanese gothic headline, rough brush accent, typography itself crisp, correct glyphs. Keep all lettering comfortably within 5% safe margins; no overlap of text and body.\n\nEXACT TEXT, each line once, no other text:\n\"12/12\"\n\"試合結果\"\n\"当日のEFF\"\n\"公式記録確定待ち\"\n\"資料取得 2026/12/12 15:29〜15:31 JST\"\n\"イラスト（AI生成）／イメージ\"\n\nTEXT HIERARCHY: On right, 12/12 in bold lime near top; 試合結果 is the largest ivory headline; 当日のEFF is medium-large ivory below; 公式記録確定待ち is strongly readable black type on a restrained lime brush bar below it. Retrieval timestamp is small but clearly legible below the main block. AI illustration label is clearly readable in ivory at lower left over plain black, with no painted hand/body behind it. Use the exact full-width parentheses （ ） in the AI label.\n\nSOURCE CONSTRAINTS: The frozen article is the December 12, 2026 results/EFF overview and says all-games official records are pending before publishing daily EFF. Preserve this qualifier. No EFF ranking, player stats, claims of victory, score, number of points, appearance, highlights or player name. Aaron Henry was randomly selected from a team present in the article, not identified as the article's leading player. No fabricated event narration. No official photograph in the final graphic, no photorealism, no logos, no watermarks except the required AI label.\n\nONE ALLOWED REVISION\nEdit the supplied basketball thumbnail with ONE targeted layout correction: create safer outer margins. Keep the same 16:9 opaque PNG canvas (at least 1600px wide), same Aaron Henry illustration and recognizable likeness, ink texture, black #151A18 / lime #CCF43B / ivory colors, all wording and all information. Zoom the existing composition out roughly 10 percent within the same canvas, extending the near-black background around it. The athlete's head, ALL fingers of BOTH hands and the entire orange ball must be completely inside the frame with at least 4 percent clear safe margin; no fingertips cut off at the left edge. Keep his lower body as an intentional bottom crop. Ensure the complete text stays within at least 4 percent safe margin at right and bottom too. Preserve the strong left-player / right-headline layout, do not add elements. Keep face based on the previously inspected official Aaron Henry reference: short dense natural afro, full beard, dark eyes, broad nose, full lips. Keep plain jersey without marks.\nPreserve these exact six text lines, all clearly legible:\n12/12\n試合結果\n当日のEFF\n公式記録確定待ち\n資料取得 2026/12/12 15:29〜15:31 JST\nイラスト（AI生成）／イメージ\nNo new text, no name, no number on uniform, no logos, no official photograph, no statistics or claim of real action/participation. Exactly one finished image.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generation_count": 1,
+      "revision_count": 1,
+      "revision_reason": "初稿で指先が左端に近かったため外周余白を拡大。",
+      "final_tool_output": "/Users/genjo/.codex/generated_images/01a268f3-80dd-75f2-b1ea-6d3a0c59dc3f/exec-45bc8c4d-6143-4e9c-b61f-c166bb0c0b0a.png",
+      "api_or_cli_generation_used": false,
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47bb51c8e89e701a4ade/generated.png",
+      "dimensions": {
+        "width": 1671,
+        "height": 941
+      },
+      "png_sha256": "b7bc34ff52e51351758b3025a7ff78a58fda16f30eeeacd5772cdb91b3196a76"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T06:35:51.935956+00:00",
+  "publication_approved": false
+}
