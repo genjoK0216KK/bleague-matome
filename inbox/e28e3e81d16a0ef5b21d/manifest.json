@@ -1,0 +1,112 @@
+{
+  "id": "e28e3e81d16a0ef5b21d",
+  "article_path": "article-games-20261016.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261016.html",
+  "source_commit": "",
+  "source_blob_sha": "ee74c3ea12ae927a225fb2c8777f77a4378b9421",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6c949d7de9d7fa6d246be956031e046e81210a9b18b1d45db248118b3c9cf058",
+  "last_observed_blob_sha": "ee74c3ea12ae927a225fb2c8777f77a4378b9421",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e28e3e81d16a0ef5b21d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e28e3e81d16a0ef5b21d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:49.167564+00:00",
+  "creation_event_id": "43c96e39c64280f15806",
+  "event_blob_sha": "04a5bb6c26cf85734cf2d28e1c2dddd9920c8a0c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e28e3e81d16a0ef5b21d/thumbnail.png",
+  "image_sha256": "ff0024f0660b9bfab79ca63c24501943221242da23e971bcaa4ace410ecbea1e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ee74c3ea12ae927a225fb2c8777f77a4378b9421",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.16",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e28e3e81d16a0ef5b21d/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261016.html",
+        "used_for": "固定版の見出し・試合日・当日のEFFとポジション別TOP3。外部の試合情報は本文根拠に使用していない。",
+        "blob_sha_verified": true
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e28e3e81d16a0ef5b21d/source.txt",
+        "used_for": "固定HTMLと文章を照合。今季平均や予想ではなく当日の集計であることを確認。個人の順位・成績・当日の起用位置は画像に記載しない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "visually_inspected": true,
+        "used_for": "黒×ライム、太い日本語、手描きインクとブラシ。参照の選手・日付・数値は使用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://b-corsairs.com/news/team_20260519_0/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026051909/files/user/roster/717/2025-26/9489_01.jpg",
+        "used_for": "公式ページ掲載のプロフィール写真をダウンロードしてview_imageで目視。容姿の参照のみ。公式写真そのもの、ロゴ、スポンサー文字は完成画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "並里 成",
+        "selection": "ランダム",
+        "selection_reason": "日別の試合結果と複数選手のポジション別表で、特定の1名を主役としない記事。本文中の実名11名を重複排除し、Python secrets.choiceで1名を抽選。",
+        "selection_pool": [
+          "菊地 広人",
+          "米須 玲音",
+          "並里 成",
+          "デイビッド・ヌワバ",
+          "デイミアン・ドットソン",
+          "ドワイト・ラモス",
+          "ヴィック・ロー",
+          "ナシール・リトル",
+          "マイク・コッツァー",
+          "ジョン・ハーラー",
+          "マークイーズ・ボールデン"
+        ],
+        "official_source": "https://b-corsairs.com/news/team_20260519_0/",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=9489",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026051909/files/user/roster/717/2025-26/9489_01.jpg",
+        "reference_season": "2025-26（公式の契約発表ページに掲載された容姿資料）",
+        "visually_checked_features": [
+          "短い金髪",
+          "太い黒眉と目の形",
+          "縦長の輪郭・頬骨",
+          "口ひげと黒いあごひげ"
+        ],
+        "depiction": "ドリブル中の手描きイラスト。実際の試合の特定場面の再現ではない。",
+        "image_copy_restrictions": "選手名・個人成績・出場・活躍の記述なし。イラスト（AI生成）とイメージの注記を表示。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate exactly ONE finished Japanese basketball article thumbnail, a new original raster illustration, landscape 2048x1152 (16:9), PNG, opaque background.\n\nEditorial facts are limited to the supplied article: 2026.10.16 game results and that day's official EFF, by-position TOP3. The headline is about the day's roundup, not one player's performance.\n\nReferences already inspected in the conversation:\n1. Approved black/lime basketball thumbnail (B-culver-black-lime-v3.png): reference for graphic style only. Near-black #151A18, vivid lime #CCF43B, warm white, bold Japanese headline, rough dry-brush and ink strokes, few elements. Do NOT copy its player, text, name, numbers, date or pose.\n2. Official profile photograph of real basketball player Narito Namizato (並里成), shown from https://bleague.bl.kuroco-img.app/v=2026051909/files/user/roster/717/2025-26/9489_01.jpg : use ONLY as visual identity reference. Draw him as a hand-inked illustration, never paste or reproduce the photo. Match his very short bleached-blond close-cropped hair with darker roots, thick dark arched eyebrows, dark almond-shaped eyes, elongated face and defined cheekbones, narrow moustache connecting toward a pointed dark chin goatee, lean compact athletic build, and facial proportions. This is a real named player, not a fictional generic athlete.\n\nComposition:\nLeft half: clean strong typographic hierarchy with generous spacing, huge warm-white Japanese main headline. Date in lime. Right half: one large hand-drawn illustration of Namizato in an energetic low forward-leaning dribble, three-quarter face clearly visible and recognizable; one orange basketball under his right hand near waist/hip height. His opposite arm extends naturally for balance. Believable anatomy, two arms only, natural wrists and hands with five fingers where visible. Keep his head, both hands and basketball fully inside the image. Waist-to-upper-leg crop permitted at lower edge. A diagonal lime dry-brush sweep behind the player suggests motion, never obscures the letters.\nHis uniform is a plain unbranded dark sleeveless basketball jersey with restrained ivory edging, no badges, no lettering, no numbers, no sponsors, no team or league logos. Render face and limbs with expressive black-and-ivory ink lines, with restrained natural warm skin shading; unmistakably a drawing, NOT photorealistic.\n\nExact visible text, and no other visible text:\nTop left small: バスケまとめ\nBelow it, medium lime: 2026.10.16\nLeft main headline, very large heavy Japanese gothic: 試合結果\nLeft below headline, large: 当日のEFF\nLeft below it, medium: ポジション別TOP3\nBottom left, clear small white footer: イラスト（AI生成）　イメージ\n\nTypography must be perfectly legible Japanese, correct full-width parentheses in （AI生成）, no misspellings, no invented letters, no cropped text. Leave at least 5% inset for all text and a dark clear zone behind the footer. Keep footer comfortably readable at full resolution.\nThe illustrated player was randomly chosen from players named in the article; do NOT write his name, team, stats, participation, victory, or any claims about his performance. The artwork is a general basketball image, not a reconstruction of a real game moment. No specific arena, opponents, scoreboard, hoop, sponsor logos, league logos, official photographs or extra people. Preserve a refined, high-impact sparse editorial design matching the approved black/lime ink-brush visual language.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "generated.png",
+      "sha256": "ff0024f0660b9bfab79ca63c24501943221242da23e971bcaa4ace410ecbea1e",
+      "qa_method": "生成画像を実際に目視し、指定文言と日付、留保、公式容姿の主要特徴、手指、文字・顔・ボールの見切れ、AI注記を確認。約16:9、長辺1000px以上。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:16:17.599351+00:00",
+  "publication_approved": false
+}

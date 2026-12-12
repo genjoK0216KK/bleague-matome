@@ -1,0 +1,111 @@
+{
+  "id": "ba6f3d90a04ca7bf5baa",
+  "article_path": "article-games-20261015.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261015.html",
+  "source_commit": "",
+  "source_blob_sha": "5191cf089c3f0d11b9b7abe17214868856579a37",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bfc20c78e31970a537d2efe11e79c58a29742278412751e674a17a8c7aa3efed",
+  "last_observed_blob_sha": "5191cf089c3f0d11b9b7abe17214868856579a37",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba6f3d90a04ca7bf5baa/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba6f3d90a04ca7bf5baa/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:48.384672+00:00",
+  "creation_event_id": "584e86a0f942aa419f03",
+  "event_blob_sha": "f892f3d6fa3485b4841e3663842e568188b70299",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ba6f3d90a04ca7bf5baa/thumbnail.png",
+  "image_sha256": "9e80af594ed330695d2335108082158c3b8114728323b939b3a21efd5aa34ecb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5191cf089c3f0d11b9b7abe17214868856579a37",
+    "text_lines": [
+      "バスケまとめ",
+      "2026",
+      "10/15",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "2026/10/16 17:00 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba6f3d90a04ca7bf5baa/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261015.html",
+        "source_blob_sha_verified": "5191cf089c3f0d11b9b7abe17214868856579a37",
+        "facts": "2026年10月15日はB.PREMIER・B.ONE・B.NEXTの試合なし。資料取得は2026年10月16日17:00 JST。記事URLの現行本文は参照せず固定HTMLのみを使用。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba6f3d90a04ca7bf5baa/source.txt",
+        "facts": "固定HTMLの本文と照合。選手名・チーム名・個人成績の記載なし。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "verification": "view_imageで実見。黒#151A18、ライム#CCF43B、太い日本語、インク・ブラシ表現のみ参照。元の選手・得点・試合結果は転用していない。"
+      },
+      {
+        "role": "selection_and_current_roster_only",
+        "url": "https://www.bleague.jp/roster/",
+        "verification": "公式選手一覧の検索結果に掲載された14名を抽選対象とした。記事本文の根拠には使用していない。"
+      },
+      {
+        "role": "selected_player_current_affiliation_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000234",
+        "verification": "2026-27 北海道の所属を確認。掲載されている成績・試合情報は画像に使用していない。"
+      },
+      {
+        "role": "official_appearance_only",
+        "url": "https://www.levanga.com/team/players/",
+        "profile_url": "https://www.levanga.com/team/players/detail/id=16073?PlayerID=51000234",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121300/files/user/roster/702/2026-27/51000234_01.jpg",
+        "verification": "公式選手一覧で島谷怜の写真として掲載を確認し、取得した原画像をview_imageで実見。容姿参照のみで公式写真・ロゴは成果画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "島谷 怜（Ren Shimatani）",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手・チームの記載がなく主役を絞れないため、本人指定の優先順位に従いB.LEAGUE現役選手から選択。",
+        "random_method": "Python標準secrets.randbelow(14)による均等抽選。選択インデックス3（0始まり）。",
+        "selection_pool": [
+          "デイビッド・ダジンスキー",
+          "グラント・ジェレット",
+          "星川堅信",
+          "島谷怜",
+          "マーク・アルーホリー",
+          "古川孝敏",
+          "木林優",
+          "津屋一球",
+          "ギャビン・エドワーズ",
+          "ブランドン・ランドルフ",
+          "脇真大",
+          "ショーン・オマラ",
+          "安藤周人",
+          "若野瑛太"
+        ],
+        "reference_source": "レバンガ北海道公式 選手一覧・選手写真",
+        "reference_url": "https://www.levanga.com/team/players/",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026121300/files/user/roster/702/2026-27/51000234_01.jpg",
+        "observed_features": "茶色のセンター寄りの分け目と短いサイド、細めの眉と目、滑らかな卵形の輪郭、小さめのまっすぐな鼻、ひげなし。修正版を公式写真と比較し、髪型・輪郭・目鼻の特徴を確認。",
+        "representation": "実際の試合を再現しないドリブルのイメージ。画像に氏名・成績・出場・活躍の記載なし。無地の衣服。チーム・リーグ・スポンサーのロゴなし。",
+        "qa_observation": "初稿の頭頂部の見切れと見出しの余白、漫画的な顔を1回だけ修正。修正版では頭頂部・両手・ボールが画面内に収まり、手指の明らかな増殖や破綻なし。下腿側は意図した構図上のトリミング。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION (built-in image_gen):\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, PNG, landscape 16:9, ideally 1920 x 1080, minimum width 1000 pixels. This is a NEW illustration, not a photo or an edit.\n\nVisual references already inspected in this conversation:\n- Approved black/lime basketball thumbnail B-culver-black-lime-v3.png: reference ONLY for ink/brush rendering, dark #151A18 and electric lime #CCF43B palette, strong Japanese headline hierarchy. Do not carry over its athlete, name, number, statistics, date, score, or team names.\n- Official Levanga Hokkaido roster portrait of Ren Shimatani (島谷怜), image https://bleague.bl.kuroco-img.app/v=2026121300/files/user/roster/702/2026-27/51000234_01.jpg : likeness reference ONLY. Redraw entirely as expressive hand-drawn ink illustration. Never paste or trace a photographic fragment; no photographic treatment.\n\nSubject: exactly one real basketball player, Ren Shimatani (島谷怜), randomly selected as a generic basketball image, NOT a subject or participant of the reported day. Preserve the official portrait likeness: young adult Japanese man, lean compact athletic build; light-brown golden highlighted hair with dark roots, short sides, longer center-parted/slightly off-center parted curtain bangs swept to each side of forehead; slender oval face and smooth tapered jaw, clean shaven, gently arched fine brows, slim almond-shaped dark eyes, straight small nose and closed modest lips. Keep face large and recognizable, not generic.\nPose: energetic forward leaning left-handed dribble, three-quarter front view, head looking ahead toward right; left palm above the orange basketball, right arm naturally balancing, bent knees and torso twisting. Anatomically correct arms and hands, no duplicate fingers or limbs. Player occupying left 40-43% of canvas; right half is clean headline space. Face fully visible. Ball and hands stay fully inside frame. A deliberate lower-thigh crop is acceptable, avoid awkward joint clipping.\nClothing: completely plain unbranded dark basketball jersey and shorts with minimal lime piping, no number, no letters, no crest, no sponsor marks, no manufacturer marks. Athlete is black/ivory ink with subtle light-brown hair accents. Ball orange, used only as his dribbling prop.\nBackground: charcoal #151A18, several diagonal lime dry-brush strokes and sparse ink flecks behind athlete; no photo arena, no scoreboard, no opponent, no actual game scene. Few elements, premium editorial sports illustration. Sharp irregular brush textures and high contrast, not glossy 3D, not anime, not photorealistic.\n\nText must be EXACTLY these lines, typeset clearly in Japanese, no additional wording:\n「バスケまとめ」\n「2026」\n「10/15」\n「試合なし」\n「B.PREMIER・B.ONE・B.NEXT」\n「2026/10/16 17:00 JST時点」\n「イラスト（AI生成）」\n「イメージ」\n\nTypography/layout: right aligned area with left-aligned text within it. Small white brand at top right area, small year above the large date. Large white 10/15, followed by enormous heavy Japanese gothic headline 試合なし in lime, all on a single line with comfortable margins. Below the headline, put the scope B.PREMIER・B.ONE・B.NEXT on one clear white line, large enough to read. Under that put smaller source-time qualifier 2026/10/16 17:00 JST時点. Bottom safe footer contains イラスト（AI生成） and イメージ in crisp white Japanese with generous padding, legible at reduced size. 5% safe margins for every text. Do not overlap face or hands with text. Keep all text crisp, especially 試合なし and the three league names.\n\nOnly source meaning: the frozen article says no games on October 15, 2026, for B.PREMIER, B.ONE and B.NEXT; its information was retrieved October 16, 2026 at 17:00 JST. Do not assert any other result, achievement, schedule or player appearance. The athlete is a conceptual illustration only. Absolutely no player name, team name, player statistics, scores, jersey number, real logos, trademarks, official photos, or actual-match reenactment. Do not use 成績をもとにしたイメージ because no player performance is covered.\n\nONE REVISION (built-in image_gen):\nEdit the first referenced image only. Produce ONE final 16:9 PNG thumbnail at least 1000 pixels wide. The second image is the OFFICIAL facial likeness reference of Ren Shimatani (島谷怜); it is a reference only, never paste photographic pixels into the art.\n\nKeep the existing dark charcoal/lime palette, ink-and-dry-brush editorial sports style, one athlete on the left dribbling a basketball, headline on the right, plain unbranded kit and all the existing text and numbers exactly as they are.\n\nMake this single final correction pass:\n1) Give the athlete a natural editorial portrait likeness matching the official second image. The current first image is too anime-like: remove the oversized sharp eyes, thick dramatic brows, overly angular superhero jaw and extra-volume shaggy hairstyle. Match the actual reference's small narrow almond eyes with understated eyelids, thin almost-straight gently arched eyebrows, longer smooth oval face with softly tapering chin, small straight nose, modest closed lips, clean-shaven face; short tidy sides and neat medium-length caramel-brown center/off-center parted curtain fringe with dark roots, only a small lifted wave at the crown, not long/voluminous shaggy hair. Preserve the official reference's facial proportions very faithfully. Keep a young adult athletic Japanese man in energetic dribbling stance. All rendering stays obviously hand-drawn ink/brush, with natural anatomical proportions and detailed face, not anime and never photorealistic.\n2) Fix edge clearance. Scale down the athlete slightly and reposition so his full head and hair are INSIDE the canvas with at least 50 pixels above the hair; keep basketball and both hands completely inside. Keep the head at a clear readable size. Maintain a purposeful lower-thigh crop. Put all text at least 70 pixels from right edge and 45 pixels from top and bottom. Reduce headline/scope typography a little as needed to achieve this; the rightmost し and B.NEXT must have a clearly visible breathing margin. No text over the athlete.\n3) Use anatomically coherent hands with five fingers each, naturally curved over the ball or balancing beside torso. Keep only one player.\n\nText must remain exactly these lines, without added text:\nバスケまとめ\n2026\n10/15\n試合なし\nB.PREMIER・B.ONE・B.NEXT\n2026/10/16 17:00 JST時点\nイラスト（AI生成）\nイメージ\n\nNo player names, no team names, no jersey numbers, no statistics, no scoreboard, no sponsors, no brand or league logos. This is a generic basketball illustration for a no-games day, not an actual game reconstruction. All article content stays unchanged.",
+    "generator": "Built-in image_gen.imagegen only; 1 initial generation + 1 revision. Accepted PNG: 1672x941 (approximately 16:9). SHA-256: 9e80af594ed330695d2335108082158c3b8114728323b939b3a21efd5aa34ecb. Final displayed image visually inspected; PNG signature, dimensions, chunk CRCs, source blob SHA and byte-identical destination copy verified.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:13:23.302196+00:00",
+  "publication_approved": false
+}

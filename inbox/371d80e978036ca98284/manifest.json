@@ -1,0 +1,98 @@
+{
+  "id": "371d80e978036ca98284",
+  "article_path": "article-results-one-next-20261013.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261013.html",
+  "source_commit": "",
+  "source_blob_sha": "c41f8604efa69b3e5c74dd8a586956b4ea22627b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5222b0c2acf7d0a80f7d47ffc5fd239002ec860a458d058a548d22031895e4e8",
+  "last_observed_blob_sha": "c41f8604efa69b3e5c74dd8a586956b4ea22627b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/371d80e978036ca98284/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/371d80e978036ca98284/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:49.964683+00:00",
+  "creation_event_id": "6f02e4a6a9f7074bfe26",
+  "event_blob_sha": "a48964083d25a19a94bd6ee08c5d26f79447ab81",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/371d80e978036ca98284/thumbnail.png",
+  "image_sha256": "b7198a0c40121a99b67faff8883e64da71718cfe298a7fc018204d5cf335cb10",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c41f8604efa69b3e5c74dd8a586956b4ea22627b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.13｜B.ONE",
+      "東京U 勝利",
+      "80–71",
+      "東京U",
+      "立川",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/371d80e978036ca98284/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261013.html",
+        "usage": "本文根拠。試合日2026.10.13、B.ONE、東京U80–71立川・終了、当日のEFF・ポジション別TOP3。Git形式のblob SHAをファイルのバイト列から計算し指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/371d80e978036ca98284/source.txt",
+        "usage": "HTMLと照合した唯一の本文補助根拠。TOP3は当日の出場選手を公式EFFでリーグ別・ポジション別に選出し、今季平均・予想・当日の起用位置を意味しない。画像には個人名・個人成績・出場や活躍の説明を掲載せず、当日のEFFとポジション別の限定を保持。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "usage": "制作・検品手順。人物選出は今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで目視。黒#151A18×ライム#CCF43B、インク・ブラシ、大きい見出しのみを参照。元画像の人物・名前・日付・成績は不使用。"
+      },
+      {
+        "type": "official_likeness_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=33083",
+        "image_url": "https://www.bleague.jp/files/user/roster/2725/2026-27/33083_03.png",
+        "usage": "人物の容姿確認専用。公式プロフィール写真を取得しview_imageで確認。本文・試合情報の根拠としては使用せず、写真やロゴは成果画像に貼り付けていない。"
+      },
+      {
+        "type": "official_likeness_reference",
+        "url": "https://tubc.tokyo/news/detail/id=60125",
+        "image_url": "https://tubc-tokyo.bl.kuroco-img.app/v=1787200277/files/user/images/team/9566_eyecatch.png",
+        "usage": "クラブ公式の本人写真をview_imageで確認。髪型・顔立ち・ひげの補助参照のみ。記事の事実根拠や写真素材としては使用せず。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ストックマンJr. ケドリック",
+        "selection": "ランダム",
+        "method": "固定原稿に名前が登場する重複を除いた12選手からPython random.SystemRandom().choiceで1人を抽選",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=33083",
+        "image_url": "https://www.bleague.jp/files/user/roster/2725/2026-27/33083_03.png",
+        "additional_reference_url": "https://tubc.tokyo/news/detail/id=60125",
+        "reason": "本文は試合結果と複数選手のポジション別順位表が中心で、単独の主役を指定する記述がないためランダム選択。",
+        "candidate_count": 12,
+        "appearance_observed": "頭皮に沿って後方へ編んだコーンロウと短い後ろの編み髪、短いサイド、楕円形の輪郭、太い眉、ややアーモンド形の目、頬骨、厚みのある唇、細い口ひげ、小さく尖ったあごひげ。",
+        "depiction": "本人の特徴を参照した手描きインク調のドリブル姿。実際の試合場面の再現ではない。無地のユニフォーム。ランダム選出のため名前・背番号・個人成績・出場・活躍の断定は画像に入れていない。",
+        "visual_qa": "生成画像を目視し、顔・髪型・ひげの特徴、両腕と手、顔とボールと文字の見切れ、写真風でないこと、ロゴがないことを確認。下半身は意図的な構図上のトリミング。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball article thumbnail, one finished PNG, landscape 16:9, 1536×864 pixels or larger.\n\nCreate one original editorial illustration thumbnail. The article facts are ONLY: 2026-10-13, B.ONE, Tokyo United (東京U) won 80–71 against Tachikawa (立川); the article also lists that day's official EFF top three separately by position. Do not add any other result, ranking, individual statistic, or claim.\n\nVisual references already inspected in this conversation:\n- The approved black-and-lime thumbnail B-culver-black-lime-v3.png is STYLE REFERENCE ONLY: dark charcoal #151A18, acid lime #CCF43B brush strokes, warm off-white bold Japanese typography, handmade black ink sports illustration, energetic and uncluttered. Do not reuse any of its player's likeness, name, dates, teams or statistics.\n- The official B.LEAGUE portrait and TUBC club graphic are LIKENESS REFERENCES ONLY for real player Kedrick Stockman Jr. (ストックマンJr. ケドリック). Draw THIS real player, not a generic athlete. Keep his close scalp cornrow braids running front to back with a short braided tail at the back, tapered sides, oval face, thick curved eyebrows, dark slightly almond-shaped eyes, defined cheekbones, medium broad nose, full lips, narrow moustache and a small pointed chin goatee; athletic lean build. Use the portrait as reference, do not paste any photo pixels.\n\nScene and composition:\nLeft approximately 58% is a clear compact editorial type area. Right approximately 42% is a large lively hand-drawn illustration of the real player from head to below knees in a low athletic forward-driving stance, torso tilted, one hand controlling an orange basketball at hip/knee height, the other arm balancing naturally. His face must be prominent and recognizable in three-quarter view, looking ahead. Keep the face, ball and all fingers fully inside the canvas. No other people. This is an imagined generic basketball action, never a reconstruction of the October 13 game. Use strong diagonal lime brush movement behind him, restrained ink splatter, no detailed arena or extra props. The ball is a handheld/dribbling prop, not the main subject.\nPlayer rendering: highly stylized expressive ink-and-brush linework, off-white and charcoal crosshatched shadows, NOT photorealistic. Plain sleeveless athletic jersey and shorts with absolutely no logos, sponsor marks, names, letters, or jersey numbers. All body parts anatomically coherent, two arms, two hands, five fingers per hand where visible. No invented identifying markings.\n\nTypography and hierarchy, exact visible text only:\nSmall top-left masthead: \"バスケまとめ\"\nSmall line below masthead: \"2026.10.13｜B.ONE\"\nLarge main headline: \"東京U 勝利\"\nVery large lime score: \"80–71\"\nUnder the score, correctly aligned team labels: \"東京U\" under 80, \"立川\" under 71.\nCompact lower-left subtitle, wrap into these two lines:\n\"当日のEFF\"\n\"ポジション別TOP3\"\nBottom-left, clearly readable off-white labels with generous bottom margin:\n\"イラスト（AI生成）\"\n\"イメージ\"\n\nThe selected player was randomly chosen from the names in the fixed article, so do not print his name, number, personal statistics, playing time, appearance or performance claims. Team score is an editorial match summary. Do not imply the illustration shows an actual verified moment. Do not copy the reference's explanatory phrase about individual performance. The exact labels イラスト（AI生成） and イメージ must appear.\nBold polished Japanese typesetting, generous spacing, clean reading hierarchy, no truncated letters, all text in safe margins at least 40px from edges. No added badges or unrequested text. No team logos, league logo, sponsor logos, watermark, photographic cutout, border or mockup. B.ONE is plain text only.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。PNG 1672×941px。画像を生成結果とview_imageで目視確認。外部API/CLI生成は不使用。画像SHA-256: b7198a0c40121a99b67faff8883e64da71718cfe298a7fc018204d5cf335cb10",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:19:38.847440+00:00",
+  "publication_approved": false
+}

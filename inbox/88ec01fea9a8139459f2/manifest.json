@@ -1,0 +1,116 @@
+{
+  "id": "88ec01fea9a8139459f2",
+  "article_path": "article-games-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "e1aca15f334d18934eda0ad74eb9b870db4ee9c2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d733e7954c826d205dd29105bd3aee73c61db43cbd48ad43f06b08c40fd75eed",
+  "last_observed_blob_sha": "e1aca15f334d18934eda0ad74eb9b870db4ee9c2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:47.630369+00:00",
+  "creation_event_id": "ba8b472ecd3b931e7642",
+  "event_blob_sha": "e1aca15f334d18934eda0ad74eb9b870db4ee9c2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/88ec01fea9a8139459f2/thumbnail.png",
+  "image_sha256": "53d3e1b48dc22bc29e95aced306688b4ed177cd29acffd47d7255a8977c1792a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e1aca15f334d18934eda0ad74eb9b870db4ee9c2",
+    "text_lines": [
+      "バスケまとめ",
+      "12/13",
+      "試合予定",
+      "当日TOP3・最高の手札",
+      "公式記録確定待ち",
+      "2026.12.13 00:04 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/source.html",
+        "use": "記事の事実の根拠。全試合が試合前。状態の基準時刻は2026-12-13 00:04 JST。当日TOP3・最高の手札は全試合の公式記録確定待ち。HTMLのblob SHAをhashlibで照合済み。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/source.txt",
+        "use": "本文照合。本文に個別の選手名・確定成績なし。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://chibajets.jp/team/players/",
+        "use": "本文掲載チームの現役選手の選定にのみ使用。記事の結果や日程の根拠には不使用。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://chibajets.jp/team/players/detail/id=22939?PlayerID=51000431",
+        "use": "菅野ブルース選手の本人確認と容姿参照にのみ使用。"
+      },
+      {
+        "type": "official_portrait",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121107/files/user/roster/704/2026-27/51000431_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/reference-bruce-kanno.jpg",
+        "use": "view_imageで目視した顔・髪型の参照のみ。公式写真を成果画像に貼付・合成していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認した黒×ライム、太い見出し、インク・ブラシ調の参照。元画像の人物・文字・成績を流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "菅野ブルース",
+        "romanized_name": "Bruce Kanno",
+        "team": "千葉ジェッツ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文掲載44チームからPython random.SystemRandom().choiceで千葉Jを抽選し、公式名簿掲載15選手から同方式で菅野ブルース選手を抽選。",
+        "roster_pool": [
+          "渡邊雄太",
+          "富樫勇樹",
+          "ジョナサン・ウィリアムズ",
+          "田代直希",
+          "瀬川琉久",
+          "菅野ブルース",
+          "ブランドン・ランドルフ",
+          "金近廉",
+          "深水虎太郎",
+          "佐藤巧",
+          "ウィリアムス ニカ",
+          "マット・コステロ",
+          "荒尾岳",
+          "菅原佳依",
+          "原修太"
+        ],
+        "reference_source": "https://chibajets.jp/team/players/detail/id=22939?PlayerID=51000431",
+        "portrait_source": "https://bleague.bl.kuroco-img.app/v=2026121107/files/user/roster/704/2026-27/51000431_01.jpg",
+        "appearance_observed": "短いサイド、額から後ろへ伸びるコーンロウ、縦長の卵形の顔、太い眉、アーモンド形の目、まっすぐな鼻、厚めの唇、ひげのない若い顔、長身で筋肉質。公式写真と完成イラストを目視比較。",
+        "depiction": "ボールを両手で保持して前へ踏み込むプレー姿のイメージ。特定の実戦場面の再現ではない。画像に選手名・背番号・成績・出場断定・チーム名・ロゴなし。",
+        "correction": "初稿のあごの陰影がひげ状だったため、許容された1回の修正であご・上唇のひげ状表現を除去し、修正後を目視確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing.\nCreate ONE finished Japanese editorial basketball thumbnail, wide 16:9 landscape, ideally 1536×864 or larger. It is a newly drawn illustration, not a photograph. Match the approved visual direction seen earlier: near-black #151A18 background, electric lime #CCF43B dry-brush slashes, warm off-white typography, sparse orange basketball accent, expressive hand-inked outlines and hatching, strong negative space, very bold Japanese headline. Do not copy any player, name, date or statistics from the style sample.\n\nSUBJECT: exactly one REAL player, Bruce Kanno / 菅野ブルース of Chiba Jets, randomly selected as an illustrative subject. Use his official portrait inspected in this conversation only to guide likeness, never paste the photograph or logos. Official visual reference: https://bleague.bl.kuroco-img.app/v=2026121107/files/user/roster/704/2026-27/51000431_01.jpg . Likeness details observed: young adult man, warm medium brown skin rendered in ivory/gray ink, elongated oval face, tapered yet defined jaw, dark thick mostly straight brows, almond eyes, straight medium-width nose, full lips, clean-shaven face, distinctive tight neat cornrow braids running from forehead toward the back with visible parallel scalp partings, very short faded sides, athletic tall build with broad shoulders and strong arms. Preserve these facial and hair characteristics. Do not substitute an invented generic basketball player.\n\nPOSE / COMPOSITION: player occupies right 48% of canvas, dynamic forward drive in a three-quarter view, face visible turned slightly toward the left, body leaning into motion, ball gathered naturally in BOTH hands near his waist with believable fingers and arms. Crop intentionally around mid-thigh, with head, hands and ball fully inside safe margins. Single orange ball is a prop held by him. Plain light sleeveless basketball jersey and shorts, no text, numbers, badges, sponsor marks, manufacturer marks, club logos or league logos. Only one person. No hoop needed. Abstract lime diagonal ink strokes behind him, no photograph, no real game recreation or specific event. This is a generic conceptual playing pose.\n\nTEXT / HIERARCHY: left 52% reserved for all headline text, ample 5% outer safety margin, no overlaps with face or hands, clear readable Japanese glyphs, professional bold gothic typography, strong line spacing.\nRender ONLY these exact text strings:\nSmall upper-left: 「バスケまとめ」\nHuge lime date: 「12/13」\nHuge off-white main headline directly below date: 「試合予定」\nSmaller off-white subheading: 「当日TOP3・最高の手札」\nBelow it, readable black lettering on lime horizontal label: 「公式記録確定待ち」\nSmall supporting as-of line: 「2026.12.13 00:04 JST時点」\nBottom left footer, clearly legible: 「イラスト（AI生成）」 and separately 「イメージ」\n\nFACTUAL CONSTRAINTS: the supplied fixed article lists only pre-game schedules at its snapshot and says all same-day rankings and best-five results await confirmed official records. Do not invent results, scores, player achievement, appearances, rankings, prediction, winning shot, or claim this illustrated player appeared in that day's games. Do not print the player's name anywhere. No team names. No extra text. Do not display a name/statistic from any reference. No watermark or official branding. A clean, energetic, finished professional thumbnail with few elements and highly readable headline.\n\nONE PERMITTED REVISION PROMPT:\nEdit the provided generated basketball thumbnail with one extremely localized correction: remove the beard-like black chin patch, tiny goatee, moustache/stubble marks, and facial-hair texture so the depicted real player Bruce Kanno is clean-shaven like his official portrait inspected earlier. Keep a smooth clean chin, jaw and upper lip, using broad gray form shading only, not hair marks. Preserve the young elongated oval face, full lips, thick brows and tight cornrow braids, and preserve the entire rest of the image exactly: all Japanese text and numbers, black/lime/ivory palette, hand-drawn ink style, pose, hands, basketball, plain uniform, layout, wide 16:9 dimensions. Do not add text or logos. The image is a conceptual illustration and does not assert any appearance or result. No other change.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a26ac9-fb52-73a1-9869-1348b7198ecd/exec-1b3d8b5c-de68-4bcb-8ae0-bdab13f3d8bc.png",
+      "final_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/88ec01fea9a8139459f2/generated.png",
+      "qa_method": "完成画像を実際に目視。全文字・日付・未確定と時点の留保、公式容姿との対応、顔・両手と指・ボール・文字の見切れ、AI生成とイメージの注記、ロゴ不使用を確認。内蔵生成以外の画像編集なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:09:09.804458+00:00",
+  "publication_approved": false
+}

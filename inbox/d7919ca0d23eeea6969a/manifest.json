@@ -1,0 +1,118 @@
+{
+  "id": "d7919ca0d23eeea6969a",
+  "article_path": "article-results-one-next-20261014.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261014.html",
+  "source_commit": "",
+  "source_blob_sha": "703ccfd6092f26cf8e699ef3a6c90779182a5152",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3629db9ca7acb4f6ac9ba9abc6579d173d85beacc0c794e36d1617ea909c8fc1",
+  "last_observed_blob_sha": "703ccfd6092f26cf8e699ef3a6c90779182a5152",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d7919ca0d23eeea6969a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d7919ca0d23eeea6969a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:50.794728+00:00",
+  "creation_event_id": "1379b811f8f9ee42caaf",
+  "event_blob_sha": "faa937eacc6339e6a9d5801708ae087251b563b5",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d7919ca0d23eeea6969a/thumbnail.png",
+  "image_sha256": "d72795165529a269983e9efb64d6868cd85141177eb05762d612f5a63b31715f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "703ccfd6092f26cf8e699ef3a6c90779182a5152",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.14｜B.ONE",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d7919ca0d23eeea6969a/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261014.html",
+        "use": "本文の根拠。表題・試合日・B.ONE・当日のEFF・ポジション別TOP3を確認。保存前に指定のblob SHAとの一致を再確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d7919ca0d23eeea6969a/source.txt",
+        "use": "本文の根拠。全試合結果と部門別ランキングを確認。個人の主役を絞れないまとめ記事のため、順位表の重複を除く12選手からランダム選出。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物選出とイメージ注記は今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒・ライム、太い日本語見出し、手描きインク・ブラシの絵柄のみ参照。人物・数値は持ち越していない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://gambarous.jp/team/players/detail/id=52349?PlayerID=51000272",
+        "image_url": "https://gambarous.jp/files/rcms_conv_webp/files/user/25-rapo.jpg_1789450969.webp?v=1789451181",
+        "use": "本人の容姿のみを参照。公式写真・ロゴは完成画像に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラポラス・アイヴァナーカス",
+        "name_en": "Rapolas Ivanauskas",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・ポジション別TOP3のまとめで、本文の主役を一人に絞れないため。固定HTMLの順位表に名前が出る重複を除く12選手からPython secrets.choiceで選出。",
+        "candidate_pool": [
+          "レイナルド・ガルシア",
+          "マーク・バートン",
+          "藤本 巧太",
+          "アンソニー・ゲインズ・ジュニア",
+          "トレイ・ボイド",
+          "オリバー・シュウ",
+          "ジャスティン・マッツ",
+          "シャキール・ハインズ",
+          "トレント・バットリック",
+          "ベンジャミン・ローソン",
+          "ラポラス・アイヴァナーカス",
+          "ゲイブ・クィラン"
+        ],
+        "reference_source": "徳島ガンバロウズ公式 選手プロフィール",
+        "reference_url": "https://gambarous.jp/team/players/detail/id=52349?PlayerID=51000272",
+        "reference_image_url": "https://gambarous.jp/files/rcms_conv_webp/files/user/25-rapo.jpg_1789450969.webp?v=1789451181",
+        "reference_viewed": true,
+        "appearance_observed": "茶色の短髪と不揃いの前髪、縦長の輪郭、まっすぐな鼻、薄い口ひげ、顎ひげなし。公式写真をview_imageで見て確認し、最終画像の描写と照合。",
+        "depiction": "無地ユニフォームでドリブルする1人の手描きイラスト。実際の試合の場面の再現ではない。",
+        "on_image_name": false,
+        "on_image_personal_statistics": false
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, 1536 × 864 pixels or larger with the same ratio. This is a new illustration, not an edit or a photo montage.\n\nReference roles: The black-and-lime approved thumbnail already viewed in this conversation (B-culver-black-lime-v3.png) is STYLE ONLY: bold Japanese text, dark ink background, white and lime brushwork. Do not copy its player, pose, name, numbers, scores or other article text. The official Tokushima Gambarous profile photograph of Rapolas Ivanauskas just viewed is LIKENESS ONLY; do not reproduce or paste the photo, its uniform, logos or lettering. Redraw the person in a strongly hand-inked editorial sports illustration.\n\nSubject: Exactly one REAL basketball player, Rapolas Ivanauskas (ラポラス・アイヴァナーカス). Match the viewed official portrait: very tall athletic lean build, light skin, elongated fairly angular face, broad forehead, medium brown tousled short hair with uneven forward fringe, straight prominent nose, pale blue-grey eyes, thin brown moustache, otherwise clean-shaven jaw, visible ears. Preserve these distinctive features in ink drawing. No fictional person and no anonymous generic face. He was randomly selected from the players listed in the fixed article; do NOT print his name, jersey number, statistics, team identity or any assertion of his performance.\n\nComposition: Dramatic low dribbling move in the LEFT 44 percent of the image, figure from head through upper knees, torso leaning forward and turning slightly to the viewer; face is clearly readable in three-quarter view. A single orange basketball is a prop beside his hip, one natural hand pressing over the upper surface of the ball; the other arm extends for balance with a natural five-finger hand. All head, face, ball, elbows and hands are fully inside the frame; planned upper-knee crop only. No hoop and no other players. Pose is a generic basketball illustration, NOT a recreation of any actual play or match. Use a blank ivory basketball jersey and shorts, dark seams, absolutely no lettering, numbers, club crest, league logo, sponsor logo or equipment brand. No photo-realistic textures.\n\nStyle and palette: near-black #151A18 background, lime #CCF43B diagonal paint strokes behind the athlete, ivory-white brush illustration with black expressive contours and subtle halftone, restrained orange only for the basketball. Energetic hand-ink / dry brush sports poster, unmistakably an illustration. Clean silhouette, very few elements, ample negative space, strong editorial quality. Faces stay recognizably drawn, not photographic. The RIGHT 54 percent is the type area, no overlaps. The date is small, main Japanese headline very large and heavy; EFF is prominently highlighted in lime. Use bold Japanese gothic typography with slight handmade texture but perfectly formed characters. At least 50px safe margins. Footer must be readable and not touching the edge.\n\nRender only the following exact text, without quotation marks:\nSmall masthead upper right: バスケまとめ\nSmall date/scope below: 2026.10.14｜B.ONE\nLargest headline right center: 試合結果\nSecond large headline: 当日のEFF\nSupporting line beneath: ポジション別TOP3\nSmall clear footer across bottom right: イラスト（AI生成）　イメージ\n\nMeaning and factual constraints: Text facts come only from the supplied fixed source.html and source.txt. It is a daily results roundup for 2026-10-14 with B.ONE games and position-specific official daily EFF rankings. Do not imply season averages, overall rankings or predictions. B.PREMIER and B.NEXT had no games according to that source, so scope the thumbnail to B.ONE. Do not add scores, numbers, claims, badges, team names, extra captions or a player name. The AI-generated illustration and image-concept disclaimer must remain visibly present. Avoid cut-off text, misspellings, malformed fingers, extra limbs, photorealism, official marks, photographic collage and watermarks.\n\nONE ALLOWED REVISION PROMPT:\nEdit this exact thumbnail once. Preserve its successful ink-and-brush style, black #151A18, lime #CCF43B and ivory palette, orange ball, single real player Rapolas Ivanauskas and exact Japanese wording, type hierarchy and left-athlete/right-headlines layout. Primary correction: pull back the athlete and leave generous breathing room; the ENTIRE head and hair, both elbows, both hands and orange basketball must all fit inside the image with at least 4 percent edge clearance. The right arm/elbow of the athlete is cut at the far left edge in the input; bring it fully into view. The hair must not touch the top edge. Crop only below the upper knees. Keep a natural dribble pose with anatomically correct five-finger hands. Maintain likeness to the official portrait previously viewed: elongated angular light-skinned face, straight nose, thin moustache with otherwise clean-shaven jaw, short medium-brown uneven forward fringe; reduce the exaggerated height of his hair slightly to match the portrait. Keep all text fully within a 4 percent safe margin, avoiding any overlap with the person. Do not add anyone or anything. Do not add personal name, jersey number, logos, team emblems, sponsors, scores or stats. All clothing remains blank. Keep landscape 16:9, at least 1536 pixels wide. Exact text remains:\nバスケまとめ\n2026.10.14｜B.ONE\n試合結果\n当日のEFF\nポジション別TOP3\nイラスト（AI生成）　イメージ\nThis is a generic illustrative scene and not a documentary recreation of an actual match. Deliver ONE final PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "final_image_sha256": "d72795165529a269983e9efb64d6868cd85141177eb05762d612f5a63b31715f",
+      "qa_observations": {
+        "text_and_numbers": "最終画像を目視。2026.10.14、B.ONE、試合結果、当日のEFF、ポジション別TOP3を確認。個人名・個人成績の表示なし。",
+        "source_qualifiers": "当日のEFFとポジション別TOP3を明記。今季平均・全体TOP3・予想に読み替えていない。試合なしのB.PREMIER/B.NEXTを対象と誤認させないB.ONE表記。イメージ注記あり。",
+        "likeness_or_no_named_person": "公式写真と照合し、実在のラポラス・アイヴァナーカス選手の短い茶髪、輪郭、鼻、口ひげを確認。無記名。",
+        "layout": "修正後の最終画像を目視。頭頂・両肘・両手・ボールが枠内。人物と文字の重なりなし、全ての文字が枠内。指の見える範囲に明確な破綻なし。ロゴ・スポンサー表示なし。",
+        "ai_label": "最終画像下部にイラスト（AI生成）およびイメージの表記を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:23:18.519370+00:00",
+  "publication_approved": false
+}
