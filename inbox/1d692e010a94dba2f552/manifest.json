@@ -1,0 +1,84 @@
+{
+  "id": "1d692e010a94dba2f552",
+  "article_path": "article-results-one-next-20261016.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261016.html",
+  "source_commit": "",
+  "source_blob_sha": "004923227daad336852c7e035fd0866b06056c69",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1f47fb9baf417984bd42014c6b4049cbc49ceee3cfc765ff5be0a226372136b0",
+  "last_observed_blob_sha": "004923227daad336852c7e035fd0866b06056c69",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1d692e010a94dba2f552/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1d692e010a94dba2f552/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T15:05:51.570492+00:00",
+  "creation_event_id": "8cb0be3a21e56dca49b6",
+  "event_blob_sha": "97480676014c0365b14a49c54287a99cc4548554",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1d692e010a94dba2f552/thumbnail.png",
+  "image_sha256": "58c4abcab057b4b4764be6903195dc13448a37b1c787ec9150206f8a121f7141",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "004923227daad336852c7e035fd0866b06056c69",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.16",
+      "B.PREMIER",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1d692e010a94dba2f552/source.html",
+        "role": "固定版本文。記事内容・試合日・B.PREMIER・当日のEFF・ポジション別TOP3の根拠。Git blob形式のSHA-1が指定値と一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1d692e010a94dba2f552/source.txt",
+        "role": "固定版本文の文章。HTMLと照合し、画像の見出しを確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。黒・ライム、太い日本語見出し、インク・ブラシの表現のみを参照。既存選手名・成績は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マークイーズ・ボールデン",
+        "selection": "ランダム",
+        "selection_method": "複数選手を同列に扱う試合結果一覧のため、固定本文に実名が登場する11選手を重複排除し、Python secrets.choiceで1人を抽選。",
+        "selection_pool": [
+          "菊地 広人",
+          "米須 玲音",
+          "並里 成",
+          "デイビッド・ヌワバ",
+          "デイミアン・ドットソン",
+          "ドワイト・ラモス",
+          "ヴィック・ロー",
+          "ナシール・リトル",
+          "マイク・コッツァー",
+          "ジョン・ハーラー",
+          "マークイーズ・ボールデン"
+        ],
+        "official_profile": "https://www.levanga.com/team/players/detail/id=22511?PlayerID=51000637",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026121300/files/user/roster/702/2026-27/51000637_01.jpg",
+        "reference_use": "公式プロフィールの写真をダウンロードしてview_imageで目視確認。容姿の参考のみで、写真の貼付・転載やロゴの使用はしない。",
+        "observed_features": "短く刈った黒髪、広い額、縦長でしっかりした顔の輪郭、濃い眉、広めの鼻、厚い唇、口ひげにつながる顎全体の濃い黒ひげ、幅広い肩と長い腕。",
+        "rendering_check": "生成画像を目視で比較。短髪・輪郭・目鼻・濃い口ひげと顎ひげを確認。無地ユニフォームのプレー姿で、人物名・背番号・個人成績・出場や活躍の説明は画像内にない。実試合の再現ではなく、イラスト（AI生成）・イメージと表示。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball editorial thumbnail, one finished PNG, landscape 2048x1152 pixels (16:9).\nPrimary request: Create ONE striking hand-drawn basketball news illustration with integrated exact Japanese typography. It summarizes the fixed article titled \"10/16 試合結果・当日のEFF\". This is a general daily-results article; the player is a randomly selected illustrative subject, not a featured performance.\nStyle/medium: bold editorial sports ink illustration, expressive black brush marks, controlled dry-brush texture, a few diagonal lime strokes, sharp highly legible heavyweight Japanese sans-serif text. Clearly drawn, not photographic. Minimal elements. The approved style is charcoal black #151A18 and electric lime #CCF43B, ivory linework, and one orange basketball.\nComposition/framing: Reverse the typical text-left sports poster: the single player dominates the LEFT 43% in a dynamic three-quarter basketball stance, and the text occupies the RIGHT 54% on clean black negative space. Show head, arms, hands and upper legs; natural deliberate thigh crop is acceptable. His head and the basketball are fully inside the frame. Generous 5% safe margins for all text and hands. Text does not cover face or ball. Lime diagonal brush sweeps behind the figure, not through lettering.\nSubject: The ONE real professional basketball player is Marques Bolden (マークイーズ・ボールデン), with likeness based on the Levanga Hokkaido official profile photograph visually inspected for this task: https://www.levanga.com/team/players/detail/id=22511?PlayerID=51000637 . Appearance in that official photo: extremely short close-cropped black hair with a neat low fade and rounded flat hairline, broad forehead, long oval/rectangular face, strong cheekbones, thick dark eyebrows, dark brown focused eyes, broad straight nose, full lips, a dense short full black beard across jaw and chin joined to a neat moustache, ears visible. Tall muscular build, broad shoulders, long powerful arms. Retain these identifying facial features; do not invent another athlete. Render skin and face in nuanced charcoal/ivory ink values. Keep face large, clear and nearly forward with only slight 3/4 angle.\nPose: an energetic low post pivot, torso twisting slightly, knees bent, both hands firmly holding ONE orange basketball near waist/chest as he looks toward play. Natural anatomy: two arms, two hands, normal fingers gripping the ball. This is a conceptual play illustration, not a recreation of a documented game moment. No other people.\nClothing: a completely plain sleeveless lime and black basketball uniform, no number, no name, no team insignia, no league marks, no manufacturer marks, no sponsors. Draw the uniform, do not paste a photograph.\nTypography and EXACT text, with no other words or numbers:\nSmall masthead at upper right: \"バスケまとめ\"\nDate clearly below masthead: \"2026.10.16\"\nSmall plain text league label: \"B.PREMIER\"\nMain huge ivory headline, one line: \"試合結果\"\nSecond large lime line: \"当日のEFF\"\nThird smaller ivory line close underneath the EFF heading: \"ポジション別TOP3\"\nBottom right, readable modest size, on a clean dark footer: \"イラスト（AI生成）\"\nBeside or below that footer: \"イメージ\"\nHierarchy: \"試合結果\" largest, \"当日のEFF\" second largest. TOP3 must explicitly remain attached to ポジション別 so it does not imply overall rankings.\nConstraints: Never add the player's name, personal scores, statistics, rankings, number, appearance claim, victory claim or team name. No game scoreboards, no photo collage, no official photographs reproduced, no logos anywhere. No extra text. Do not depict an actual winning shot or historical game. Entire artwork is stylized brush/ink, not photorealistic. The labels \"イラスト（AI生成）\" and \"イメージ\" are mandatory and must be fully legible. Render every Japanese character accurately.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。API・CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T15:26:00.319231+00:00",
+  "publication_approved": false
+}
