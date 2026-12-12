@@ -1,0 +1,102 @@
+{
+  "id": "738afef540b272789389",
+  "article_path": "article-daily-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "0f90b0df206796d5008391ef92c248788f1285f9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d4b9cfc37fe0be7688f2c503dbc3304ebd79b249dcc81002c52aeb3c5645df19",
+  "last_observed_blob_sha": "0f90b0df206796d5008391ef92c248788f1285f9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/738afef540b272789389/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/738afef540b272789389/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T23:20:05.606275+00:00",
+  "creation_event_id": "d700b920fc3c54fb1b73",
+  "event_blob_sha": "0f90b0df206796d5008391ef92c248788f1285f9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/738afef540b272789389/thumbnail.png",
+  "image_sha256": "5c761ff8633dd56cf849351e4b24b3c92f0b7d4b2d4b1704da8f5a297475736e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0f90b0df206796d5008391ef92c248788f1285f9",
+    "text_lines": [
+      "三遠 vs 群馬",
+      "第2戦を",
+      "予測",
+      "守備と外角が焦点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "source.html",
+        "url": "https://basuke-matome.jp/article-daily-20261213.html",
+        "note": "本文の根拠は固定HTML/TXTのみ。第2戦の予測、群馬の守備と三遠の外角得点を採用。"
+      },
+      {
+        "type": "article_content",
+        "path": "source.txt"
+      },
+      {
+        "type": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視。配色と画風のみ参照。選手・文字・成績は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役（対戦記事の群馬側代表）",
+        "selection_reason": "本文で第1戦の主要選手として扱われている。対戦記事では両チームから1人ずつ描いてよいという指定に従った選択。",
+        "source": "群馬クレインサンダーズ公式選手プロフィール",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "reference_scope": "容姿のみ。公式写真は完成画像に貼り込まない。",
+        "appearance": "短い黒い縮毛、上部にボリューム、太い眉、幅のある鼻、厚い唇、口ひげと顎・輪郭沿いの短いひげ、がっしりした体格。",
+        "visually_reviewed": true
+      },
+      {
+        "name": "湧川颯斗",
+        "selection": "本文の主役（対戦記事の三遠側代表）",
+        "selection_reason": "本文の第2戦予測で組み立ての鍵とされている。対戦記事の両チームから1人ずつ選択。",
+        "source": "三遠ネオフェニックス公式 選手契約継続のお知らせのプロフィール写真",
+        "url": "https://www.neophoenix.jp/news/detail/id=25000",
+        "image_url": "https://neophoenix.bl.kuroco-img.app/v=1762304734/files/user/2025-26_14_wakugawa.jpg",
+        "reference_scope": "容姿のみ。公式写真は完成画像に貼り込まない。",
+        "appearance": "短い黒髪の中央分け、上部にうねりとボリューム、短い側頭部、直線的な眉、細めの目、ひげのない若い顔、顎先は丸く首が長い細身の体格。",
+        "visually_reviewed": true
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1920 x 1080 or another true 16:9 size at least 1000 pixels wide. Full bleed, no mockup, opaque background.\n\nArticle basis is exclusively the supplied frozen source.html/source.txt for https://basuke-matome.jp/article-daily-20261213.html. It is a PRE-GAME PREDICTION for game 2, San-en vs Gunma; the key is Gunma defense versus San-en perimeter offense. This illustration is an imagined matchup, NOT a reconstruction or prediction of an actual moment or outcome.\n\nApproved style: the viewed black/lime B-culver-black-lime-v3 thumbnail, use ONLY its visual language: near-black #151A18 background, lime #CCF43B broad dry-brush diagonal strokes, warm ivory very bold Japanese sans headline, hand-drawn ink contours, scratchy hatching, simplified poster color blocks and a little ink spatter. Do not inherit its player, pose, name, scores, date or other wording. Clearly editorial hand-painted illustration, never photographic.\n\nLayout: left 49 percent has very clear, dominant type and generous negative space. Right 51 percent contains two REAL players in an energetic one-on-one basketball image, at three-quarter view, heads and all hands fully inside frame. It is fine to crop lower thighs at the bottom. Avoid tiny heads. Both faces must be visible, distinct and recognizable. A single orange basketball in Wakugawa's dribbling hand is a prop within the scene.\nForeground/right-center: Hayato Wakugawa (湧川颯斗), slender tall Japanese adult basketball player, leaning into a low controlled dribble with a natural hand over the ball and other arm slightly bent. Likeness based on the viewed official San-en portrait https://neophoenix.bl.kuroco-img.app/v=1762304734/files/user/2025-26_14_wakugawa.jpg : short black center-parted hair with wavy volume at top and trimmed sides, straight thick eyebrows, narrow dark almond eyes, youthful clean-shaven face, straight nose, fairly wide jaw tapering to a rounded chin, long neck. Plain red basketball jersey with narrow ivory/black trim, absolutely NO logos, sponsor names, letters or jersey numbers.\nFurther right, facing him in a compact defensive stance: Stanley Johnson (スタンリー・ジョンソン), strongly built muscular Black adult player, short textured black coiled hair with more height on top, thick eyebrows, wide nose, full lips, square/oval jaw with close mustache and short chin/jaw beard. Likeness based on the viewed official Gunma photo https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg . Plain charcoal basketball jersey with narrow yellow trim, NO logos, sponsor names, letters or jersey numbers. One defensive hand spread naturally and the other held lower. Keep arms anatomically separate, five digits per visible hand, natural joints, no merged limbs. Render both using the same vigorous ink-and-brush technique, not photo cutouts. The reference photos are for appearance only.\n\nExact text and hierarchy, no additional text:\nUpper left medium-large ivory: \"三遠 vs 群馬\"\nMain headline on left, two very large stacked lines:\n\"第2戦を\"\n\"予測\"\nMake \"予測\" lime and exceptionally bold, with a little dry-brush texture but perfectly readable; \"第2戦を\" ivory. Keep the number 2 and all kanji accurate.\nBelow main headline in smaller ivory: \"守備と外角が焦点\"\nAt bottom left, clearly readable with comfortable padding on plain dark ground: \"イラスト（AI生成）\"\nNext to that disclosure: \"イメージ\"\nAt least 5% safe margins for all text. Nothing overlaps the faces, hands, or disclosure. Use only these strings. Do not show player names, stats, match scores, dates, league/club badges, logos, courtside ads, a scoreboard, victory claims or fictitious extra people. Finished sparse, high-contrast design suitable for a small news thumbnail.\n\n--- 修正1回目（最終出力で使用した編集プロンプト） ---\nEdit the supplied finished thumbnail once. Preserve all wording, typography, colors, layout of the text, two player identities, face features, hand anatomy and the illustrated one-on-one action. The ONLY correction is the framing of the player artwork: slightly shrink/reposition the TWO PLAYER FIGURES together within the right-hand area so Stanley Johnson's whole hair and head are comfortably inside the image with at least 45 pixels of dark/lime breathing room ABOVE his hair. Ensure neither head nor any hand is clipped. Both players' faces must remain distinct and large enough to read. Lower thighs may still meet the bottom frame. Keep the headline and bottom AI disclosure exactly as they are, fully legible. Retain the nonphotographic ink/brush style, black #151A18 and lime #CCF43B palette, plain red jersey for Wakugawa and plain charcoal/yellow jersey for Johnson. No logos, no numbers, no added names, no new words. Same approximately 16:9 canvas, at least 1000 pixels wide. Exact retained text: 三遠 vs 群馬 / 第2戦を / 予測 / 守備と外角が焦点 / イラスト（AI生成） / イメージ. Imagined matchup illustration only, no claim to reproduce an actual game.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 2,
+      "revision_count": 1,
+      "status": "passed",
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "output_sha256": "5c761ff8633dd56cf849351e4b24b3c92f0b7d4b2d4b1704da8f5a297475736e",
+      "selected_generation_path": "/Users/genjo/.codex/generated_images/01a26c8e-7756-7d43-a2d0-a930d3be37bc/exec-958c165b-8c9f-43ec-a36c-69cad1cc0a84.png",
+      "revision_reason": "初稿は右側選手の髪が上端に接していた。人物を縮小して頭部の余白を確保する修正を1回実施。",
+      "verification": {
+        "text_and_numbers": "完成画像を目視。三遠 vs 群馬／第2戦を／予測／守備と外角が焦点が明瞭。試合結果や個人成績の数値は追加していない。",
+        "source_qualifiers": "完成画像を目視。予測を最大級の文字で表示し、イメージと注記。第2戦の結果や特定の実際のプレーを断定していない。本文の留保を損なわない。",
+        "likeness_or_no_named_person": "公式プロフィール写真と完成画像を目視比較。湧川は中央分けの黒髪・ひげのない顔、ジョンソンは黒い縮毛・口ひげと短い顎ひげ・がっしりした体格を確認。両者は本文に登場する実在選手。写真の貼り込み、架空選手、ロゴ、スポンサー文字なし。",
+        "layout": "完成画像を目視。修正後は両選手の頭部・4つの手・ボールが画面内。各手の指と腕のつながりを確認。下肢は構図上のトリミング。文字と注記は判読でき、顔や手に重ならない。PNGの実寸1672×941を確認。",
+        "ai_label": "完成画像左下のイラスト（AI生成）とイメージの表記を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T23:23:26.174227+00:00",
+  "publication_approved": false
+}
