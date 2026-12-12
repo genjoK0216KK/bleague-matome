@@ -1,0 +1,78 @@
+{
+  "id": "c0fe40b15233461f2251",
+  "article_path": "article-analysis-altiri-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-altiri-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "6672c1c2c6cc226f84b15bcf2835a07a1c6aa1b9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a50ee76d01844aa498dce53efb4f602e219835f37141a97e86fa27fb97201294",
+  "last_observed_blob_sha": "6672c1c2c6cc226f84b15bcf2835a07a1c6aa1b9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c0fe40b15233461f2251/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c0fe40b15233461f2251/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T03:20:08.641690+00:00",
+  "creation_event_id": "70632daf8d8805142680",
+  "event_blob_sha": "6672c1c2c6cc226f84b15bcf2835a07a1c6aa1b9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c0fe40b15233461f2251/thumbnail.png",
+  "image_sha256": "740bdaa0df1826bb1cc8c886146f1f4cd8bc903a9076cffa0435233a0d6645e4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6672c1c2c6cc226f84b15bcf2835a07a1c6aa1b9",
+    "text_lines": [
+      "バスケまとめ",
+      "アルティーリ千葉",
+      "直近5試合 0勝5敗",
+      "ターンオーバー",
+      "チームの1試合平均",
+      "18.0本",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c0fe40b15233461f2251/source.html",
+        "role": "固定版原稿。画像内のチーム名、直近5試合0勝5敗、チームの1試合平均ターンオーバー18.0本の本文根拠。指定blob SHAとの一致を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c0fe40b15233461f2251/source.txt",
+        "role": "固定版の文章。source.htmlと併せて本文根拠に使用。外部ページの成績・試合情報は本文根拠に使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みのスタイル参照のみ。view_imageで確認。選手・数値・日付・試合結果は転用しない。"
+      },
+      {
+        "url": "https://altiri.jp/club/roster-coaches/7_dererk-pardon",
+        "role": "アルティーリ千葉公式プロフィール。人物の容姿確認のみ。"
+      },
+      {
+        "url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/7_dererk-pardon.jpg",
+        "role": "公式プロフィールからリンクされた顔写真。ダウンロードしview_imageで実見。最終画像に写真を貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デレク・パードン",
+        "selection": "ランダム",
+        "selection_method": "チーム全体が主題で主役選手を絞れないため、本文で名前が挙がったカイ・ソット、デレク・パードン、杉本慶、D.J・ニュービルの4選手からPython secrets.choiceで1回選択。",
+        "reference_source": "アルティーリ千葉公式プロフィール",
+        "reference_url": "https://altiri.jp/club/roster-coaches/7_dererk-pardon",
+        "reference_image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/7_dererk-pardon.jpg",
+        "appearance_observed": "剃り上げた頭、丸みのある頭頂、太い眉と大きな目、幅のある鼻、厚めの唇、顎に長さのある濃いひげ、広い肩と筋肉質でタトゥーのある腕を公式写真で確認。生成画でもこれらの特徴を確認。",
+        "depiction": "ボールを両手で保持してピボットするプレー姿のイラスト。特定試合の再現ではない。選手名、個人成績、出場・活躍の主張は画像に含めず、チームの数値として明記。ロゴ・スポンサー文字・背番号を描かず、「イラスト（AI生成）」「イメージ」を表示。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, target 1792 x 1008 or 1920 x 1080, minimum width 1000px. No variants.\nStyle reference: the black and lime approved basketball thumbnail shown earlier (B-culver-black-lime-v3.png). Match its charcoal black #151A18, fluorescent lime #CCF43B, ivory white, energetic dry-brush ink illustration, thick Japanese headline type, sparse composition and strong contrast. Do NOT copy the previous player, names, scores, 38, or date. New composition and pose.\nIdentity reference: the official portrait of Dererk Pardon / デレク・パードン shown earlier, from https://altiri.jp/club/roster-coaches/7_dererk-pardon and its official image https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/7_dererk-pardon.jpg . Use only to inform his appearance, never paste any photo. He is the only person: a muscular Black male professional basketball player, fully shaved bald head with a high domed scalp, broad strong forehead, heavy dark eyebrows, large deep-set eyes, broad nose, full lips, dark full beard along the jaw and a distinctive thick longer beard at the chin, connected short moustache, broad shoulders and muscular tattooed arms. Preserve recognizable facial proportions and beard shape. This is an expressive hand-drawn ink and brush illustration, visibly drawn, never photorealistic.\nComposition: left 58% clear typography, right 42% a large three-quarter portrait in an active basketball pivot stance, knees bent, torso twisting, holding/protecting one orange basketball with both hands near the right hip, looking up and toward the left. Show face clearly, shoulders, arms, hands and upper legs, no head or hand clipping. Athletic flowing pose, dark plain sleeveless jersey with ivory trim; absolutely NO jersey lettering, numbers, team/league/sponsor logos or brand marks. Ink shadows and ivory highlights. Sparse lime diagonal sweeping brush strokes behind the player only. The scene is an imagined illustration, no actual match, no particular turnover, no opponent, no scoreboard, no arena sign. Make hands anatomically sound, five fingers per hand, convincingly gripping the ball.\nText layout: disciplined left alignment with generous margins, about 5% safe edges; never cover the face or hands. Put a small site name at top-left, the team name in a bold white heading, a lime subheading for the 5-game record, the turnover heading, then very large lime 18.0 with a white unit 本. The qualifier チームの1試合平均 must sit directly above 18.0本 so this cannot be mistaken for individual statistics. These are the ONLY text strings, each exactly as written:\n\"バスケまとめ\"\n\"アルティーリ千葉\"\n\"直近5試合 0勝5敗\"\n\"ターンオーバー\"\n\"チームの1試合平均\"\n\"18.0本\"\n\"イラスト（AI生成）\"\n\"イメージ\"\nThe two final strings should be legible small white footer labels on solid dark background, with comfortable padding, not tiny and not cropped.\nEditorial constraints: all numerical content refers only to the team's last 5 games in the supplied fixed manuscript. This player was selected randomly among names in the article; do not show his name or any claim about his performance, appearance in those games or personal turnovers. Do not depict a specific real-game moment. Do not add ranking, dates, slogans, extra statistics or any other text. Deliver a clean, polished, highly readable thumbnail.",
+    "generator": "内蔵 image_gen.imagegen / 初回生成1回、修正0回 / PNG 1672×941px / 画像の後加工なし",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T03:22:37.867688+00:00",
+  "publication_approved": false
+}
