@@ -4538,31 +4538,31 @@
   },
   "article-games-20261212.html": {
    "article_path": "article-games-20261212.html",
-   "editorial_fingerprint": "0cacbc42f893b95d5cd91918c784f6b138d38aaad6f3ee9f0741d3ab34af2812",
+   "editorial_fingerprint": "c15b4dc7b025b49856982e0a6d19fefd521f9d8df89de8cf53db2885f839dc7d",
    "files": {
     "eyecatch": {
      "height": 720,
-     "path": "thumbs/auto/article-games-20261212-e1b6e1a27d4b.jpg",
+     "path": "thumbs/auto/article-games-20261212-e9f6d3bded57.jpg",
      "width": 1280
     },
     "og": {
      "height": 630,
-     "path": "thumbs/auto/article-games-20261212-e1b6e1a27d4b-og.jpg",
+     "path": "thumbs/auto/article-games-20261212-e9f6d3bded57-og.jpg",
      "width": 1200
     }
    },
-   "id": "5b69dfded299bc9cb6b5",
-   "image_sha256": "e1b6e1a27d4b4dd1ccb77dba968e564b5b3534b8a4972318a4c14672ceeb13a4",
-   "imported_at": "2026-12-11T19:57:31.530745+00:00",
-   "prepared_at": "2026-12-11T19:43:58.755784+00:00",
-   "source_blob_sha": "b4c64dd6d0c64ea7cfe4aa158e16db4508a097fb",
+   "id": "3671363a7fed28db7f09",
+   "image_sha256": "e9f6d3bded57e26d5d0918a4b14781dcd1abab0c39bff8649005487b625b64bd",
+   "imported_at": "2026-12-12T06:07:24.667710+00:00",
+   "prepared_at": "2026-12-12T05:55:59.732643+00:00",
+   "source_blob_sha": "0ddf5ed69e2ebb3ffb08eac8d5ebdb89e961c6db",
    "source_size": [
     1672,
     941
    ],
-   "stable_fingerprint": "0cacbc42f893b95d5cd91918c784f6b138d38aaad6f3ee9f0741d3ab34af2812",
+   "stable_fingerprint": "c15b4dc7b025b49856982e0a6d19fefd521f9d8df89de8cf53db2885f839dc7d",
    "style": "ink-lime-portrait-v5",
-   "title": "12/12 出場予定選手（登録選手）のベスト5"
+   "title": "12/12 試合結果（公式記録の確定待ち）"
   },
   "article-jpn-qatar-20261129.html": {
    "article_path": "article-jpn-qatar-20261129.html",
@@ -6443,27 +6443,6 @@
  },
  "log": [
   {
-   "article": "article-stats-20261207.html",
-   "at": "2026-12-07T13:43:22.813479+00:00",
-   "event": "imported",
-   "id": "97559bae2fa7c79f555a",
-   "image": "48507235934f"
-  },
-  {
-   "article": "article-daily-20261018.html",
-   "at": "2026-12-07T23:00:38.377171+00:00",
-   "event": "imported",
-   "id": "d471eec75cb1b48e0d74",
-   "image": "ede8a59ab08f"
-  },
-  {
-   "article": "article-daily-20261019.html",
-   "at": "2026-12-07T23:00:38.501478+00:00",
-   "event": "imported",
-   "id": "04ea4624e35efa9844d7",
-   "image": "8fecb3bf8ed6"
-  },
-  {
    "article": "article-games-20261018.html",
    "at": "2026-12-07T23:00:38.628580+00:00",
    "event": "imported",
@@ -7001,6 +6980,27 @@
    "event": "imported",
    "id": "c0fe40b15233461f2251",
    "image": "740bdaa0df18"
+  },
+  {
+   "at": "2026-12-12T06:07:23.947330+00:00",
+   "detail": "id が記事パスと本文指紋（または元HTML）から再計算した値と違う",
+   "event": "rejected",
+   "id": "d70ecab70f9c5b08d3d2",
+   "reason": "manifest_invalid"
+  },
+  {
+   "article": "article-games-20261212.html",
+   "at": "2026-12-12T06:07:24.518515+00:00",
+   "by": "3671363a7fed28db7f09",
+   "event": "superseded",
+   "id": "5b69dfded299bc9cb6b5"
+  },
+  {
+   "article": "article-games-20261212.html",
+   "at": "2026-12-12T06:07:24.667743+00:00",
+   "event": "imported",
+   "id": "3671363a7fed28db7f09",
+   "image": "e9f6d3bded57"
   }
  ],
  "seen": {
@@ -7084,6 +7084,7 @@
   "346166e58d4068dac47c": "imported",
   "347558cc6a9b226d7c1c": "superseded:f60ec06f0d2f4ee967a2",
   "35ede906c0ae4c4fcfd9": "imported",
+  "3671363a7fed28db7f09": "imported",
   "36d88034443db16e947e": "superseded:d608175ea301e9836df4",
   "37bf0650e84e91a0bd4d": "superseded:837095fff8c7b19b874c",
   "37c53d6b94b07fa9f052": "superseded:7ab93fb6dbd758b7f9e9",
@@ -7150,7 +7151,7 @@
   "598f27d3dc0b6a7375ec": "imported",
   "5a66e834a435acc4ef91": "superseded:c3dac2b9caaaf4c62772",
   "5a86fec3857da89d996f": "superseded:5b9d534e1962778a709e",
-  "5b69dfded299bc9cb6b5": "imported",
+  "5b69dfded299bc9cb6b5": "superseded:3671363a7fed28db7f09",
   "5b9d534e1962778a709e": "imported",
   "5d236f28fa76a09c628c": "superseded:63c972c17b7d962d1933",
   "5e231e28b370cb26f1f6": "imported",
@@ -7347,6 +7348,7 @@
   "d5700d087ac39b72ed00": "imported",
   "d5c983c0cf4a52db9a3a": "superseded:ee9fc0eaf9e0a69a8c68",
   "d608175ea301e9836df4": "imported",
+  "d70ecab70f9c5b08d3d2": "rejected:manifest_invalid",
   "d74ee30cd550e329c162": "superseded:897a3156ef0c122d181b",
   "d751b892af758cf975ea": "superseded:faacf40f2eedbd5f216f",
   "d806af6af5d014410b91": "imported",
