@@ -1,0 +1,88 @@
+{
+  "id": "6ba0cfd5c8c16451cd94",
+  "article_path": "article-results-one-next-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "17295f0f1b6a7b9536c545064da9b91b343a9e81",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "92fa777a7c604e2736ce12ca539a018ef8d470e4a5d4bf8053a5593abb721f08",
+  "last_observed_blob_sha": "17295f0f1b6a7b9536c545064da9b91b343a9e81",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ba0cfd5c8c16451cd94/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ba0cfd5c8c16451cd94/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-12T18:19:50.504353+00:00",
+  "creation_event_id": "6716126bafddfe974cf7",
+  "event_blob_sha": "17295f0f1b6a7b9536c545064da9b91b343a9e81",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6ba0cfd5c8c16451cd94/thumbnail.png",
+  "image_sha256": "6fe63d3cd551db009999f15a1d2de521d76579093177ca7b13f5b4b121741608",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "17295f0f1b6a7b9536c545064da9b91b343a9e81",
+    "text_lines": [
+      "バスケまとめ",
+      "12/13 試合前",
+      "今季平均EFF",
+      "登録選手の",
+      "ベスト5",
+      "リーグ別に選出",
+      "※出場確定ではありません",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ba0cfd5c8c16451cd94/source.html",
+        "role": "記事内容の根拠。固定HTMLのGit blob形式SHA-1が指定値と一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ba0cfd5c8c16451cd94/source.txt",
+        "role": "記事内容の根拠。試合前の今季平均EFF、登録選手からリーグ別に選出、出場確定ではないという留保を反映。個人成績や試合結果は画像に掲載していない。"
+      },
+      {
+        "url": "https://basuke-matome.jp/article-results-one-next-20261213.html",
+        "role": "対象記事の識別のみ。公開ページは本文の根拠に使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。人物選択については今回の本人指示を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。配色・インクとブラシ表現のみ参照し、選手名や成績は引き継いでいない。"
+      },
+      {
+        "url": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "role": "描く人物の公式プロフィール写真への参照元。記事内容や数値の根拠には使用していない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121223/files/user/roster/699/2026-27/51000269_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ba0cfd5c8c16451cd94/references/angelo-caloiaro-official.jpg",
+        "role": "容姿確認のみ。view_imageで実見。公式写真そのものを成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンジェロ・カロイアロ",
+        "selection": "ランダム",
+        "selection_method": "本文のベスト5・サブ5に名前が出ている20人からPython random.SystemRandom().choiceで等確率に1人選択。selection.jsonに抽選記録。",
+        "reason": "複数選手をリーグ別・ポジション別に扱う記事で、単独の主役を絞れないため。",
+        "official_profile": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026121223/files/user/roster/699/2026-27/51000269_01.jpg",
+        "observed_appearance": "短い濃い色の巻き毛、縦長の輪郭、目立つ耳、まっすぐな鼻、濃い眉、短い口ひげと顎周りのひげ。顔・髪・体格を参照してインク画にした。",
+        "depiction": "前傾してボールを扱うプレー姿のイメージ。特定の実際の試合や場面の再現ではない。画像に選手名・背番号・チーム名・個人成績・出場や活躍の断定はない。",
+        "inspection": "修正版で顔の主要特徴、頭部全体、両手と指、ボールの収まり、ロゴやスポンサー文字がないことを目視確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nCreate ONE finished editorial thumbnail for the Japanese basketball article site バスケまとめ. Landscape 16:9, target 1920 x 1080 pixels, opaque PNG. New artwork, not a photograph.\n\nSTYLE: Follow the approved black-and-lime sports illustration reference already viewed: near-black #151A18, electric lime #CCF43B, warm off-white typography, expressive hand-drawn ink strokes, dry-brush edges, restrained ink splatter, strong contrast, few elements. Make this layout different: player on LEFT, typography on RIGHT. No photographic rendering, no pasted photo.\n\nPERSON: Depict the real professional basketball player Angelo Caloiaro (アンジェロ・カロイアロ), selected randomly from the names in the supplied article. His official Kyoto Hannaryz roster portrait has been visually checked. Preserve these observed features: short tousled tightly curly dark-brown hair, slightly higher temples, long oval face with an angular jaw, prominent ears, straight long nose, dark eyebrows, deep-set eyes, short dark moustache and close-cropped stubble around jaw/chin, light olive skin, tall athletic broad-shouldered build. The portrait is only an appearance reference. Draw him clearly as an expressive ink-and-brush illustration, not a generic player or a photorealistic portrait. Plain off-white and dark basketball uniform, NO letters, NO numbers, NO team logo, NO sponsor marks.\n\nACTION / COMPOSITION: The player occupies roughly the left 43%, in a dynamic three-quarter forward-driving stance, knees bent, torso slightly leaning into a crossover, one hand in natural contact with a single orange basketball low at his outside hip, other arm bent naturally for balance. Face unobstructed, angled slightly toward the center. Keep the head, both hands and the entire ball inside the frame. Anatomically sound two arms and natural fingers. Lower legs may be compositionally cropped below knees. Diagonal lime brush strokes behind him convey movement. This is an invented illustrative pose of the real athlete, not a recreation of any specific match. No opponents, spectators, arena identifiers, hoop, scoreboards, medals or trophy.\n\nLAYOUT / EXACT TEXT: Reserve the right 54% for crisp, correctly spelled Japanese type, with safe margins at least 4% on every side. Bold block Japanese typography, clean line spacing. Use only the following text, each line exactly once:\n「バスケまとめ」 — small off-white masthead at upper right.\n「12/13 試合前」 — medium white date label beneath.\n「今季平均EFF」 — medium lime heading.\n「登録選手の」 — large off-white headline.\n「ベスト5」 — the biggest headline in vivid lime, dominant and highly legible.\n「リーグ別に選出」 — smaller off-white explanation.\n「※出場確定ではありません」 — clear readable qualification, not tiny.\nAt the very bottom across a clear dark footer, use the exact readable label:\n「イラスト（AI生成）　イメージ」\n\nCONTENT CONSTRAINTS: The article is a pre-game list of registered players selected separately per league using season-average EFF; it is not today's results, not a statement that any player is confirmed to play. The illustration is illustrative only. Do not add the athlete's name, team name, personal performance, statistics, jersey number, win/loss, score, or claims of his selection into the best five. Do not reproduce text or statistics from the style reference. No team or league logos, no official photos, no additional text. Keep the required Japanese AI label and non-confirmed participation qualification fully legible. Produce one polished thumbnail only.\n\nONE PERMITTED REVISION PROMPT\nEdit the supplied thumbnail once. Image 1 is the edit target. Image 2 is the official appearance reference for the SAME real player, Angelo Caloiaro; it is reference only and must not be pasted into the result.\n\nKeep all existing Japanese text, typography, exact wording, black #151A18 / lime #CCF43B / ivory palette, footer and overall 16:9 dimensions unchanged. Keep the entire right text panel exactly as it is.\n\nCorrect the LEFT PLAYER PANEL ONLY: scale the player and his basketball down to about 88% of their present size and reposition within the left panel so his entire hair/head and ALL fingers of BOTH hands, and the complete basketball, are comfortably inside the frame, with a clear margin of at least 45 pixels from the top and left edges. Keep the same dynamic driving/dribbling pose. His knee may be cropped at the bottom but must not obscure the AI footer. Reduce the volume and height of his curly hair to match the official reference portrait: SHORT close dark curls, not a tall mop of hair. Maintain the observed long oval face, prominent ears, straight nose, dark eyebrows and short moustache / close stubble. Maintain the expressive hand-drawn ink-and-brush illustration style. No photo realism. No added people or invented generic player. Plain unbranded uniform, no logos or numbers.\n\nRequired unchanged text, fully readable and uncut:\nバスケまとめ\n12/13 試合前\n今季平均EFF\n登録選手の\nベスト5\nリーグ別に選出\n※出場確定ではありません\nイラスト（AI生成）　イメージ\n\nDo not add any name, performance claim, score or statistic. This is an illustrative pose of a randomly selected real player, not a scene from the actual match. Output ONE polished final PNG, 16:9, at least 1000 pixels wide.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正1回。API・CLI生成なし。最終候補: /Users/genjo/.codex/generated_images/01a26b7b-93ba-7ae2-99dd-52c01ad32507/exec-4236c7cb-404a-498c-b959-834f77c50273.png 。初回の頭・手の余白を修正し、修正版を実見して合格判定。ready・git操作・公開・外部送信は実施していない。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-12T18:23:11.553991+00:00",
+  "publication_approved": false
+}
