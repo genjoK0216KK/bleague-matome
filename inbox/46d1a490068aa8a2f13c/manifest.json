@@ -1,0 +1,75 @@
+{
+  "id": "46d1a490068aa8a2f13c",
+  "article_path": "article-daily-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "1e7b1e194e78a911654e2be7962ea5b163ef5926",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8527509ccecb4033bfde9e8b4397e3007069a02024a1c5bd51aec211bf61929d",
+  "last_observed_blob_sha": "1e7b1e194e78a911654e2be7962ea5b163ef5926",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46d1a490068aa8a2f13c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46d1a490068aa8a2f13c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T10:19:26.798780+00:00",
+  "creation_event_id": "9d2ecca4f6dc8c9807d0",
+  "event_blob_sha": "1e7b1e194e78a911654e2be7962ea5b163ef5926",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/46d1a490068aa8a2f13c/thumbnail.png",
+  "image_sha256": "482b2b209a2186ec1013a66b9d5025dba7c6694d7cf235659d3bdd0b1fadf214",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1e7b1e194e78a911654e2be7962ea5b163ef5926",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.13｜第2戦 結果",
+      "群馬",
+      "11連勝",
+      "群馬 79-69 三遠",
+      "ジョンソン",
+      "28得点・11リバウンド",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46d1a490068aa8a2f13c/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261213.html",
+        "use": "本文の根拠。冒頭の第2戦結果・11連勝と、【検証】第2戦は群馬が79-69で勝利の28得点・11リバウンドを使用。HTMLのblob SHAを計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46d1a490068aa8a2f13c/source.txt",
+        "use": "HTMLと照合。第1戦の数値と試合前予測は画像の結果表示に混在させていない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒×ライム、太い日本語、インク・ブラシの表現のみ参照。元画像の選手名・成績・日付は不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定本文の第1戦と第2戦で取り上げられ、第2戦の28得点・11リバウンドが記載されている。",
+        "source_name": "群馬クレインサンダーズ公式 選手プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "inspection": "公式プロフィールからリンクされた写真を取得しview_imageで目視確認。短い黒髪、眉、目鼻、厚い唇、口ひげと短いあごひげ、輪郭、肩幅をイラストで照合。",
+        "usage": "容姿参照のみ。公式写真の貼付なし。チーム・リーグ・スポンサーのロゴなし。特定の試合場面の再現ではなく、成績をもとにしたプレー姿のイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball news thumbnail as a PNG, landscape 2048 x 1152 pixels, exact 16:9. This is a completely NEW illustration for バスケまとめ, not an edit or a photograph.\nReference roles: The inspected B-culver-black-lime-v3.png is STYLE ONLY: near-black #151A18, vivid lime #CCF43B, warm ivory lettering, expressive hand-drawn ink and dry brush, limited elements, enormous readable Japanese typography. Do NOT copy its player, name, dates, scores, pose or other content. The inspected official Stanley Johnson portrait (https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg) is LIKENESS ONLY; do not paste or reproduce the photo. Draw him entirely in expressive ink.\nSubject: real basketball player Stanley Johnson (スタンリー・ジョンソン), the article's central player. His verified face: short dense textured natural black hair with tapered sides and a slightly high uneven top; strong broad oval face and jaw; thick eyebrows; focused slightly hooded eyes; broad nose, full lips, neat short mustache and close goatee with light beard along the jaw; strong neck, very broad shoulders, muscular athletic build. Preserve these identifying features in a black-and-ivory ink illustration, with restrained gray shading. Not a generic invented basketball player.\nScene: ONE player only, in a forceful forward drive, torso leaning diagonally, holding an orange basketball low at his outer hip, other arm naturally bent to protect space. Show a clear three-quarter face turned slightly toward the viewer, head fully visible. Two anatomically convincing arms and hands; fingers realistically curl around the ball. Crop at upper thighs intentionally, not across face, wrists, hands or ball. Plain dark sleeveless basketball uniform with thin lime trim, no letters, numbers, logos, sponsors or patches. No jewelry. No other players, no arena photograph, no scoreboard, no crowd, no hoop needed. This is a symbolic action illustration, never a recreation of a specific moment from the actual game.\nComposition: player dominates the LEFT 43 percent, sweeping lime diagonal dry-brush marks behind him. Main typography in the RIGHT 53 percent with generous clear negative space and separation. All text has wide safety margins, at least 65 px from canvas edges. Clean powerful editorial design, no card grid, no decorative badges. Hand-drawn kinetic energy in figure/background, very legible heavy Japanese gothic lettering. Hierarchy: giant lime 11連勝; very large ivory 群馬 above it; score beneath. Small brand/date along upper right. Player-stat line smaller but clearly legible, wrap only at the stated line break.\nText to render VERBATIM, no extra text, no substitutions:\n\"バスケまとめ\"\n\"2026.12.13｜第2戦 結果\"\n\"群馬\"\n\"11連勝\"\n\"群馬 79-69 三遠\"\n\"ジョンソン\"\n\"28得点・11リバウンド\"\nAt bottom in a quiet, legible, high-contrast ivory footer:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\nMake 11連勝 the largest headline. Keep score and stats visually separate so the 11-game winning streak and 11 rebounds are never conflated.\nContent accuracy constraints: all news text comes ONLY from the user's fixed source.html/source.txt for article-daily-20261213. The final second-game result is Gunma 79, San-en 69; Gunma winning streak 11; Stanley Johnson 28 points and 11 rebounds. Do not use the first-game 90-70 score, 10-win streak, 21 points, any other stats, future prediction claims, rankings, or external profile stats. Keep it clearly a final-result thumbnail. No fabricated winning shot or actual-game-scene claim. No team logos, league logos, sponsor logos, watermarks, official photographs, or photorealistic rendering.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1回、修正0回）。PNG 1672x941。生成画像を目視検品後、再加工せず保存。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T10:21:48.533811+00:00",
+  "publication_approved": false
+}
