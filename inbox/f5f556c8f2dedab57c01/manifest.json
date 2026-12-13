@@ -1,0 +1,96 @@
+{
+  "id": "f5f556c8f2dedab57c01",
+  "article_path": "article-results-one-next-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "e5ae684863b9dbd65c0207ad12935bdaa6db15ea",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5f706c5010e374fb29b071ac7b9bcb60b664a9e30e61d70aa32933b4b82d62b3",
+  "last_observed_blob_sha": "e5ae684863b9dbd65c0207ad12935bdaa6db15ea",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f5f556c8f2dedab57c01/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f5f556c8f2dedab57c01/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T03:21:06.564269+00:00",
+  "creation_event_id": "c9073bd472cc04a98d7c",
+  "event_blob_sha": "e799acbd710ba6d4cbd79710854d446bf8285413",
+  "repinned_at": "2026-12-13T03:32:01.367223+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f5f556c8f2dedab57c01/thumbnail.png",
+  "image_sha256": "dcb35b81cd8a9ae110758469e890b82dcb0b21c08c6439402b4af37d5103e401",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e5ae684863b9dbd65c0207ad12935bdaa6db15ea",
+    "text_lines": [
+      "バスケまとめ",
+      "12/12 試合結果",
+      "当日のEFF",
+      "ポジション別",
+      "TOP3",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f5f556c8f2dedab57c01/source.html",
+        "role": "本文の根拠・固定HTML",
+        "source_blob_sha": "e5ae684863b9dbd65c0207ad12935bdaa6db15ea"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f5f556c8f2dedab57c01/source.txt",
+        "role": "本文の根拠・固定文章",
+        "used_content": [
+          "試合日 2026.12.12",
+          "当日のEFF・ポジション別TOP3"
+        ],
+        "qualifiers": "当日の公式EFFによるリーグ別・ポジション別集計。今季平均や予想とは別。画像では個人成績・個人順位・ファンタジー点数を表示していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照のみ。掲載選手・名前・日付・成績は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デジョン・ジャロウ",
+        "selection": "ランダム",
+        "selection_method": "source.txt の当日のEFF表に登場する23名を本文初出順で重複除外し、Python random.Random('f5f556c8f2dedab57c01').choice(names) で選定。",
+        "reference_source": "東京サンロッカーズ公式プロフィール",
+        "reference_url": "https://www.sunrockers.jp/lp/dejon-jarreau/",
+        "reference_image_url": "https://sunrockers.bl.kuroco-img.app/v=1796626764/files/user/26-27_SEASON/lp/players/img/jarreau_profile_img01.png",
+        "usage": "公式プロフィール写真を実際に目視し容姿だけ参照。写真の貼り込みなし。本文内容・成績の根拠には用いていない。",
+        "observed_features": "編み込みを後ろにまとめた黒髪、黒い幅広ヘッドバンド、長めの輪郭、眉・目鼻、口ひげとつながる濃いひげ、細身で長い腕。",
+        "depiction": "ロゴ・スポンサー・背番号のないウェアでドライブするイメージイラスト。実際の試合場面を再現していない。画像内に選手名・個人成績・出場や活躍の記述なし。",
+        "official_reference_viewed": true
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1792x1024 or preferably 1920x1080, PNG, fully opaque.\nEditorial topic: the fixed article \"12/12 試合結果・当日のEFF\", about December 12, 2026 game results and that day's official efficiency rankings by position. Do not add any factual claims besides the exact headlines below.\n\nArt direction: match the inspected approved black-and-lime basketball thumbnail: deep charcoal #151A18 background, electric lime #CCF43B dry-brush swashes, ivory white large Japanese type, handcrafted black ink and brush illustration, high contrast, premium sports editorial poster, few elements, no photographic rendering. Do NOT copy the reference's player, name, date, score, or 38-point claim.\n\nMain subject: ONE real basketball player, DeJon Jarreau (デジョン・ジャロウ), selected randomly from players named in the source article. Render his recognisable appearance as an original hand-drawn ink illustration based on the inspected Tokyo Sunrockers official profile photograph https://sunrockers.bl.kuroco-img.app/v=1796626764/files/user/26-27_SEASON/lp/players/img/jarreau_profile_img01.png (appearance reference only).\nAppearance observed in that official photo: Black male, tall lean athletic long-armed build; black cornrow braids pulled back with several short braids trailing behind his ears/nape; wide plain black headband across his forehead, no mark; long oval face with defined cheekbones, dark almond eyes with heavy upper lids, strong slightly arched eyebrows, straight broad nose, full lips; dense full black beard joined to moustache, tapered and rounded below the chin, not shaved stubble. Preserve those distinctive facial features. Never substitute an invented generic player. Original illustration only; do not paste, trace the pose of, or embed the photograph.\n\nComposition: Large typography fills left 55%; Jarreau occupies right 45% with his head, face, forearms and basketball entirely inside the canvas. Energetic forward drive while controlling an orange basketball at his outer right hip, torso leaning diagonally, knees bent, natural athletic action. Frame from head to knees with deliberate bottom crop below the knees if needed; no accidental crop of head, ball or fingers. This is a conceptual basketball action, NOT a recreation of a specific game or actual scoring play. One ball only as the player's prop. Keep face large and recognisable. Two anatomically coherent arms and hands, one hand naturally controlling the ball, the other arm bent for balance. Ivory-and-charcoal generic basketball jersey over a dark short-sleeve base layer, blank and unbranded, no player name, no jersey number, no team identifiers, no sponsor text. Subtle ink texture suggests tattoos without legible symbols. Lime curved speed brush behind player; uncluttered dark negative space behind text.\n\nExact text, render ONLY these six text blocks in clear Japanese, with generous margins:\nTop-left small white publication label: \"バスケまとめ\"\nUpper-left medium white line: \"12/12 試合結果\"\nMain left very large white bold headline: \"当日のEFF\"\nBelow it smaller bold white line: \"ポジション別\"\nBelow that very large electric-lime brush lettering: \"TOP3\"\nBottom-left in readable white, separated from headline with enough space: \"イラスト（AI生成）　イメージ\"\n\nUse heavy Japanese Gothic typography with slight hand-ink texture; largest emphasis on EFF and TOP3. Keep ポジション別 immediately associated with TOP3 so it clearly means top three by position, not overall. All lettering must be correct, sharp, uncut, with no collision with the figure. At least 4% safe margins. Bottom disclosure must be legible and intact.\n\nConstraints: no names or individual player statistics anywhere on image, no scores or results assigned to the depicted player; no logo of any team, league, brand or sponsor, no official photo, no watermark besides requested AI disclosure, no fake newspaper UI, no additional player, no trophy, no arena signage, no exact real-game recreation, no photorealism. Do not claim season averages, global overall rank, appearance, victory or performance for this randomly selected player. This image is clearly a sports illustration, not documentary imagery.\n\n--- Revision 1: framing correction ---\n\nUse case: identity-preserve.\nEdit this existing basketball thumbnail with ONE narrowly targeted framing correction. Preserve the exact Japanese typography, wording, palette, composition, ink-brush style, subject identity DeJon Jarreau and his likeness (cornrow braids, plain black headband, full tapered beard), orange basketball, blank unbranded clothing, and all other content.\nThe head and ball-controlling hand are too close to the canvas boundaries. Scale down the ENTIRE player and his basketball together to about 88% of their current size, then place them so the top of every braid is at least 48 pixels below the top edge and every fingertip of the hand on the basketball is at least 50 pixels inside the right edge. Keep the player's head, both hands and ball complete with visible empty background around them. Retain natural anatomy: five fingers on each hand, no extra limbs, hands correctly joined to wrists. Preserve the lower-body crop at the bottom. Fill resulting space using the existing charcoal background and lime brush texture. Do not move or shrink the text and do not allow the player to overlap it. Do not add logos, names, numbers, additional players or any new text.\nKeep these exact existing text blocks intact: \"バスケまとめ\", \"12/12 試合結果\", \"当日のEFF\", \"ポジション別\", \"TOP3\", \"イラスト（AI生成）　イメージ\".\nOutput exactly ONE finished opaque PNG, same landscape approximately 16:9 aspect ratio, at least 1600 pixels wide.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a26d75-4dad-7762-bc56-ca4fe47cc583/exec-c910eb88-8117-480a-927e-bff71e67e58e.png",
+      "qa_method": "生成画像を目視。初稿の頭・右手の余白不足を1回修正し、修正版を再検品。",
+      "qa_observations": {
+        "text_and_numbers": "6つの表示文言を画像で確認。日付12/12、EFF、TOP3に誤記なし。選手名・個人成績・試合スコアなし。",
+        "source_qualifiers": "当日のEFFとポジション別TOP3を併記し、シーズン平均・総合順位・選手個人成績の主張なし。イメージ注記あり。",
+        "likeness_or_no_named_person": "実在のデジョン・ジャロウ選手の公式写真と、編み込み・ヘッドバンド・ひげ・顔立ちを照合。ロゴや公式写真の貼り込みなし。",
+        "layout": "横長約16:9。頭・両手・指・ボールが枠内。両腕のつながりと手の形、文字の非重複、余白を目視確認。",
+        "ai_label": "左下のイラスト（AI生成）とイメージを目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T03:36:19.145281+00:00",
+  "publication_approved": false
+}

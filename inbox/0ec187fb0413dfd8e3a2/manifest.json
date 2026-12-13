@@ -1,0 +1,84 @@
+{
+  "id": "0ec187fb0413dfd8e3a2",
+  "article_path": "article-analysis-gunma-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-gunma-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "126c945edf62d511047455a501b37f06b61ee662",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "855ca90dbf31ddd995b6a8ebf922f97de2d77f763adb419506530f157b5ba9d7",
+  "last_observed_blob_sha": "126c945edf62d511047455a501b37f06b61ee662",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ec187fb0413dfd8e3a2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ec187fb0413dfd8e3a2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T03:32:13.772700+00:00",
+  "creation_event_id": "02b8dd1d6dc666f281a9",
+  "event_blob_sha": "126c945edf62d511047455a501b37f06b61ee662",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0ec187fb0413dfd8e3a2/thumbnail.png",
+  "image_sha256": "d17e4a77239ae9548da491a0ec965b0831246658c2972d895af33959fcd04c35",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "126c945edf62d511047455a501b37f06b61ee662",
+    "text_lines": [
+      "バスケまとめ",
+      "群馬",
+      "直近5試合",
+      "5勝0敗",
+      "合計得失点差 +59",
+      "11/13〜12/11",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ec187fb0413dfd8e3a2/source.html",
+        "role": "記事内容の根拠（固定版）",
+        "article_url": "https://basuke-matome.jp/article-analysis-gunma-20261213.html",
+        "used_facts": [
+          "群馬の直近5試合は5勝0敗",
+          "対象期間は11月13日から12月11日",
+          "5試合の得点462・失点403、合計得失点差+59",
+          "得点の中心はスタンリー・ジョンソン選手"
+        ],
+        "qualifiers": "5試合の合計を明記。全26チーム比較の順位・効率指標は画像に使わず、比較条件未調整の数値を無条件のリーグ順位として表示していない。個人の成績や特定の実試合場面を表す画像ではない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ec187fb0413dfd8e3a2/source.txt",
+        "role": "記事内容の根拠（固定版文章）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "目視済みの承認済みスタイル参照のみ。人物・名前・成績は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿に『得点の中心はジョンソン選手』の節があり、本文で最も大きく扱われている得点の中心選手として選定。",
+        "source": "群馬クレインサンダーズ公式 選手プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ec187fb0413dfd8e3a2/references/stanley-johnson-official.jpg",
+        "usage": "公式写真をview_imageで目視し、容姿のみ参照。写真の貼付・トレース素材としての合成は行わず、生成結果はインク画。外部ページの成績は画像の根拠に使用していない。",
+        "appearance": "密な黒い短中髪、太い眉、やや覆いのある目元、幅のある鼻、厚い唇、口ひげと顎・輪郭の短いひげ、力強い顎と肩幅を照合。",
+        "depiction": "ドライブをするイメージ。実試合の特定場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, preferably 1600x900 or larger, opaque PNG.\nStyle: bold editorial sports illustration, hand-drawn black ink and dry-brush strokes, restrained halftone/grain, charcoal black #151A18 background, electric lime #CCF43B accents, warm ivory typography, orange basketball. Match the approved black-and-lime editorial style shown earlier, without copying its previous player's likeness, names, dates, or statistics. Fully illustrated, NOT photorealistic and NO photo collage.\nContent basis: the supplied fixed article says Gunma won all five recent games from 11/13 through 12/11, scored 462 and conceded 403, total team point differential +59. Stanley Johnson is explicitly the scoring centerpiece of the article. Do not introduce any other statistics, rankings, claims, dates, opponents, or names.\nSubject: ONLY ONE real player, Stanley Johnson, using the previously viewed official Gunma portrait as appearance guidance ONLY, never paste or reproduce that photo. Accurate recognizable facial features: dark skin rendered as expressive ivory/charcoal ink planes, short-to-medium dense textured black afro/twists with a slightly irregular rounded top, broad forehead, thick eyebrows, slightly hooded dark eyes, broad nose, full lips, trimmed moustache and close chin/jaw beard, strong broad angular jaw, muscular thick neck and broad powerful shoulders. No headband, no braids, no long beard. Make his face clearly visible in a three-quarter frontal angle.\nAction and composition: a new dynamic waist-to-mid-thigh view of Johnson leaning forward in a powerful basketball drive toward the viewer and slightly left, on the right 45 percent of the composition. His right hand controls an orange basketball near waist height, his left arm bent naturally for balance, both arms anatomically coherent, one ball only, correctly formed hands with five fingers. Keep entire head, hands, and ball inside the frame. Black sleeveless basketball uniform with minimal lime trim and NO writing, no numbers, no logos, no sponsor marks, no necklace. Use energetic lime brush arcs behind him for movement. Abstract background only: no opponents, no spectators, no hoop or scoreboard. This is a conceptual sports illustration, not a depiction or recreation of an actual game moment.\nTypography and hierarchy: reserve the left 55 percent as a clean high-contrast text block. Huge extremely bold Japanese gothic/brush-style lettering, precise crisp Japanese glyphs, purposeful negative space. Keep all text at least 50px from outer edges. Main numeric headline must be readable as a small web thumbnail. Do not overlap the player's face/hands with letters. The main claim concerns the TEAM, not personal stats.\nRender these exact Japanese text lines, with NO other text:\n1. Small upper-left masthead: \"バスケまとめ\"\n2. Large ivory team heading: \"群馬\"\n3. Medium ivory scope label directly above main record: \"直近5試合\"\n4. Largest bold electric-lime headline: \"5勝0敗\"\n5. Bold ivory subheadline beneath it: \"合計得失点差 +59\"\n6. Small clear ivory period below: \"11/13〜12/11\"\n7. Bottom-left legible small ivory disclosure: \"イラスト（AI生成）\"\n8. Immediately alongside the disclosure, separate small ivory note: \"成績をもとにしたイメージ\"\nLimit decorative elements to a few strong brush strokes. The figure must remain recognizably Stanley Johnson but emphatically an ink drawing. No team logos, no league logos, no brand symbols, no watermarks, no player name. Do not include any text from the earlier style sample. Deliver exactly one complete thumbnail.\n\nONE CORRECTIVE EDIT\nEdit this thumbnail with ONE targeted composition correction. Keep the same 1672x941 landscape 16:9 canvas, all exact Japanese wording, typography, palette, background ink/brush style, player identity Stanley Johnson, facial features, uniform without logos or numbers, drive pose, and hands unchanged. Reduce and reposition the entire illustrated player-and-ball group to approximately 85% of its present scale, centered in the right half: the TOP of ALL his hair must be at least 45 pixels below the upper edge, the BOTTOM of the basketball must be at least 55 pixels above the bottom edge, and his left hand at the right side must be fully inside the frame with at least 40 pixels clearance. Keep the basketball completely round and fully visible with a clear margin. Mid-thigh crop at bottom is okay, but head, both hands and entire ball may NOT be clipped. Fill the vacated area with the existing charcoal and lime abstract brush background. Do not change the text or add any text. Preserve the exact text: バスケまとめ / 群馬 / 直近5試合 / 5勝0敗 / 合計得失点差 +59 / 11/13〜12/11 / イラスト（AI生成） / 成績をもとにしたイメージ. No new statistics, names, logos, sponsors, watermarks or additional people. Maintain illustrated ink rendering, no photographic elements. Output one corrected PNG.",
+    "generator": "OpenAI built-in image_gen.imagegen. 初回生成1回、修正1回。API・CLI生成なし。修正後1672×941 PNGを採用。目視で頭・両手・ボールの見切れ解消、手指、容姿、文字・数値・期間、AI生成表記、ロゴやスポンサー文字がないことを確認。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T03:39:25.094918+00:00",
+  "publication_approved": false
+}
