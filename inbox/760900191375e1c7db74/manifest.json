@@ -1,0 +1,117 @@
+{
+  "id": "760900191375e1c7db74",
+  "article_path": "article-daily-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "958b3284ce39c9e9196989d62c2b48f597e51dcd",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fc176dd7c43616759eda1c3320c3d79870addcc12158c481cbbdb0c2d6bacc71",
+  "last_observed_blob_sha": "958b3284ce39c9e9196989d62c2b48f597e51dcd",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/760900191375e1c7db74/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/760900191375e1c7db74/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T23:20:50.513941+00:00",
+  "creation_event_id": "1f91f68613891bb02cd4",
+  "event_blob_sha": "958b3284ce39c9e9196989d62c2b48f597e51dcd",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/760900191375e1c7db74/thumbnail.png",
+  "image_sha256": "6727b7f3b9763ef123b7ca6c304218708a398cf7294f57da07298bedc2129b31",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "958b3284ce39c9e9196989d62c2b48f597e51dcd",
+    "text_lines": [
+      "バスケまとめ",
+      "12/14 19:05",
+      "2試合を",
+      "独自予測",
+      "熊本 vs 鹿児島",
+      "東京U vs 福井",
+      "試合前の予測／出場は未確定",
+      "イラスト（AI生成）／イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/760900191375e1c7db74/source.html",
+        "role": "本文・日付・開始時刻・2つの対戦カード・事前予測および出場未確認という留保の根拠。指定blob SHAを生成前後に照合。",
+        "article_url": "https://basuke-matome.jp/article-daily-20261214.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/760900191375e1c7db74/source.txt",
+        "role": "本文内容の照合。本文の根拠は指定された固定HTMLとTXTのみ。",
+        "sha256": "fc176dd7c43616759eda1c3320c3d79870addcc12158c481cbbdb0c2d6bacc71"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した承認済みスタイル参照。黒×ライム、太い和文、インク・ブラシのみを継承。名前・成績は継承していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マックス・ヒサタケ",
+        "selection": "ランダム",
+        "selection_reason": "複数チームを同列に比較する事前予測記事で単独の主役を絞れないため、本文に名前が出る15選手からPython random.SystemRandom().choiceで1名を抽選した。",
+        "selection_pool": [
+          "ジャスティン・マッツ",
+          "グレゴリー・エチェニケ",
+          "LJ・ピーク",
+          "ケビン・ラーセン",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジョーダン・グリン",
+          "ジョーダン・フェイゾン",
+          "マックス・ヒサタケ",
+          "ジェイディエル・コルディリア",
+          "ドゥシャン・リスティッチ",
+          "デヴィン・ウィリアムズ",
+          "ブラウンJr.",
+          "澤邉圭太",
+          "モッチ ラミン",
+          "藤永佳昭"
+        ],
+        "official_source": "東京ユナイテッドバスケットボールクラブ公式：マックス・ヒサタケ選手との契約合意のお知らせ",
+        "official_page_url": "https://tubc.tokyo/news/detail/id=60108",
+        "official_portrait_url": "https://tubc-tokyo.bl.kuroco-img.app/v=1787200279/files/user/images/team/9725_eyecatch.png",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000100",
+        "reference_scope": "外部の公式資料は容姿確認専用。本文の事実や成績を外部から追加していない。公式写真は完成画像に貼り付けず、修正時に容姿の参照としてのみ使用。",
+        "observed_features": "短く密な黒い巻き髪、短い側頭部、丸みのある四角い輪郭、太い眉、目鼻と唇、薄い口ひげと顎ひげ、右腕の幾何学模様のタトゥーを公式肖像と完成画像で比較した。",
+        "portrayal": "架空選手ではなく同選手のドリブル姿のイラスト。実際の試合場面の再現ではない。名前・背番号・成績・出場・活躍の主張を画像に入れていない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1792x1024 or preferably 1792x1008, opaque PNG, at least 1000 pixels wide. This is a new image, not a photograph.\nDesign style: approved basketball-matome ink-and-brush visual direction: deep near-black #151A18 background, vivid lime #CCF43B, warm ivory typography and highly drawn monochrome player, one orange basketball. Strong Japanese heavy Gothic headlines, dry brush textures and a few lime motion strokes; restrained number of elements. Do not reproduce any text, score, player or composition from the earlier Culver style sample.\nSubject: exactly ONE real basketball player, Max Hisatake (マックス・ヒサタケ), illustrated in a dynamic low driving/dribbling pose. His name must NOT appear anywhere in the artwork. His likeness was verified from the official Tokyo United BC portrait at https://tubc.tokyo/news/detail/id=60108 and its image https://tubc-tokyo.bl.kuroco-img.app/v=1787200279/files/user/images/team/9725_eyecatch.png . Use these observed facial features: short dense dark curly hair with a tidy low fade at the sides, gently squared oval face, broad cheekbones, thick gently arched eyebrows, almond eyes, medium broad straight nose, light moustache and very short chin/jaw stubble, clearly defined full lips, tan skin translated into expressive ivory/grey ink tones. Tall muscular athletic build, strong shoulders, geometric dark tattoo pattern on HIS RIGHT arm. Make this visibly a carefully hand-drawn ink illustration, not a photo filter or a generic invented athlete. Plain sleeveless basketball jersey and shorts with ivory/lime accents; no lettering, no number, no logos, no sponsor marks, no team emblems.\nComposition: player occupies the LEFT 42% of frame, seen three-quarter front from head to just below bent knees, leaning into a controlled dribble. Show a single orange ball beneath his right hand at waist/upper-thigh height, palm and five fingers anatomically coherent. Left arm naturally bent outwards for balance. Keep his entire head, hands and the ball fully within safe margins. No extra limbs or duplicate balls. The face must be large and clear enough to recognize the reference traits. Simple dry-brush speed marks behind him. Do not depict a specific actual game, opponent, decisive basket or arena. No audience figures.\nTypography occupies the RIGHT 54%, aligned with ample margins. Exact visible Japanese text only:\nsmall top brand: 「バスケまとめ」\ndate line: 「12/14 19:05」\nlarge lime headline, first line: 「2試合を」\nlarge ivory headline, second line: 「独自予測」\ntwo separate medium-large white matchup lines: 「熊本 vs 鹿児島」 and 「東京U vs 福井」\nsmall but clearly legible footer line: 「試合前の予測／出場は未確定」\nbottom footer: 「イラスト（AI生成）／イメージ」\nKeep the two matchup lines visually balanced and parallel. No score, win/loss figures, player stats, player name or claim that this player will appear. This is pregame editorial analysis only, NOT match results or a promised appearance. Footer labels must be visibly rendered as specified.\nAll content must be legible and correctly spelled; no invented text. Safe margins at least 4% all around, particularly the bottom AI label. Opaque background. Strong small-thumbnail readability, refined balanced editorial composition, not a grid dashboard. Only the requested one finished thumbnail.",
+      "correction": "Use case: identity-preserve / precise-object-edit.\nEdit ONLY the player area of the first image, which is the basketball thumbnail. The second image is an official Tokyo United portrait of Max Hisatake and is ONLY a likeness reference. It must never be pasted or embedded, and none of its logos, lettering, or sponsors may enter the output.\nMake one final corrected thumbnail. Keep the exact same 1672x941 approximately 16:9 canvas, black #151A18 and lime #CCF43B palette, handmade ink illustration, the right-side typography, all existing Japanese wording, date, matchups and footer labels unchanged and legible.\nCorrect the player's cropping: slightly reduce and reposition the whole illustrated player within the LEFT 48% so that the complete hair/head has at least 4% canvas-height clear black margin above it, and the outer right elbow on the left edge has at least 2% canvas-width margin. The hands, fingers and single ball must be fully visible with ample margin. A deliberate crop through lower thighs at the bottom is fine. Do not let his face, arms, hands or the ball overlap the typography.\nImprove the ink-drawn likeness to the CENTER PORTRAIT in the second reference: substantially shorter tight dark curls (not a tall mound of large curls), short tapered sides, slightly softer oval/squared face rather than a rugged square jaw, thick gently curved eyebrows, almond eyes, medium broad nose, full lips, light moustache and sparse short chin/jaw stubble. Preserve an athletic focused expression without exaggerated furrowed brows. His right arm has geometric patterned tattoos. Keep the dynamic low dribbling posture and anatomically correct arms and hands. The ball-contact hand has five natural fingers spread over the ball. The relaxed other hand has a coherent thumb and four fingers, naturally bent.\nThis must remain a visibly hand-drawn ink illustration of real player Max Hisatake, not a photograph or generic invented athlete. Plain blank sportswear without numbers, names or logos. No new text anywhere.\nVisible text to preserve exactly:\nバスケまとめ\n12/14 19:05\n2試合を\n独自予測\n熊本 vs 鹿児島\n東京U vs 福井\n試合前の予測／出場は未確定\nイラスト（AI生成）／イメージ\nReturn one final opaque PNG."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generation_count": 1,
+      "correction_count": 1,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "opaque": true,
+      "generated_source_path": "/Users/genjo/.codex/generated_images/01a271b5-82ef-7d82-8f9e-5c0a0213dc0c/exec-111a922e-6171-4841-98a2-e0b69efb444b.png",
+      "final_sha256": "6727b7f3b9763ef123b7ca6c304218708a398cf7294f57da07298bedc2129b31",
+      "correction_reason": "初稿で頭頂部が上端に接していたため、人物を縮小配置して頭と肘の余白を確保。公式肖像を参照して短い巻き髪と輪郭を修正。",
+      "visual_inspection": {
+        "text_and_numbers": "完成画像上で全8行を読んだ。12/14 19:05、2試合、熊本 vs 鹿児島、東京U vs 福井を固定原稿と照合。得点や選手成績の追加なし。",
+        "source_qualifiers": "独自予測、試合前の予測／出場は未確定、イメージが読める。結果や出場確定、実際の特定場面の再現として表示していない。",
+        "likeness_or_no_named_person": "実在選手マックス・ヒサタケの公式肖像と、完成画像の髪型・輪郭・眉・目鼻・口元・ひげ・右腕の特徴を目視比較。画像内に選手名なし。",
+        "layout": "修正後は頭・両手・ボールがフレーム内。ドリブル側の手指と反対側の曲げた手を目視確認。文字と人物の重なりなし。下端は意図した脚のトリミング。チーム・リーグ・スポンサーロゴなし。写真風ではない。",
+        "ai_label": "下部のイラスト（AI生成）／イメージを目視で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T23:24:45.409109+00:00",
+  "publication_approved": false
+}
