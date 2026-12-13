@@ -1,0 +1,101 @@
+{
+  "id": "a9674ffc23a9668e0cde",
+  "article_path": "article-games-20261212.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261212.html",
+  "source_commit": "",
+  "source_blob_sha": "e207b73d05192e8f10599d71a9fbecb40038debb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "22028914d5abd51e91ee4cc7cb87d5a75a6f34f9b1f49591680b6a945a399f2e",
+  "last_observed_blob_sha": "e207b73d05192e8f10599d71a9fbecb40038debb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T03:21:06.021779+00:00",
+  "creation_event_id": "04f0b14d727fe4d9df1b",
+  "event_blob_sha": "e207b73d05192e8f10599d71a9fbecb40038debb",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a9674ffc23a9668e0cde/thumbnail.png",
+  "image_sha256": "504c3deec0e964d8eadb2a337e2c3ab5415750ea5aa6b99a17a08cec4fc57fb3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e207b73d05192e8f10599d71a9fbecb40038debb",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.12",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/source.html",
+        "role": "固定版の本文根拠。Git blob形式のSHA-1を計算して指定SHAと一致確認。Gitコマンドは不使用。",
+        "article_url": "https://basuke-matome.jp/article-games-20261212.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/source.txt",
+        "role": "固定版の本文根拠。見出し・試合日・当日のEFF・ポジション別TOP3・留保を確認。"
+      },
+      {
+        "url": "https://firebonds.jp/roster/players/detail/id=15897?PlayerID=51000508",
+        "role": "公式プロフィール。人物の同定と容姿参照のみ。記事内容・成績の根拠としては不使用。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120713/files/user/roster/711/2026-27/51000508_01.jpg",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/references/kenny-manigault-official.jpg",
+        "role": "公式プロフィールからリンクされた写真をview_imageで実見。最終画像への写真貼り付けは行わず、容姿の参考に使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで実見した承認済みスタイル参照。黒とライム、太い文字、インクとブラシの画風のみ継承。名前・成績は不使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールを適用。実在選手必須・ランダム選手の表記・ready不実行は今回の本人指示を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケニー・マニゴールト",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLの当日EFF TOP3表に登場する23人を重複除外し、Python secrets.choiceで一様ランダムに1人選出。selection.jsonに候補と抽選結果を記録。再抽選なし。",
+        "selection_reason": "記事は複数試合と複数選手を一覧で扱い、単独の主役を特定できないため。",
+        "official_profile_url": "https://firebonds.jp/roster/players/detail/id=15897?PlayerID=51000508",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026120713/files/user/roster/711/2026-27/51000508_01.jpg",
+        "observed_appearance": "黒いヘッドバンド、頭頂で一部を束ねた顎から首付近までの黒いドレッド、濃い顎ひげと口ひげ、縦長の輪郭、幅のある鼻、目と眉、筋肉質な肩を確認。",
+        "portrayal": "無地のユニフォームを着たドリブル姿のインク画。実際の試合場面の再現ではない。画像内に選手名・個人成績・出場や活躍の文言は入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: illustration-story.\nCreate exactly ONE finished Japanese editorial basketball article thumbnail as a PNG, landscape 16:9, target 1920 x 1080 pixels (at least 1000px wide). This is a brand-new illustration, not a photograph or a photo collage.\n\nVISUAL STYLE: Match the approved style reference inspected in this conversation: near-black #151A18 background, energetic acid-lime #CCF43B dry-brush streaks, off-white oversized bold Japanese typography, strong black ink hatching and scratchy brush illustration, very few elements, extremely readable at thumbnail size. Do NOT copy the reference's player, old date, names, scores or claims.\n\nSUBJECT: Only one REAL player, Kenny Manigault (ケニー・マニゴールト), selected at random from names in the supplied article. His official Fukushima Firebonds/B.LEAGUE 2026-27 portrait was inspected for appearance only: dark brown skin; medium-length black dreadlocks around the sides with a small gathered tuft at the crown, hanging to his jaw/neck; plain black wide headband; prominent full dense black beard and connected moustache; elongated oval face with a strong jaw under the beard, straight broad nose, focused dark eyes, moderately thick eyebrows. Tall lean-muscular build, strong shoulders. Preserve these distinguishing traits in a clearly hand-drawn black/off-white ink likeness, with dark skin conveyed by substantial dark ink areas. Do not turn him into the short-haired player in the style reference. Plain sleeveless dark basketball jersey with off-white edges, entirely unbranded, no number, no lettering.\n\nCOMPOSITION: Editorial action illustration on the RIGHT 45%: three-quarter view, leaning forward into a powerful low dribble, torso angled toward the center, his face clearly visible looking ahead. Basketball orange, immediately under his downward right palm near the lower right, as a prop he controls; left arm bent naturally for balance. Anatomically correct two arms and two hands with natural fingers, no extra limbs or duplicate ball. Knee-up composition with head, arms, fingers, and ball fully inside frame; legs may end at the lower edge intentionally. A few diagonal lime brush strokes behind him emphasize forward motion. Left 55% is clean negative space for typography. No scoreboard, no basket, no opponent, no crowd, no extra person, no decorative badge. This is a generic imagined basketball pose, NOT a recreation of any actual match moment.\n\nEXACT TEXT, verbatim, no additional words or numerals:\nTop left, small off-white: 「バスケまとめ」\nDirectly below it, medium off-white: 「2026.12.12」\nLeft center, VERY LARGE bold off-white, single line: 「試合結果」\nBelow that, VERY LARGE bold lime, single line: 「当日のEFF」\nBelow a rough lime underline, medium off-white: 「ポジション別TOP3」\nBottom left footer, clearly readable off-white, comfortably inset: 「イラスト（AI生成）」\nTo the right of that footer with generous spacing: 「イメージ」\nJapanese corner brackets here delimit text and must NOT be printed. Use exact full-width parentheses in the AI label. All letters must be clean, accurate and legible. Minimum 5% safe margins for all text.\n\nCONTENT CONSTRAINTS: The image headline summarizes only the supplied frozen article titled 12/12 試合結果・当日のEFF. EFF is for that day's games, not season-average or forecast. No individual statistics, no scores, no player's name, no victory/participation/performance claims, no highest-EFF claim about the illustrated player. No fantasy card scores or uncertain numerical claims. No team/league/sponsor logos, no Nike mark on headband, no uniform words or jersey numbers, no official photos, no photorealism, no watermark beyond the required AI-generated illustration label. Finish with crisp type and beautifully varied brush texture, not clutter.\n\nONE REVISION PROMPT:\nEdit the supplied basketball thumbnail. Make ONE targeted layout correction: reduce and reposition ONLY the entire player-and-ball illustration as one coherent unit within the right-hand area, about 13% smaller, so that the top of every dreadlock, both elbows, both hands and the COMPLETE orange basketball are fully within the image with a small comfortable margin. Keep an energetic forward-leaning dribble pose. Only the legs may be intentionally cut at the lower edge. Retain correct two arms, natural five-finger hands and one basketball. Do not crop the head, elbow or ball.\nKeep everything else unchanged: 16:9 landscape dimensions and resolution; near-black background, lime brush strokes, exact placement, sizes, typography and wording of ALL existing text; same real Kenny Manigault facial likeness, full beard and moustache, medium-length dreadlocks and plain black headband; same unbranded black jersey and ink-drawn style. All original text must remain exactly: バスケまとめ / 2026.12.12 / 試合結果 / 当日のEFF / ポジション別TOP3 / イラスト（AI生成） / イメージ. No new text, no name, no statistics, no number, no logos, no sponsor marks. Keep it an illustration rather than a photograph.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "revision_count": 1,
+      "external_api_or_cli_used": false,
+      "final_source": "/Users/genjo/.codex/generated_images/01a26d6e-8329-7d83-8bab-83fcb61498f0/exec-df801a33-1b9d-4711-bc42-5058e42ec33d.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a9674ffc23a9668e0cde/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "504c3deec0e964d8eadb2a337e2c3ab5415750ea5aa6b99a17a08cec4fc57fb3",
+      "visual_qa_notes": {
+        "text_and_numbers": "最終PNGを実見し、7行の文字・日付・TOP3が固定原稿と整合することを確認。個人名・個人成績・試合スコアはなし。",
+        "source_qualifiers": "当日のEFFという限定を維持。今季平均や予想との混同、カード点とアプリ合計点の混同なし。イメージ表記があり、特定の実際の試合場面とは主張しない。",
+        "likeness_or_no_named_person": "公式写真と最終PNGを実見し、ヘッドバンド・ドレッド・ひげ・輪郭・目鼻の特徴を照合。実在選手1人。",
+        "layout": "最終PNGを実見。主見出しと人物の重なりなし。頭・両肘・両手・ボール全体が画面内。自然な2本の腕と手。脚は意図したフレーミング。文字の見切れなし。ロゴ・スポンサー文字なし。",
+        "ai_label": "イラスト（AI生成）とイメージの2表記を最終PNG下部で目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T03:28:25.977342+00:00",
+  "publication_approved": false
+}

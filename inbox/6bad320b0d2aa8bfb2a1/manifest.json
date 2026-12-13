@@ -1,0 +1,91 @@
+{
+  "id": "6bad320b0d2aa8bfb2a1",
+  "article_path": "article-daily-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "90385c801bd326442e1cb939ce51046b95553b84",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "724d3f3c52d9a0ae8cc901b05dd5baabb098a763277643b83336daa5f2c89cfb",
+  "last_observed_blob_sha": "90385c801bd326442e1cb939ce51046b95553b84",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6bad320b0d2aa8bfb2a1/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6bad320b0d2aa8bfb2a1/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T03:21:05.316753+00:00",
+  "creation_event_id": "6e24e0d6027f76cd8e35",
+  "event_blob_sha": "90385c801bd326442e1cb939ce51046b95553b84",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6bad320b0d2aa8bfb2a1/thumbnail.png",
+  "image_sha256": "8e58b8fdb8ccf00787f810fa5ccae95293565561d2f6a8f5c81262c746df09b4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "90385c801bd326442e1cb939ce51046b95553b84",
+    "text_lines": [
+      "バスケまとめ",
+      "三遠 vs 群馬",
+      "第2戦を予測",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6bad320b0d2aa8bfb2a1/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261213.html",
+        "usage": "本文内容の根拠。タイトル、試合前予測 / 独自分析の表示、13日の第2戦、および予測の留保を確認。ライブ記事・関連記事の内容は使用していない。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6bad320b0d2aa8bfb2a1/source.txt",
+        "usage": "本文内容の根拠。両チームの比較と第2戦の見どころの予測であり、確定結果ではない。個人の出場・成績・活躍はサムネに記載しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒 #151A18、ライム #CCF43B、太い日本語見出し、インク・ブラシの表現のみ参照。選手・成績は引き継いでいない。白地の A-faison-ivory-v3.png は指定場所に存在せず、使用していない。"
+      },
+      {
+        "type": "official_person_appearance_only",
+        "title": "三遠ネオフェニックス公式 テレンス・デイビス プロフィール",
+        "url": "https://www.neophoenix.jp/team/players/detail/id=25286?PlayerID=51000654",
+        "image_url": "https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_7.jpg",
+        "usage": "公式プロフィール写真を取得してview_imageで実見。容姿の確認のみ。外部ページの成績・日程は本文根拠にせず、写真やロゴを成果画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "テレンス・デイビス",
+        "selection": "ランダム",
+        "selection_method": "チーム比較・試合前予測の記事で、単独の主役を絞れないため、本文に登場する6選手から Python random.SystemRandom().choice により等確率で1人を無作為抽出。引き直しなし。",
+        "candidates": [
+          "スタンリー・ジョンソン",
+          "津屋一球",
+          "テレンス・デイビス",
+          "兪龍海",
+          "ワース・スミス",
+          "湧川颯斗"
+        ],
+        "reference_source": "三遠ネオフェニックス公式プロフィール写真",
+        "reference_url": "https://www.neophoenix.jp/team/players/detail/id=25286?PlayerID=51000654",
+        "reference_image_url": "https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_7.jpg",
+        "observed_features": "短い黒髪、幅広の黒いヘッドバンド、厚めの眉、横に広い鼻、厚い唇、顎と輪郭に沿う短いひげ、筋肉質の肩。修正版と公式写真を目視照合。",
+        "depiction": "ロゴ・背番号・文字のないユニフォームで低いドリブルをするインク画。実際の試合場面の再現ではない。本人の名前、成績、出場、活躍の文言は画像に入れていない。原稿で負傷離脱中とされている点を踏まえ、試合出場の断定を避け、イメージの注記を表示。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9 canvas, 2048x1152 pixels, opaque PNG. This is a completely new illustration, not a photograph or a reconstruction of an actual game.\n\nArticle meaning, using the supplied fixed manuscript only: San-en versus Gunma, a PRE-GAME PREDICTION of their second game. No result or individual performance is being asserted. Exact headline is 三遠 vs 群馬 / 第2戦を予測. Do not put a final score, a win prediction stated as fact, player names, player statistics, dates, jersey numbers, or participation claims anywhere.\n\nArt direction: match the approved black-and-lime basketball thumbnail seen in context: very dark green-black #151A18 background, electric lime #CCF43B, warm ivory typography, energetic hand-drawn ink and rough dry-brush marks, strong editorial composition, few elements, excellent small-thumbnail legibility. A couple of broad diagonal lime brush strokes behind the player, restrained ink flecks, lots of clean dark space behind the headline. No logos, league marks, sponsors, brands, watermarks, photorealism or pasted photography.\n\nReal person subject: TERENCE DAVIS / テレンス・デイビス, randomly selected from the six players named in the article, as a basketball illustration only. Use the official San-en profile portrait just inspected in the conversation as appearance reference only (https://neophoenix.bl.kuroco-img.app/v=1789109510/files/user/2026-27/player/phx2627_HP_profile_player_7.jpg). Preserve his actual facial characteristics: closely cropped black textured hair above a wide plain black headband, broad rounded-square face and powerful jaw, thick fairly straight brows, almond-shaped dark eyes, broad nose, full lips, short neat mustache and close dark beard along the jaw and chin. Muscular shoulders and athletic strong build. He is wearing a completely plain unbranded dark basketball uniform with restrained ivory highlights, no letters, no numbers, no badges. Render the face clearly and recognizably in expressive black/ivory ink with sculpted gray hatching, not a generic player, not the player from the approved style sample.\n\nComposition: text occupies the left approximately 57%; Terence Davis occupies the right approximately 43%, shown in a dynamic low driving/dribbling basketball pose from head to knees, leaning forward with face visible in three-quarter view looking toward the play. One orange basketball is under his near hand in a controlled low dribble. Two natural arms and anatomically plausible hands, proper fingers, no duplicated or fused limbs. Keep his face, headband, and the ball wholly inside the frame with breathing room. His lower legs may extend beyond the bottom as a deliberate sports editorial crop, but don't clip his face, hands or ball. This is a generic imagined basketball movement unrelated to any specific fixture or player availability; do not depict an arena, opponent or event.\n\nTypography: bold condensed Japanese Gothic plus rough brush texture for the main emphasis, tidy baseline and generous spacing. Top-left small masthead exactly \"バスケまとめ\". Main left text first line exactly \"三遠 vs 群馬\" in large ivory. Under it a much larger lime headline exactly \"第2戦を予測\", which may be broken after \"第2戦を\" if needed but must read naturally and remain fully legible. No other headline or slogan. Bottom-left in a clear readable ivory caption, verbatim \"イラスト（AI生成）\". Beside it, with ample spacing, verbatim \"イメージ\". Keep these captions crisp and large enough to read, with full-width Japanese parentheses around AI生成. All text and captions safely inset by at least 60 pixels. Only these exact five text strings appear; no player name or other text.\nFinal quality: polished punchy hand-drawn sports editorial illustration, clearly synthetic illustration, clean visual hierarchy, strong face likeness to the official reference, no visual claims of an actual game.\n\nONE CORRECTION\nEdit the FIRST image (the generated black-and-lime Japanese basketball thumbnail). The SECOND image is the official San-en portrait of Terence Davis, solely a facial/hairstyle reference, never a photo insert. Keep the original thumbnail's hand-drawn black/ivory ink medium, black #151A18 and lime #CCF43B palette, bold Japanese type, main layout and wording, unbranded uniform, dynamic dribble pose, one real player only, and both AI/imagined-image labels.\n\nMake ONLY these final corrections:\n1. Match Terence Davis's actual hair and face more closely to reference image 2: his hair is closely cropped, low black waves/curls just above a broad plain black headband, NOT a tall textured curly top. Match the reference's broad rounded-square face, strong jaw, broad nose, full lips, straight thick brows and short close-cropped beard/mustache. Preserve an expressive recognizable ink illustration, not photorealism. Do not copy the reference's shirt, logos, background or photography.\n2. Reframe the player/ball drawing slightly smaller and higher, keeping the headline and captions in place, so the entire orange basketball, both hands, and entire hair are inside the canvas with at least 30 pixels of clear margin. Keep two natural arms and anatomically correct hands. The portrait remains on the right. Maintain 16:9 landscape and at least 1600 pixels width.\n3. Ensure the matchup text reads exactly \"三遠 vs 群馬\" with lowercase vs. All other text stays exactly: \"バスケまとめ\", \"第2戦を予測\", \"イラスト（AI生成）\", \"イメージ\". No extra words, names, numerals, score, jersey numbers, logos, sponsor text or brands. This is only a pre-game prediction thumbnail and generic illustration, never a documented moment or statement of the selected player's participation.\n\nCorrection image inputs:\n1. Edit target: /Users/genjo/.codex/generated_images/01a26d6b-1f5e-7160-ba28-e440f247cc63/exec-4bfd5218-f424-4ba5-a858-0c3cd9bef940.png\n2. Official appearance reference only: /private/tmp/basuke-6bad320b-terence-reference.jpg",
+    "generator": "OpenAI built-in image_gen__imagegen. Initial generation plus exactly one correction. No API or CLI generation. Final output visually reviewed: /Users/genjo/.codex/generated_images/01a26d6b-1f5e-7160-ba28-e440f247cc63/exec-78156853-9968-41f6-9599-2dd1d21f6492.png",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T03:24:48.719099+00:00",
+  "publication_approved": false
+}
