@@ -36,9 +36,16 @@
    "content_as_of": "2026-12-13 14:40 JST"
   },
   "2026-12-13": {
-   "state": "ok",
+   "state": "fetch_failed",
+   "failing_since": "2026-12-13 17:47 JST",
    "last_checked_at": "2026-12-13 17:42 JST",
-   "content_as_of": "2026-12-13 17:42 JST"
+   "content_as_of": "2026-12-13 17:42 JST",
+   "error": {
+    "category": "http",
+    "type": "HTTPError",
+    "http_status": 503,
+    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507458"
+   }
   }
  }
 }
