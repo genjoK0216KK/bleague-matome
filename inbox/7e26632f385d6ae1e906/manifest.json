@@ -1,0 +1,110 @@
+{
+  "id": "7e26632f385d6ae1e906",
+  "article_path": "article-games-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "60109e885d2fe2f19bc5994f0b51dae7acfb9d63",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4fc59e5160215750718c36383e2ae159fdf25994a0febf6e06d8863b0987c010",
+  "last_observed_blob_sha": "60109e885d2fe2f19bc5994f0b51dae7acfb9d63",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e26632f385d6ae1e906/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e26632f385d6ae1e906/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T04:43:08.428365+00:00",
+  "creation_event_id": "7cd14b04a247b2134987",
+  "event_blob_sha": "60109e885d2fe2f19bc5994f0b51dae7acfb9d63",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7e26632f385d6ae1e906/thumbnail.png",
+  "image_sha256": "1d4fbdd6d1c3bc78b74f7224ee94dd9cd9112869dfe5e1fc918f6283a6f30610",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "60109e885d2fe2f19bc5994f0b51dae7acfb9d63",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.13",
+      "試合結果",
+      "公式記録の",
+      "確定待ち",
+      "13:32 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e26632f385d6ae1e906/source.html",
+        "original_url": "https://basuke-matome.jp/article-games-20261213.html",
+        "supports": "記事タイトル、試合日、2026-12-13 13:32 JST時点の試合前／開始・公式記録未確定という状態、本文掲載選手の候補一覧。原稿のblob SHAを一致確認。公開記事は本文根拠に使用していない。"
+      },
+      {
+        "type": "fixed_manuscript_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e26632f385d6ae1e906/source.txt",
+        "supports": "公式記録の確定待ちという留保を照合。今季平均と当日実績は別集計であり、出場確定を示さないことを確認。画像には選手名・成績・出場・勝敗の断定を入れていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "supports": "黒×ライム、太い日本語見出し、手描きインクとブラシ。view_imageで確認。選手名・日付・成績は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ドウェイン・エバンス",
+        "selection": "ランダム",
+        "selection_reason": "複数選手を同じ形式で掲載する日別記事で、本文の主役を一人に絞れないため。",
+        "selection_method": "source.htmlのstrong要素から抽出した本文掲載20選手を候補にPython secrets.choiceで1人抽選。抽選結果をそのまま採用。",
+        "candidate_pool": [
+          "デジョン・ジャロウ",
+          "マーク・スミス",
+          "ドウェイン・エバンス",
+          "ニック・ケイ",
+          "コフィ・コーバーン",
+          "岡田 侑大",
+          "ジャレット・カルバー",
+          "ラウリー・アルキンズ",
+          "アンジェロ・カロイアロ",
+          "チャールズ・ジャクソン",
+          "レイナルド・ガルシア",
+          "トレイ・ボイド",
+          "ジョーダン・ハミルトン",
+          "ユージーン・フェルプス",
+          "キーガン・レコード",
+          "アンソニー・クレモンズ",
+          "保岡 龍斗",
+          "ジェイデン・ガードナー",
+          "ブレイク・プレストン",
+          "ジョシュ・スコット"
+        ],
+        "source_name": "広島ドラゴンフライズ公式・選手プロフィール",
+        "source_url": "https://hiroshimadragonflies.com/team/players/detail/id=17251?PlayerID=33097&Year=1448",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026121313/files/user/roster/721/2026-27/33097_01.jpg",
+        "reference_scope": "公式写真は容姿の確認にのみ使用。完成画像に写真・チームロゴ・リーグロゴ・スポンサー文字は使用していない。",
+        "visually_observed_features": "大きく丸い黒いアフロ、黒いヘッドバンド、口ひげと顎・輪郭を覆う黒いひげ、幅のある鼻、濃い眉と目、筋肉質な肩と腕。",
+        "illustration": "本人の容姿を基にした低いドリブルのプレー姿。実際の試合場面の再現ではなくイメージ。画像に本人名・背番号・成績・出場や活躍の記載なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate ONE finished Japanese editorial basketball article thumbnail, landscape 16:9, requested size 1536 x 864 pixels or larger, PNG. This is a new illustration.\nArt direction: follow the approved black-and-lime basketball thumbnail shown earlier: background #151A18, acid lime #CCF43B, warm ivory lettering and hand-drawn black/ivory ink illustration, expressive dry-brush texture, sparse elements, bold Japanese gothic typography. Small orange basketball accent. Do not copy the reference's player, player name, score, date, or other text.\n\nSubject: one real basketball player, Dwayne Evans II (ドウェイン・エバンス), based on the official Hiroshima Dragonflies portrait just inspected. Accurate identifying features: very full medium-long rounded natural black afro, black headband partly visible across forehead, medium-dark brown skin, thick full short black beard and mustache, broad nose, dark focused eyes, strong cheekbones, broad athletic shoulders and muscular build. The face and hair silhouette must clearly resemble the official portrait. Render entirely as expressive hand-drawn ink and brush illustration, not a photo, not a pasted photo. He wears an entirely plain ivory/dark basketball jersey and shorts, with NO numbers, NO names, NO sponsors, NO logos. A black right-arm compression sleeve may be included.\n\nComposition: left 58% is a carefully spaced clean typography area. Right 42% shows Evans in a dynamic forward-driving basketball pose, three-quarter front view, shoulders turned, torso leaning forward, bent knees, a low dribble in his right hand. Ball and visible hands fully inside frame with anatomically coherent fingers. Keep face large and unobstructed. His legs may naturally continue beyond the bottom frame but do not cut face, hair, hands or ball. Sweeping lime brush arc behind him conveys motion. This is a generic conceptual illustration, NOT a depiction of an actual game or recorded play. No other people, no crowd, no hoop needed.\n\nArticle basis: fixed manuscript title is '12/13 試合結果（公式記録の確定待ち）'. At 2026-12-13 13:32 JST all official game results are unconfirmed or games are yet to start. It is essential to show the pending qualifier prominently; do not suggest any completed score, appearance, achievement or player performance. The player was randomly selected from names in the article and is only illustrative. No player name anywhere.\n\nRender ONLY the following exact Japanese text, each once:\nTop left small brand: 「バスケまとめ」\nBelow brand small date: 「2026.12.13」\nLeft main heading in very bold ivory: 「試合結果」\nBelow in prominent lime, two lines: 「公式記録の」 and 「確定待ち」\nBelow the qualifier in smaller ivory: 「13:32 JST時点」\nBottom left, clearly legible at least 24px with safe margin: 「イラスト（AI生成）｜イメージ」\n\nMake '試合結果' and '確定待ち' immediately readable at thumbnail size. Keep all text inside 5% safe margins and separated from the player. No league logo, no team logo, no sponsor text, no official photograph, no other words or numerals. No specific score, stat, player name, result, win/loss, or assertion of participation. Polished graphic illustration matching the approved ink-and-lime style.\n\nREVISION PROMPT (one revision only)\nEdit the supplied basketball thumbnail with ONE targeted layout correction: the top of the afro and bottom of the basketball are cropped. Scale the entire player-and-ball illustration down uniformly to about 85% of its current size and position it in the right half so the COMPLETE afro silhouette, both hands and COMPLETE orange basketball are visible with at least 35 pixels clear margin from every canvas edge. The lower shorts/legs may still extend off the bottom naturally. Keep the face large enough and preserve its likeness to Dwayne Evans II: full rounded afro, black headband, broad nose, full short beard and mustache. Preserve all anatomy, the same dynamic low dribble, plain unbranded uniform, face identity, ink/brush style, black-lime palette and the same 16:9 canvas dimensions.\n\nKeep ALL existing typography exactly unchanged in wording, position, color, hierarchy and size:\nバスケまとめ\n2026.12.13\n試合結果\n公式記録の\n確定待ち\n13:32 JST時点\nイラスト（AI生成）｜イメージ\n\nDo not add any text, player name, statistics, jersey number, logo, sponsor or new object. Preserve the original artwork except for the uniform scale and placement correction to the player-and-ball group and necessary cleanup of its old area. Fully hand-drawn illustration, never photographic. One final image.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初稿の髪の上端とボール下端の見切れを解消するため、人物とボールを縮小・再配置。",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e26632f385d6ae1e906/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1d4fbdd6d1c3bc78b74f7224ee94dd9cd9112869dfe5e1fc918f6283a6f30610",
+      "qa_method": "生成結果と保存した画像を目視。文字・日付・時刻を固定原稿と照合。公式プロフィール写真をview_imageで確認し、顔・髪型・ひげの特徴を完成イラストと比較。最終画像で髪、両手、ボールの全体が収まり、手指の形に明らかな破綻がなく、本文の未確定状態とAI注記が読めることを確認。",
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T04:46:07.340630+00:00",
+  "publication_approved": false
+}

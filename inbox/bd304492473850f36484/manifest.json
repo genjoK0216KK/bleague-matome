@@ -1,0 +1,80 @@
+{
+  "id": "bd304492473850f36484",
+  "article_path": "article-results-one-next-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "a125eea6829f0432ca5604bffa93f3ee220a640f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4fc59e5160215750718c36383e2ae159fdf25994a0febf6e06d8863b0987c010",
+  "last_observed_blob_sha": "a125eea6829f0432ca5604bffa93f3ee220a640f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bd304492473850f36484/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bd304492473850f36484/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T04:43:08.956645+00:00",
+  "creation_event_id": "5141bec1bb7f32d8a2c9",
+  "event_blob_sha": "a125eea6829f0432ca5604bffa93f3ee220a640f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bd304492473850f36484/thumbnail.png",
+  "image_sha256": "9faf9353ef83437c08b0768bbe16762f2c61a023b927b26650070ee5f2933cff",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a125eea6829f0432ca5604bffa93f3ee220a640f",
+    "text_lines": [
+      "バスケまとめ",
+      "12/13",
+      "試合結果",
+      "公式記録の確定待ち",
+      "2026.12.13 13:32 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bd304492473850f36484/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261213.html",
+        "use": "記事内容の根拠。表題・試合日・2026-12-13 13:32 JST時点という留保・公式記録の確定待ちを確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bd304492473850f36484/source.txt",
+        "use": "固定HTMLと照合。本文中の20選手をランダム選出の母集団とした。当日の成績・出場・活躍は画像で主張しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認済み。黒・ライム、太字の日本語、手描きインクとブラシの表現のみ参照。選手名・日付・成績は転用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://broncos20.jp/news/detail/id=60144",
+        "image_url": "https://broncos20.bl.kuroco-img.app/v=1785240431/files/user/202607282107_1.png",
+        "use": "ジョーダン・ハミルトンの容姿のみ参照。公式画像をダウンロードしてview_imageで目視。写真・ロゴ・衣装の文字は成果画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョーダン・ハミルトン",
+        "selection": "ランダム",
+        "selection_method": "source.htmlの選手表に記載された20名から、random.Random(int('bd304492473850f36484',16)).choice(names)で1名を選出。",
+        "selection_reason": "全体の試合結果と複数選手の今季平均を扱う記事で、特定の1選手が主役ではないため。",
+        "official_source": "https://broncos20.jp/news/detail/id=60144",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=33038",
+        "reference_image": "https://broncos20.bl.kuroco-img.app/v=1785240431/files/user/202607282107_1.png",
+        "observed_appearance": "非常に短い黒髪、広い額、濃い眉、はっきりした目鼻、頬からあごへつながる濃いひげと口ひげ、肩幅のある体格。生成後も公式画像と顔の特徴を目視で照合。",
+        "depiction": "無地のユニフォームで前方へ踏み込むドリブルのイメージ。実際の試合場面の再現ではない。画像に選手名・背番号・成績・出場・活躍の文言は入れない。"
+      }
+    ],
+    "prompt": "Create ONE finished Japanese basketball editorial thumbnail, landscape approximately 16:9, ideally 1920x1080 and at least 1000 pixels wide. This is a new illustration, not a photo edit.\nUse case: editorial illustration with bold Japanese typography.\nVisual reference: match the approved black-and-lime hand-inked basketball poster visible earlier: charcoal #151A18, acid lime #CCF43B, off-white, restrained orange basketball; expressive brush strokes and screenprint texture; few strong elements. Do not carry over its player, scores, names, or dates.\nSubject: exactly one real professional basketball player, JORDAN HAMILTON (ジョーダン・ハミルトン), depicted as a recognizable hand-drawn ink illustration. Use the official Saitama Broncos portrait inspected in this conversation ONLY as an appearance reference. He has very short close-cropped black hair, subtly receding temples, broad forehead, thick eyebrows, large dark eyes, broad nose, strong cheekbones, and a dense full black beard connected to the mustache, slightly tapered toward the chin. Tall, powerful broad-shouldered athletic build. Preserve those facial traits. Do NOT use a generic invented player. Do NOT copy or paste the photo.\nComposition: left 55% is clean bold typography with ample negative space. Right 45% shows Hamilton in a dynamic forward-driving low dribble, three-quarter view, face clearly visible and focused, torso leaning diagonally, knees bent, with one basketball under his dribbling hand near hip-to-thigh level. Show both arms with correct hands and clear separate anatomy. Crop below the upper shins if needed, never crop head or hands or ball. His plain off-white basketball jersey and shorts have no names, no numbers, no team/league/sponsor logos. Background uses 2 or 3 energetic lime brush streaks that support his motion, no arena signage, no scoreboard, no other people. This is a generic imagined basketball action, not a recreation of any actual game.\nTypography: heavy crisp Japanese gothic, strong hierarchy, all text inside generous safe margins. Render ONLY these exact text strings, verbatim:\nTop left small brand: 「バスケまとめ」\nLarge date: 「12/13」\nMain headline, very large: 「試合結果」\nImportant prominent lime banner below the headline: 「公式記録の確定待ち」\nSmaller information below the banner: 「2026.12.13 13:32 JST時点」\nBottom left legible label: 「イラスト（AI生成）」\nBeside it, legible label: 「イメージ」\nArticle meaning: at the fixed source's 2026-12-13 13:32 JST snapshot, games were pregame or official records unconfirmed, and all daily final statistics were pending. The image must retain the pending qualifier clearly. The illustrated player was randomly selected from the names in the article and is NOT being credited with today's appearance, points, ranking, or achievement.\nConstraints: illustration only, not photorealistic; no logos, no official photo pixels, no watermark, no player name anywhere in image, no scores, no rankings, no claimed individual performance, no fake results, no extra text. Clean readable Japanese. Natural hands, correct joints. One finished image only.",
+    "generator": "内蔵 image_gen.imagegen。生成1回、修正0回。PNG 1672×941（約16:9）。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T04:48:39.120728+00:00",
+  "publication_approved": false
+}
