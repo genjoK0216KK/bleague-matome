@@ -1,0 +1,97 @@
+{
+  "id": "6a9da6e67de20700936e",
+  "article_path": "article-daily-20261013-2.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261013-2.html",
+  "source_commit": "",
+  "source_blob_sha": "afda6e439f240fc6f05b8b86566ebb3522c296f5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "32f669a65c949afec91c2ba357c41f19ba439a6aabbd39a0fbab5bf8e27ea1df",
+  "last_observed_blob_sha": "afda6e439f240fc6f05b8b86566ebb3522c296f5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a9da6e67de20700936e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a9da6e67de20700936e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T17:47:58.425547+00:00",
+  "creation_event_id": "3a769986907efec66e45",
+  "event_blob_sha": "afda6e439f240fc6f05b8b86566ebb3522c296f5",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6a9da6e67de20700936e/thumbnail.png",
+  "image_sha256": "1efca8a88bc3a12cde08fdf17f8225ab383b37390d19908fdb5c05dff6ac1775",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "afda6e439f240fc6f05b8b86566ebb3522c296f5",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.12",
+      "負傷情報",
+      "さいたまブロンコス",
+      "古牧昌也",
+      "全治6週間",
+      "出場可否は経過を見て判断",
+      "横浜BC マクガスティはIL入り",
+      "全治2〜3カ月程度",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a9da6e67de20700936e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261013-2.html",
+        "usage": "記事の内容・日付・氏名・全治期間・留保の根拠。原稿のリンク先や関連記事の内容は採用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a9da6e67de20700936e/source.txt",
+        "usage": "HTML本文と照合。古牧昌也は全治6週間、出場可否は経過で判断。マクガスティはIL入り、全治2〜3カ月程度。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認し、黒×ライム・太い日本語文字・手描きインクの表現を参照。氏名・日付・成績・人物は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "古牧昌也",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトル先頭、リード冒頭、最初の詳細見出しで扱われる中心人物として選定。ランダム選定ではない。",
+        "reference_source": "さいたまブロンコス公式・古牧昌也選手プロフィール",
+        "reference_url": "https://broncos20.jp/team/players/detail/id=60242",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121113/files/user/roster/744/2026-27/12500_01.jpg",
+        "inspected_local_reference": "/tmp/basuke-thumb-6a9da6e67de20700936e/komaki-official.jpg",
+        "visually_checked_features": "中央近くで分けた黒髪の長い前髪、ひげのない顔、楕円の輪郭とやや広い顎、眉と細めの目、鼻筋と口元を公式写真で確認。生成したインク画でも特徴を確認。",
+        "use_limit": "公式写真は容姿確認のみ。写真の貼り付け・チームロゴ・リーグロゴ・スポンサー表記なし。動きのあるドリブルは一般的なプレーのイメージで、実際の負傷場面や特定試合の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: single Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 pixels or larger, PNG.\nCreate one finished thumbnail. Use the two images already inspected in this conversation solely as references: the black/lime Culver thumbnail is the STYLE reference; the official front-facing portrait of Masaya Komaki is the IDENTITY reference. This is a new composition, not a photo collage. Do not copy any text, date, scores, player, pose or logo from the style reference. Do not paste the official photograph into the output.\n\nSubject: exactly one real basketball player, 古牧昌也 (Masaya Komaki). Match his visible official portrait: straight black hair parted near the center with long curved curtain fringe to eyebrow/temple level, short neat sides; clean shaven; oval face with a somewhat broad jaw and rounded chin, straight dark eyebrows, narrow almond eyes, straight nose, small closed lips. Adult Japanese athletic man. Maintain recognizable facial features in hand-drawn ink illustration.\nPose: dynamic low forward driving dribble, torso angled slightly, face seen nearly front-on looking toward the play. Place him on the right third to right two-fifths. A single orange basketball is being controlled by his right hand near waist level; clearly depict the hand contacting its top surface. Other arm naturally bent for balance. Show coherent shoulders, elbows, wrists and natural five-finger hands. Head, hands and ball fully inside canvas. Crop only lower legs below the knees if needed. Plain dark sleeveless basketball jersey with off-white trim; no branding, lettering, numbers, sponsor marks or emblems. No other athletes.\nThis action is a generic editorial illustration, not a reconstruction of a real match or injury incident. No injury expression, no bandages, no scoreboards, no stadium signage.\n\nArt direction: bold expressive hand-drawn black and ivory ink with dry brush hatching, few elements, powerful newspaper sports illustration. Flat near-black #151A18 background, lime #CCF43B rough diagonal brush marks only behind player, off-white #F5F4EB type and figure highlights, orange ball. Non-photorealistic, visibly drawn. Sober sports-news mood, not a victory celebration. No red alerts, no cartoon mascots.\nComposition: left 58 percent is a clean text column. Right figure separated from all text. Large bold condensed Japanese gothic typography, clean accurate glyphs, strongest emphasis on the number 6. Comfortable 55px safe margin all around; footer remains unobstructed. Use scale hierarchy to avoid crowding: modest masthead/date at top, team name small, player name large, injury duration very large, qualifier small but readable; a separated lower information band for the second club. A restrained thin lime rule separates main report from secondary report.\nText (verbatim, these strings only; preserve the exact Japanese wording, numerals, punctuation and qualifiers):\n1. Small top-left masthead: \"バスケまとめ\"\n2. Small top-right or next to masthead: \"2026.10.12\"\n3. Small section label: \"負傷情報\"\n4. Small team line above the main name: \"さいたまブロンコス\"\n5. Large headline: \"古牧昌也\"\n6. Dominant headline: \"全治6週間\"\n7. Small readable qualifier directly underneath: \"出場可否は経過を見て判断\"\n8. Secondary lower line: \"横浜BC マクガスティはIL入り\"\n9. Secondary lower duration: \"全治2〜3カ月程度\"\n10. Bottom footer label, fully visible and clearly readable: \"イラスト（AI生成）｜イメージ\"\n\nEditorial facts are supplied only by the fixed source.html and source.txt for article-daily-20261013-2.html: title and opening focus first on Komaki's reported six-week recovery, while the second featured player McGusty is described as being on IL with an approximate two-to-three-month recovery. Komaki's future appearances depend on his recovery. Do not imply Komaki is on IL, do not promise a return date, do not turn an estimated recovery into a definite absence period. The date is the article's date. Do not include any performance statistics, game score, other names, URLs, extra logos or watermarks. The only AI note is the required footer above.",
+    "generator": {
+      "mode": "built-in",
+      "tool": "image_gen.imagegen",
+      "attempts": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a27094-3449-7b61-b954-67cf746a20f9/exec-a2278031-507a-437b-81f0-1d494e04905a.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a9da6e67de20700936e/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "1efca8a88bc3a12cde08fdf17f8225ab383b37390d19908fdb5c05dff6ac1775",
+      "inspected": "生成結果を実際に表示して文字・数値・留保・容姿・手・ボール・余白・AI表記を目視。保存後に同一バイト列であることとPNG形式・寸法・原稿SHA一致を確認。",
+      "qa_observations": {
+        "text_and_numbers": "古牧昌也、全治6週間、横浜BC、マクガスティ、IL入り、全治2〜3カ月程度、2026.10.12の文字と数値を確認。",
+        "source_qualifiers": "古牧の『出場可否は経過を見て判断』、マクガスティの『程度』を保持。古牧のIL入りや復帰日を断定していない。",
+        "likeness_or_no_named_person": "公式写真と照合して古牧昌也の髪型・輪郭・目鼻・ひげなしを確認。描画人物は1人のみ。",
+        "layout": "約16:9。文字、頭部、両手、ボールは判読・確認可能で、文字との重なりなし。自然な腕・手のつながり、意図的な下半身のトリミングを確認。",
+        "ai_label": "下部に『イラスト（AI生成）｜イメージ』を確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T18:07:30.936308+00:00",
+  "publication_approved": false
+}

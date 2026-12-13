@@ -1,0 +1,94 @@
+{
+  "id": "fae47ea8fc2e25bb0e98",
+  "article_path": "article-daily-20261013-3.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261013-3.html",
+  "source_commit": "",
+  "source_blob_sha": "387d3d788b7cb280380c4513ae3f7548c2fe5012",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "99985961e0c14aacef96badefd8e8b720754571fc7c1bf8d0a33207511f808ce",
+  "last_observed_blob_sha": "387d3d788b7cb280380c4513ae3f7548c2fe5012",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T17:47:58.933804+00:00",
+  "creation_event_id": "b3470ccb402b9a6f0c4c",
+  "event_blob_sha": "387d3d788b7cb280380c4513ae3f7548c2fe5012",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fae47ea8fc2e25bb0e98/thumbnail.png",
+  "image_sha256": "25adc50e429f95c5f2fcb17167f49a4a391423697da92b9ce4053f6f1e34a6d5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "387d3d788b7cb280380c4513ae3f7548c2fe5012",
+    "text_lines": [
+      "バスケまとめ",
+      "3x3.EXE PREMIER 2026",
+      "男女ともに",
+      "初優勝",
+      "男子 SHIBUYA SCELFIDA.EXE",
+      "女子 SHINJUKU GIVERS.EXE",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261013-3.html",
+        "usage": "記事本文の根拠。見出し・導入・男女各節・表にある両チームの初優勝のみを画像の情報として使用。外部ページの成績・数値を追加しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/source.txt",
+        "usage": "固定HTMLと同じ記事内容の文章版。人物のランダム選択候補と文字内容の照合。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒・ライム・太字・手描きインクのスタイルだけを参照。選手名・日付・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "イベ・エスター・チカムソ",
+        "official_name": "Ibeh Esther Chikamso",
+        "selection": "ランダム",
+        "selection_method": "本文で男女が同等に扱われているため、本文に登場する2名から secrets.choice で1名をランダム選択",
+        "candidates": [
+          "クリスタプス・グルディティス",
+          "イベ・エスター・チカムソ"
+        ],
+        "references": [
+          {
+            "publisher": "新宿GIVERS 公式サイト",
+            "page_url": "https://shinjuku-givers.com/members/",
+            "image_url": "https://shinjuku-givers.com/img/hesther.webp",
+            "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/references/ibeh-esther-official.webp",
+            "visually_reviewed": true
+          },
+          {
+            "publisher": "3x3.EXE PREMIER 公式",
+            "page_url": "https://3x3exe.com/premier/teams/player-detail/?n=16260&t=922",
+            "image_url": "https://3x3exe-photo.sakura.ne.jp/3x3EXE_MANAGER/storage/app/public/images/avatar/oXL9PtsraWoJCtkNFISYerjEgwibBn5R6uHu89Zy.webp",
+            "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fae47ea8fc2e25bb0e98/references/ibeh-esther-league.webp",
+            "visually_reviewed": true
+          }
+        ],
+        "observed_features": "額を出した黒い編み込みと首元へ下りる束、縦長の輪郭、高い頬、目鼻と唇、ひげなし、力強い肩の体格を参照。",
+        "depiction": "本人の容姿を参照したインク調のドライブ姿。実際の試合場面の再現ではない。写真の貼り付けなし。選手名・背番号・個人成績・MVP・出場・活躍の文字なし。チームとリーグのロゴ、スポンサー文字なし。",
+        "reference_scope": "公式資料は人物の本人確認と容姿のみ。記事の内容・結果の根拠は固定source.htmlとsource.txtのみ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, wide 16:9 landscape, 2048 x 1152 pixels, PNG, opaque background. This is an original illustration, not a recreation of any actual game moment.\n\nArt direction: match the approved black-and-lime basketball thumbnail style seen in context: near-black #151A18 ground, electric lime #CCF43B, warm ivory type, bold expressive hand-drawn ink and dry-brush marks, limited palette and few elements. Premium, vigorous editorial sports print, graphic ink illustration, absolutely not photorealistic.\n\nSubject: exactly one real athlete, Ibeh Esther Chikamso (イベ・エスター・チカムソ), chosen at random from the two people named in the article. Her official photographs have been visually reviewed at https://shinjuku-givers.com/members/ (https://shinjuku-givers.com/img/hesther.webp) and https://3x3exe.com/premier/teams/player-detail/?n=16260&t=922. Preserve her observed likeness: adult female basketball player, dark brown skin, long oval face with prominent forehead and high cheekbones, dark almond-shaped eyes, gently arched brows, broad rounded nose, full lips, no facial hair, tightly braided/cornrow black hair swept away from forehead with several substantial short braids ending behind neck/shoulders, tall strong athletic build and powerful shoulders. Render these specific features through expressive black ink linework and warm ivory highlights over dark brown shadow planes. Do not invent another player. The original photos are only appearance references, never paste or composite a photo. Plain unbranded ivory-and-dark sleeveless basketball kit, no sponsor text, no badges, no numbers, no team or league logo.\n\nComposition: left 57 percent clean typography area; right 43 percent a dynamic 3/4 waist-to-knee view of this athlete driving diagonally forward, torso leaning into the move, knees bent, ball held firmly near waist in BOTH hands as she gathers for a drive. Face clearly visible, alert focused expression. Two natural arms and two anatomically correct hands touching the one orange basketball, no extra limbs or fingers. Keep face, hair, elbows, hands and the whole ball inside frame. Lower thighs may intentionally exit at bottom. A broad diagonal lime brushstroke behind her suggests momentum. No other people, no trophy, no scoreboard, no recognizable venue, no hoop needed.\n\nTypography must be exactly as follows, and ONLY these lines. Use real Japanese glyphs, bold heavyweight clear typography, very high contrast, generous padding and no text overlapping athlete:\nsmall top-left masthead: \"バスケまとめ\"\ncompact plain-text kicker below it: \"3x3.EXE PREMIER 2026\"\nlarge ivory headline: \"男女ともに\"\nlargest lime headline: \"初優勝\"\nlower-left two smaller but very legible lines:\n\"男子 SHIBUYA SCELFIDA.EXE\"\n\"女子 SHINJUKU GIVERS.EXE\"\nbottom-left small but comfortably readable disclosure: \"イラスト（AI生成）\"\nadjacent bottom disclosure: \"イメージ\"\n\nDo not render the athlete's name, individual achievements, MVP, statistics, dates, scores or jersey number. The headlines refer to the two champion teams in the fixed article, not to the randomly selected athlete. Text facts derive only from the supplied fixed source.html and source.txt. Keep each team accurately associated with 男子 or 女子. The kicker is ordinary text, not an official league wordmark. No logos whatsoever. Keep all text fully within safe margins of at least 70 px, the bottom disclosure at least 45 px from the bottom. Do not copy the name, date or numbers from the style reference. Make this a finished, polished, readable single thumbnail.",
+    "generator": "image_gen.imagegen (built-in; one generation; no revision; no API/CLI fallback)",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T18:10:28.671222+00:00",
+  "publication_approved": false
+}
