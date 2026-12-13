@@ -6723,13 +6723,6 @@
  },
  "log": [
   {
-   "article": "article-games-20261210.html",
-   "at": "2026-12-09T17:07:19.921086+00:00",
-   "event": "imported",
-   "id": "c09504e1d5f12a8dd55a",
-   "image": "4ff5b3cb4fb8"
-  },
-  {
    "article": "article-results-one-next-20261209.html",
    "at": "2026-12-09T17:07:19.922448+00:00",
    "by": "90f86d407f2dbe09e84c",
@@ -7281,6 +7274,13 @@
    "event": "imported",
    "id": "9f36606afe62da33abe5",
    "image": "bede2c6177d8"
+  },
+  {
+   "at": "2026-12-13T07:37:01.642901+00:00",
+   "detail": "id が記事パスと本文指紋（または元HTML）から再計算した値と違う",
+   "event": "rejected",
+   "id": "e490935d2f3a53f9450b",
+   "reason": "manifest_invalid"
   }
  ],
  "seen": {
@@ -7672,6 +7672,7 @@
   "e3396bc0c843b1d2b411": "superseded:735854177d32ca38deca",
   "e37a3b30769f88cf79f4": "superseded:90f86d407f2dbe09e84c",
   "e39e20dcc978a2e7674f": "imported",
+  "e490935d2f3a53f9450b": "rejected:manifest_invalid",
   "e51cb8d8899804e71a3c": "imported",
   "e581198d6acbcde5fe72": "imported",
   "e64b9ac50fa81c41ae65": "imported",
