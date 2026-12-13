@@ -1,0 +1,80 @@
+{
+  "id": "1103a8080a6a447c8f53",
+  "article_path": "article-games-20261213.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261213.html",
+  "source_commit": "",
+  "source_blob_sha": "ccdf088eebeeb2afba2b1ca1e6329435efee905f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7cdc74ce59653ef6699f193f5361dcfb07404b86da6cee924c829a5ba9cff0fe",
+  "last_observed_blob_sha": "ccdf088eebeeb2afba2b1ca1e6329435efee905f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1103a8080a6a447c8f53/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1103a8080a6a447c8f53/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T11:00:20.008602+00:00",
+  "creation_event_id": "1a12421af898e96c9b56",
+  "event_blob_sha": "ccdf088eebeeb2afba2b1ca1e6329435efee905f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1103a8080a6a447c8f53/thumbnail.png",
+  "image_sha256": "506ac43e37ea4f4c5b5182fdfbca1b90a0744d11e9ec99b2f2bef05d5fc65742",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ccdf088eebeeb2afba2b1ca1e6329435efee905f",
+    "text_lines": [
+      "バスケまとめ",
+      "12/13",
+      "試合結果",
+      "当日のEFF",
+      "リーグ別・ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1103a8080a6a447c8f53/source.html",
+        "role": "本文の根拠（固定HTML）。記事名・日付・当日のEFF・リーグ別とポジション別TOP3を確認。指定blob SHAと実ファイルの計算値が一致。",
+        "article_url": "https://basuke-matome.jp/article-games-20261213.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1103a8080a6a447c8f53/source.txt",
+        "role": "本文の根拠（固定文章）。公式配信EFF優先、今季平均や予想とは別集計、ポジションは公式登録で当日の起用位置を断定しない等の留保を確認。画像に個人成績・当日の起用位置・カード得点は載せていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照。view_imageで確認。黒・ライム・インク表現のみ参照し、選手・日付・数値は流用しない。"
+      },
+      {
+        "url": "https://firebonds.jp/roster/players/detail/id=15897?PlayerID=51000508",
+        "role": "福島ファイヤーボンズ公式プロフィール。選手の容姿参照のみ。記事の成績根拠としては使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121310/files/user/roster/711/2026-27/51000508_01.jpg",
+        "role": "上記公式プロフィール内の本人写真。ダウンロードしてview_imageで実見。完成画像に公式写真・ロゴを貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケニー・マニゴールト",
+        "selection": "ランダム",
+        "selection_reason": "記事は全試合の結果・複数選手の並列ランキングであり、特定の主役に絞られていないため。",
+        "selection_method": "固定source.html内のstrong要素から重複を除いた26選手を候補として、Python random.SystemRandom().choiceで1人を選出。",
+        "official_profile_url": "https://firebonds.jp/roster/players/detail/id=15897?PlayerID=51000508",
+        "official_portrait_url": "https://bleague.bl.kuroco-img.app/v=2026121310/files/user/roster/711/2026-27/51000508_01.jpg",
+        "reference_visual_checked": true,
+        "observed_features": "黒いドレッドヘア、黒いヘッドバンド、口ひげにつながる豊かな黒いあごひげ、縦長の輪郭、太い鼻筋と目鼻立ち、筋肉質の肩・腕を参照。",
+        "depiction": "本人をモデルにした、ボールを運ぶプレー姿の手描きインク風イラスト1人。特定の実試合場面の再現ではない。無地のユニフォームとヘッドバンド。選手名・背番号・個人成績・出場活躍の文言なし。",
+        "visual_qa": "生成後の実画像で本人の髪型・輪郭・ひげ・目鼻の特徴、手の形、ボール、ロゴなしを確認。1回の修正後に髪・両手・ボールが画面内に収まることを確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim)\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, ideally 1792x1024 or 1536x864 and at least 1000 pixels wide. Opaque PNG.\nThis is a fresh editorial illustration in the approved black-and-lime Japanese sports ink-poster style seen earlier. Use near-black #151A18 background, vivid lime #CCF43B paint strokes, warm ivory lettering, a small orange basketball accent. Visible dry-brush ink and hand-drawn crosshatching; bold, restrained, few elements; entirely illustrated, never photorealistic.\n\nSUBJECT AND LIKENESS:\nOne real basketball player only: Kenny Manigault (ケニー・マニゴールト), selected randomly from players named in the supplied article. Follow the official Fukushima Firebonds / B.LEAGUE portrait inspected in this conversation: dark brown skin, long oval face and strong jaw, full dense black beard joined to moustache, broad straight nose, focused almond-shaped dark eyes, relatively thick eyebrows; medium black dreadlocks reaching around the ears and jaw, a few strands falling beside the temples, tied up into a small tuft above the crown; broad plain black forehead headband. Athletic muscular shoulders and arms. His likeness must be recognizable, not a generic invented athlete. Use this physical appearance only; do not copy the official photograph or any brand markings.\nDress him in an entirely unbranded charcoal-and-ivory basketball jersey and shorts, no lettering, no number, no logos, and plain black headband without a swoosh. Illustrate him on the LEFT half in a dynamic three-quarter driving stance, leaning forward with a single orange basketball controlled by his right hand near hip height, opposite arm bent naturally as he accelerates. Keep face clearly visible and both hands anatomically convincing. Frame from head to mid thighs deliberately; do not cut off face, hair, hands or basketball. No other people.\nThis is an imagined basketball motion for visual atmosphere, NOT a recreation of a documented game, scoring play, or historical instant. No opponent, no arena identifier, no scoreboard.\n\nLAYOUT:\nLeft 46%: energetic hand-ink player with a sweeping lime brush curve behind him. Right 51%: large uncluttered type, with a generous safe margin. Let the player's motion point toward the text. Main text ivory with a lime emphasis on EFF; use thick Japanese gothic display lettering, crisp and instantly readable on a small thumbnail. Avoid photographic shading, glossy 3D effects, tiny data tables, clutter, or pasted photographs.\nTop small brand text. Main date prominent followed by the main headline on separate lines. Below headline, modest lime supporting line. Bottom full width has a dark quiet strip with fully legible disclaimer, away from the player and motion strokes. All text must remain inside the image with 4% padding.\n\nTEXT: Render ONLY the following exact strings, with no additional player name, jersey number, score, performance claim or English slogan:\nTop: 「バスケまとめ」\nMain line 1: 「12/13」\nMain line 2: 「試合結果」\nMain line 3: 「当日のEFF」\nSupporting line: 「リーグ別・ポジション別TOP3」\nBottom note left: 「イラスト（AI生成）」\nBottom note right after it: 「イメージ」\nThe full-width parentheses in the AI note should be rendered correctly.\nContent basis is only the supplied fixed article, titled 12/13 試合結果・当日のEFF. TOP3 refers to the article's league-by-league and position-by-position official daily EFF ranking, not this depicted player's ranking. Do not include any player's name, stats, win claim, or all-league top-three claim. Do not include team, league, sponsor, sportswear or site logos. Do not carry over the reference image's old date, Culver name, 38 points, or score.\n\nONE PERMITTED REVISION PROMPT (verbatim)\nUse case: precise-object-edit. Edit the provided generated thumbnail once to correct framing and edge safety only. Preserve the 16:9 canvas, approved black #151A18/lime #CCF43B palette, hand-drawn ink style, Kenny Manigault likeness, pose, jersey, headline content, typography, and all bottom disclaimer text.\nMandatory single adjustment: scale the entire left-side player, including hair, both hands, and basketball, down by about 12 percent around his torso. Reposition him slightly to the right and down so every dreadlock is completely inside the canvas with at least 35 pixels of dark/paint background above the highest strand, and his outer hand/ball has at least 35 pixels from the left canvas edge. Preserve the natural mid-thigh crop behind the bottom strip. Do NOT crop the player's hair, hands, or basketball. No disconnected strands outside the head. Extend the existing background/brush textures naturally into the space opened by the smaller figure. Keep both hands anatomically plausible with five fingers each and keep his same full black beard, moustache, black headband with no logo, black dreadlocks and facial proportions.\nKeep the right-side text fully readable and unclipped with a modest safe margin on the right; shrink its group slightly only if necessary to achieve at least 35 pixels from the right edge. Keep top brand fully within the image.\nPreserve these exact strings and add no others: バスケまとめ / 12/13 / 試合結果 / 当日のEFF / リーグ別・ポジション別TOP3 / イラスト（AI生成） / イメージ.\nThis remains an imagined motion illustration, not a recreated real game. No logos, no player names, no personal stats or jersey numbers, no photographs. Produce one final PNG at the same landscape size.",
+    "generator": "OpenAI built-in image_gen.imagegen; initial generation 1, framing revision 1; no API or CLI fallback; final PNG 1671x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T11:03:45.814105+00:00",
+  "publication_approved": false
+}
