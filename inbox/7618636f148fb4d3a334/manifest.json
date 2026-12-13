@@ -1,0 +1,96 @@
+{
+  "id": "7618636f148fb4d3a334",
+  "article_path": "article-results-one-next-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "b6158429d61662409558fd5500de5c8fb42cdd0a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "abdd6ce63fdfc5bc5d64a28d8cd1294413aac5b59cc30fcecdc8e67dd7af32db",
+  "last_observed_blob_sha": "b6158429d61662409558fd5500de5c8fb42cdd0a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T17:47:56.411776+00:00",
+  "creation_event_id": "7608bbb6217e572f54a4",
+  "event_blob_sha": "b6158429d61662409558fd5500de5c8fb42cdd0a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7618636f148fb4d3a334/thumbnail.png",
+  "image_sha256": "d9d2e162f48dc988eec04ba1d27b6bde10260fc61a99cd2cd479ec887cea2332",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b6158429d61662409558fd5500de5c8fb42cdd0a",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.14",
+      "B.ONE",
+      "試合前｜今季平均EFF",
+      "登録選手の",
+      "ベスト5",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261214.html",
+        "role": "本文の根拠。固定HTMLのblob SHAをhashlibで照合済み。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/source.txt",
+        "role": "本文の根拠。12/14・B.ONE・今季平均EFFで選ぶ登録選手ベスト5。出場確定ではなく、当日結果は未確定。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認。黒×ライム、太い見出し、インク・ブラシ表現のみを参照。元の氏名・成績・日付は転用していない。"
+      },
+      {
+        "type": "style_availability",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "role": "指定場所に存在しなかったため未使用。存在する承認済み黒×ライム案を使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "川島 蓮",
+        "selection": "ランダム",
+        "selection_pool": "固定本文に名前がある10選手（ベスト5とサブ5）。特定の1人が記事の主役ではないため、この第一優先候補群から選択。",
+        "selection_method": "Python random.Random('7618636f148fb4d3a334').choice(names)。namesは本文掲載順の10選手。",
+        "sources": [
+          {
+            "title": "B.LEAGUE公式 川島蓮プロフィール",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=40138",
+            "image_url": "https://www.bleague.jp/files/user/roster/2725/2026-27/40138_03.png",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/references/kawashima-profile.png"
+          },
+          {
+            "title": "東京ユナイテッドBC公式 川島蓮選手 契約継続のお知らせ",
+            "url": "https://tubc.tokyo/news/detail/id=60128",
+            "image_url": "https://tubc-tokyo.bl.kuroco-img.app/v=1787200276/files/user/images/team/9557_eyecatch.png",
+            "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7618636f148fb4d3a334/references/kawashima-official.png"
+          }
+        ],
+        "appearance_observed": "公式写真2点をview_imageで確認。剃った頭、縦長で丸みのある輪郭、目鼻・耳の形、顎の短いひげ、厚い肩と腕を参照した手描きイラスト。",
+        "usage": "写真は容姿の確認のみ。写真の貼り付けなし。氏名、個人成績、背番号、チーム・リーグ・スポンサーのロゴは画像に入れていない。描いたドリブルはイメージであり、実際の試合場面の再現や当日の出場・活躍・ベスト5選出の主張ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE final Japanese basketball editorial thumbnail as a new image, landscape 16:9, preferably 1920 x 1080, at least 1000 pixels wide. This is for バスケまとめ's fixed pregame article dated 2026-12-14. Use only the text specified below, no added claims.\nStyle reference: the black/lime approved thumbnail already shown in this conversation (B-culver-black-lime-v3). Match its matte near-black #151A18 background, acidic lime #CCF43B, warm ivory, forceful hand-ink and dry-brush illustration, large bold Japanese editorial typography, energetic strokes and sparse elements. Do NOT copy the old reference's player, date, name, points, score or pose.\nPerson reference: the official Ren Kawashima / 川島蓮 profile photograph just shown, from https://www.bleague.jp/files/user/roster/2725/2026-27/40138_03.png, and the official Tokyo United announcement portrait shown above. Depict this real athlete alone, newly drawn by hand in ink, never a pasted photo and never photorealistic. Preserve his clean-shaven bald scalp, elongated round/oval head, prominent ears, small narrow eyes, low straight eyebrows, broad nose, broad cheek/jaw shape, short neat dark chin goatee and minimal moustache, sturdy athletic shoulders and arms. His facial expression is focused. He has a compact, strong guard build.\nComposition: right 43 percent, an energetic three-quarter view of Kawashima driving forward in a low dribble, face visibly turned slightly toward the viewer. Show head, torso, both arms and upper legs; each visible hand anatomically correct. One hand controls a single orange basketball at hip level. Plain ivory basketball uniform with black trim, absolutely no letters, numbers, sponsor marks, manufacturer marks or team/league logo. Bold lime dry-brush sweep behind him, minimal abstract motion strokes; no arena photograph, no other people. Face, ball and both hands fully inside frame, with clear margins. This is an imagined basketball motion, NOT a reconstruction of any match or a claim that he played today.\nLeft 55 percent is typography with clean readable negative space. All text must be reproduced exactly, in this hierarchy:\nSmall top-left brand: 「バスケまとめ」\nSmall date nearby: 「2026.12.14」\nSmall simple typeset league label (not a logo): 「B.ONE」\nMid-size contextual line: 「試合前｜今季平均EFF」\nLarge ivory headline line: 「登録選手の」\nLargest lime headline line: 「ベスト5」\nReadable supporting disclaimer below headline, ivory: 「出場確定ではありません」\nBottom-left clearly readable credit: 「イラスト（AI生成）｜イメージ」\nDo not draw the Japanese quotation marks. Keep the credit at least 30 px high for a 1920 px-wide image, on a clean solid dark strip, not clipped. The date is December 14, 2026, not any older date. The numeral 5 means the article's five-player selection, NOT a player statistic.\nConstraints: the article is based on season-average EFF of registered players before the games. Do not imply confirmed participation, a confirmed lineup, final scores, today's best performers, predicted wins or the illustrated player's own selection/achievement. No player's name or personal statistic anywhere. No old 38, no score, no team name. No charts, no official logos, no watermarks besides the requested AI credit. Clear balanced low-clutter layout, all text away from edges, Japanese lettering crisp and correct. Entire asset is an editorial illustration with no photographic material.",
+    "generator": "image_gen.imagegen (内蔵画像生成), transparent_background=false, 生成1回・修正0回",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T17:54:25.889163+00:00",
+  "publication_approved": false
+}

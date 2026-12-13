@@ -1,0 +1,100 @@
+{
+  "id": "525769688895fd68b289",
+  "article_path": "article-daily-20261012.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261012.html",
+  "source_commit": "",
+  "source_blob_sha": "bd84054aa75359465baa7675c6360ca4370fc51b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "51c0148cb2739c73b2a6bad4605cbbb6f0ff00490a1f2f0ffc24d6c8ce711f33",
+  "last_observed_blob_sha": "bd84054aa75359465baa7675c6360ca4370fc51b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T17:47:57.911860+00:00",
+  "creation_event_id": "ffacd89be5981b9fdd9a",
+  "event_blob_sha": "bd84054aa75359465baa7675c6360ca4370fc51b",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/525769688895fd68b289/thumbnail.png",
+  "image_sha256": "241032ebff2f0132f4902c8465a0f62240e322254622d64a9aa4ba30c88c9406",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "bd84054aa75359465baa7675c6360ca4370fc51b",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.11",
+      "名古屋D",
+      "開幕5連勝",
+      "齋藤拓実",
+      "21得点 10アシスト",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/source.html",
+        "role": "本文の根拠（固定版HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20261012.html",
+        "verified_blob_sha": "bd84054aa75359465baa7675c6360ca4370fc51b",
+        "used_facts": [
+          "記事日付2026.10.11",
+          "名古屋Dが開幕5連勝",
+          "齋藤拓実21得点10アシスト"
+        ],
+        "qualifiers": "本文のスコア・個人成績はクラブ公式発表・報道をもとに編集部が整理。秋田の約3年ぶりは直接対決についての記述だが今回の画像には不使用。他試合の未確認成績も不使用。プレー姿は実際の場面を再現したものではなく、成績をもとにしたイメージと明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/source.txt",
+        "role": "本文の根拠（固定版文章、HTMLと照合）"
+      },
+      {
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=14611?PlayerID=14301",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121401/files/user/roster/729/2026-27/14301_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/references/saito-official-profile.jpg",
+        "role": "クラブ公式プロフィール写真。容姿確認のみ。記事内容・成績の根拠としては使用せず。写真・ロゴ・スポンサー文字の画像内への貼付なし。",
+        "visually_inspected": true
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済み黒×ライムの画風参照。参照画像の選手・数字・文字は転用しない。",
+        "visually_inspected": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "齋藤拓実",
+        "selection": "本文の主役",
+        "selection_reason": "見出し・リード・第1節で21得点10アシストと名古屋D開幕5連勝への貢献が最も大きく扱われている選手。",
+        "source": "名古屋ダイヤモンドドルフィンズ公式 選手プロフィール",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=14611?PlayerID=14301",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121401/files/user/roster/729/2026-27/14301_01.jpg",
+        "observed_appearance": "黒い直毛の丸いシルエット、眉付近の厚い前髪、耳周りが短い髪型、細身の卵形の輪郭、切れ長の目、小さめのまっすぐな鼻、ひげのない口元、細く締まった顎。公式写真と生成後のイラストを目視比較。",
+        "depiction": "本人の特徴に寄せた手描きインク調のドリブル姿。無地のユニフォーム。実際の試合場面の再現ではなく成績をもとにしたイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing / editorial sports illustration.\nGenerate exactly ONE finished Japanese basketball news thumbnail, landscape approximately 16:9, 1792x1024 or wider equivalent, at least 1000 pixels wide, opaque PNG.\n\nARTICLE CONTENT: Use only these supplied facts from the fixed article: 名古屋ダイヤモンドドルフィンズ won its fifth consecutive game from the start of the season; the article's main player 齋藤拓実 scored 21 points and 10 assists; article date 2026.10.11. Do not add any other game facts. This is a conceptual playing illustration, NOT a reconstruction or photograph of a real moment.\n\nSTYLE: Match the visually inspected approved B-culver-black-lime-v3 reference in this conversation in its black #151A18 background, electric lime #CCF43B expressive dry-brush diagonal swath, warm off-white heavy Japanese typography, limited elements, strong editorial printmaking energy. Do not copy that reference's player, name, numbers, date or score. Avoid a photo look entirely. Handmade ink and brush drawing, bold selective crosshatching, slightly rough print texture, strong silhouette, generous negative space. Use orange only for the ball; athlete primarily warm off-white/black.\n\nSUBJECT: Exactly one real player, 齋藤拓実 / Takumi Saito, the main player of the article. His official Nagoya Diamond Dolphins portrait has been visually checked: Japanese man with youthful slim oval face, smooth clean-shaven cheeks and chin (NO beard or moustache), thick straight black hair in a rounded bowl shape with a dense fringe above/around the eyebrows, close shorter sides around the ears, dark straight eyebrows, almond-shaped dark eyes, fairly small straight nose, a small closed mouth with defined lips, narrow tapered chin, slim compact athletic build. Preserve these specific facial and hair features in the ink illustration. Use the portrait ONLY as appearance guidance; do NOT paste or imitate its photographic rendering, standing pose, uniform graphics or sponsor names. Plain unbranded sleeveless basketball jersey and shorts; no letters, no numbers, no team marks. No other people.\n\nCOMPOSITION: Main player fills the right 40 percent in a lively three-quarter-view forward dribble, torso leaning forward, focused face clearly visible and recognizable, one anatomically natural hand controlling an orange basketball low near the hip, the other bent in a natural running posture. Hands and ball fully inside frame, distinct sensible fingers, exactly two arms. Upper legs may meet the bottom edge as an intentional crop. A lime brush arc behind the player suggests motion without a literal arena. Left 57 percent stays clean for large stacked typography. Keep face, hands and ball unobscured by letters. This varied dribbling pose must be different from the approved reference's shooting pose. Keep all text at least 4 percent inside canvas edges. No hoop, scoreboard, crowd, photograph, league logo, club logo, sponsor text or watermark.\n\nTYPOGRAPHY: Render ONLY the following exact Japanese copy, each once; do not alter characters or numbers. Compact off-white brand/date at top left:\n\"バスケまとめ\"\n\"2026.10.11\"\nBelow, bold oversized headline with strong hierarchy:\n\"名古屋D\"\n\"開幕5連勝\"\nMake the 5 particularly large in lime, with the other headline characters also clear and heavy. Below the headline:\n\"齋藤拓実\"\n\"21得点 10アシスト\"\nThe player's name must use exactly 齋 (not 斉 or 斎), 藤, 拓, 実. The numerical stats are a large, easily legible secondary line. Do not add scores or claims about any other match.\n\nAt the bottom left, in a quiet, solid dark footer area, readable off-white captions:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\nThese disclaimers must be complete, not clipped, not obscured, and genuinely readable. No extra text.\nDeliver one polished finished thumbnail, not a grid or mockup.\n\nONE LAYOUT REVISION PROMPT\nEdit this existing thumbnail ONLY to correct layout clearance. Preserve all Japanese words and numbers exactly, the black/lime/off-white palette, the handmade ink illustration style, the identity and face of Takumi Saito, the dynamic dribbling pose, and the overall type hierarchy. Do not change the depicted person. Do not introduce new content, text, logos or people.\n\nLAYOUT CORRECTION: Fit the player's entire hair silhouette, both elbows, both hands and the entire orange basketball comfortably inside the canvas with at least 4 percent clear margin from the relevant top, right and bottom edges. Currently the top of his hair, his rightmost elbow and the bottom of the ball are too close to or clipped by the edges. Reduce the player including the ball to about 86–88 percent of the current size, retaining him on the right side, and reflow the brush background naturally. A deliberate lower-thigh crop at the lower edge is allowed, but head/arms/hands/ball must be fully visible. Ensure an obvious clear gap of at least 30 pixels between the final ト in the statistics and the player's leftmost hand/ball. Keep the left text block fully inside a 3–4 percent left safety margin, reducing its size slightly only if necessary to obtain this clearance. Preserve high legibility and boldness. Do not put the stat line behind any body part.\n\nThe following exact text must remain complete and correctly spelled:\nバスケまとめ\n2026.10.11\n名古屋D\n開幕5連勝\n齋藤拓実\n21得点 10アシスト\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nReturn exactly one final landscape approximately 16:9 PNG, with width at least 1000 pixels. This is a non-photographic conceptual illustration, not a recreation of an actual game moment. No official logos or photographic parts.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初稿の頭・肘・ボールと画像端の余白、文字と手の間隔を調整。",
+      "final_original_file": "/Users/genjo/.codex/generated_images/01a27090-8bb4-7371-83ab-ac6de503a855/exec-c10f4482-64dc-42d4-b891-d9f10c929a5b.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/525769688895fd68b289/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "241032ebff2f0132f4902c8465a0f62240e322254622d64a9aa4ba30c88c9406",
+      "inspection": "最終画像を実際に目視し、下記5項目を確認。PNGシグネチャ・チャンクCRC・サイズと固定HTMLのblob SHAも確認。",
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T18:04:35.863395+00:00",
+  "publication_approved": false
+}

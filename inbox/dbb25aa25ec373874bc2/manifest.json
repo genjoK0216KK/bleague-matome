@@ -1,0 +1,87 @@
+{
+  "id": "dbb25aa25ec373874bc2",
+  "article_path": "article-games-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "d162602ac52e63641a03836db02db16c12abb1c5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "abdd6ce63fdfc5bc5d64a28d8cd1294413aac5b59cc30fcecdc8e67dd7af32db",
+  "last_observed_blob_sha": "d162602ac52e63641a03836db02db16c12abb1c5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dbb25aa25ec373874bc2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dbb25aa25ec373874bc2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-13T17:47:55.882941+00:00",
+  "creation_event_id": "a5c5769f41ac7366c2c8",
+  "event_blob_sha": "d162602ac52e63641a03836db02db16c12abb1c5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/dbb25aa25ec373874bc2/thumbnail.png",
+  "image_sha256": "403dd777f052760faa12f3425a0680077615f510306aa13b188137c1e6891edf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d162602ac52e63641a03836db02db16c12abb1c5",
+    "text_lines": [
+      "バスケまとめ",
+      "12/14 B.ONE",
+      "今季平均EFF",
+      "ベスト5",
+      "登録選手から選出",
+      "※出場確定ではありません",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dbb25aa25ec373874bc2/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261214.html",
+        "usage": "本文の根拠。12/14・B.ONE・今季平均EFFによる登録選手のベスト5。試合前で公式結果は未確定、出場確定を示さない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dbb25aa25ec373874bc2/source.txt",
+        "usage": "固定HTMLと本文・日付・選出条件・留保を照合。本文情報の根拠はこの2ファイルのみ。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い日本語見出し、インク・ブラシ表現のみ参照。元画像の選手・成績は転用せず。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.rebnise.jp/team/players/detail/id=14412?PlayerID=36799",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026112814/files/user/roster/725/2026-27/36799_01.jpg",
+        "usage": "実在選手の容姿の確認のみ。公式写真をダウンロードしてview_imageで実見。記事内容や成績の根拠には使用せず、完成画像への写真貼り込みなし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンソニー・ゲインズ・ジュニア",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に名前が出ている10選手からPython secrets.choiceで1人を無作為選択。特定の選手に記事の扱いが集中していないため。",
+        "source": "鹿児島レブナイズ公式プロフィール",
+        "url": "https://www.rebnise.jp/team/players/detail/id=14412?PlayerID=36799",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026112814/files/user/roster/725/2026-27/36799_01.jpg",
+        "appearance_checked": "後ろへまとめた黒い編み込み、首の後ろへ下がる細い編み髪と茶色の毛先、高い額、縦長の輪郭、眉と目・鼻・唇、口ひげと顎を覆うひげ、腕のタトゥーと右腕の黒いスリーブを公式写真で確認。生成イラストと目視比較。",
+        "depiction": "動きのあるドリブルのイメージ。実際の試合場面の再現ではない。名前・背番号・個人成績・出場や活躍を示す文言なし。チーム・リーグ・スポンサーのロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, preferably 2048x1152 pixels, at least 1000 pixels wide. Entirely hand-drawn editorial ink-and-brush illustration, never photographic.\nDesign: nearly black #151A18 background, vivid lime #CCF43B broad energetic dry-brush strokes, off-white heavy Japanese Gothic headline. Minimal high-impact elements, restrained paper grain. Similar visual language to the approved black/lime editorial basketball thumbnail already reviewed: oversized thick typography and bold ink player. Do not carry over that sample's player identity, names, numbers, statistics or score.\nThe article is a PRE-GAME selection of five registered players based on season-average EFF for December 14, B.ONE. Game results are pending; neither participation nor performance is confirmed. The only editorial content is the exact Japanese text below.\nSubject: ONE real player, Anthony Gaines Jr. (アンソニー・ゲインズ・ジュニア), selected randomly from the names in the article. Draw him recognizably using these visually checked features from his official Kagoshima Rebnise roster portrait (https://www.rebnise.jp/team/players/detail/id=14412?PlayerID=36799 ; official portrait https://bleague.bl.kuroco-img.app/v=2026112814/files/user/roster/725/2026-27/36799_01.jpg): warm medium-dark brown skin; high broad forehead; black tightly braided hair pulled backward, very short close side hair, a few slim longer braids hanging down behind the neck, one brown-tipped braid over a shoulder; long oval face, straight brows, almond-shaped dark eyes, moderately broad nose, full lips; close full dark beard outlining jaw and chin, connected trimmed moustache; lean muscular basketball build, long arms with tattoo linework. Right arm has a plain black compression sleeve. Render his face with confident clearly illustrative ink strokes, strong likeness, not a generic basketball face.\nPose and composition: a vigorous LOW DRIBBLING DRIVE, three-quarter view, torso leaning diagonally forward, bent knees, gaze ahead toward the left. One hand realistically on the top/side of a single orange basketball during a dribble; the other arm bent naturally for balance. Player occupies the right 43% of canvas. Head, face, both hands, and ball fully inside the frame with breathing room. Body can crop intentionally below the knees. Clear anatomy, natural wrists and fingers, no duplicate limbs. Plain black basketball jersey and shorts with narrow ivory trim, absolutely no logos, sponsor lettering, names or jersey number. Black, ivory and warm brown ink drawing with lime rim accents and orange ball. No photo pasted into image. Background has one broad upward diagonal lime brush stroke behind the player, no crowd, no scoreboard, no recognizable game venue.\nLeft 54%: strong editorial type hierarchy, flat legible letters, no text overlap with player. 5% edge safe margin. Small top brand text and date; two very large headline lines; qualifying copy below. Footer labels on the dark background, fully visible. Text MUST be exactly these eight lines, no other words or numbers:\n1. \"バスケまとめ\" (small top left)\n2. \"12/14  B.ONE\" (small date/league line below brand)\n3. \"今季平均EFF\" (large ivory headline)\n4. \"ベスト5\" (largest headline, vivid lime, huge bold Japanese lettering)\n5. \"登録選手から選出\" (medium ivory subheading)\n6. \"※出場確定ではありません\" (clearly legible ivory qualifier under subheading)\n7. \"イラスト（AI生成）\" (small but clearly readable bottom left)\n8. \"イメージ\" (next to AI label on same footer row)\nKeep all text very accurate, including EFF, B.ONE, the date, Japanese glyphs and parentheses. No player name or individual results/appearance/achievements in text. This is a conceptual sports illustration, not a depiction of an actual game or decisive moment. No team logos or league logos, no sponsor text, no official photo, no watermarks. Opaque background.\n\nONE ALLOWED REVISION:\nEdit target: the generated black/lime Japanese basketball thumbnail at the referenced path. Make ONE targeted layout correction only: the orange basketball is cropped by the bottom edge, and the top of the player's hair is too close to the top edge. Slightly reduce the entire right-side player illustration, including arms, hands and ball, by about 10%, repositioning it within the right half so the FULL BALL is visible with at least 35 px of black/lime background below it, all fingers fully visible, and the head has at least 30 px margin above. Keep the same energetic low dribbling pose. The thighs/legs may intentionally continue beyond the bottom canvas, but the ball, hands and face must be fully inside. Maintain anatomy and natural connection of arms and hands. Do not add any objects.\nPreserve exactly: 16:9 landscape canvas with width >=1000px; black #151A18 and lime #CCF43B ink-brush style; Anthony Gaines Jr.'s recognizable facial likeness, pulled-back black braids with brown-tipped strands, beard, dark skin and tattooed arms; right arm black sleeve; plain unbranded uniform; all Japanese typography, its hierarchy, and all wording. Exact unchanged text: バスケまとめ / 12/14  B.ONE / 今季平均EFF / ベスト5 / 登録選手から選出 / ※出場確定ではありません / イラスト（AI生成） / イメージ. No player name, statistics, game results, logos, numbers on uniform, sponsors, or photo material. Do not turn into a photo. Keep the left-side text readable and fully inside, with at least 25px margin at the far left. No other redesign.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "selected_output": "exec-f7709a7e-abe2-429b-be20-9b0aa7a759f6.png",
+      "inspection": "初稿でボール下端の見切れを検出。1回の修正後、文字・数字・留保・容姿・手の形・頭とボールの余白・AI注記を画像で再確認し合格。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-13T17:51:28.564459+00:00",
+  "publication_approved": false
+}
