@@ -1,0 +1,98 @@
+{
+  "id": "987a3bd2a3dc9d8d05f7",
+  "article_path": "article-daily-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "519d6ea4a65e41e91fa41f5004e5bcbf533adffd",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "eeb90a29167bf6b6973aab895c5be307a53df442d54a274c782f609d21107b0f",
+  "last_observed_blob_sha": "519d6ea4a65e41e91fa41f5004e5bcbf533adffd",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/987a3bd2a3dc9d8d05f7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/987a3bd2a3dc9d8d05f7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T23:17:05.453664+00:00",
+  "creation_event_id": "2a3bf43fca2df7cb13fd",
+  "event_blob_sha": "519d6ea4a65e41e91fa41f5004e5bcbf533adffd",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/987a3bd2a3dc9d8d05f7/thumbnail.png",
+  "image_sha256": "fc8584e6d4f0ace6e56e5416a2f049d5f52504d2059fed7dbaaf02841dd1120d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "519d6ea4a65e41e91fa41f5004e5bcbf533adffd",
+    "text_lines": [
+      "試合前予想",
+      "12月15日",
+      "東京U vs 福井",
+      "熊本 vs 鹿児島",
+      "19:05開始｜第2戦",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/987a3bd2a3dc9d8d05f7/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261215.html",
+        "usage": "本文の根拠。試合前予測、12月15日19時05分、東京U対福井と熊本対鹿児島の第2戦。関連記事と外部ページは本文根拠に使用しない。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/987a3bd2a3dc9d8d05f7/source.txt",
+        "usage": "固定版の文章。HTMLと見出し・対戦カード・日時を照合。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。最新の依頼にある実在選手必須、ランダム選出、記事種別の見せ方を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで目視。黒×ライム、太い日本語文字、インク・ブラシ表現のみ参照。見本の人物・数値は転用していない。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://www.volters.jp/news/detail/id=19809",
+        "image_url": "https://volters.bl.kuroco-img.app/v=1782291037/files/user/202606241750_1.jpg",
+        "usage": "熊本ヴォルターズ公式契約発表のジャスティン・マッツ写真を目視。容姿参照のみ。写真・ロゴ・スポンサー表示は完成画像に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャスティン・マッツ（Justyn Mutts）",
+        "article_name": "マッツ",
+        "selection": "ランダム",
+        "selection_reason": "2試合のチーム分析・予測の記事で、単一の主役選手を絞れないため。本文に名前がある11選手からPython random.SystemRandom().choiceで1人を選び、マッツを選出。",
+        "candidate_names": [
+          "コルディリア",
+          "ヒサタケ",
+          "フェイゾン",
+          "カルフーン",
+          "ウィリアムズ",
+          "グリン",
+          "藤本",
+          "ゲインズ・ジュニア",
+          "ピーク",
+          "マッツ",
+          "山本"
+        ],
+        "source": "https://www.volters.jp/news/detail/id=19809",
+        "image_source": "https://volters.bl.kuroco-img.app/v=1782291037/files/user/202606241750_1.jpg",
+        "reference_viewed": true,
+        "appearance_observed": "肩付近までの太いツイスト状の髪、白い幅広ヘッドバンド、縦長の輪郭、頬骨、横長の目、幅のある鼻、厚めの唇、控えめな口ひげと顎ひげ、発達した肩。",
+        "image_treatment": "容姿の特徴を反映した手描きのプレー姿。無地のユニフォームとヘッドバンド。名前・背番号・成績・出場や活躍の主張を入れていない。ボールを両手で抱えて切り込む創作イメージであり、実際の試合場面の再現ではない。",
+        "visual_qa": "生成後の実画像を公式写真と比較し、髪型・ヘッドバンド・輪郭・目鼻・口元の特徴と手の形を確認。写真風ではなくインク・ブラシのイラスト。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 1920 x 1080 pixels, approximately 16:9.\nArticle type: 試合前予想. This is an independent preview of two basketball games on December 15, not a game-result report.\nVisual references already inspected in this conversation: the approved black-and-lime thumbnail B-culver-black-lime-v3.png is a STYLE reference only; the official Kumamoto Volters announcement portrait is an IDENTITY reference for Justyn Mutts only. Do not reproduce any words, results, portrait pose, sponsors, logos, or clothing design from either reference.\nPalette: black #151A18 and lime #CCF43B, with white and grayscale for type and illustrated figure. No orange, red, blue, or extra accent colors, including on the ball.\nStyle: hand-drawn black ink and energetic dry-brush editorial illustration, bold Japanese sports typography, sparse elements, strong contrast. Visibly illustrated, never photographic or photorealistic. Match the approved example's ink/brush texture and visual energy, but use a new driving-with-the-ball composition rather than its overhead shooting pose.\nComposition: left about 60% has clean, spacious typography, right about 40% has one large dynamic real-player illustration. A controlled diagonal lime brush stroke sits behind the player. Keep every word, face, headband, hands and entire ball inside the canvas with ample safe margins. No busy background, no courtside spectators, no invented second player.\nPerson: recognizable Justyn Mutts / ジャスティン・マッツ, the real player in the official reference portrait, NOT a fictional basketball player. Preserve his shoulder-length thick dark twisted locks falling beside both cheeks, plain wide white headband, long oval face, cheekbones, dark almond-shaped eyes, broad nose, full lips, subtle moustache and small short chin beard, powerful athletic shoulders. Face is clear and legible in grayscale ink, three-quarter view. Draw him in an original dynamic forward drive with bent torso, gathering the ball near his right hip in both hands; head looking toward the play, hair moving with the action. Anatomically credible elbows and wrists, two hands with natural finger shapes. Plain black-and-white unbranded sleeveless basketball kit, NO jersey number, NO lettering, NO team/league/sponsor logos. Render ball in lime, black and white as a prop held by the player.\nText, verbatim, and hierarchy:\nSmall top-left rectangular lime category badge with black text: 「試合前予想」\nExactly THREE large headline lines, bold and highly readable even at thumbnail scale:\n「12月15日」\n「東京U vs 福井」\n「熊本 vs 鹿児島」\nMake the date and both matchup lines the largest information in the design; the two matchup lines should have equal emphasis. Use very bold white Japanese type and lime date; small lowercase vs may be lime. No wrapping within each matchup line.\nOne smaller supporting line below headlines: 「19:05開始｜第2戦」\nAt the bottom, clearly readable small white annotation with safe margins: 「イラスト（AI生成）　イメージ」\nOnly render these exact text strings. No player name, no player stats, no previous game score, no claimed result, no claims about his participation or performance, no year or weekday or other text.\nMeaning: the player was randomly chosen from the people named in the supplied article. The scene is an illustrative image, not a depiction of an actual match moment or an assurance he will play.\nDeliver a polished single image only.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。生成1回、修正0回。PNG 1672×941px。生成原本を目視検品後にgenerated.pngへそのままコピー。SHA256 fc8584e6d4f0ace6e56e5416a2f049d5f52504d2059fed7dbaaf02841dd1120d",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T23:19:32.352169+00:00",
+  "publication_approved": false
+}
