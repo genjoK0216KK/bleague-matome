@@ -1,0 +1,102 @@
+{
+  "id": "e79a259b81fb33dc79a3",
+  "article_path": "article-analysis-nagasaki-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-nagasaki-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "fe5c3c9e46d70ce437092c5270140d1fff907aa1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c9220a980b260242a36d90d65df94360af7399671cf712902543622d68db4346",
+  "last_observed_blob_sha": "fe5c3c9e46d70ce437092c5270140d1fff907aa1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e79a259b81fb33dc79a3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e79a259b81fb33dc79a3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T03:21:08.698330+00:00",
+  "creation_event_id": "0ab33c04cf4a58593e3e",
+  "event_blob_sha": "fe5c3c9e46d70ce437092c5270140d1fff907aa1",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e79a259b81fb33dc79a3/thumbnail.png",
+  "image_sha256": "a2a6afedd5e369fcf4b49e3bde2877de54a66747830869db62d48eddafb720cf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "fe5c3c9e46d70ce437092c5270140d1fff907aa1",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.14",
+      "長崎ヴェルカ",
+      "直近5試合",
+      "5戦全勝",
+      "3Pと守備が支えた",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "source.html",
+        "url": "https://basuke-matome.jp/article-analysis-nagasaki-20261214.html",
+        "note": "固定HTMLのみを本文根拠として使用。対象は2026年11月17日から12月13日までの直近5試合。"
+      },
+      {
+        "type": "article_content",
+        "path": "source.txt",
+        "note": "固定文章で見出し、5戦全勝、3Pと守備に関する要点を照合。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで実見。スタイルのみ参照、氏名・成績・日付は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "リーヴァイ・ランドルフ",
+        "selection": "ランダム",
+        "selection_method": "チーム分析記事で個人の主役を一人に絞れないため、固定本文に登場する4選手からPython random.SystemRandom().choiceで抽選。",
+        "candidate_pool": [
+          "ジャレル・ブラントリー",
+          "アキル・ミッチェル",
+          "馬場雄大",
+          "リーヴァイ・ランドルフ"
+        ],
+        "source": "B.LEAGUE公式 ワタシノB.LEAGUE 長崎ヴェルカ 選手プロフィール",
+        "url": "https://www.bleague.jp/mybleague_list/?TeamID=2488",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=1789593740/files/user/roster/2488/2026-27/51000670_03.png",
+        "observed_appearance": "短い黒いツイスト、黒のヘッドバンド、整った濃い口ひげとあごひげ、耳と目鼻の輪郭、細身の高身長体形、両腕のタトゥー、左前腕の黒いスリーブ。公式写真は容姿確認のみに使用。",
+        "rendering": "ドリブルするイメージイラスト。氏名、個人成績、個人の出場・活躍の主張は画像へ入れない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: style-transfer. Asset type: one Japanese basketball article thumbnail.\nEdit the approved black-and-lime thumbnail design in reference image 1 into a new thumbnail for a different article, replacing its player, pose, all text, date and figures. Keep only its graphic design language: deep near-black #151A18, vivid lime #CCF43B, warm white, expressive hand-inked brushwork, sparse elements, very bold clear Japanese typography. Output a single finished landscape PNG, 1792x1008 or 1536x864, approximately 16:9, at least 1000 pixels wide.\n\nReference image 1 is ONLY an approved STYLE reference. Do not carry over its athlete, pose, name, date, points or match score.\nReference image 2 is the official B.LEAGUE portrait of real basketball player Levi Randolph (リーヴァイ・ランドルフ), ONLY a LIKENESS reference. Draw him as a new non-photorealistic hand-inked basketball action illustration. Do not paste, trace a photographic cutout, or reproduce the photo itself. Preserve recognizable face shape, eyes, eyebrows, nose, full neatly shaped black beard and moustache, prominent ears, short black twists gathered just above a plain black headband. Dark-skinned adult with a tall lean athletic build, tattooed arms. Plain dark navy sleeveless jersey with white edging and plain matching shorts, plain black headband and left forearm compression sleeve. Remove ALL sponsor words, brands, team/league logos, jersey lettering and jersey numbers including any headband logo.\n\nComposition: generous left 55% for type, right 45% for the athlete. Change the reference's upright shooting pose to a dynamic forward-leaning low dribble / driving move, body in a three-quarter view toward the left, eyes looking ahead, face large enough to recognize. His right hand controls a single orange basketball below the waist, off-hand naturally balanced and not touching the type. Crop around upper thighs with the ball and both hands fully within frame. Anatomically convincing arms and fingers, only two arms and two hands. Energetic diagonal lime brush swashes behind the figure, a few ink flecks, no stadium, no scoreboard, no additional people. The scene is a generic imagined sports illustration, NOT the reconstruction of any real game or specific shot.\n\nText (verbatim; no other text anywhere):\nTop left small masthead: 「バスケまとめ」\nSmall date on the same header line: 「2026.12.14」\nBelow it prominent warm-white team label: 「長崎ヴェルカ」\nImmediately above the main headline in a clearly readable lime tag: 「直近5試合」\nMain headline, largest typography by far: 「5戦全勝」, with a huge lime brush numeral 5 and bold warm-white 戦全勝, keep all four glyphs very readable and within the left panel.\nSupporting single line below: 「3Pと守備が支えた」\nBottom footer in clear warm-white Japanese lettering: 「イラスト（AI生成）」 followed with generous space by 「イメージ」.\n\nThe facts and copy concern the TEAM Nagasaki Velca and its latest five games, not the depicted player's statistics. The player was randomly selected from names in the fixed article as an illustrative representative: DO NOT write his name, points, performance, participation, or any other individual claim. Do not write any ranking, percentage or score. Do not imply unbeaten across the whole season: the visible tag 「直近5試合」 is mandatory and directly connected to 「5戦全勝」.\nMaintain safe margins of at least 4% on every side for ALL text, face, ball and hands. Footnote is visually secondary but easily readable, not tiny. Beautiful clean hierarchy, bold editorial sports poster, ink illustration rather than photographic realism, no logo of any kind. Generate only ONE finished image.",
+      "revision": "Edit this one thumbnail with a single targeted layout correction: the orange basketball is clipped at the bottom edge. Make the ENTIRE orange basketball and BOTH hands fully visible, with at least 45 pixels of dark-background clearance below the basketball and around the hands at the final approximately 1672x941 size. Reduce the illustrated athlete AND his basketball together to 90% of their present size, anchoring the top of his hair at its current position and aligning the athlete toward the right; adapt the lower-thigh brush edge naturally if needed. Do not crop the head. Preserve the likeness, face, headband, hair, beard, ink illustration style, jersey without any markings, natural hand anatomy and dribble pose. Keep ALL of the Japanese lettering, numbers and date EXACTLY unchanged, with the same layout, appearance, spelling and readability. Keep the black/lime background and brush strokes. Do not add any text or logo. This is a sports illustration, not a photo or a reproduction of a real game. Maintain landscape approximately 16:9, PNG over 1000 pixels wide. Make only this correction and return one finished image."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 2,
+      "revisions": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a27291-83c4-73b0-b321-f9cb0583b581/exec-9180e776-ab70-402c-b9ee-e0d02e2bcf2a.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "a2a6afedd5e369fcf4b49e3bde2877de54a66747830869db62d48eddafb720cf",
+      "qa_method": "生成画像を実見。初稿のボール下端の見切れを1回修正し、修正版で全5項目を実確認。",
+      "qa_observations": {
+        "text_and_numbers": "画像の全文字を照合。2026.12.14、長崎ヴェルカ、直近5試合、5戦全勝、3Pと守備が支えたが固定原稿と整合。選手名や個人成績の文字はない。",
+        "source_qualifiers": "直近5試合の範囲を5戦全勝の直上へ明記。シーズン全勝や順位の主張はない。イメージ表記により実際の試合場面と断定しない。",
+        "likeness_or_no_named_person": "公式写真と顔立ち、短い黒髪、黒ヘッドバンド、濃い口ひげとあごひげ、目鼻と耳の形を比較。本人を参考にした非写実の筆描きイラスト。チーム・リーグ・スポンサーのロゴや文字はない。",
+        "layout": "修正版でボール全体、両手、顔、全テキストの見切れと衝突がないことを実見。手指と腕の形に明らかな破綻なし。約16:9、1672x941をPNGヘッダでも検証。",
+        "ai_label": "下端のイラスト（AI生成）とイメージを実見し可読性を確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T03:24:52.793680+00:00",
+  "publication_approved": false
+}
