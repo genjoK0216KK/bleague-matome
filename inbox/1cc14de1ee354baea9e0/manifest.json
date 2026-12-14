@@ -1,0 +1,81 @@
+{
+  "id": "1cc14de1ee354baea9e0",
+  "article_path": "article-daily-20261008.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261008.html",
+  "source_commit": "",
+  "source_blob_sha": "01fb71a1fe3fcf5225406bb085c9ed73a40e369b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "daf6e45ebeaa0e8ba72f24e1d8239c88a5a1174833554d8013a9bba563b2e2d4",
+  "last_observed_blob_sha": "01fb71a1fe3fcf5225406bb085c9ed73a40e369b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cc14de1ee354baea9e0/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cc14de1ee354baea9e0/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:19.654990+00:00",
+  "creation_event_id": "cf87bfd6810e5a1f192f",
+  "event_blob_sha": "01fb71a1fe3fcf5225406bb085c9ed73a40e369b",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1cc14de1ee354baea9e0/thumbnail.png",
+  "image_sha256": "b92b79d98b65754f8a9449f6bd339d22c3947bed4e422a31ebdb7dc2911ed335",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "01fb71a1fe3fcf5225406bb085c9ed73a40e369b",
+    "text_lines": [
+      "バスケまとめ",
+      "島根 今季",
+      "ホーム初勝利",
+      "デニス 30得点",
+      "島根 95-83 北海道",
+      "スタッツは報道をもとに整理",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cc14de1ee354baea9e0/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261008.html",
+        "usage": "本文・見出し・スコア・30得点・今季ホーム初勝利・報道整理の留保の根拠。公開ページは本文の根拠に使用していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cc14de1ee354baea9e0/source.txt",
+        "usage": "固定原稿の文章。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000666",
+        "image_url": "https://www.bleague.jp/files/user/roster/720/2026-27/51000666_03.png",
+        "usage": "B.LEAGUE公式プロフィール写真を実見。容姿の参照のみ。成績や記事内容の根拠には使用していない。"
+      },
+      {
+        "type": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "承認済み黒×ライム、太い日本語、手描きインク・ブラシの参照。人物・日付・成績は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デクスター・デニス",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し、導入、最初の小見出し、スタッツ表でチーム最多30得点として中心的に扱われる。",
+        "source": "B.LEAGUE公式選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000666",
+        "image_url": "https://www.bleague.jp/files/user/roster/720/2026-27/51000666_03.png",
+        "observed_features": "短く密な黒い巻き髪と短い側頭部、広めの額、やや丸みのある輪郭、目鼻と唇、短い口ひげとあご周囲のひげ、両腕のタトゥーを確認。",
+        "depiction": "1人でボールを扱い前進するイメージ。特定の実際の試合場面の再現ではない。公式写真の貼付け、写真風表現、チーム・リーグ・スポンサーのロゴはなし。",
+        "verification": "修正後の画像を公式写真と比較し、髪型・輪郭・目鼻・短いひげの特徴を目視確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story\nAsset type: one Japanese basketball news thumbnail, landscape 16:9, PNG, aim for 1600 x 900 or larger.\nCreate exactly ONE finished thumbnail, with lettering. Editorial hand-drawn ink and dry-brush illustration, matching the approved black-and-lime visual direction shown in this conversation: near-black #151A18, vivid lime #CCF43B, warm white, expressive rough brush streaks, sparse elements and very bold Japanese typography. Not photorealistic.\n\nSubject: ONE real basketball player, Dexter Dennis (デクスター・デニス), the central scorer in the supplied article. His appearance has been verified against the official B.LEAGUE profile photograph: dark-brown skin, tall athletic muscular build, short dense textured black curls with a slightly higher rounded top and neatly tapered sides, broad forehead, distinct dark eyebrows, broad nose, full lips, softly squared oval jaw, short close-trimmed mustache and beard along the jaw and chin. Preserve these observable facial features in a clear recognizable ink portrait. Dark stylized tattoos on both arms, without legible tattoo lettering. Blue sleeveless basketball jersey with white-and-black neckline edging, completely plain, no logos, no sponsors, no badges, no lettering, no jersey number. Official photograph is only an appearance reference; never paste photographic pixels.\n\nAction and composition: On the RIGHT 43% of the wide thumbnail, show Dennis in an energetic low forward drive, three-quarter view, knees bent and torso leaning, face clearly visible and looking forward-left. His nearer hand controls an orange basketball beside the hip, the other arm naturally balances. Keep face, both hands, and whole ball inside the frame, anatomically natural limbs and fingers. Crop below knees only if necessary. Use a sweeping diagonal lime brush stroke behind his silhouette. This is a conceptual basketball action illustration based on the article's statistics, NOT a recreation of a particular play. Do not draw any additional players or crowd faces, basket, scoreboard, court signage or arena.\n\nTypography: left 56% is a clean highly legible text zone. Keep all copy inside generous safe margins of at least 4% of image width, no overlap with player or ball. Top-left small site title. Main headline upper-left in two lines, very bold warm-white Japanese gothic lettering. Middle-left largest emphasis is the lime number 30, with デニス and 得点 clear and balanced. Beneath it a compact white match score. Reserve an unobstructed dark footer for both disclaimer lines, clearly readable at full size, at least about 24 px if width is 1600.\n\nRender ONLY these exact text lines, preserving every Japanese character and number:\n「バスケまとめ」\n「島根 今季」\n「ホーム初勝利」\n「デニス 30得点」\n「島根 95-83 北海道」\n「スタッツは報道をもとに整理」\n「イラスト（AI生成）｜成績をもとにしたイメージ」\n\nFacts and qualifiers: the fixed source says Shimane won its first HOME game of the season 95-83 over Hokkaido, and Dennis scored 30 points. Keep 今季 and ホーム together with 初勝利 so this never claims the first win overall. Statistics are compiled from reporting, not independently certified official results. The two footer lines must be present, readable and uncropped. Do not add MVP, rankings, dates, other player names or scores. Do not transfer any names, dates or numbers from the style example. No team or league logos, sponsor marks, official-photo use, photorealism, decorative fake text, watermark or extra text.\n\nONE ALLOWED CORRECTION\nEdit image 1 only. Image 1 is the finished basketball thumbnail to keep; image 2 is the official B.LEAGUE photograph of Dexter Dennis, provided ONLY as an identity/appearance reference. Do not paste the photograph or reproduce any logos.\nMake ONE targeted correction: improve the illustrated player's facial likeness to Dexter Dennis in image 2. Match the shorter, compact, tightly textured natural curls (roughly 30% less high than current illustration), tapered sides, smoother broad forehead, softer oval face and jaw, fuller cheeks, eye shape, broad nose, full lips, and especially his sparse close-trimmed mustache and short stubble beard. Remove the thick projecting chin beard and heavy angular facial creases currently in image 1. Keep a focused athletic expression and the current gaze and head angle. Render all changes in the same clearly hand-painted black-ink brush illustration style, not photographic. The top of his shorter hair must remain fully within the frame with some dark margin.\nPreserve the rest of image 1 exactly: landscape dimensions, black and lime background, composition, player body and drive pose, tattoos, anatomically natural hands, whole orange basketball, plain blue jersey without any logos or writing, all typography, font sizes, colors, all existing Japanese text and exact numbers, footer notes and safe margins. Add no text.\nThe exact existing copy must remain:\nバスケまとめ\n島根 今季\nホーム初勝利\nデニス 30得点\n島根 95-83 北海道\nスタッツは報道をもとに整理\nイラスト（AI生成）｜成績をもとにしたイメージ",
+    "generator": "Built-in image_gen.imagegen; 1 initial generation + 1 correction; final PNG 1672x941; no API or CLI image generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:42:56.044177+00:00",
+  "publication_approved": false
+}

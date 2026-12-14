@@ -1,0 +1,80 @@
+{
+  "id": "f8ade2ead9aa81be0de7",
+  "article_path": "article-daily-20261009.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261009.html",
+  "source_commit": "",
+  "source_blob_sha": "a887954436f18d866056e27e866c14e1a8392152",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9ba29a88a658e4b0087511894a312f80d0879097b2fef08d3120069c867e6490",
+  "last_observed_blob_sha": "a887954436f18d866056e27e866c14e1a8392152",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f8ade2ead9aa81be0de7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f8ade2ead9aa81be0de7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:20.165144+00:00",
+  "creation_event_id": "9bdab8e96f255f298529",
+  "event_blob_sha": "a887954436f18d866056e27e866c14e1a8392152",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f8ade2ead9aa81be0de7/thumbnail.png",
+  "image_sha256": "eccfb082e02c3d52d9478e488a8507dc1343b487ef92984239f65e4c284af3b6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a887954436f18d866056e27e866c14e1a8392152",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.10.08",
+      "馬場雄大",
+      "27得点",
+      "長崎 今季初勝利",
+      "群馬 開幕5連勝",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f8ade2ead9aa81be0de7/source.html",
+        "role": "固定本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20261009.html",
+        "facts_used": [
+          "本文の日付2026.10.08",
+          "馬場雄大27得点",
+          "長崎ヴェルカ今季初勝利",
+          "群馬クレインサンダーズ開幕5連勝"
+        ],
+        "qualifiers": "本文のスコアは配信記事をもとにした編集部整理であり公式ボックススコアへの確認案内あり。画像には対戦スコアや公式確定との表現を載せず、成績をもとにしたイメージと明記。実際の逆転シュート場面の再現はしていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f8ade2ead9aa81be0de7/source.txt",
+        "role": "固定本文の照合"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済み画風のみの参照。選手名・数値・日付は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "馬場雄大",
+        "selection": "本文の主役",
+        "selection_reason": "見出しと本文で27得点および複数の個人成績・終盤のプレーが最も詳しく扱われている選手。ランダム選出ではない。",
+        "source": "長崎ヴェルカ公式 選手プロフィール",
+        "url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026121504/files/user/roster/2488/2026-27/12577_01.jpg",
+        "reference_viewed": true,
+        "appearance": "黒いサイドパートの髪、面長の輪郭、細めの目、眉・鼻・口の位置、ひげのない顔と体格を公式プロフィール写真で確認し、インク画に反映。",
+        "depiction": "ドライブ姿のイメージ。公式写真は貼り付けず、無地のユニフォームでチーム・リーグ・スポンサーのロゴを使用しない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball news thumbnail as a PNG, landscape 16:9, preferably 1536x864 or 1792x1024, width at least 1000px.\n\nVisual references already shown in the conversation:\n- The approved black-and-lime basketball thumbnail is STYLE REFERENCE ONLY: dark charcoal #151A18, vivid lime #CCF43B, ivory type, expressive hand-drawn ink and dry-brush texture, minimal elements. Do not copy any names, dates, statistics, player identity, or shooting pose from that reference.\n- The official Nagasaki Velca portrait of Yudai Baba is LIKENESS REFERENCE ONLY. Redraw this real person as an original hand-drawn illustration. Never paste the official photograph or its logos into the output.\n\nSubject: Exactly ONE real athlete, 馬場雄大 (Yudai Baba), the most prominently covered individual in the supplied article. Closely preserve the officially observed appearance: Japanese male adult, athletic muscular shoulders, clean-shaven face, slightly long oval face with defined angular jaw and cheekbones, straight narrow eyes and gently angled dark eyebrows, straight nose, natural closed lips, dark medium-short hair with a voluminous swept side part and a few loose strands over the forehead; sides shorter, ears visible. This is NOT a generic or imaginary basketball player.\nAction: Original dynamic low driving/dribbling stance, three-quarter view with recognizable face toward the viewer. Left half of the canvas: head, torso, bent legs to upper shins, BOTH arms and hands clearly legible, one hand controlling a single orange basketball. Leaning torso with forward athletic momentum. Use natural anatomy and plausible five-finger hands. Keep the face, hands and entire ball away from borders. Plain dark sleeveless basketball uniform with ivory trim and NO letters, jersey numbers, logos, sponsor graphics, or emblems. Strong graphic ink illustration with ivory and muted skin tone, not photorealistic, not a photo filter.\nBackdrop: Flat charcoal with a single broad lime brush slash behind the player and a few restrained ink flecks. No crowd, opponent, hoop, arena signage, scoreboard, trophy, or scene-specific markers. This is a symbolic performance illustration, NOT a recreation of an actual game moment or winning shot.\n\nComposition: Dynamic player on LEFT approximately 43% width, clean text column on RIGHT approximately 53% width. Both margins at least 5%. Keep a full dark bottom safe strip for clearly legible disclosures. Heavy Japanese Gothic lettering, professionally typeset hierarchy, crisp accurate glyphs. Right headline block large enough for mobile thumbnails. Orange only for the ball.\nRender ONLY the following exact text, no additional copy:\nTop small masthead: \"バスケまとめ\"\nTop small date: \"2026.10.08\"\nLarge right headline: \"馬場雄大\"\nLargest right statistic: \"27得点\" (27 in vivid lime, 得点 in ivory, one readable line)\nBelow statistic: \"長崎 今季初勝利\"\nSeparate smaller supporting line near lower right: \"群馬 開幕5連勝\"\nBottom disclosure, clearly readable: \"イラスト（AI生成）\"\nBottom second disclosure on the same strip: \"成績をもとにしたイメージ\"\n\nFactual constraints: All article claims above come exclusively from frozen source.html and source.txt: dated 2026.10.08, Baba 27 points, Nagasaki first win this season, Gunma opening five-game winning streak. Do not add scores, further stats, rankings, live information, or references to an actual decisive play. Do not imply Baba belongs to Gunma: keep Nagasaki line grouped tightly with Baba and 27 points, and separate the Gunma supporting line with a thin brush divider. No team or league logos anywhere. No official photos. Deliver exactly one cohesive final image.\n\nSINGLE CORRECTION\nUse case: identity-preserve / precise-object-edit.\nEdit image 1, the already-generated basketball thumbnail. Image 2 is the official Yudai Baba portrait and is a LIKENESS REFERENCE ONLY, never a photographic insert.\n\nMake ONE targeted revision to the LEFT athlete illustration:\n1. Reduce the entire illustrated player and his ball slightly and move them a little inward/right and down so there is at least 35px of visible charcoal margin to the LEFT of every fingertip and the ball and at least 30px above his hair. Keep the same energetic low dribbling pose and ball placement relative to his right hand. Keep both hands anatomically correct with five natural digits; preserve the clean blank uniform. Intentional lower-body cropping may remain, but no fingers, ball, or hair may touch/cross the edge.\n2. Refine this same illustrated Yudai Baba to look closer to the official portrait: shorter, straighter dark side-parted hair with modest volume and a few swept strands, not long curly/wavy hair; narrower naturally proportioned eyes, straight brows, a slightly longer oval face, lean cheek planes, natural relatively small mouth and clean-shaven angular jaw. Preserve his real identity and adult athlete physique. Keep the SAME hand-drawn ink/brush technique, never photorealistic and never paste the photo. No official jersey logos, sponsor marks, names, or numbers.\n\nKeep the entire RIGHT text column and bottom disclosure strip unchanged, including positions, sizes and exact wording:\n\"バスケまとめ\"\n\"2026.10.08\"\n\"馬場雄大\"\n\"27得点\"\n\"長崎 今季初勝利\"\n\"群馬 開幕5連勝\"\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\n\nPreserve all other design features: 16:9 landscape, charcoal #151A18, lime #CCF43B brush slash, ivory type, orange basketball, article hierarchy. No additional elements, players, logos, stats, scoreboards, or text. This remains a symbolic performance illustration, not a real game moment. Return exactly ONE finished PNG at least 1000px wide.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正1回。最終候補: /Users/genjo/.codex/generated_images/01a27614-5f7c-7c92-a6eb-4fdf60a87f69/exec-9b649365-6c6a-400a-bb14-4c2cabbfdda7.png。API・CLI画像生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:47:06.298736+00:00",
+  "publication_approved": false
+}

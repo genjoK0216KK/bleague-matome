@@ -1,0 +1,93 @@
+{
+  "id": "d147b7bd58e6905c3eea",
+  "article_path": "article-daily-20261006.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261006.html",
+  "source_commit": "",
+  "source_blob_sha": "a1c2d569ea012deb829387f209a21b57f3d7c7b4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c324857543d3eeed930ffa73ad9f3bf884fb41d4eda1c306d6e9d1e111fbf795",
+  "last_observed_blob_sha": "a1c2d569ea012deb829387f209a21b57f3d7c7b4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d147b7bd58e6905c3eea/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d147b7bd58e6905c3eea/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:18.464189+00:00",
+  "creation_event_id": "f44095d6502fa8a8ec0f",
+  "event_blob_sha": "a1c2d569ea012deb829387f209a21b57f3d7c7b4",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d147b7bd58e6905c3eea/thumbnail.png",
+  "image_sha256": "c96b4c2c3338a0f5e4096ec128a65e7f97ed3b74dfd4816e876c08f80c89cd84",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a1c2d569ea012deb829387f209a21b57f3d7c7b4",
+    "text_lines": [
+      "バスケまとめ",
+      "Bプレミア",
+      "群馬・広島",
+      "名古屋D・三遠",
+      "開幕4連勝",
+      "2026年10月4日終了時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d147b7bd58e6905c3eea/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261006.html",
+        "evidence": "固定HTML本文。群馬・広島・名古屋D・三遠の開幕4連勝。成績は10月4日終了時点。指定blob SHAを保存直前にも一致確認。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d147b7bd58e6905c3eea/source.txt",
+        "evidence": "固定文章。4クラブの成績、時点留保、本文の選手名をHTMLと照合。記事や関連記事の外部本文は根拠に使用していない。"
+      },
+      {
+        "role": "appearance_only",
+        "url": "https://www.nba.com/bulls/player/1642950/lachlan_olbrich",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642950.png",
+        "evidence": "NBA/Chicago Bulls公式プロフィールのヘッドショットをダウンロードしview_imageで確認。外見の参照のみ。所属・成績は画像の根拠に使わず、写真を完成画像へ貼り付けていない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "evidence": "view_imageで確認。黒#151A18、ライム#CCF43B、太い日本語、インクとブラシの方向性を参照。名前・成績・日付は流用していない。併記されたA-faison-ivory-v3.pngは指定場所に存在せず、使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラクラン・オルブリッチ",
+        "name_en": "Lachlan Olbrich",
+        "selection": "ランダム",
+        "selection_reason": "記事全体は複数クラブの成績まとめで個人の主役を絞れないため、指定の優先順の第1段階『本文に名前が出ている選手』から選出。該当者はオルブリッチ1人のみ。",
+        "official_source": "https://www.nba.com/bulls/player/1642950/lachlan_olbrich",
+        "official_image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642950.png",
+        "appearance_checked": "中央付近で分けて左右へ流した茶色のウェーブ髪、明るい肌、茶色の目、長めの鼻、丸みのある輪郭、赤茶色の口ひげ、ひげのない頬と顎を公式写真と生成絵で目視確認。",
+        "depiction": "無地ユニフォームでボールを両手に構えてドライブするプレーのイラスト。実際の試合場面の再現ではない。名前、背番号、個人成績、出場・活躍の記載なし。注記は『イラスト（AI生成）』『イメージ』。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: One finished Japanese basketball news article thumbnail, landscape 16:9, 1536x864 or larger PNG, opaque.\nPrimary request: Create ONE bold editorial illustration thumbnail in the approved black-and-lime hand-ink style. Background near-black #151A18, electric lime #CCF43B dry-brush diagonal energy, warm ivory typography, a single orange basketball as a prop held by the player. Minimal elements, confident professional sports editorial design.\nComposition: A single real basketball player, Lachlan Olbrich, occupies the RIGHT 42 percent in a dynamic low driving/gather stance, torso twisting slightly toward the viewer, gripping the basketball firmly with both hands at waist height before a drive. Frame from head to above knees, with the complete head, elbows, hands and ball well inside the canvas. He is not posing for a portrait or performing a celebration. Left 55 percent holds large readable Japanese headlines; the large 4 should be the strongest focal point. Keep typography clear of the player. Keep 5 percent safe margins. Bottom annotation strip stays unobstructed.\nSubject likeness: Depict actual Lachlan Olbrich, not a fictional athlete. Appearance was checked against the official NBA/Chicago Bulls headshot at https://cdn.nba.com/headshots/nba/latest/1040x760/1642950.png . He has fair skin, medium brown wavy hair parted near the middle and swept back/out to both sides, visible ears, brown eyes, straight fairly long nose, broad oval face with a rounded defined chin, a distinctive thick light-brown/reddish moustache, and otherwise clean-shaven cheeks and jaw. Tall broad-shouldered athletic body. Preserve his recognizable hair silhouette, moustache, eyes, nose and facial proportions in expressive monochrome ink brush illustration, not photography. Plain ivory and charcoal basketball tank and shorts, no names, no numbers, no team color coding, no logos, no sponsors. Focused expression looking ahead. Two anatomically natural hands holding the ball, five fingers per hand with believable occlusion.\nApproved style reference already visually inspected: B-culver-black-lime-v3.png. Match its near-black / vivid lime / warm-ivory palette, brush splashes, strong woodcut-like black ink anatomy, heavyweight Japanese headline and high-contrast simplicity. Do not carry over its player, name, scores, dates, or composition. Use the new driving pose specified above.\nExact visible text only, verbatim:\nSmall top-left: \"バスケまとめ\"\nSection line: \"Bプレミア\"\nTwo medium-large lines: \"群馬・広島\" and \"名古屋D・三遠\"\nMain headline: \"開幕4連勝\" (make the numeral 4 exceptionally large and lime; 開幕 and 連勝 bold ivory, composed as one legible headline)\nSmaller factual qualifier below headline: \"2026年10月4日終了時点\"\nBottom footer: \"イラスト（AI生成）\" and \"イメージ\"\nAll Japanese must be correctly spelled and highly readable. No other text anywhere.\nEditorial constraint: The headline is a TEAM result summary from a fixed manuscript. Olbrich was randomly selected from the player names appearing in that manuscript, not identified as a star of these four winning teams. His illustration is only a basketball mood illustration. Do NOT include his name, performance statistics, claims that he appeared or succeeded in these games, injury cues, a specific opponent, an arena identity, a scoreboard, or any purported real game reenactment. No team or league logos, no official photographs pasted in, no photorealistic textures. Clearly visible exact AI footer required.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "c96b4c2c3338a0f5e4096ec128a65e7f97ed3b74dfd4816e876c08f80c89cd84",
+      "visual_inspection": "生成ツールの完成画像およびローカルPNGを目視確認。文字・数字・日付留保が一致。人物の特徴、両手とボールの形、頭・肘・ボールの収まり、見出しと注記の可読性、ロゴ・スポンサー文字がないことを確認。",
+      "external_delivery": false,
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:36:27.571814+00:00",
+  "publication_approved": false
+}

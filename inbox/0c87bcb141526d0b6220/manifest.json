@@ -1,0 +1,98 @@
+{
+  "id": "0c87bcb141526d0b6220",
+  "article_path": "article-daily-20261007.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261007.html",
+  "source_commit": "",
+  "source_blob_sha": "a77d4dc6ebca7644e5f2e68555a8e940fe8e41bf",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7fdcaa102ab5131454606ca9340d28b27b4102594ac1e979b6cd4bcb0d577165",
+  "last_observed_blob_sha": "a77d4dc6ebca7644e5f2e68555a8e940fe8e41bf",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0c87bcb141526d0b6220/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0c87bcb141526d0b6220/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:18.989233+00:00",
+  "creation_event_id": "f361c8c8d46a3cb2201b",
+  "event_blob_sha": "a77d4dc6ebca7644e5f2e68555a8e940fe8e41bf",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0c87bcb141526d0b6220/thumbnail.png",
+  "image_sha256": "bd244dcee6e28a7953f9988262434ea2f4aa2be2e4af06f174c8b89f83c464f9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a77d4dc6ebca7644e5f2e68555a8e940fe8e41bf",
+    "text_lines": [
+      "バスケまとめ",
+      "Bプレミア｜開幕2週目",
+      "富永啓生",
+      "1試合平均",
+      "30.5得点",
+      "リーグ全体 首位",
+      "2026年10月6日時点の報道",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261007.html",
+        "usage": "本文の根拠。主役・平均30.5得点・リーグ全体首位・開幕2週目・2026年10月6日時点の報道を確認。外部の記事本文は参照していない。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "source.txt",
+        "usage": "固定HTMLと照合した本文根拠。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.levanga.com/team/players/detail/id=19131?PlayerID=19755",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121411/files/user/roster/702/2026-27/19755_01.jpg",
+        "usage": "容姿確認のみ。掲載成績はサムネの本文根拠に使用していない。公式写真・ロゴを成果画像に貼り付けていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒#151A18×ライム#CCF43B、太い日本語、インク・ブラシ表現を参照。別記事の選手名・成績は継承していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_reason": "タイトル、導入、最初の見出し、得点ランキング表で最も大きく扱われる選手。",
+        "source": "レバンガ北海道 公式選手プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=19131?PlayerID=19755",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121411/files/user/roster/702/2026-27/19755_01.jpg",
+        "visually_inspected": true,
+        "appearance_observed": "分け目のある短い黒髪、頬と顎に丸みのある輪郭、暗い眉と細めの目、鼻筋と口元を確認。最終画像の手描き表現と照合。",
+        "depiction": "本人の容姿を参考にした左手のシュート姿のイラスト。特定の実際の試合場面の再現ではない。無地のユニフォーム、ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nAsset type: Japanese basketball editorial article thumbnail, exactly one finished landscape PNG, approximately 16:9, at least 1000px wide, preferably 1536x864.\nPrimary request: Create a polished, high-impact thumbnail for バスケまとめ based only on the supplied fixed article facts. The single main character is the REAL basketball player 富永啓生 (Keisei Tominaga), selected because he is the article's principal subject. Draw him actively preparing/releasing a left-handed jump shot in an original imagined pose, not a recreation of any recorded game.\n\nVisual references already shown in this conversation:\n- Black/lime B-culver-black-lime-v3 thumbnail: STYLE REFERENCE ONLY. Match the charcoal #151A18 background, electric lime #CCF43B dry-brush streaks, ivory extra-bold Japanese lettering, bold hand-drawn ink illustration and sparse composition. Do NOT reuse that player's appearance, name, score, teams, date or statistics.\n- Official Levanga Hokkaido profile photograph of Keisei Tominaga: APPEARANCE REFERENCE ONLY. Draw a recognizable stylized likeness: short black hair with a loose off-center part and sides close to the head, smooth broad oval face, softly rounded cheeks and jaw, straight dark brows, narrow dark eyes, straight small-to-medium nose, closed natural lips, clean-shaven overall (no beard), athletic solid build. Use this real face and do not substitute a generic basketball player. Do not paste, trace, collage, or reproduce the photograph or its uniform logos.\n\nStyle/medium: Clearly hand-drawn editorial ink and dry-brush illustration, dramatic black/ivory hatching, touches of lime, restrained warm skin accents. No photorealism. Plain sleeveless green/ivory basketball kit without any team logo, league logo, sponsor wording, crest or number. One orange basketball is a prop held by the player. No additional people.\n\nComposition: Text occupies about the left 57%, and the player occupies the right 43%. Recognizable face large and clear in a three-quarter front view. Upper-body dynamic shooting pose with both anatomically correct arms and hands clearly drawn, left shooting hand beneath the ball, right hand lightly guiding the side. Keep the entire ball, both hands, head, face and elbows inside the canvas. Lower torso can end at the bottom edge. A diagonal lime brush slash behind the player gives movement; minimal other elements. Maintain generous 5% safe margins around all typography. No hoop, arena, opponent, match scoreboard, medal or trophy. This is an editorial scoring-statistics image, not documentary footage.\n\nText, exact Japanese characters with no additions, arranged in a clean hierarchy:\nSmall masthead at upper left: \"バスケまとめ\"\nSmall category strap: \"Bプレミア｜開幕2週目\"\nLarge bold headline: \"富永啓生\"\nSmall but clearly readable above the numeric headline: \"1試合平均\"\nLargest numeric headline, lime numeral with ivory unit: \"30.5得点\"\nBold ivory supporting line: \"リーグ全体 首位\"\nClearly readable date qualifier near lower left: \"2026年10月6日時点の報道\"\nBottom safety caption, fully visible with high contrast: \"イラスト（AI生成）｜成績をもとにしたイメージ\"\n\nContent constraints: 30.5 is an AVERAGE per game, not a single-game total; retain \"1試合平均\". The ranking is at opening week two, reported October 6, 2026, not a current or final-season ranking. Keep both qualifiers visible. Do not add 41 points or other player stats. No other words or numbers anywhere, including clothing. Do not imply a specific decisive shot happened. Spell 富永啓生 and all punctuation correctly. Produce only one finished thumbnail.",
+      "revision": "Use case: precise-object-edit.\nEdit this existing basketball thumbnail with ONE targeted layout correction: the top of the basketball is currently clipped by the top canvas edge. Reduce the entire illustrated player-and-ball group uniformly by approximately 12%, anchor it near the lower-right area, and reposition so the COMPLETE orange basketball, all fingertips, both elbows, both hands, and full hair/head are inside the canvas, with at least 45 pixels of dark breathing room ABOVE the ball and comfortable space at the right edge. Maintain the bottom-aligned torso. The arm/hand anatomy and left-handed shot must remain natural. This is the real Keisei Tominaga, not a different player.\nPreserve the identity, face, hairstyle, skin tones, original ink-and-brush illustration, plain logo-free kit, charcoal/lime/ivory palette, all left-side typography and hierarchy, date qualifier and bottom AI label exactly. Keep the wide 1672x941 aspect ratio. Do not crop any text or ball.\nExact text to preserve:\nバスケまとめ\nBプレミア｜開幕2週目\n富永啓生\n1試合平均\n30.5得点\nリーグ全体 首位\n2026年10月6日時点の報道\nイラスト（AI生成）｜成績をもとにしたイメージ\nNo new words, logos, numbers, objects, or people. Do not alter statistical meaning. Output one corrected PNG."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2760e-720e-7ef1-ad6b-572e32077e9a/exec-687ee92f-91b0-4025-83c4-59ddda29bdc1.png",
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "png_sha256": "bd244dcee6e28a7953f9988262434ea2f4aa2be2e4af06f174c8b89f83c464f9",
+      "qa_method": "生成された画像を実際に目視。初稿のボール上端の見切れを1回の内蔵画像編集で修正。修正版の全文、平均と単位、時点・開幕2週目の留保、公式写真に基づく顔の特徴、手・腕、見切れ、AI生成表記を確認。",
+      "style_reference_note": "黒×ライムの承認済み参照を使用。A-faison-ivory-v3.pngは指定フォルダに存在しなかったため未使用。",
+      "created_at": "2026-12-14T19:39:16.600Z"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:39:41.045126+00:00",
+  "publication_approved": false
+}
