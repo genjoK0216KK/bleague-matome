@@ -1,0 +1,90 @@
+{
+  "id": "aac3442aac7d22cad750",
+  "article_path": "article-games-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "5739f87e0311112f165953ad454b0b83f7518fa5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7fbf1dbb80753768f77946141f14fee88fcc1f7ac92cf006f3f6b082df9802cc",
+  "last_observed_blob_sha": "5739f87e0311112f165953ad454b0b83f7518fa5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T10:14:32.580193+00:00",
+  "creation_event_id": "a3bc9a7dbb8c0353b1db",
+  "event_blob_sha": "5739f87e0311112f165953ad454b0b83f7518fa5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/aac3442aac7d22cad750/thumbnail.png",
+  "image_sha256": "5a38b3907e2b5b4b58d027e719226231590d77bd1c1e37a686a8369023a93360",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5739f87e0311112f165953ad454b0b83f7518fa5",
+    "text_lines": [
+      "バスケまとめ",
+      "12/14 試合結果",
+      "公式記録の",
+      "確定待ち",
+      "2026.12.14 19:11 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_frozen_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261214.html",
+        "usage": "本文の根拠。HTMLのGit blob形式SHA-1をローカル計算し指定値と一致確認。gitコマンドは未使用。"
+      },
+      {
+        "type": "article_frozen_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/source.txt",
+        "usage": "見出し・対象日・時点・留保の唯一の文章根拠（固定HTMLと併用）。全試合の公式記録確定待ち。今季平均の表は当日実績や出場確定を示さない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで目視。黒×ライム、太い日本語見出し、手描きインク・ブラシのみ参照。選手名・成績・対戦結果は転用しない。"
+      },
+      {
+        "type": "official_player_appearance_only",
+        "url": "https://www.volters.jp/team/players/detail/id=16065?PlayerID=18432&Year=2025",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121419/files/user/roster/724/2026-27/18432_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/references/gregory-echenique-official.jpg",
+        "usage": "公式プロフィール写真をview_imageで目視し容姿の確認だけに使用。写真・ロゴ・スポンサー文字は完成画像に使用しない。外部ページの試合情報・成績は本文の根拠にしない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "グレゴリー・エチェニケ",
+        "selection": "ランダム",
+        "selection_method": "固定本文に名前がある10選手からPython random.SystemRandom().choiceで1名を無作為抽出。選出記録はselection.json。本文は複数選手を比較しており単独の主役を特定しない。",
+        "source": "https://www.volters.jp/team/players/detail/id=16065?PlayerID=18432&Year=2025",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026121419/files/user/roster/724/2026-27/18432_01.jpg",
+        "observed_features": "短く刈った黒髪、黒いヘッドバンド、幅広い顔と鼻、濃い眉、口ひげから続く顎下までの厚い黒ひげ、厚い胸と肩・上腕、上腕のタトゥー。",
+        "illustration": "ボールを両手で抱えて踏み込むプレーのイメージ。実際の試合場面の再現ではなく、当日の出場・成績・活躍を示さない。名前・背番号・チーム名・成績は表示しない。",
+        "visual_qa": "生成画像と公式プロフィール写真を見比べ、頭部・顔・ひげ・体格の主要特徴を確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball news thumbnail, landscape 16:9, preferably 2048x1152 pixels, opaque PNG, at least 1000 pixels wide.\n\nArticle truth, from the supplied frozen manuscript only: December 14, 2026 game results were still awaiting confirmation of ALL official game records at 19:11 JST. Do not invent any score, winner, performance, attendance, or completed result. The player is randomly selected as an editorial illustration, not the article's star and not evidence that he played.\n\nStyle: approved black-and-lime Japanese basketball editorial style. Deep green-black #151A18 background, electric lime #CCF43B dry-brush slashes, warm ivory lettering, expressive hand-drawn ink lines, brush hatching, small grain, very few elements. Bold thick Japanese Gothic typography, spectacular readable hierarchy, no photorealism and no photographic textures. All illustration is newly drawn. Do not reproduce any photograph.\n\nSubject: exactly one REAL player, Gregory Echenique (グレゴリー・エチェニケ), based on the officially inspected Kumamoto Volters / B.LEAGUE 2026-27 portrait. Likeness details from that portrait: very large powerfully built broad-shouldered, thick upper arms and stocky chest; warm medium-brown skin; close-cropped dark hair with slightly receding hairline; plain black athletic headband; a broad rectangular-to-oval face; low strong dark eyebrows, deep-set brown eyes, wide broad nose, full lips, dense very full black beard extending beneath the chin with connected moustache and squared lower silhouette. Serious focused expression. Short hair, not curls or an afro. Dark tattoos visible across his upper arms, simplified as hand-inked marks. Preserve his distinctive face and heavy build, not an invented generic slim athlete. Draw in warm ivory and black ink with restrained brown skin undertones, not a photo.\nClothing: unbranded plain ivory basketball jersey and shorts with black edging, plain black headband. NO team logo, league logo, sponsor, manufacturer mark, jersey number, player name, or lettering on clothing.\n\nScene/composition: left 57% typography, right 43% dynamic large player illustration. Show him in a strong low-post pivot / driving step, knees bent, body leaning and twisting in three-quarter view toward the left. Hold ONE orange basketball securely with both hands at waist/lower-chest level to his outer right in the picture; hands visibly connected to arms with anatomically correct finger placement. Show his head and hands completely inside the frame. Mid-thigh crop is intentional; no clipped fingers or face. Face is clear, large and recognizable. This is a generic editorial imagined action, no actual game recreation, no basket, crowd, arena, opponent, scoreboard or victory gesture. Broad diagonal lime strokes behind him suggest movement, but stay away from the text and face.\n\nRender ONLY these exact visible Japanese text strings, no other text:\nTop-left small masthead: \"バスケまとめ\"\nBelow masthead, medium: \"12/14 試合結果\"\nLarge left-center line, ivory: \"公式記録の\"\nLargest left-center line directly below, lime: \"確定待ち\"\nSmall but clearly legible below main headline: \"2026.12.14 19:11 JST時点\"\nBottom-left footer, fully visible with generous margin: \"イラスト（AI生成）\"\nFooter beside it: \"イメージ\"\n\nThe qualifier 確定待ち must be the clearest main headline, not tiny fine print. Keep all text within at least 5% safe margins. Use clean negative space, no cramped edges or overlapping lettering. Spell Japanese text exactly, especially 確定待ち and イラスト（AI生成）. Do not include the player's name, statistics, jersey number, any team name, scores, EFF rankings, or any text from prior style references. Deliver one finished flat image, not a mockup, no border.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "calls": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2740c-0045-7e32-a3af-15e782f01521/exec-c41f6d92-9134-41b4-878e-54f01d621154.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aac3442aac7d22cad750/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T10:17:14.076115+00:00",
+  "publication_approved": false
+}
