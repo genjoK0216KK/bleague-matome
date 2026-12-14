@@ -1,0 +1,110 @@
+{
+  "id": "37b398ba14d392ba7852",
+  "article_path": "article-results-one-next-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "ea46372a401ca1b612fbe3021ddddee69ebd7ee2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "623ce555ca90118193afd276de110d9e72a8436d0e07badad57be2279464f79d",
+  "last_observed_blob_sha": "ea46372a401ca1b612fbe3021ddddee69ebd7ee2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37b398ba14d392ba7852/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37b398ba14d392ba7852/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:16.785201+00:00",
+  "creation_event_id": "7a9f2239e5104b16b891",
+  "event_blob_sha": "ea46372a401ca1b612fbe3021ddddee69ebd7ee2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/37b398ba14d392ba7852/thumbnail.png",
+  "image_sha256": "27dfd61b2b265284bb184af698cd32aa78b55b61fe5b32bd31d618b838a56b00",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ea46372a401ca1b612fbe3021ddddee69ebd7ee2",
+    "text_lines": [
+      "バスケまとめ",
+      "2026.12.14",
+      "試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37b398ba14d392ba7852/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261214.html",
+        "scope": "本文の根拠。固定HTMLのblob SHAを指定値と照合済み。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37b398ba14d392ba7852/source.txt",
+        "scope": "本文の根拠。日付、試合結果、当日のEFF・ポジション別TOP3の見出しを確認。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "scope": "画像生成・検品ルール。選手選択と注記には今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで確認済み。黒・ライム配色、太い日本語見出し、インク・ブラシ表現のみ参照。元画像の氏名・数値は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "藤本 巧太",
+        "selection": "ランダム",
+        "method": "本文に登場する重複を除いた12選手からPython secrets.choiceで1人を選択。",
+        "candidate_pool": [
+          "藤本 巧太",
+          "權藤 隼斗",
+          "保坂 晃毅",
+          "アンソニー・ゲインズ・ジュニア",
+          "山本 翔太",
+          "飴谷 由毅",
+          "ジャスティン・マッツ",
+          "サルダール・カルフーン",
+          "マックス・ヒサタケ",
+          "ジェイディエル・コルディリア",
+          "ジョーダン・フェイゾン",
+          "ケビン・ラーセン"
+        ],
+        "reference_source": "鹿児島レブナイズ公式・藤本巧太プロフィール",
+        "reference_url": "https://www.rebnise.jp/team/players/detail/id=15989?PlayerID=5100000010",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026121504/files/user/roster/725/2026-27/5100000010_01.jpg",
+        "reference_image_local": "/private/tmp/basuke-37b398ba-fujimoto-official.jpg",
+        "reference_checked": "公式ページの藤本巧太と明示されたプロフィール写真を取得し、view_imageで目視確認。本文の事実根拠には用いず、容姿参照のみ。",
+        "appearance": "中央付近で分けた暗い茶色の髪と額にかかる前髪、卵形の輪郭、直線的な眉、目鼻、丸みのある顎、ひげのない顔を参照。",
+        "depiction": "低い姿勢のドリブルを描いたイメージ。実際の試合場面の再現ではない。選手名・背番号・個人成績・出場や活躍の記述なし。公式写真の貼付けなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball news article thumbnail, exactly ONE finished raster image, landscape approximately 16:9, 1536x864 pixels or larger.\n\nCreate a bold, premium Japanese editorial basketball illustration thumbnail. This is a newly composed illustration, not a photo and not a factual reconstruction of a game.\n\nArticle facts from the supplied frozen manuscript only: date 2026.12.14; article is a roundup of game results and official daily EFF by position. Main headline should concern the whole article, not the depicted player.\n\nSubject: exactly one REAL basketball player, Kota Fujimoto (藤本巧太), selected randomly from players named in the article. Accurately reflect his appearance as observed in his official Kagoshima Rebnise profile photograph: young Japanese adult man, warm light-medium skin, compact athletic muscular build, dark brown medium-short hair with a near-center part and soft rounded curtain fringe exposing the middle of the forehead, shorter sides; oval face with a fairly broad jaw and rounded chin; defined straight dark eyebrows, almond-shaped dark eyes, straight medium-width nose, small closed lips; completely clean-shaven. Do not use a generic invented athlete. Do not borrow the face or hair of Culver from the style sample.\n\nAction/composition: player on the RIGHT 43 percent of the canvas, leaning forward in a dynamic low crossover dribble, three-quarter frontal face visibly recognizable, head lifted looking toward the open court; ball in close contact with one hand at thigh level, other arm naturally guarding. Show head, torso, bent thighs and knees. Keep his face, both hands, and the complete orange basketball inside the frame, with generous clearance from text. One ball only. Anatomically coherent arms and fingers. Plain black sleeveless basketball jersey with simple ivory panels and subtle lime edging, plain shorts; absolutely NO team names, NO number, NO sponsor marks, NO logos. No other people.\n\nStyle: the approved B-culver-black-lime-v3 aesthetic viewed in context: deep near-black #151A18 background, electric lime #CCF43B sweeping dry-brush diagonal accents, warm ivory type, expressive hand-ink contour drawing and bold black/ivory brush shading, sparse halftone grain. Keep visible skin midtones and readable facial features, not a black silhouette. Orange basketball is a small prop held/dribbled by the player. High-energy hand-drawn sports poster, clearly illustrative and NOT photorealistic. Use broad handmade brushwork, a few decisive elements, a strong diagonal behind the figure.\n\nTypography/layout: LEFT 56 percent is clean, generously spaced and readable. Very thick Japanese gothic sans-serif headlines, flat crisp readable glyphs, tasteful slight ink texture, not distorted calligraphy. Make 試合結果 the largest headline in warm ivory and 当日のEFF the second prominent headline in lime. Smaller editorial kicker and subline. Keep all text at least 64px from edges. Do not overlap text and player. Place a short lime brush underline above the footer.\n\nRender ONLY these exact text lines, with no additions:\nバスケまとめ\n2026.12.14\n試合結果\n当日のEFF\nポジション別TOP3\nイラスト（AI生成）\nイメージ\n\nPlace the two disclosure labels visibly along the bottom-left in a clean readable ivory font, above the safe margin. No personal names, individual scores, individual statistics, claims about the illustrated player's performance or participation, victory poses, game-winning shot claims, scoreboard, league/team logo, photo collage, watermarks, extra text or decorative numbers. This is an illustrative scene only. Do not carry any names, numbers or scores from the approved style sample.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generations": 1,
+      "corrections": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a27603-c4e7-7951-9928-4bba2c797560/exec-063d0533-8e2e-46de-a1db-1d2c2783f730.png",
+      "qa_observations": {
+        "text_and_numbers": "生成画像を目視し、7行の文字と2026.12.14・TOP3の表記を確認。選手の氏名・個人成績・試合スコアなし。",
+        "source_qualifiers": "『当日のEFF』『ポジション別TOP3』として原稿の範囲を維持。予想・今季平均への言い換えなし。『イメージ』を明記し、実際の場面と断定していない。",
+        "likeness_or_no_named_person": "公式写真と比較し、分けた前髪・輪郭・眉・目鼻・ひげのない顔を確認。実在の藤本巧太選手を1人描写。写真風ではなくインク画。",
+        "layout": "見出しと顔・ボールの重なりなし。手指と腕のつながりに目立つ破綻なし。両手とボールは画面内。脚下端は構図上のトリミング。チーム・リーグ・スポンサーのロゴなし。",
+        "ai_label": "『イラスト（AI生成）』『イメージ』が左下に読み取れる状態で存在。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:27:44.383390+00:00",
+  "publication_approved": false
+}

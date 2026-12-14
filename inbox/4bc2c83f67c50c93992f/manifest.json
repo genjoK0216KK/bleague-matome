@@ -1,0 +1,82 @@
+{
+  "id": "4bc2c83f67c50c93992f",
+  "article_path": "article-games-20261214.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261214.html",
+  "source_commit": "",
+  "source_blob_sha": "306027a1030d00b5a27774a0b08c49a2d7427aac",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "623ce555ca90118193afd276de110d9e72a8436d0e07badad57be2279464f79d",
+  "last_observed_blob_sha": "306027a1030d00b5a27774a0b08c49a2d7427aac",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bc2c83f67c50c93992f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bc2c83f67c50c93992f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-14T19:18:15.724707+00:00",
+  "creation_event_id": "730fbe4497d93b66fcb7",
+  "event_blob_sha": "306027a1030d00b5a27774a0b08c49a2d7427aac",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4bc2c83f67c50c93992f/thumbnail.png",
+  "image_sha256": "b8ecc6222f1c9acb2a837f766aa1026b7796fae9cff497a0efd57f8a8b39ca32",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "306027a1030d00b5a27774a0b08c49a2d7427aac",
+    "text_lines": [
+      "バスケまとめ",
+      "12/14 試合結果",
+      "当日のEFF",
+      "ポジション別TOP3",
+      "B.ONE",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bc2c83f67c50c93992f/source.html",
+        "role": "固定版本文。日付・記事テーマ・B.ONE・当日のEFF・ポジション別TOP3の根拠。現行記事や外部記事は本文の根拠にしていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bc2c83f67c50c93992f/source.txt",
+        "role": "固定版文章。HTMLと照合。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイディエル・コルディリア",
+        "selection": "ランダム",
+        "selection_method": "複数試合とポジション別の比較記事で、単独の主役に絞れないため、固定本文に名前が登場する12選手を重複除去し、Python secrets.choiceで1名を無作為抽出。",
+        "source": "https://www.bleague.jp/roster_detail/?PlayerID=49709",
+        "official_image": "https://www.bleague.jp/files/user/roster/2725/2026-27/49709_03.png",
+        "appearance_verified": "公式プロフィール画像をダウンロードしてview_imageで目視。密な丸いアフロ、楕円形の輪郭、眉・目・鼻・口、薄い口ひげと短い顎ひげを確認。修正時に公式画像を容姿参照として使用。写真は完成画像へ貼付していない。",
+        "depiction": "ボールを両手で保持して前方に踏み込む手描きイラスト。特定の試合場面の再現ではない。選手名・背番号・個人成績・出場や活躍の文言なし。チーム・リーグ・スポンサーのロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim):\nCreate ONE finished Japanese basketball editorial thumbnail, a landscape PNG, 1600×900 pixels or a comparable true 16:9 resolution above 1000 pixels wide.\nUse case: illustration-story / editorial sports thumbnail.\nArticle content is only: 12/14 game results; B.ONE; today's EFF rankings, top three by position. Do not add scores, individual performance claims, winners, player names, or numbers other than the exact requested text.\n\nVISUAL DESIGN: almost-black ink background #151A18, vivid acid lime #CCF43B brushstroke accents and warm ivory. Bold hand-inked sports editorial illustration, rough dry-brush textures, high contrast, very few elements. The approved visual direction is thick Japanese headline typography with an expressive black-and-ivory hand-drawn athlete, small orange basketball, and broad lime diagonal brushwork. It must clearly look like drawn ink and paint, never photography or a photo filter.\n\nPERSON: depict the REAL professional basketball player Jediael Cordilia (ジェイディエル・コルディリア), selected randomly from the players named in the article. Do NOT depict a fictional athlete. His appearance was checked against his official B.LEAGUE 2026–27 portrait at https://www.bleague.jp/files/user/roster/2725/2026-27/49709_03.png. Likeness description: young adult man with medium-brown skin; tall lean athletic build, broad shoulders, long limbs; a dense rounded natural black afro with soft coiled silhouette, NOT shaved sides and NOT dreadlocks; oval face with strong cheekbones, broad gently rounded nose, almond-shaped dark eyes and straight thick eyebrows; full lips; subtle narrow moustache and a short neat chin goatee, sparse jaw beard, not a heavy full beard. Preserve those distinctive hair, face and facial-hair features in ink illustration. Expression focused but not angry. Do not use the athlete depicted in any old style example.\nClothing: plain sleeveless basketball jersey and shorts in ivory and black, no lettering, no jersey number, no team emblem, no sponsor, no league logo, no apparel-brand marks. Do NOT paste or reproduce any official photo.\n\nACTION / COMPOSITION: athlete on the RIGHT, from afro to upper thighs, torso turned slightly in a three-quarter view toward the LEFT, leaning forward and making a powerful forward step. Hold ONE orange basketball firmly with BOTH anatomically correct hands around lower chest/waist level, as an imaginative generic basketball drive. Show clearly separated natural arms, wrists, fingers and shoulders, exactly two arms and two hands. Face, hair, basketball and both hands fully inside the frame. No dunk or winning-shot narrative, no opposing player, no actual arena reconstruction. Lime sweeping brush strokes behind the moving athlete. Leave the LEFT roughly 55 percent as clean black negative space for large text. Keep all text and important features away from edges with a 60px safe margin. The athlete must not overlap any letters.\n\nEXACT TEXT, all crisp and spelled exactly as below, no other copy:\nAt top left, small bold ivory site name: \"バスケまとめ\"\nBelow, large ivory headline: \"12/14 試合結果\"\nCenter left, the biggest lime text: \"当日のEFF\"\nBelow that, medium-large bold ivory text: \"ポジション別TOP3\"\nSmall lime badge or plain text beneath: \"B.ONE\"\nAlong bottom left, legible ivory labels with ample contrast: \"イラスト（AI生成）\" and \"イメージ\"\nTypography should be heavy Japanese gothic with confident editorial spacing and some restrained ink texture. Text must remain easy to read at thumbnail scale. Do not omit the parenthesized AI label. TOP3 refers to the article's position rankings, not a personal claim about the illustrated player.\nThe resulting action is explicitly an imagined illustration, not documentation of any specific real game moment. One composition only, no variations, no mockup, no watermark.\n\nSINGLE CORRECTION PROMPT (verbatim):\nEdit the FIRST image, the Japanese basketball thumbnail. The SECOND image is an official portrait used ONLY as an identity/likeness reference for Jediael Cordilia. Do not paste the photograph or reproduce its uniform.\nMake one targeted correction to the illustrated athlete: fit his complete head comfortably inside the frame and refine his likeness to the second image. Scale the entire existing athlete down about 10 percent, maintaining the pose and right-side placement, and position so that the highest point of his hair has at least 50–60 pixels of clean black margin above it. Keep the face and both hands/ball fully inside the frame. Preserve the dynamic forward-leaning two-handed ball hold and natural anatomy. Upper thighs may still continue beyond the lower edge as intentional framing.\nFor likeness, use the second image: compact rounded dense natural afro with fine tightly coiled silhouette, closer to the portrait's size and shape, not oversized loose clusters; oval face, softly full cheeks, broad rounded nose, almond dark eyes, thick fairly straight eyebrows, full lips, short thin moustache and short chin goatee, sparse hair on cheeks. His expression should be focused but relaxed. Keep the illustration unmistakably hand-drawn with bold ink and dry brush, no photorealism. Plain ivory and black jersey, NO letters, numbers, logos, sponsor text or brand emblems.\nPreserve the entire text design, exact wording, colors, background brushwork, and landscape 16:9 dimensions. Every text line must remain exactly:\nバスケまとめ\n12/14 試合結果\n当日のEFF\nポジション別TOP3\nB.ONE\nイラスト（AI生成）\nイメージ\nDo not introduce any additional text, player name, statistics, or game-moment claim. Produce just ONE corrected finished PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成のみ",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "final_dimensions": [
+        1672,
+        941
+      ],
+      "approved_style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "style_reference_check": "view_imageで実見。黒#151A18とライム#CCF43B、太い日本語文字、インクとブラシの方向性を採用。A-faison-ivory-v3.pngは指定ディレクトリに存在せず未使用。",
+      "qa_observations": {
+        "text_and_numbers": "修正後の画像を実見し、7項目の表記を固定本文・依頼と照合。日付12/14、当日のEFF、ポジション別TOP3、B.ONEに誤字・数値誤りなし。個人成績を掲載していない。",
+        "source_qualifiers": "当日のEFF・ポジション別・B.ONEを明記し、今季平均や予想との混同なし。カードの点は掲載していない。イメージ注記があり、特定の実際のプレーの再現と主張していない。",
+        "likeness_or_no_named_person": "公式写真と修正後の画像を実見し、丸いアフロ・輪郭・眉目鼻口・口ひげと顎ひげの特徴を確認。実在の選定選手をイラスト化し、画像文字に選手名は載せていない。",
+        "layout": "初回の頭頂部の余白不足を1回修正。最終画像で頭頂部に約60pxの余白、顔・両手・ボールが枠内。文字との重なりや重要部分の見切れなし。両手の指、手首、腕のつながりに明らかな破綻なし。下端の太腿は意図的なトリミング。",
+        "ai_label": "画像下部のイラスト（AI生成）とイメージを目視し、背景とのコントラストと可読性を確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-14T19:21:21.852986+00:00",
+  "publication_approved": false
+}
