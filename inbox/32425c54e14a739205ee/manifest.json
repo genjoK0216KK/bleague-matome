@@ -1,0 +1,101 @@
+{
+  "id": "32425c54e14a739205ee",
+  "article_path": "article-results-one-next-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "2362e70a3aa47785b99f6abc8c491c165e45d5b6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "939a0ab26bc596730d53be7ba32f3f3faebecec909002213303f039d986d5d0c",
+  "last_observed_blob_sha": "2362e70a3aa47785b99f6abc8c491c165e45d5b6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32425c54e14a739205ee/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32425c54e14a739205ee/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T01:22:29.735219+00:00",
+  "creation_event_id": "6fb7200c4b806015d146",
+  "event_blob_sha": "2362e70a3aa47785b99f6abc8c491c165e45d5b6",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/32425c54e14a739205ee/thumbnail.png",
+  "image_sha256": "bc5c210376575cbe991941b8437c69349bde13a53dcaabccd0944cf197b5a1c7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2362e70a3aa47785b99f6abc8c491c165e45d5b6",
+    "text_lines": [
+      "日程・順位",
+      "B.ONE",
+      "12/15",
+      "今季平均EFF",
+      "ベスト5",
+      "登録選手から選出・出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32425c54e14a739205ee/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261215.html",
+        "note": "本文の根拠となる固定版HTML。日付・今季平均EFF・ベスト5・B.ONE・出場確定を示さない選出であることを確認。試合結果は公式記録確定待ち。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32425c54e14a739205ee/source.txt",
+        "note": "本文の根拠となる固定版文章。HTMLと照合。複数選手の一覧で単独の主役を特定せず、日程・順位として構成。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで目視確認。黒×ライム、太字、手描きインク・ブラシのみ参照し、旧選手名・日付・成績は引き継がない。白地のA-faison-ivory-v3.pngは指定先に存在せず、参照していない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000286",
+        "image_url": "https://www.bleague.jp/files/user/roster/724/2026-27/51000286_03.png",
+        "note": "B.LEAGUE公式プロフィール写真をダウンロードしてview_imageで目視確認。外部の成績値は本文・画像の根拠に使用しない。"
+      },
+      {
+        "type": "appearance_only_supplement",
+        "url": "https://www.volters.jp/news/detail/id=19809",
+        "image_url": "https://volters.bl.kuroco-img.app/v=1782291037/files/user/202606241750_1.jpg",
+        "note": "クラブ公式掲載の写真をview_imageで目視確認。髪型は新しいB.LEAGUEプロフィール写真を優先。公式写真そのものは成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャスティン・マッツ",
+        "selection": "ランダム",
+        "selection_method": "固定本文のベスト5・サブ5に記載された10人を候補とし、Python secrets.choiceで1人を無作為選択。",
+        "reference_source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000286",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/724/2026-27/51000286_03.png",
+        "appearance_checked": "黒いヘッドバンド、上部に少し見える黒髪、面長の輪郭、頬骨、細い口ひげ、顎のひげ、目鼻と肩の形を公式写真と照合。",
+        "depiction": "本人の容姿を参照したドリブル中の手描きイラスト。特定の実際の試合場面の再現ではない。",
+        "image_text_restrictions": "本人の名前・背番号・個人成績・出場や活躍の断定を載せていない。『イラスト（AI生成）』『イメージ』を明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, wide landscape 16:9, 1536×864 pixels or higher. This is a new artwork. The attached/viewed images are reference material only.\n\nDESIGN: Match the viewed approved black/lime basketball poster's heavy Japanese typography, rough hand-drawn black ink hatching, dry-brush motion strokes and simple energetic composition. Background charcoal #151A18; one accent lime #CCF43B; neutral off-white and gray for lettering and player illustration. Do NOT introduce orange, red, blue, or other accent colors. NOT photorealistic. Clean text area in the left 57%, dynamic athlete in the right 43%. Generous 5% safe margins; nothing important cropped; no clutter, no extra decorative copy.\n\nSUBJECT: One REAL basketball player, Justyn Mutts (ジャスティン・マッツ), based specifically on the latest viewed official B.LEAGUE portrait at https://www.bleague.jp/files/user/roster/724/2026-27/51000286_03.png. Use this only to study his identity; do not paste or reproduce the photograph. Preserve his long oval face, high cheekbones, long straight nose with rounded tip, almond-shaped eyes, slight thin mustache, small pointed chin goatee, strong shoulders and athletic build. He wears a plain black wide headband/headwrap across his forehead; only a little short black hair is visible above it in the current portrait, no shoulder-length locks in front. Draw him recognizable as this specific adult man in expressive monochrome ink, in an athletic low forward-driving dribble, torso turned three-quarter toward viewer, eyes focused forward, one hand naturally controlling a basketball low at his side. The player should be large and active, with face clearly visible. Crop below mid-thigh naturally if necessary, keep face, head, arms, hands and ball fully inside canvas. Anatomically plausible hands, limbs and joints. Ball in grayscale with a small lime highlight, not orange. Plain black and off-white sleeveless basketball uniform, no team/league/sponsor/manufacturer logos, no brand names, no number, no player name. Sparse lime brush motion streaks behind him. This is an imaginary action illustration, not a reconstruction of a specific real match, not evidence of appearance or performance.\n\nTEXT — render ONLY these exact Japanese strings, correctly and legibly:\n1. Top-left small lime rectangular category badge with black text: 「日程・順位」\n2. Small separate context next to badge: 「B.ONE」\n3. LARGE headline on EXACTLY THREE lines on the left:\n「12/15」\n「今季平均EFF」\n「ベスト5」\nMake the date and ベスト5 the dominant largest elements in bold lime/off-white. 今季平均EFF is clearly legible but smaller. Keep EFF uppercase; do not replace 5 with another digit.\n4. One smaller supporting line beneath headline: 「登録選手から選出・出場確定ではありません」\n5. Clearly readable footer inside safe margins: 「イラスト（AI生成）｜イメージ」\n\nCONTENT REQUIREMENTS: The only content evidence is the supplied frozen article. The article is a December 15 season-average EFF best-five list for B.ONE registered players; match results were still pending. It is not a report that the depicted player performed or appeared that day. Mutts was chosen randomly from names in the article; NEVER print his name, personal statistics, jersey number or a claim of his appearance, win, achievement or ranking. Never carry over the approved style reference's old player name, score, date or statistics. No scoreline, no win claim, no fake results, no official logos, no photographed elements. Keep all exact text and disclaimer comfortably visible at full size and the main hierarchy clear at thumbnail size.\n\nONE PERMITTED CORRECTION\nEdit this generated thumbnail. Make ONE targeted layout correction: give the athlete breathing room so the top of his hair and ALL fingers of the hand on the basketball are fully inside the canvas, with at least 40 pixels of margin from the top and right edges. Reduce the athlete-and-ball group slightly (about 8 percent), reposition it subtly within the right half, keep him dynamically dribbling and naturally cropped at mid-thigh along the bottom. Keep both hands anatomically plausible and fully visible; do not crop fingertips. Maintain the same specific real player Justyn Mutts, face, headband, ink illustration, uniform without logos or numbers, palette, brush strokes, and composition. Do not change his identity or make the image photorealistic.\nPreserve ALL typography, exact wording, text size hierarchy, and left alignment without changing any character:\n「日程・順位」\n「B.ONE」\n「12/15」\n「今季平均EFF」\n「ベスト5」\n「登録選手から選出・出場確定ではありません」\n「イラスト（AI生成）｜イメージ」\nKeep the same wide approximately 16:9 PNG format and resolution at least 1536 pixels wide. No added text, colors, names, numbers, logos, or objects.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "corrections": 1,
+      "final_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a2774e-229a-7d32-8986-56f88bed5839/exec-a0b2b385-5bd1-498d-b8a2-98d595383bf9.png",
+      "inspection": "生成画像を目視。修正前は頭と右端の指が縁に近かったため、1回だけ人物・ボールの余白を修正。修正後に文字・数字・留保・本人の特徴・手指・見切れ・AI注記を再確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T01:29:44.275117+00:00",
+  "publication_approved": false
+}

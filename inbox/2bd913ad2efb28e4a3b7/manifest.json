@@ -1,0 +1,97 @@
+{
+  "id": "2bd913ad2efb28e4a3b7",
+  "article_path": "article-games-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "43c3fa672152b2728dfa6084c079c7d90544e39b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "939a0ab26bc596730d53be7ba32f3f3faebecec909002213303f039d986d5d0c",
+  "last_observed_blob_sha": "43c3fa672152b2728dfa6084c079c7d90544e39b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2bd913ad2efb28e4a3b7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2bd913ad2efb28e4a3b7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T01:22:29.181896+00:00",
+  "creation_event_id": "ef979488b64ed4a7478c",
+  "event_blob_sha": "43c3fa672152b2728dfa6084c079c7d90544e39b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2bd913ad2efb28e4a3b7/thumbnail.png",
+  "image_sha256": "a68f5c5c74d8523ce5af62b1e8827c53620e488ab53030730abdc3fe7043bf54",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "43c3fa672152b2728dfa6084c079c7d90544e39b",
+    "text_lines": [
+      "日程・順位",
+      "B.ONE",
+      "12/15",
+      "今季平均EFF",
+      "ベスト5",
+      "対象試合の登録選手から選出",
+      "出場確定ではありません",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2bd913ad2efb28e4a3b7/source.html",
+        "role": "固定原稿。本文・記事種類・日付・選出対象・今季平均EFFと出場未確定の根拠。記事URL https://basuke-matome.jp/article-games-20261215.html は識別用であり、公開本文は取得・使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2bd913ad2efb28e4a3b7/source.txt",
+        "role": "固定原稿の文章。画像に載せる記事内容の根拠はsource.htmlとsource.txtのみ。"
+      },
+      {
+        "url": "https://tubc.tokyo/team/players/detail/id=60151",
+        "role": "東京ユナイテッド公式選手プロフィール。容姿の参照のみ。外部の成績は採用していない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121510/files/user/roster/2725/2026-27/12648_01.jpg",
+        "role": "公式プロフィール掲載写真を実見。髪型・輪郭・ひげ・目鼻・体格の参照のみ。写真の貼付なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照。黒とライム、太い文字、手描きインク・ブラシ。選手名・成績・日付は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョーダン・フェイゾン",
+        "selection": "ランダム",
+        "selection_basis": "本文は複数選手を同じ形式で紹介しており単独の主役を特定できないため、本文掲載10選手からPython secrets.choiceで1名を無作為に選択した。",
+        "selection_pool": [
+          "藤本 巧太",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジャスティン・マッツ",
+          "ジョーダン・フェイゾン",
+          "ケビン・ラーセン",
+          "石川 海斗",
+          "川島 蓮",
+          "LJ・ピーク",
+          "グレゴリー・エチェニケ",
+          "ドゥシャン・リスティッチ"
+        ],
+        "official_profile": "https://tubc.tokyo/team/players/detail/id=60151",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026121510/files/user/roster/2725/2026-27/12648_01.jpg",
+        "observed_features": "非常に短い髪、高く丸い額、幅のある輪郭、太い眉、鼻と口元、口ひげにつながる顎下の濃いひげ、太い首と肩を公式写真で確認。",
+        "illustration": "ボールを両手で保持して体をひねるプレーのイメージ。特定試合の再現ではない。",
+        "restrictions_confirmed": "選手名・背番号・個人成績・出場や活躍の記述なし。チームロゴ・リーグロゴ・スポンサー文字・公式写真の貼付なし。"
+      }
+    ],
+    "prompt": "[Initial generation]\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, a new original image, 1536×864 pixels, landscape approximately 16:9. This is for an article list so the date and ranking theme must be instantly readable at small size.\n\nVisual style reference: the previously viewed approved B-culver-black-lime-v3.png is a STYLE reference only: nearly black #151A18, vivid lime #CCF43B, off-white type, energetic hand-drawn ink and dry-brush marks, few elements, bold Japanese typography. Do not carry over its player, date, score or text. No orange or additional accent colors; render skin, ball and uniform in black/off-white/gray ink with restrained lime highlights.\n\nPerson identity reference: the previously viewed official Tokyo United roster photograph depicts real basketball player Jordan Faison (ジョーダン・フェイゾン). It is a likeness reference only, never pasted or photorealistically reproduced. His features: very closely cropped nearly shaved black hair, high rounded forehead, broad oval head, dark eyebrows and steady eyes, broad nose, full lips, clearly shaped full black beard thickest beneath jaw/chin, connected mustache, strong neck and broad muscular shoulders. Preserve those identifying features in a clearly drawn ink illustration. Do not depict the different man from the style reference. Show Jordan Faison as the ONLY person. He was selected randomly from article-listed players, and must have NO name, NO personal statistics, NO jersey number, NO claims of appearance, performance or victory anywhere in the image.\n\nComposition: left 57% is calm near-black negative space for text, right 43% contains a large dynamic three-quarter illustration of Faison from head to upper thighs. He is performing a strong low-post pivot, torso angled and knees bent, turning with a basketball naturally cradled in both hands around waist/rib height. Face remains large and clearly readable. Both arms, both hands and whole ball must be visible with anatomically plausible fingers and contact. Blank sleeveless off-white basketball uniform with black ink shadows; no writing, numbers, logos or brands. One diagonal lime brush streak supports his motion behind him. Illustration only, not a real match recreation, no opponent, no scoreboard, no hoop needed. Avoid crowd, badges, decorations, extra objects.\n\nTypography and EXACT visible text, no other text:\n- At upper left, a small lime rectangular category label with black text: 「日程・順位」\n- A small off-white scope label near it: 「B.ONE」\n- Left main headline in exactly THREE lines:\n「12/15」\n「今季平均EFF」\n「ベスト5」\nThe first and third lines are the biggest dominant text in the design, extremely bold; date in off-white, ベスト5 in lime. The middle line is smaller yet bold and fully readable, so this is visibly a season-average ranking, not a game result.\n- Below main headline, two compact readable off-white qualifier lines:\n「登録選手から選出」\n「出場確定ではありません」\n- At bottom left on clean black, exact readable annotation:\n「イラスト（AI生成）　イメージ」\n\nEditorial facts: the fixed article covers December 15 and a B.ONE best-five selection from currently registered players by their season-average EFF. The day's game records are still pending. Do not imply these are today's individual results, an official league award, confirmed starting lineup or a league-wide ranking. No score, no individual EFF value, no win/loss claim. The date, season-average EFF wording and Best 5 come from the fixed manuscript only.\n\nKeep every glyph crisp and correct; no garbled Japanese. Maintain generous 4% safe margins around all text and do not let the figure cover any type. The face, hands and ball must not be cut off. Preserve the label 「イラスト（AI生成）」. Produce just one polished complete thumbnail PNG with no mockup frame.\n\n[One permitted revision]\nEdit the provided thumbnail with ONE localized text correction. Replace only the small white qualifier line 「登録選手から選出」 with the exact text 「対象試合の登録選手から選出」. Fit this longer line within the same left text area using slightly smaller bold type if necessary, keeping it clearly readable and without overlapping the player. This makes the ranking scope accurate: the registered players from the games scheduled on this date, not the entire league.\n\nKeep EVERYTHING else unchanged: canvas dimensions/aspect ratio, black #151A18 and lime #CCF43B palette, hand-drawn ink illustration of Jordan Faison, face and short hair/full beard, pivot pose, both hands and ball, plain uniform without logos or numbers, black background and brush marks, exact headline layout and type, and all other text:\n「日程・順位」\n「B.ONE」\n「12/15」\n「今季平均EFF」\n「ベスト5」\n「出場確定ではありません」\n「イラスト（AI生成）　イメージ」\nNo new text, player name, player statistics, claims of appearance or victory, brands or logos. Keep safe margins and clean legible Japanese. Output one corrected finished PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a2774b-3f4e-7b41-af80-d7575e9edc58/exec-bdac9161-462e-441a-989e-d60b589725fc.png",
+      "qa_method": "生成した修正版の画像を実見し、文字・日付・今季平均の留保・対象試合の登録選手という範囲・出場未確定・顔の特徴・手とボール・文字と人物の見切れ・AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T01:25:38.993853+00:00",
+  "publication_approved": false
+}
