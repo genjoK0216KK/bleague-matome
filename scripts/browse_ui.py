@@ -70,7 +70,11 @@ def results(root, now=None):
         return '<p>試合情報は確認中です。</p>'
     default = next((r['date'] for r in rows if any(preview_data.is_verified_final(g) for g in r['games'])), rows[0]['date'])
     body = '<section class="date-browser" data-default="day-'+default+'"><nav class="date-chips" aria-label="試合日">'
-    body += ''.join('<a href="#day-'+r['date']+'">'+r['date'][5:].replace('-','/')+'</a>' for r in rows)
+    chip = lambda r: '<a href="#day-'+r['date']+'">'+r['date'][5:].replace('-','/')+'</a>'
+    # 12/15 チャッピー検品：日付を全部並べず、直近7日だけ出して残りはたたむ（選んだ日は JS が開く）
+    body += ''.join(chip(r) for r in rows[:7])
+    if len(rows) > 7:
+        body += '<details class="date-more"><summary>ほかの日付を選ぶ（' + str(len(rows) - 7) + '日）</summary><div class="date-more-list">' + ''.join(chip(r) for r in rows[7:]) + '</div></details>'
     body += '</nav>'
     for row in rows:
         body += '<section class="date-panel" id="day-'+row['date']+'"><h2>'+row['date']+' の試合</h2>'+day_body(row,now=now)+'<a class="day-detail" href="article-games-'+row['date'].replace('-','')+'.html">この日の結果・選手ランキング ›</a></section>'

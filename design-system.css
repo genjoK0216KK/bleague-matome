@@ -492,3 +492,55 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .stats-article .hand-v2>.hand-note{margin:12px 16px 4px;font-size:14px;line-height:1.7;color:#4b524f}
 /* 11/29 トップの h1（検索対策）。目立たせすぎず、一番上に小さく出す */
 .wrap .home-h1{font-size:15px;line-height:1.5;font-weight:700;margin:0 0 12px;color:var(--ink)}
+/* 12/15 デザイン見直し（Astra 指摘 a2・a3） */
+/* a2 試合結果：日付の選び場は全幅、記事カードは中身の高さに */
+@media(min-width:1024px){.feed:has(>.compact-item.has-thumb){align-items:start}.feed>.date-browser{grid-column:1/-1}}
+.wrap .date-more{flex-basis:100%}
+.wrap .date-more summary{display:inline-flex;align-items:center;min-height:48px;padding:0 4px;font-weight:700;cursor:pointer;text-decoration:underline}
+.wrap .date-more-list{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 0}
+.wrap .date-more-list a{display:inline-flex;align-items:center;min-height:48px;padding:8px 12px;border:1px solid #737b75;border-radius:4px;font-weight:700;font-size:16px}
+.wrap .date-more-list a[aria-current]{background:#ccf43b;border-color:#171b19}
+/* a3 記事の表：名前・日付・スコアを途中で折らず、表全体を横に動かす */
+@media(max-width:767px){.wrap article.article>.tablewrap>table:not([class]){width:max-content;min-width:100%}
+.wrap article.article>.tablewrap>table:not([class]) th,.wrap article.article>.tablewrap>table:not([class]) td{white-space:nowrap}}
+/* 選手名は「・」のところでだけ折る（次の試合・手札の表） */
+.wrap .pname{word-break:keep-all;overflow-wrap:anywhere}
+/* b2 スマホのトップ：順位表を公式・外部の更新より上に */
+.home-standings-sp{margin:24px 0}
+@media(min-width:1024px){.home-standings-sp{display:none}}
+@media(max-width:1023px){.layout:has(.home-standings-sp) .side .card:has(.stand){display:none}}
+.home-today-c .games-line{margin:0 0 16px;padding:12px;border:1px solid var(--line);border-radius:4px;background:#fff}
+/* b1 記事の終わり：次に見るボタン */
+.next-dest{display:flex;flex-wrap:wrap;gap:8px;margin:24px 0;padding:16px 0;border-top:1px solid var(--line)}
+.next-dest-h{flex-basis:100%;margin:0 0 4px;font-size:14px;line-height:21px;font-weight:700}
+.next-dest a{display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;border:1px solid #171b19;border-radius:4px;font-weight:700;text-decoration:none;color:#151a18;background:#fff}
+.next-dest a:hover{background:#ccf43b}
+.next-dest a:focus-visible{outline:3px solid #151a18;outline-offset:2px}
+/* b6 記事一覧：先頭の1件だけ大きく、2件目からは小さな絵を左・題名を右 */
+.wrap .feed .compact-item.has-thumb~.compact-item.has-thumb{display:flex;gap:12px;align-items:flex-start;padding:12px}
+.compact-item.has-thumb~.compact-item.has-thumb .item-thumb{flex:0 0 128px;width:128px;height:auto;aspect-ratio:16/9;margin:0}
+.compact-item.has-thumb~.compact-item.has-thumb .c{flex:1 1 auto}
+.wrap .feed .compact-item.has-thumb~.compact-item.has-thumb h3{font-size:16px;line-height:24px}
+@media(max-width:480px){.compact-item.has-thumb~.compact-item.has-thumb .item-thumb{flex-basis:112px;width:112px}}
+@media(min-width:1024px){.feed:has(>.compact-item.has-thumb){grid-template-columns:repeat(2,minmax(0,1fr))}.feed>.compact-item.has-thumb:not(.has-thumb~.has-thumb){grid-column:1/-1}}
+.pg-gap{display:inline-flex;align-items:center;min-height:48px;padding:0 4px}
+@media(min-width:1024px){.feed>.compact-item.has-thumb:not(.has-thumb~.has-thumb){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:24px;align-items:start}.feed>.compact-item.has-thumb:not(.has-thumb~.has-thumb) .item-thumb{margin:0}}
+/* b3 IL一覧：たためる取得情報・名前検索・クラブ絞り込み・カードを詰める */
+.il-status-fold{margin:12px 0;border:1px solid var(--line);border-radius:4px;padding:0 12px}
+.il-status-fold summary{min-height:44px;display:flex;align-items:center;font-weight:700;cursor:pointer}
+.il-filter{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin:12px 0 0;padding:12px;background:var(--soft);border-radius:4px}
+.il-filter label{font-size:14px;line-height:21px;font-weight:700}
+.il-filter input,.il-filter select{font-size:16px;min-height:44px;padding:8px 10px;border:1px solid #737b75;border-radius:4px;background:#fff;color:#151a18;width:100%}
+.il-filter input:focus-visible,.il-filter select:focus-visible{outline:3px solid #151a18;outline-offset:1px}
+.il-hit{margin:0;font-size:14px;line-height:21px}
+@media(min-width:720px){.il-filter{grid-template-columns:auto minmax(0,1fr) auto minmax(0,1fr);align-items:center;column-gap:12px}.il-hit{grid-column:1/-1}}
+.wrap .il-grid{gap:10px;margin:12px 0 28px}
+.wrap .il-card{padding:12px 14px;border-radius:4px}
+.wrap .il-card[hidden]{display:none}
+.wrap .il-card h3{margin:8px 0 2px;font-size:18px}
+.wrap .il-card p{margin:0 0 8px}
+.wrap .il-card dl{gap:2px 8px}
+.il-jump{margin:8px 0 0;font-size:14px;line-height:21px}
+.il-jump a{display:inline-flex;align-items:center;min-height:44px}
+.wrap .il-card dl{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.il-filter[hidden]{display:none}

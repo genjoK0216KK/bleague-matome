@@ -100,6 +100,8 @@ def finalize_one(root, fn, cfg):
     text = build.ensure_ga(text, cfg["ga4_id"])
     if 'href="design-system.css?v=1"' not in text:
         text = text.replace("</head>", '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
+    if fn.startswith("article-"):
+        text = build.page_assets.ensure_next_dest(text)
     if text != original:
         _write(root, fn, text)
 

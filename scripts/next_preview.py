@@ -7,7 +7,7 @@ try:
 except ImportError:
     import official_data as official, preview_data as data, daily_lineups, day_articles, match_articles as articles, stats, fantasy_hand
 
-TITLE = '出場予定選手（登録選手）のベスト5'
+TITLE = '次の試合の登録選手 今季平均EFFベスト5'
 
 def upcoming(games, now):
     return sorted((g for g in games if (g.get('status') == 'scheduled'
@@ -55,13 +55,11 @@ def render(state, now):
     body='<div class="breadcrumb"><a href="index.html">ホーム</a> ／ 次の試合</div><header class="preview-heading"><p class="phase-label">試合前 ／ 今季平均 EFF</p><h1>'+TITLE+'</h1>'
     if state.get('date'):
         body+='<p class="fixture-date">'+('確認できた次の開催日' if state['errors'] else '次の開催日')+' <strong>'+state['date']+'</strong>（日本時間）</p>'
-    body+='<p class="note">登録選手から選出しています。試合当日のエントリー・出場を確約するものではありません。</p></header>'
+    body+='<p class="note">登録選手から選出しています。試合当日のエントリー・出場を確約するものではありません。</p><p class="note">EFF は B.LEAGUE 公式の「貢献度」です。得点・リバウンド・アシスト・スティール・ブロック・ファウルをもらった数を足します。そこから外したシュート（フリースローを含む）・ターンオーバー・ブロックされた数・ファウルを引いた数です。</p></header>'
     if not state.get('games'):
         body+='<p class="empty-games">'+('次の日程を確認中です。' if state['errors'] else '35日以内に確認できる次の日程はありません。日程未発表の場合もあります。')+'</p>'
     else:
-        body+=day_articles.lineup_html(state, heading=False)
-        hand=fantasy_hand.forecast(Path(__file__).resolve().parents[1],state)
-        if hand:body+=fantasy_hand.html(hand,forecast=True)
+        # 12/15 チャッピー検品：対象の試合を表より先に出す
         body+='<section class="next-fixtures"><h2>対象の試合</h2>'
         for league in official.LEAGUES:
             games=[g for g in state['games'] if g['competition']==league]
@@ -71,6 +69,9 @@ def render(state, now):
                 body+='<li>'+datetime.fromisoformat(g['starts_at']).astimezone(data.JST).strftime('%H:%M')+' '+articles.link(g['source'],g['home']+' vs '+g['away'])+'</li>'
             body+='</ul>'
         body+='</section>'
+        body+=day_articles.lineup_html(state, heading=False)
+        hand=fantasy_hand.forecast(Path(__file__).resolve().parents[1],state)
+        if hand:body+=fantasy_hand.html(hand,forecast=True)
     body+='<p><a class="day-detail" href="cat-kekka.html">試合結果・当日の EFFを見る →</a></p><details class="match-notes"><summary>出典・選出ルール・注記</summary><p>登録は当日のエントリー・出場確定を意味しません。対象試合の現在登録選手を、取得時点の公式今季平均EFFで選出しています。</p><p>公式IL登録中・平均未確認の選手は除外。PG→SG→SF→PF→Cの順でベスト5、残りからサブ5を選びます。同一選手は1枠、同値は選手ID順です。</p>'
     hand=fantasy_hand.forecast(Path(__file__).resolve().parents[1],state) if state.get('games') else None
     if hand and not hand.get('error'):

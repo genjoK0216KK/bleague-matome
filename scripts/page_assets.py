@@ -155,3 +155,30 @@ def ensure(text, ga_id):
     if 'href="design-system.css?v=1"' not in text:
         text = text.replace('</head>', '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
     return ensure_clarity(ensure_default_og(ensure_ga(text, ga_id)))
+
+
+# 12/15 Astra 意見 b1（木村さん「やる」）：記事の終わりに、次に見るページへのボタンを置く
+NEXT_DEST = (
+    '<!-- AUTO:NEXT:START -->\n'
+    '<nav class="next-dest" aria-label="次に見る"><p class="next-dest-h">次に見る</p>'
+    '<a href="next-games.html">Bリーグ 次の試合の登録選手ベスト5</a>'
+    '<a href="cat-kekka.html">Bリーグ 試合結果</a>'
+    '<a href="injury.html">Bリーグ IL一覧（けが・復帰）</a></nav>\n'
+    '<!-- AUTO:NEXT:END -->\n'
+)
+_NEXT_RE = re.compile(r"\n?<!-- AUTO:NEXT:START -->.*?<!-- AUTO:NEXT:END -->\n?", re.DOTALL)
+
+
+def ensure_next_dest(text):
+    """記事ページだけに使う。記事（article.article）の閉じタグの直後に1つだけ置く。
+    article の外に置くのは、サムネの「本文の指紋」（thumb_auto.article_text は article の中だけを読む）を
+    変えないため。中に置くと全記事のサムネが作り直しの対象になる。"""
+    text = _NEXT_RE.sub("", text)
+    start = re.search(r'<article\b[^>]*class="[^"]*\barticle\b', text)
+    if not start:
+        return text
+    end = text.find("</article>", start.end())
+    if end == -1:
+        return text
+    pos = end + len("</article>")
+    return text[:pos] + "\n" + NEXT_DEST + text[pos:]

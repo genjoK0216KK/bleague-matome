@@ -14,7 +14,7 @@ class GamesLine(unittest.TestCase):
         with tempfile.TemporaryDirectory() as root:
             html = home_sections.games_line(Path(root), datetime(2026, 10, 31, 12), [])
         self.assertIn('今日の試合：日程を確認中', html)
-        self.assertIn('href="next-games.html">今季平均EFFのベスト5・サブ5 ›</a>', html)
+        self.assertIn('href="next-games.html">次の試合の登録選手ベスト5 ›</a>', html)
         self.assertNotIn('試合の詳細', html)
 
 

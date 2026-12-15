@@ -616,7 +616,8 @@ def render_pager(base, n, total):
     if n > 1:
         out.append(f'<a class="pg-prev" href="{page_file(base, n - 1)}" rel="prev">‹ 前へ</a>')
     numbers = range(1, total + 1)
-    if base == 'news' and total > 7:
+    # 12/15 Astra 意見 b6：どの一覧も番号は最初・最後・前後1つだけ（15個並べない）
+    if total > 7:
         numbers = sorted({1, total, *range(max(1, n - 1), min(total, n + 1) + 1)})
     previous = 0
     for k in numbers:
@@ -701,7 +702,7 @@ LIST_PAGE = """<!DOCTYPE html>
 {pager}
   <div class="upd">最終更新: <!-- AUTO:UPDATED:START -->{updated}<!-- AUTO:UPDATED:END --></div>
 </main>
-<footer class="ft"><div class="ft-in"><a href="about.html">このサイトについて</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a><span class="cp">© 2026 バスケまとめ（非公式）. 見出しと出典リンクのみを掲載しています。</span></div></footer>
+<footer class="ft"><div class="ft-in"><a href="about.html">このサイトについて</a><a href="privacy.html">プライバシーポリシー</a><a href="contact.html">お問い合わせ</a><span class="cp">© 2026 バスケまとめ（非公式）. 独自の記事と、公式・外部の記事へのリンクを掲載しています。</span></div></footer>
 </body>
 </html>
 """
@@ -984,6 +985,7 @@ def finalize_pages(cfg, pv):
         text = ensure_nav(original, bool(cfg["x_list_url"]), fn)
         text = page_assets.ensure(text, cfg["ga4_id"])
         if fn.startswith("article-"):
+            text = page_assets.ensure_next_dest(text)
             text = ensure_pv(text, pv_of(pv["total"], fn) if pv_valid(pv) and ("/"+fn in pv["total"] or fn in pv["total"]) else None, pv_note(pv))
         if text != original:
             with open(path, "w", encoding="utf-8") as f:
@@ -1061,6 +1063,8 @@ def main():
         column.clear()
         # 10/21 本人承認の並び：ランキング → 独自記事 → 公式・外部の更新 → 試合（補助）
         body = home_sections.home(ROOT, articles, news, matome, cfg["x_list_url"])
+        # 12/15 Astra 意見 b2：スマホでは順位表を「公式・外部の更新」より前に（HTMLの順＝読み上げ・Tab の順もそろう）
+        body = home_sections.with_mobile_standings(body, render_standings_card(standings))
         column.append(BeautifulSoup(body,'html.parser'))
     # 広告の仮枠をサイドバー先頭（ランキングの真横）に置かない。位置だけ順位表の下へ移す
     side = soup.select_one('aside.side')

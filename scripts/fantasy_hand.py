@@ -130,7 +130,7 @@ def html(result, forecast=False):
         body += ('<div class="tablewrap" tabindex="0" aria-label="' + label + '"><table class="hand-table"><thead><tr><th scope="col">枠</th>'
                  '<th scope="col">選手・所属</th><th scope="col">EFF</th><th scope="col">カード</th><th scope="col">点</th></tr></thead><tbody>')
         for r in hand['lineup']:
-            body += ('<tr><td>' + r['slot'] + '</td><td><strong>' + articles.esc(r['name']) + '</strong><small>'
+            body += ('<tr><td>' + r['slot'] + '</td><td><strong class="pname">' + articles.esc(r['name']).replace('・', '・<wbr>') + '</strong><small>'
                      + articles.esc(r['team'] + '・' + official.LEAGUES.get(r['league'], ('', '', '', r['league']))[3]) + '</small></td>'
                      '<td>' + str(r['eff']) + '</td><td><span class="rare">' + STAR[r['rare']] + '</span></td><td>' + str(r['points']) + '</td></tr>')
         body += '</tbody></table></div></div>'

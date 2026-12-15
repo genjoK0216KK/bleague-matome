@@ -39,7 +39,7 @@ def lineup_html(summary, heading=True):
     if not summary.get('lineups'):
         return ''
     body = '<section class="daily-lineups preview-selection" id="daily-lineups">'
-    if heading: body += '<p class="phase-label">試合前 ／ 今季平均 EFF</p><h2>出場予定選手（登録選手）のベスト5</h2><p class="fixture-date">対象日：'+articles.esc(summary['date'])+'</p>'
+    if heading: body += '<p class="phase-label">試合前 ／ 今季平均 EFF</p><h2>登録選手の今季平均EFFベスト5</h2><p class="fixture-date">対象日：'+articles.esc(summary['date'])+'</p>'
     for league, result in summary['lineups'].items():
         body += '<h3>' + official.LEAGUES[league][3] + '</h3>'
         if result.get('error'):
@@ -51,7 +51,7 @@ def lineup_html(summary, heading=True):
                 if player is None:
                     body += '<tr><td>'+position+'</td><td colspan="3">確認済み候補なし</td></tr>'
                 else:
-                    body += '<tr><td>'+position+'</td><td><strong>'+articles.esc(player['name'])+'</strong><br><small>'+articles.esc(player['team'])+'</small></td><td>'+articles.esc(player['average'])+'</td><td>'+str(player['games'])+'</td></tr>'
+                    body += '<tr><td>'+position+'</td><td><strong class="pname">'+articles.esc(player['name']).replace('・','・<wbr>')+'</strong><br><small>'+articles.esc(player['team'])+'</small></td><td>'+articles.esc(player['average'])+'</td><td>'+str(player['games'])+'</td></tr>'
             body += '</table></div>'
     return body+'</section>'
 
@@ -107,7 +107,7 @@ def render(summary, preview_root, preview_names, updated):
     finished=any(data.is_verified_final(g) for g in summary['games'])
     # 開始済みで公式記録がまだ無い試合（status=unconfirmed）がある日は、試合前の見出しにしない（10/23）。
     started=not finished and any(g.get('status')=='unconfirmed' for g in summary['games'])
-    title=date[5:].replace('-','/')+(' 試合結果・当日のEFF' if finished else ' 試合結果（公式記録の確定待ち）' if started else ' 出場予定選手（登録選手）のベスト5' if summary['games'] else ' 試合なし' if all(summary.get('schedule_complete',{}).get(k) for k in official.LEAGUES) else ' 日程未確認')
+    title=date[5:].replace('-','/')+(' 試合結果・当日のEFF' if finished else ' 試合結果（公式記録の確定待ち）' if started else ' 登録選手の今季平均EFFベスト5' if summary['games'] else ' 試合なし' if all(summary.get('schedule_complete',{}).get(k) for k in official.LEAGUES) else ' 日程未確認')
     if finished: summary=dict(summary,lineups={})
     body='<nav class="article-jumps" aria-label="記事内の移動"><a href="#daily-results">試合</a>'
     if summary.get('game_day_rankings',{}).get('leagues'):body+='<a href="#game-eff">当日TOP3</a>'

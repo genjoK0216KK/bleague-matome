@@ -7,7 +7,7 @@
   4. 試合の結果・予定（補助）
 
 ランキングは次の優先で 1 つだけ出す（スマホで独自記事が遠くならないように）。
-  - 次の開催日の「出場予定選手（登録選手）のベスト5・サブ5」（今季平均 EFF）が有効なら、それ
+  - 次の開催日の「次の試合の登録選手 今季平均EFFベスト5・サブ5」（今季平均 EFF）が有効なら、それ
   - そうでなければ、当日の EFF・ポジション別 TOP3 が確定している直近の日
 どちらも既存の生成データ（next-preview.json / article-games-*.json）を既存の描画関数で
 表示するだけで、再集計や別取得はしない。
@@ -349,7 +349,9 @@ def games_line(root, now, rows):
                 + ('・' + '／'.join(times) + ' 開始' if times else ''))
     link = ('<a class="games-link" href="' + day_articles.filename(today) + '">試合の詳細 ›</a>'
             if row is not None else '')
-    link += '<a class="games-link" href="next-games.html">今季平均EFFのベスト5・サブ5 ›</a>'
+    link += '<a class="games-link" href="next-games.html">次の試合の登録選手ベスト5 ›</a>'
+    # 12/15 Astra 意見 b2：トップから試合結果と IL 一覧へすぐ行けるように
+    link += '<a class="games-link" href="cat-kekka.html">試合結果 ›</a><a class="games-link" href="injury.html">IL一覧 ›</a>'
     return '<div class="games-line"><p>' + escape(text) + '</p>' + link + '</div>'
 
 
@@ -373,9 +375,13 @@ def fetch_alert(root, now, rows):
 
 
 def today_block_c(root, articles, now, rows):
-    return ('<section class="home-today home-today-c" id="today">'
-            '<h2>今日のバスケまとめ<span class="today-date">' + _jp_date(now.date()) + '</span></h2>'
-            + lead_article(articles, now) + games_line(root, now, rows) + fetch_alert(root, now, rows)
+    # 12/15 Astra 指摘 a4：その日の記事がまだない朝は「今日」と書かず「最新」にする（前日の記事を今日に見せない）
+    own = [a for a in articles if is_own_article(a)]
+    has_today = bool(own) and _article_day(own[0]) == now.date()
+    head = ('<h2>今日のバスケまとめ<span class="today-date">' + _jp_date(now.date()) + '</span></h2>' if has_today
+            else '<h2>最新のバスケまとめ</h2>')
+    return ('<section class="home-today home-today-c" id="today">' + head
+            + games_line(root, now, rows) + fetch_alert(root, now, rows) + lead_article(articles, now)
             + '</section>')
 
 
@@ -417,6 +423,16 @@ def past_and_eff_c(root, rows, now):
 
 
 # ------------------------------------------------------------- まとめ
+
+def with_mobile_standings(body, card_html):
+    """スマホ用の順位表を「公式・外部の更新」の直前に入れる。PC はサイドバーの順位表を使うので CSS で隠す。"""
+    marker = '<section class="home-updates"'
+    if not card_html or marker not in body:
+        return body
+    block = ('<section class="home-standings-sp" id="standings-sp" aria-labelledby="standings-sp-h">'
+             '<div class="sec-h"><h2 id="standings-sp-h">B.PREMIER 順位表</h2></div>' + card_html + '</section>')
+    return body.replace(marker, block + marker, 1)
+
 
 def home(root, articles, news, matome, x_list_url='', now=None, variant=None):
     # 11/29 検索対策：どの並びでもトップの先頭に h1 を1つだけ置く（チャッピー検品の指摘）
