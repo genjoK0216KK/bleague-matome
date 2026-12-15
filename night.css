@@ -1,0 +1,1468 @@
+/* ==========================================================
+   バスケまとめ  A「試合の夜」
+   2026-12-15 / night.css
+   共通CSS・ページ別CSSの最後に読み込む
+   ========================================================== */
+
+/* 01. 共通の色と文字 */
+:root {
+  --night: #151a18;
+  --night-panel: #222a26;
+  --night-rule: #48534d;
+  --night-control: #89978f;
+  --night-muted: #bdc7c1;
+  --lime: #ccf43b;
+  --paper: #ffffff;
+  --paper-soft: #f3f5f3;
+  --paper-rule: #d5dad6;
+  --paper-muted: #525b55;
+  --paper-control: #737b75;
+
+  --bg: var(--night);
+  --ink: #ffffff;
+  --muted: var(--night-muted);
+  --soft: var(--night-panel);
+  --line: var(--night-rule);
+  --control: var(--night-control);
+  --brand: var(--lime);
+  --brand2: #ffffff;
+  --navy: var(--night);
+  --gold: var(--lime);
+
+  --score-font: "Manrope", "Arial", "Helvetica Neue", sans-serif;
+  --score-size: 32px;
+  --score-line: 40px;
+  --point-size: 36px;
+  --point-line: 44px;
+  --radius: 4px;
+}
+
+html {
+  background: var(--night);
+  scroll-padding-top: 104px;
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 1.75;
+  color-scheme: dark;
+}
+
+.wrap,
+.wrap .main,
+.wrap .feed,
+.wrap .layout {
+  color: var(--ink);
+  background: transparent;
+}
+
+.wrap h1,
+.wrap .article h1 {
+  font-size: 26px;
+  line-height: 36px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+
+.wrap h2,
+.wrap .sec-h h2,
+.wrap .article h2,
+.wrap .home-today-c h2,
+.wrap .home-ranking .game-eff h2 {
+  font-size: 22px;
+  line-height: 32px;
+  font-weight: 700;
+}
+
+.wrap h3,
+.wrap .article h3 {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 700;
+}
+
+.wrap .home-h1 {
+  font-size: 15px;
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.wrap .meta,
+.wrap .feed .meta,
+.wrap .article .pmeta,
+.wrap .pmeta .pv,
+.wrap .source,
+.wrap .article .source,
+.wrap .upd,
+.wrap .upd a,
+.wrap .auto-note,
+.wrap .section-note,
+.wrap .recent-date,
+.wrap .own-date,
+.wrap .upd-meta,
+.wrap .lead-label,
+.wrap .table-note,
+.wrap .table-hint,
+.wrap .article .table-note,
+.wrap .article .table-hint,
+.wrap .result-asof,
+.wrap .candidate-label,
+.wrap .empty-games,
+.wrap .games-table .ot,
+.wrap .past-times {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.wrap .source a,
+.wrap .breadcrumb a,
+.wrap .day-detail,
+.wrap .sec-h .more,
+.wrap .card .more {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.wrap .tag,
+.wrap .feed .compact-item .tag,
+.wrap .src,
+.wrap .own-kind {
+  background: transparent;
+  color: var(--muted);
+  border: 0;
+  padding: 0;
+  font-size: 14px;
+  line-height: 21px;
+  font-weight: 400;
+}
+
+/* 02. ヘッダー */
+.hdr {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: var(--night);
+  color: #fff;
+  box-shadow: inset 0 -1px 0 var(--night-rule);
+}
+
+.hdr .hdr-in {
+  min-height: 74px;
+  box-sizing: border-box;
+  padding-block: 8px;
+}
+
+.hdr .brand-logo {
+  width: 196px;
+  max-width: 100%;
+  height: auto;
+}
+
+.hdr .brand-sub {
+  color: var(--night-muted);
+  font-size: 14px;
+  line-height: 21px;
+  padding-left: 38px;
+}
+
+.hdr .nav-toggle,
+.hdr .menu-close {
+  min-height: 48px;
+  color: #fff;
+  background: var(--night);
+  border-color: var(--night-control);
+  border-radius: 4px;
+}
+
+.hdr .gnav,
+.hdr.nav-enhanced .gnav {
+  background: var(--night);
+  box-shadow: none;
+}
+
+.hdr .gnav a,
+.hdr.nav-enhanced .gnav a {
+  color: #fff;
+  background: transparent;
+  min-height: 48px;
+  border-radius: 4px;
+}
+
+.hdr .gnav a:hover,
+.hdr.nav-enhanced .gnav a:hover {
+  color: #fff;
+  background: var(--night-panel);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.hdr .gnav a[aria-current],
+.hdr.nav-enhanced .gnav a[aria-current] {
+  background: var(--lime);
+  color: var(--night);
+  font-weight: 700;
+  box-shadow: none;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+
+/* 03. トップ */
+.wrap .home-today,
+.wrap .home-today-c {
+  background: transparent;
+  border: 0;
+  border-top: 4px solid var(--lime);
+  padding: 16px 0 0;
+  margin: 0 0 32px;
+}
+
+.wrap .home-today-c .games-line {
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  margin: 0 0 16px;
+  padding: 8px 0 12px;
+  gap: 0 16px;
+}
+
+.wrap .games-line p {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 30px;
+  font-variant-numeric: tabular-nums;
+  margin: 0 0 4px;
+}
+
+.wrap .games-link,
+.wrap .read-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 48px;
+  color: var(--ink);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.wrap .games-line .games-link:first-of-type,
+.wrap .lead-article .read-link {
+  color: var(--lime);
+}
+
+.wrap .lead-article,
+.wrap .own-card {
+  background: var(--soft);
+  color: var(--ink);
+  border: 0;
+  border-radius: 4px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: none;
+}
+
+.wrap .lead-article h3,
+.wrap .lead-article h3 a {
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 700;
+}
+
+.wrap .lead-article .lead-desc,
+.wrap .own-card p {
+  color: var(--muted);
+  line-height: 26px;
+}
+
+.wrap .lead-article .lead-thumb img,
+.wrap .recent-thumb,
+.wrap .item-thumb {
+  background: var(--night);
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.wrap .home-own .sec-h,
+.wrap .home-updates .sec-h {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 8px;
+  padding-bottom: 8px;
+}
+
+.wrap .recent-list li,
+.wrap .upd-list li,
+.wrap .home-fold {
+  border-color: var(--line);
+}
+
+.wrap .recent-list a,
+.wrap .home-updates .upd-list a {
+  color: var(--ink);
+  min-height: 48px;
+}
+
+.wrap .home-updates .upd-group {
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  padding: 0;
+  overflow: visible;
+}
+
+.wrap .home-updates .upd-group h3 {
+  margin: 0;
+  padding: 12px;
+  background: var(--soft);
+  color: var(--ink);
+  border: 0;
+  border-radius: 4px;
+}
+
+.wrap .home-updates .upd-group > .day-detail {
+  border-color: var(--line);
+}
+
+/* 04. スコア行 */
+.wrap .match-row,
+.wrap .daily-score {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr) max-content minmax(0, 1fr);
+  align-items: center;
+  gap: 4px 8px;
+  padding: 16px 0;
+  min-height: 88px;
+  color: var(--ink);
+  background: transparent;
+  border-bottom: 1px solid var(--line);
+  font-size: 16px;
+  line-height: 24px;
+  text-decoration: none;
+}
+
+.wrap .match-row > span,
+.wrap .daily-score > span {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.wrap .match-row > span:first-child,
+.wrap .daily-score > span:first-child {
+  text-align: right;
+}
+
+.wrap .match-row > span:nth-child(3),
+.wrap .daily-score > span:nth-child(3) {
+  text-align: left;
+}
+
+.wrap .match-row > strong,
+.wrap .daily-score > strong {
+  font-family: var(--score-font);
+  font-size: var(--score-size);
+  line-height: var(--score-line);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  font-variant-numeric: tabular-nums lining-nums;
+  white-space: nowrap;
+  color: var(--ink);
+  text-align: center;
+}
+
+.wrap .match-row > small,
+.wrap .daily-score > small {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.wrap .match-row .is-win,
+.wrap .daily-score .is-win {
+  color: var(--lime);
+  font-weight: 800;
+}
+
+.wrap .match-row > span.is-win,
+.wrap .daily-score > span.is-win {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+
+.wrap .match-row:hover,
+.wrap .daily-score:hover {
+  background: var(--soft);
+}
+
+/* 05. 試合記事のスコア */
+.wrap .stats-article .score-grid {
+  gap: 16px;
+}
+
+.wrap .score-card {
+  background: var(--night-panel);
+  color: #fff;
+  border: 1px solid var(--night-rule);
+  border-radius: 8px;
+  padding: 16px;
+  box-shadow: none;
+}
+
+.wrap .score-card:hover {
+  border-color: var(--night-control);
+}
+
+.wrap .score-card .sc-state {
+  color: var(--night-muted);
+  font-size: 14px;
+  line-height: 21px;
+  margin-bottom: 8px;
+}
+
+.wrap .score-card .sc-row {
+  grid-template-columns: minmax(0, 1fr) auto max-content;
+  gap: 8px;
+  align-items: center;
+  padding: 4px 0 4px 8px;
+  background: transparent;
+  border-left: 4px solid transparent;
+  border-radius: 0;
+}
+
+.wrap .score-card .sc-row + .sc-row {
+  margin-top: 8px;
+}
+
+.wrap .score-card .sc-team {
+  color: #fff;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 400;
+  text-decoration-color: var(--night-control);
+}
+
+.wrap .score-card .sc-pts {
+  font-family: var(--score-font);
+  font-size: var(--point-size);
+  line-height: var(--point-line);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums lining-nums;
+  letter-spacing: -0.03em;
+  text-align: right;
+  color: #fff;
+  min-width: 3ch;
+}
+
+.wrap .score-card .sc-row.is-win {
+  border-left-color: var(--lime);
+  background: transparent;
+}
+
+.wrap .score-card .is-win .sc-team,
+.wrap .score-card .is-win .sc-pts {
+  color: var(--lime);
+  font-weight: 800;
+}
+
+.wrap .score-card .sc-badge {
+  background: var(--lime);
+  color: var(--night);
+  font-size: 14px;
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 2px 8px;
+}
+
+/* 06. 日付の選択 */
+.wrap .date-browser {
+  background: transparent;
+  color: var(--ink);
+}
+
+.wrap .date-chips a,
+.wrap .date-more-list a {
+  min-width: 48px;
+  min-height: 48px;
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  background: var(--night);
+  color: #fff;
+  border: 1px solid var(--night-control);
+  border-radius: 4px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.wrap .date-chips a:hover,
+.wrap .date-more-list a:hover {
+  background: var(--night-panel);
+  text-decoration: underline;
+}
+
+.wrap .date-chips a[aria-current],
+.wrap .date-more-list a[aria-current] {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--night);
+  font-weight: 800;
+}
+
+.wrap .date-more summary {
+  min-height: 48px;
+  color: var(--ink);
+}
+
+.wrap .date-panel {
+  background: transparent;
+}
+
+.wrap .date-panel .league-heading {
+  margin: 24px 0 8px;
+  color: var(--ink);
+  font-size: 18px;
+  line-height: 28px;
+}
+
+/* 07. 記事一覧 */
+.wrap .feed .compact-item,
+.wrap .feed .item.ext {
+  background: transparent;
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: none;
+}
+
+.wrap .feed .compact-item.has-thumb {
+  background: var(--soft);
+  color: var(--ink);
+  border: 0;
+  border-radius: 4px;
+  padding: 16px;
+}
+
+.wrap .feed .compact-item.has-thumb h3 {
+  color: var(--ink);
+  font-size: 20px;
+  line-height: 30px;
+}
+
+.wrap .feed .compact-item.has-thumb
+  ~ .compact-item.has-thumb {
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid var(--line);
+  border-radius: 0;
+  padding: 12px 0;
+  gap: 12px;
+}
+
+.wrap .feed .compact-item.has-thumb
+  ~ .compact-item.has-thumb h3 {
+  color: var(--ink);
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+}
+
+.wrap .feed .compact-item .c,
+.wrap .feed .item.ext .c {
+  min-width: 0;
+}
+
+.wrap .feed .item.ext h3,
+.wrap .feed .item.ext:hover h3 {
+  color: var(--ink);
+}
+
+.wrap .feed .compact-item.has-thumb:hover,
+.wrap .feed .item.ext:hover {
+  background: var(--soft);
+}
+
+.wrap .feed .compact-item:hover h3,
+.wrap .recent-list a:hover,
+.wrap .lead-article h3 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 08. サイドバー・順位表 */
+.wrap .card,
+.wrap .side .card {
+  background: transparent;
+  color: var(--ink);
+  border: 0;
+  border-top: 1px solid var(--line);
+  border-radius: 0;
+  padding: 16px 0;
+  box-shadow: none;
+}
+
+.wrap .side .card h4::before {
+  display: none;
+}
+
+.wrap .stand .row,
+.wrap .rank li {
+  border-color: var(--line);
+}
+
+.wrap .stand .row.jp {
+  background: var(--soft);
+}
+
+.wrap .stand .r,
+.wrap .rank .n,
+.wrap .rank .n.top {
+  color: var(--ink);
+  background: var(--soft);
+  border-radius: 4px;
+}
+
+.wrap .stand .row.jp .r {
+  background: var(--lime);
+  color: var(--night);
+}
+
+.wrap .stand .mv,
+.wrap .stand .mv.up,
+.wrap .stand .mv.dn,
+.wrap .gname {
+  color: var(--muted);
+}
+
+.wrap .rank a,
+.wrap .rank a:hover {
+  color: var(--ink);
+}
+
+/* 09. IL一覧 */
+.wrap .il-status-fold {
+  background: transparent;
+  border-color: var(--line);
+  border-radius: 4px;
+}
+
+.wrap .il-status-fold summary {
+  color: var(--ink);
+  min-height: 48px;
+}
+
+.wrap .il-filter {
+  background: var(--soft);
+  color: var(--ink);
+  gap: 8px;
+  padding: 16px;
+  border-radius: 4px;
+}
+
+.wrap .il-filter input,
+.wrap .il-filter select {
+  background: var(--night);
+  color: #fff;
+  color-scheme: dark;
+  border: 1px solid var(--night-control);
+  border-radius: 4px;
+  min-height: 48px;
+  font-size: 16px;
+  padding: 8px 12px;
+}
+
+.wrap .il-filter input::placeholder {
+  color: var(--night-muted);
+  opacity: 1;
+}
+
+.wrap .il-grid {
+  gap: 12px;
+  margin: 16px 0 32px;
+}
+
+.wrap .il-card {
+  background: var(--night-panel);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 16px;
+  box-shadow: none;
+}
+
+.wrap .il-card h3 {
+  font-size: 18px;
+  line-height: 28px;
+  margin: 8px 0 4px;
+}
+
+.wrap .il-card p,
+.wrap .il-card dt,
+.wrap .il-status dt,
+.wrap .il-hit,
+.wrap .il-count {
+  color: var(--night-muted);
+}
+
+.wrap .il-card dl {
+  gap: 4px 8px;
+  line-height: 22px;
+}
+
+.wrap .il-card dd,
+.wrap .il-status dd {
+  color: #fff;
+  font-variant-numeric: tabular-nums;
+}
+
+.wrap .il-badge {
+  background: transparent;
+  color: #fff;
+  border: 1px solid var(--night-control);
+  border-radius: 4px;
+  padding: 2px 8px;
+  font-size: 14px;
+  line-height: 21px;
+}
+
+.wrap .il-badge.il-return {
+  background: var(--night);
+  color: #fff;
+  font-weight: 700;
+}
+
+.wrap .il-warning {
+  border-left-color: var(--lime) !important;
+}
+
+.wrap .il-card[hidden],
+.wrap .il-filter[hidden] {
+  display: none;
+}
+
+/* 10. 試合前・注記・取得状態 */
+.wrap .note,
+.wrap .home-ranking .note,
+.wrap .fetch-failed,
+.wrap .preview-heading,
+.wrap .preview-heading .note,
+.wrap .quick-actions a,
+.wrap .quick-actions .primary-action,
+.wrap .day-rankings {
+  background: var(--soft);
+  color: var(--ink);
+  border-color: var(--line);
+  border-radius: 4px;
+  box-shadow: none;
+}
+
+.wrap .preview-heading {
+  border-top: 4px solid var(--lime);
+}
+
+.wrap .note,
+.wrap .fetch-failed {
+  border-left: 4px solid var(--control);
+}
+
+.wrap .preview-heading .note {
+  background: var(--bg);
+}
+
+.wrap .article-jumps,
+.wrap .stats-article .article-jumps {
+  background: var(--soft);
+  border-color: var(--line);
+  border-radius: 4px;
+}
+
+.wrap .stats-article .article-jumps a,
+.wrap .article-jumps a {
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--control);
+  min-height: 48px;
+  border-radius: 4px;
+}
+
+.wrap .stats-article .article-jumps a:hover,
+.wrap .article-jumps a:hover,
+.wrap .quick-actions a:hover {
+  background: var(--lime);
+  color: var(--night);
+}
+
+.wrap .match-notes,
+.wrap .game-eff,
+.wrap .preview-selection,
+.wrap .daily-results,
+.wrap .day-game {
+  border-color: var(--line);
+}
+
+.wrap .adbox {
+  background: var(--soft);
+  color: var(--muted);
+  border: 1px dashed var(--control);
+  box-shadow: none;
+}
+
+/* 11. 読み物の記事だけ白に切り替える */
+.wrap article.article:not(.stats-article):not(.match-article) {
+  --bg: var(--paper);
+  --ink: var(--night);
+  --muted: var(--paper-muted);
+  --soft: var(--paper-soft);
+  --line: var(--paper-rule);
+  --control: var(--paper-control);
+  --brand2: var(--night);
+
+  color-scheme: light;
+  background: var(--paper);
+  color: var(--night);
+  border: 0;
+  border-top: 4px solid var(--lime);
+  border-radius: 0;
+  padding: 16px;
+  max-width: 800px;
+  box-sizing: border-box;
+  margin: 0 auto;
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  > p:not(.source):not(.table-note):not(.table-hint):not(.note),
+.wrap article.article:not(.stats-article):not(.match-article)
+  > .lead {
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 30px;
+  margin: 0 0 20px;
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  h2 {
+  border-left: 4px solid var(--night);
+  padding-left: 12px;
+  margin: 32px 0 16px;
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  :is(.breadcrumb, .pmeta, .pv, .table-note, .source) {
+  color: var(--muted);
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  :is(.lead, .card, .rank, .sources a, .breadcrumb a) {
+  color: var(--ink);
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  :is(.note, .adbox, .tag) {
+  color: var(--ink);
+  background: var(--soft);
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  p a {
+  color: var(--night);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+/* 12. 表とデータ表示 */
+.wrap .tablewrap,
+.wrap .tblwrap,
+.wrap .stats-article .tablewrap {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--line);
+  box-shadow: none;
+  max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.wrap table,
+.wrap table.stdtbl,
+.wrap .stats-article table {
+  background: var(--bg);
+  color: var(--ink);
+  border-color: var(--line);
+  font-variant-numeric: tabular-nums;
+}
+
+.wrap table :is(th, td),
+.wrap .stats-article table :is(th, td),
+.wrap .home-ranking table :is(th, td),
+.wrap .daily-lineups table :is(th, td),
+.wrap .game-eff table :is(th, td),
+.wrap table.stdtbl tbody tr:nth-child(odd) td,
+.wrap table.stdtbl tbody tr:hover td {
+  color: var(--ink);
+  background: var(--bg);
+  border-color: var(--line);
+}
+
+.wrap table thead th,
+.wrap .stats-article table thead th,
+.wrap .home-ranking table thead th,
+.wrap .daily-lineups table thead th,
+.wrap .game-eff table thead th,
+.wrap table.stdtbl thead th,
+.wrap .stats-article .eff-table thead th:first-child,
+.wrap .stats-article .eff-table thead th:nth-child(2) {
+  background: var(--soft);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.wrap .stats-article .eff-table .rk,
+.wrap .stats-article .eff-table th.pl,
+.wrap .stats-article .leaders-table th.cat,
+.wrap .daily-lineups td:first-child,
+.wrap .stats-article .hand-table td:last-child {
+  color: var(--ink);
+  background: var(--bg);
+}
+
+.wrap table tbody tr:nth-child(even) td,
+.wrap table tbody tr:nth-child(even) th,
+.wrap .stats-article tbody tr:nth-child(even) th.pl,
+.wrap .stats-article tbody tr:nth-child(even) th.cat,
+.wrap .stats-article .eff-table tbody tr:nth-child(even) .rk {
+  background: var(--soft);
+}
+
+.wrap table caption,
+.wrap table small,
+.wrap .daily-lineups td small,
+.wrap .game-eff td small,
+.wrap .stats-article .tm,
+.wrap .stats-article .t3-team {
+  color: var(--muted);
+}
+
+.wrap .stats-article .hand-v2 {
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+
+.wrap .stats-article .hand-v2 > .phase-label,
+.wrap .stats-article .hand-v2 > h2,
+.wrap .stats-article .hand-v2 h3.hand-total {
+  background: var(--night-panel);
+  color: #fff;
+  border-color: var(--line);
+  border-radius: 0;
+}
+
+.wrap .stats-article .hand-v2 > .hand-note {
+  color: var(--muted);
+}
+
+.wrap .hand-total b,
+.wrap .hand-total .hand-unit {
+  color: var(--lime);
+  font-family: var(--score-font);
+  font-variant-numeric: tabular-nums;
+}
+
+.wrap .hand-total b {
+  font-size: 30px;
+  line-height: 36px;
+}
+
+.wrap .hand-table .rare {
+  color: var(--ink);
+  background: var(--bg);
+  border-color: var(--control);
+  border-radius: 4px;
+}
+
+/* 13. 日程カレンダー */
+.wrap .schedule-calendar {
+  background: var(--night);
+  color: #fff;
+  border-color: var(--night-rule);
+  border-radius: 4px;
+  color-scheme: dark;
+}
+
+.wrap .schedule-calendar button {
+  background: var(--night-panel);
+  color: #fff;
+  border-color: var(--night-control);
+  border-radius: 4px;
+  min-height: 48px;
+}
+
+.wrap .schedule-calendar button:disabled {
+  opacity: 1;
+  color: var(--night-muted);
+  background: var(--night);
+  border-color: var(--night-rule);
+}
+
+.wrap .schedule-calendar .calendar-days button[aria-pressed="true"] {
+  background: var(--lime);
+  color: var(--night);
+  border: 2px solid var(--lime);
+  font-weight: 800;
+}
+
+.wrap .schedule-calendar .calendar-key,
+.wrap .schedule-calendar .calendar-warning,
+.wrap .schedule-calendar .calendar-notes {
+  color: var(--night-muted);
+}
+
+.wrap .schedule-calendar .calendar-game a,
+.wrap .schedule-calendar .calendar-notes a {
+  color: #fff;
+}
+
+.wrap .calendar-league h4,
+.wrap .calendar-game {
+  border-color: var(--night-rule);
+}
+
+.wrap .calendar-scroll {
+  overflow-x: auto;
+}
+
+.wrap .calendar-scroll .calendar-week,
+.wrap .calendar-scroll .calendar-days {
+  min-width: 332px;
+}
+
+/* 14. 次に見る */
+.wrap .next-dest,
+.next-dest {
+  color: var(--ink);
+  border-top: 1px solid var(--line);
+  gap: 8px;
+  padding: 24px 0;
+  margin: 24px 0 0;
+}
+
+.wrap .next-dest .next-dest-h,
+.next-dest .next-dest-h {
+  color: var(--ink);
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  margin: 0 0 8px;
+}
+
+.wrap .next-dest a,
+.next-dest a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  min-width: 48px;
+  max-width: 100%;
+  box-sizing: border-box;
+  padding: 12px 16px;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--control);
+  border-radius: 4px;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 700;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.wrap .next-dest a:first-of-type,
+.next-dest a:first-of-type,
+.wrap .next-dest a:hover,
+.next-dest a:hover {
+  background: var(--lime);
+  color: var(--night);
+  border-color: var(--night);
+}
+
+.wrap .next-dest a:hover,
+.next-dest a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 15. ページ送り */
+.wrap .pager {
+  background: transparent;
+  gap: 8px;
+}
+
+.wrap .pager a,
+.wrap .pager .pg-cur {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--night-control);
+  border-radius: 4px;
+  color: #fff;
+  background: var(--night);
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.wrap .pager a:hover {
+  color: #fff;
+  background: var(--night-panel);
+  text-decoration: underline;
+}
+
+.wrap .pager .pg-cur {
+  background: var(--lime);
+  border-color: var(--lime);
+  color: var(--night);
+  font-weight: 800;
+}
+
+.wrap .pager .pg-gap {
+  color: var(--night-muted);
+}
+
+/* 16. フッター */
+.ft {
+  background: var(--night);
+  border-top: 1px solid var(--night-rule);
+  color: var(--night-muted);
+  margin-top: 32px;
+}
+
+.ft a,
+.ft a:hover {
+  color: #fff;
+  min-height: 48px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.ft .cp {
+  color: var(--night-muted);
+  font-size: 14px;
+  line-height: 21px;
+}
+
+/* 17. キーボード操作 */
+body :is(a, button, summary, input, select, textarea,
+  [tabindex]):focus-visible {
+  outline: 3px solid var(--lime) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 3px var(--night) !important;
+}
+
+.wrap article.article:not(.stats-article):not(.match-article)
+  :is(a, button, summary, input, select, textarea,
+  [tabindex]):focus-visible {
+  outline: 3px solid var(--night) !important;
+  outline-offset: 3px !important;
+  box-shadow: 0 0 0 3px #fff !important;
+}
+
+.wrap :is(.day-detail, .more, .il-jump a, .read-link,
+  .games-link, .breadcrumb a, .primary-action) {
+  min-height: 48px;
+}
+
+.wrap .source a,
+.wrap .sources a,
+.wrap .match-notes a,
+.wrap .upd a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+.wrap summary {
+  cursor: pointer;
+}
+
+@media (forced-colors: active) {
+  body :focus-visible {
+    outline: 3px solid Highlight !important;
+    box-shadow: none !important;
+  }
+}
+
+/* 18. PC */
+@media (min-width: 1024px) {
+  :root {
+    --score-size: 44px;
+    --score-line: 52px;
+    --point-size: 48px;
+    --point-line: 56px;
+  }
+
+  .wrap h1,
+  .wrap .article h1 {
+    font-size: 36px;
+    line-height: 48px;
+  }
+
+  .wrap h2,
+  .wrap .sec-h h2,
+  .wrap .article h2,
+  .wrap .home-today-c h2,
+  .wrap .home-ranking .game-eff h2 {
+    font-size: 28px;
+    line-height: 40px;
+  }
+
+  .wrap h3,
+  .wrap .article h3 {
+    font-size: 20px;
+    line-height: 30px;
+  }
+
+  .wrap .home-h1 {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .wrap .home-today,
+  .wrap .home-today-c {
+    margin-bottom: 48px;
+  }
+
+  .wrap .games-line p {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .wrap .lead-article,
+  .wrap .feed .compact-item.has-thumb {
+    padding: 24px;
+  }
+
+  .wrap .lead-article h3,
+  .wrap .lead-article h3 a,
+  .wrap .feed .compact-item.has-thumb h3 {
+    font-size: 24px;
+    line-height: 36px;
+  }
+
+  .wrap .feed .compact-item.has-thumb
+    ~ .compact-item.has-thumb h3 {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .wrap .match-row,
+  .wrap .daily-score {
+    column-gap: 24px;
+    min-height: 104px;
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .wrap .score-card .sc-team {
+    font-size: 18px;
+    line-height: 28px;
+  }
+
+  .wrap .side .card {
+    background: var(--night-panel);
+    border: 0;
+    border-radius: 4px;
+    padding: 16px;
+    margin-bottom: 24px;
+  }
+
+  .wrap article.article:not(.stats-article):not(.match-article) {
+    padding: 32px 40px 40px;
+  }
+
+  .wrap article.article:not(.stats-article):not(.match-article)
+    > p:not(.source):not(.table-note):not(.table-hint):not(.note),
+  .wrap article.article:not(.stats-article):not(.match-article)
+    > .lead {
+    font-size: 18px;
+    line-height: 34px;
+    margin-bottom: 24px;
+  }
+}
+
+/* 19. スマホ */
+@media (max-width: 767px) {
+  .wrap article.article:not(.stats-article):not(.match-article) {
+    margin-inline:
+      calc(-1 * var(--edge-left))
+      calc(-1 * var(--edge-right));
+    padding-inline: var(--edge-left) var(--edge-right);
+    max-width: none;
+    width: auto;
+  }
+
+  .wrap .score-card {
+    padding: 12px;
+  }
+
+  .wrap .next-dest a,
+  .next-dest a {
+    width: 100%;
+  }
+
+  .wrap .schedule-calendar {
+    padding: 12px;
+  }
+}
+
+@media (max-width: 359px) {
+  :root {
+    --score-size: 28px;
+    --score-line: 36px;
+    --point-size: 32px;
+    --point-line: 40px;
+  }
+
+  .wrap .match-row,
+  .wrap .daily-score {
+    column-gap: 4px;
+  }
+
+  .wrap .score-card .sc-row {
+    gap: 4px;
+    padding-left: 4px;
+  }
+
+  .wrap .score-card .sc-badge {
+    padding-inline: 4px;
+  }
+
+  .wrap .feed .compact-item.has-thumb
+    ~ .compact-item.has-thumb .item-thumb {
+    flex-basis: 88px;
+    width: 88px;
+  }
+}
+
+@media (max-width: 300px) {
+  .hdr .brand-sub {
+    padding-left: 0;
+  }
+
+  .wrap .match-row,
+  .wrap .daily-score {
+    grid-template-columns: minmax(0, 1fr);
+    text-align: center;
+    gap: 4px;
+  }
+
+  .wrap .match-row > span:first-child,
+  .wrap .match-row > span:nth-child(3),
+  .wrap .daily-score > span:first-child,
+  .wrap .daily-score > span:nth-child(3) {
+    text-align: center;
+  }
+}
+
+/* 20. 12/15 チャッピー画面検品の直し */
+/* 勝ったチームの札（色と下線だけだとリンクと見分けにくい） */
+.wrap .match-row > span.is-win {
+  text-decoration: none;
+}
+
+.wrap .match-row .win-mark {
+  display: inline-block;
+  margin-inline: 4px;
+  padding: 0 6px;
+  border-radius: 4px;
+  background: var(--lime);
+  color: var(--night);
+  font-size: 12px;
+  line-height: 20px;
+  font-weight: 700;
+  vertical-align: 2px;
+  white-space: nowrap;
+}
+
+/* 試合結果：選んだ日の結果と、記事の一覧を見分ける見出し */
+.wrap .feed-heading {
+  margin: 40px 0 16px;
+  padding-top: 16px;
+  border-top: 4px solid var(--lime);
+}
+
+/* 次の試合：対象の試合の行を詰める */
+.wrap .next-fixtures ul {
+  margin: 8px 0 16px;
+}
+
+.wrap .next-fixtures li {
+  margin: 0;
+  line-height: 24px;
+}
+
+.wrap .next-fixtures li a,
+.wrap section.next-fixtures li > a[target="_blank"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+}
+
+/* IL一覧：検索の箱の下の余白 */
+.wrap .il-filter > :last-child {
+  margin-bottom: 0;
+}
+
+/* 前日以前の試合：開けることがわかるように */
+.wrap .home-fold > summary::after {
+  content: "›";
+  margin-left: 8px;
+  flex: none;
+}
+
+/* 記事一覧の題名：短い終わりだけが次の行に落ちないように */
+.wrap .feed .compact-item h3 {
+  text-wrap: pretty;
+}
+
+.wrap .il-filter .il-hit:empty {
+  display: none;
+}
+
+.wrap .recent-list a,
+.wrap .lead-article h3 {
+  text-wrap: pretty;
+}
+
+/* 21. 黒地で古い色が残っていた所（グーちゃん GOO-523 の指摘で測って直した） */
+.wrap .stats-article .leaders-table thead th:first-child {
+  background: var(--soft);
+  color: var(--ink);
+}
+
+.wrap .feed .item.ext .meta {
+  color: var(--muted);
+}
+
+.wrap .feed-date {
+  color: var(--lime);
+  border-bottom-color: var(--line);
+}
+
+.wrap table.stdtbl td:nth-child(2) {
+  color: var(--ink);
+}

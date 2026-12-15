@@ -796,7 +796,8 @@ def update_category(cat, page, news, articles, standings, updated):
     for n, part in enumerate(parts, 1):
         lead = ''
         if n == 1 and cat == 'kekka':
-            lead = browse_ui.results(ROOT)
+            # 日付の結果と記事の一覧の間に見出しを置く（選んだ日の結果と最新記事を見分けるため。チャッピー画面検品 12/15）
+            lead = browse_ui.results(ROOT) + '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>'
         if n == 1 and cat == 'data':
             lead = schedule_calendar.render(ROOT) + render_standings_table(standings)
         content = LIST_PAGE.format(title=esc(CATEGORY_LABEL[cat]), desc=esc(CATEGORY_LABEL[cat]),

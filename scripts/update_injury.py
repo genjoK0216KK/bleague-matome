@@ -35,6 +35,7 @@ def finalize(root, fn="injury.html"):
         new = build.ensure_ga(build.ensure_nav(text, bool(cfg["x_list_url"]), fn), cfg["ga4_id"])
         if 'href="design-system.css?v=1"' not in new:
             new = new.replace("</head>", '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
+        new = build.page_assets.ensure_theme_css(new)
         if new != text:
             path.write_text(new, encoding="utf-8")
     finally:

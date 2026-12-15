@@ -25,17 +25,27 @@ def summaries(root, now=None):
 
 def match_row(game, date, now=None, fetch_failed=False):
     now = now or datetime.now(preview_data.JST)
+    win = ''
     if preview_data.is_verified_final(game):
         value = f"{game['home_score']} – {game['away_score']}"
         state = '終了'
+        hs, as_ = game.get('home_score'), game.get('away_score')
+        if isinstance(hs, int) and isinstance(as_, int) and hs != as_:
+            win = 'home' if hs > as_ else 'away'  # 確定した試合だけ、勝ったチームに印（見た目の強調用）
     else:
         value = '—'
         state = result_status.game_state(game, now, preview_data.is_verified_final)
         if fetch_failed and game.get('status') not in ('cancelled', 'postponed'):
             state += '・取得失敗'
     return ('<a class="match-row" href="article-games-'+date.replace('-','')+'.html">'
-            '<span>'+escape(game.get('home') or '未確認')+'</span><strong>'+escape(value)+'</strong>'
-            '<span>'+escape(game.get('away') or '未確認')+'</span><small>'+escape(state)+'</small></a>')
+            + team_cell(game.get('home'), win == 'home') + '<strong>'+escape(value)+'</strong>'
+            + team_cell(game.get('away'), win == 'away') + '<small>'+escape(state)+'</small></a>')
+
+
+def team_cell(name, won):
+    # 勝ったチームには「勝利」の札を付ける（色と下線だけだとリンクと見分けにくいため。チャッピー画面検品 12/15）
+    text = escape(name or '未確認')
+    return ('<span class="is-win">'+text+' <b class="win-mark">勝利</b></span>') if won else '<span>'+text+'</span>'
 
 
 def fetch_note(row):

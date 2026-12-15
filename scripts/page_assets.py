@@ -151,10 +151,24 @@ def ensure_default_og(text):
     return text[:end] + metas + text[end:]
 
 
+# 12/15 木村さん「A 試合の夜」（チャッピー設計）：ほかの CSS より後に読む全体の見た目
+THEME_CSS = '<link rel="stylesheet" href="night.css?v=20261215-3">'
+_THEME_RE = re.compile(r'[ \t]*<link\b[^>]*href="night\.css[^"]*"[^>]*>\n?')
+
+
+def ensure_theme_css(text):
+    """night.css を head の最後（ほかの CSS より後ろ）に1つだけ置く。何度呼んでも同じ結果になる。"""
+    end = head_end(text)
+    if end < 0:
+        return text
+    head = _THEME_RE.sub("", text[:end])
+    return head + THEME_CSS + "\n" + text[end:]
+
+
 def ensure(text, ga_id):
     if 'href="design-system.css?v=1"' not in text:
         text = text.replace('</head>', '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
-    return ensure_clarity(ensure_default_og(ensure_ga(text, ga_id)))
+    return ensure_theme_css(ensure_clarity(ensure_default_og(ensure_ga(text, ga_id))))
 
 
 # 12/15 Astra 意見 b1（木村さん「やる」）：記事の終わりに、次に見るページへのボタンを置く
