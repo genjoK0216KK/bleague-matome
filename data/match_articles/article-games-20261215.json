@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "status": "pending",
+  "status": "ready",
   "article_key": "article-results-one-next-20261215",
   "games": [
     {
@@ -1038,10 +1038,10 @@
       "competition": "B1",
       "starts_at": "2026-12-15T10:05:00+00:00",
       "ended": true,
-      "fixed": false,
+      "fixed": true,
       "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
       "convention": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE ONE リーグ戦",
-      "status": "unconfirmed",
+      "status": "final",
       "home": "熊本",
       "home_full": "熊本ヴォルターズ",
       "home_id": "724",
@@ -2060,7 +2060,7 @@
           "USG": 0
         }
       ],
-      "record_source": "https://b-league.s3.amazonaws.com/web_json/v2_genius_contexts/507476/119.json"
+      "record_source": "https://b-league.s3.amazonaws.com/web_json/v2_genius_contexts/507476/122.json"
     }
   ],
   "individual_candidates": [],
@@ -2631,11 +2631,416 @@
     "aggregation": "game_total",
     "leagues": {
       "B1": {
-        "error": "全試合の公式記録確定待ち"
+        "positions": {
+          "PG": [
+            {
+              "player_id": "8722",
+              "team_id": "724",
+              "name": "石川 海斗",
+              "team": "熊本",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 29,
+              "pts": 20,
+              "reb": 2,
+              "ast": 8,
+              "eff": 29,
+              "rank": 1
+            },
+            {
+              "player_id": "33083",
+              "team_id": "2725",
+              "name": "ストックマンJr. ケドリック",
+              "team": "東京U",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2725",
+              "game_id": "507460",
+              "formula_value": 28,
+              "pts": 20,
+              "reb": 1,
+              "ast": 7,
+              "eff": 28,
+              "rank": 2
+            },
+            {
+              "player_id": "5100000010",
+              "team_id": "725",
+              "name": "藤本 巧太",
+              "team": "鹿児島",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=725",
+              "game_id": "507476",
+              "formula_value": 11,
+              "pts": 11,
+              "reb": 0,
+              "ast": 5,
+              "eff": 11,
+              "rank": 3
+            }
+          ],
+          "SG": [
+            {
+              "player_id": "36799",
+              "team_id": "725",
+              "name": "アンソニー・ゲインズ・ジュニア",
+              "team": "鹿児島",
+              "positions": [
+                "SG",
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=725",
+              "game_id": "507476",
+              "formula_value": 33,
+              "pts": 21,
+              "reb": 13,
+              "ast": 4,
+              "eff": 33,
+              "rank": 1
+            },
+            {
+              "player_id": "51000156",
+              "team_id": "724",
+              "name": "山本 翔太",
+              "team": "熊本",
+              "positions": [
+                "SG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 28,
+              "pts": 25,
+              "reb": 5,
+              "ast": 2,
+              "eff": 28,
+              "rank": 2
+            },
+            {
+              "player_id": "9399",
+              "team_id": "724",
+              "name": "山田 安斗夢",
+              "team": "熊本",
+              "positions": [
+                "SG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 8,
+              "pts": 9,
+              "reb": 1,
+              "ast": 1,
+              "eff": 8,
+              "rank": 3
+            }
+          ],
+          "SF": [
+            {
+              "player_id": "32989",
+              "team_id": "724",
+              "name": "LJ・ピーク",
+              "team": "熊本",
+              "positions": [
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 37,
+              "pts": 31,
+              "reb": 6,
+              "ast": 6,
+              "eff": 37,
+              "rank": 1
+            },
+            {
+              "player_id": "36799",
+              "team_id": "725",
+              "name": "アンソニー・ゲインズ・ジュニア",
+              "team": "鹿児島",
+              "positions": [
+                "SG",
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=725",
+              "game_id": "507476",
+              "formula_value": 33,
+              "pts": 21,
+              "reb": 13,
+              "ast": 4,
+              "eff": 33,
+              "rank": 2
+            },
+            {
+              "player_id": "30468",
+              "team_id": "2891",
+              "name": "西野 曜",
+              "team": "福井",
+              "positions": [
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2891",
+              "game_id": "507460",
+              "formula_value": 16,
+              "pts": 10,
+              "reb": 3,
+              "ast": 2,
+              "eff": 16,
+              "rank": 3
+            }
+          ],
+          "PF": [
+            {
+              "player_id": "51000668",
+              "team_id": "2891",
+              "name": "デヴィン・ウィリアムズ",
+              "team": "福井",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2891",
+              "game_id": "507460",
+              "formula_value": 25,
+              "pts": 15,
+              "reb": 7,
+              "ast": 2,
+              "eff": 25,
+              "rank": 1
+            },
+            {
+              "player_id": "18432",
+              "team_id": "724",
+              "name": "グレゴリー・エチェニケ",
+              "team": "熊本",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 19,
+              "pts": 11,
+              "reb": 6,
+              "ast": 2,
+              "eff": 19,
+              "rank": 2
+            },
+            {
+              "player_id": "49709",
+              "team_id": "2725",
+              "name": "ジェイディエル・コルディリア",
+              "team": "東京U",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2725",
+              "game_id": "507460",
+              "formula_value": 19,
+              "pts": 14,
+              "reb": 3,
+              "ast": 2,
+              "eff": 19,
+              "rank": 2
+            }
+          ],
+          "C": [
+            {
+              "player_id": "51000668",
+              "team_id": "2891",
+              "name": "デヴィン・ウィリアムズ",
+              "team": "福井",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2891",
+              "game_id": "507460",
+              "formula_value": 25,
+              "pts": 15,
+              "reb": 7,
+              "ast": 2,
+              "eff": 25,
+              "rank": 1
+            },
+            {
+              "player_id": "18432",
+              "team_id": "724",
+              "name": "グレゴリー・エチェニケ",
+              "team": "熊本",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507476",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=724",
+              "game_id": "507476",
+              "formula_value": 19,
+              "pts": 11,
+              "reb": 6,
+              "ast": 2,
+              "eff": 19,
+              "rank": 2
+            },
+            {
+              "player_id": "49709",
+              "team_id": "2725",
+              "name": "ジェイディエル・コルディリア",
+              "team": "東京U",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2725",
+              "game_id": "507460",
+              "formula_value": 19,
+              "pts": 14,
+              "reb": 3,
+              "ast": 2,
+              "eff": 19,
+              "rank": 2
+            }
+          ]
+        },
+        "eligible_players": 43,
+        "position_retrieved_at": "2026-12-14T10:12:48.022584+00:00",
+        "formula_differences": [],
+        "sources": [
+          "https://www.bleague.jp/club_detail/?TeamID=2725",
+          "https://www.bleague.jp/club_detail/?TeamID=2891",
+          "https://www.bleague.jp/club_detail/?TeamID=724",
+          "https://www.bleague.jp/club_detail/?TeamID=725",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=507460",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=507476"
+        ]
       }
     }
   },
   "fantasy_hand": {
-    "error": "全試合の公式記録確定待ち"
+    "star1": {
+      "total": 286,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "石川 海斗",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 29,
+          "rare": 1,
+          "points": 58
+        },
+        {
+          "slot": "SG",
+          "name": "アンソニー・ゲインズ・ジュニア",
+          "team": "鹿児島",
+          "league": "B1",
+          "eff": 33,
+          "rare": 1,
+          "points": 66
+        },
+        {
+          "slot": "SF",
+          "name": "LJ・ピーク",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 37,
+          "rare": 1,
+          "points": 74
+        },
+        {
+          "slot": "PF",
+          "name": "デヴィン・ウィリアムズ",
+          "team": "福井",
+          "league": "B1",
+          "eff": 25,
+          "rare": 1,
+          "points": 50
+        },
+        {
+          "slot": "C",
+          "name": "グレゴリー・エチェニケ",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 19,
+          "rare": 1,
+          "points": 38
+        }
+      ]
+    },
+    "best": {
+      "total": 321,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "石川 海斗",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 29,
+          "rare": 3,
+          "points": 66
+        },
+        {
+          "slot": "SG",
+          "name": "アンソニー・ゲインズ・ジュニア",
+          "team": "鹿児島",
+          "league": "B1",
+          "eff": 33,
+          "rare": 3,
+          "points": 75
+        },
+        {
+          "slot": "SF",
+          "name": "LJ・ピーク",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 37,
+          "rare": 3,
+          "points": 85
+        },
+        {
+          "slot": "PF",
+          "name": "デヴィン・ウィリアムズ",
+          "team": "福井",
+          "league": "B1",
+          "eff": 25,
+          "rare": 3,
+          "points": 57
+        },
+        {
+          "slot": "C",
+          "name": "グレゴリー・エチェニケ",
+          "team": "熊本",
+          "league": "B1",
+          "eff": 19,
+          "rare": 1,
+          "points": 38
+        }
+      ]
+    },
+    "uncarded": [
+      "權藤 隼斗（東京U）",
+      "サルダール・カルフーン（福井）"
+    ],
+    "cards_retrieved_at": "2026-11-22T00:04:30+09:00",
+    "cards_source": "https://api-card.bleaguepark.jp/jpbl/js_master/cards_json/2026"
   }
 }
