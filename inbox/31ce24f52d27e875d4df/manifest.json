@@ -1,0 +1,128 @@
+{
+  "id": "31ce24f52d27e875d4df",
+  "article_path": "article-results-one-next-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "a63487b180a3de44cfc9c1a469cd12824df3b039",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9903adbfafce88a50d00f42baa453f9a063a7d9ddd734a00892d8b23fb3c55bb",
+  "last_observed_blob_sha": "a63487b180a3de44cfc9c1a469cd12824df3b039",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/31ce24f52d27e875d4df/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/31ce24f52d27e875d4df/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T12:31:18.886343+00:00",
+  "creation_event_id": "4ec8c0243d5b99c5cf3f",
+  "event_blob_sha": "a63487b180a3de44cfc9c1a469cd12824df3b039",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/31ce24f52d27e875d4df/thumbnail.png",
+  "image_sha256": "b85c0f889ec1ead9a563cfcb1b7b0f26cbf1229f98d48c275b91f4c9aa7e7352",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a63487b180a3de44cfc9c1a469cd12824df3b039",
+    "text_lines": [
+      "試合結果",
+      "12/15",
+      "試合結果",
+      "一部の公式記録は未確定",
+      "21:30時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261215.html",
+        "use": "本文・日付・記事種類・留保の根拠。複数試合を掲載し、2026-12-15 21:30 JST時点で終了と公式記録未確定が併存。原稿のGit blob形式SHA-1を計算して依頼値との一致を確認。gitコマンドは未使用。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "source.txt",
+        "use": "固定HTMLとともに本文の唯一の根拠として確認。選手名の記載なし。記事内のチーム名は東京U・福井・熊本・鹿児島。複数試合のためスコアと勝者名を画像に掲載しない。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=2725",
+        "use": "本文に登場する東京Uの現役登録選手の抽選母集団確認のみ。外部ページの試合成績は画像の根拠に使用しない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://tubc.tokyo/team/players/detail/id=59998?PlayerID=8666",
+        "use": "選手の本人確認と容姿参照のみ。"
+      },
+      {
+        "type": "official_portrait",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121418/files/user/roster/2725/2026-27/8666_01.jpg",
+        "local_reference": "references/tokugawa-official.jpg",
+        "use": "公式プロフィール写真を実見。髪型・輪郭・ひげの有無・目鼻をイラストに反映するための参照のみ。写真・ロゴ・スポンサー表記は成果物に転載しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "実見した承認済みの黒×ライム、太い日本語見出し、インクとブラシの絵柄を参照。選手や数字は流用しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルールを確認。A-faison-ivory-v3.pngは指定先に存在せず、利用できた承認済み黒×ライム見本を使用。最新依頼の実在選手必須・記事種類別表示・ready実行禁止を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "德川 慎之介",
+        "team": "東京ユナイテッドバスケットボールクラブ（本文表記：東京U）",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名の記載がなく、複数試合を扱うため主役を1人に絞れない。本文に登場するチームの現役選手から選ぶ優先順に従った。",
+        "selection_method": "B.LEAGUE公式の東京U現役登録14名からPython random.SystemRandom().choiceで1名を抽選。",
+        "selection_pool": [
+          "川島 蓮",
+          "權藤 隼斗",
+          "田口 暖",
+          "ストックマンJr. ケドリック",
+          "古河 ウェスリー",
+          "宮永 颯太",
+          "德川 慎之介",
+          "ジェイディエル・コルディリア",
+          "マックス・ヒサタケ",
+          "田中 幸之介",
+          "宮田 諭",
+          "ジョーダン・フェイゾン",
+          "ブラ ブサナ グロリダ",
+          "東 宏輝"
+        ],
+        "reference_url": "https://tubc.tokyo/team/players/detail/id=59998?PlayerID=8666",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026121418/files/user/roster/2725/2026-27/8666_01.jpg",
+        "observed_features": "黒い短髪で横に流したトップ、細長い卵形の輪郭、ひげなし、細めの目と比較的まっすぐな眉、細い鼻筋、控えめな口元、長い首。",
+        "illustration_note": "ドリブル姿のイメージ。実際の試合場面・当日の出場や活躍を表すものではない。名前・背番号・成績・チーム名は画像に入れず、『イラスト（AI生成）』『イメージ』を表示。",
+        "visual_check": "最終画像を実見し、公式写真を参照した髪型・輪郭・目鼻・ひげなしの特徴、手指、頭上の余白を確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nAsset type: One final Japanese basketball news thumbnail, wide 16:9 landscape PNG, target 1536x864 or larger. Create ONE image only.\nPrimary request: Make a bold editorial illustrated thumbnail in the approved black-and-lime brush-ink style shown in this conversation. The only article facts to communicate are the date 12/15, the article category 試合結果, and that some official records are not yet final as of 21:30.\nReference roles: The previously viewed B-culver-black-lime-v3 image is STYLE ONLY (brush strokes, heavy Japanese lettering, black background, contrast); do NOT reproduce its player, lettering, score, name or orange ball color. The previously viewed official portrait of Shinnosuke Tokugawa / 德川慎之介 is LIKENESS REFERENCE ONLY. Do not paste or reproduce the photograph, logos or uniform branding.\nScene/backdrop: abstract deep black #151A18 background, sparse energetic lime #CCF43B paint strokes concentrated behind the player; restrained off-white for text and illustration highlights. No other chromatic colors, no orange or cyan.\nSubject: ONE real adult basketball player, Shinnosuke Tokugawa, drawn from his official portrait: straight short black hair with a thick slightly tousled side-swept top, tapering at the temples, oval slightly long clean-shaven face, fairly straight brows, almond-shaped dark eyes, straight narrow nose, thin closed lips, softly angular jaw and visible ears. Lean athletic adult build and long neck. Preserve these real facial features; do not replace him with a generic fictional athlete. His name must NOT appear anywhere in the image.\nStyle/medium: unmistakable hand-drawn editorial ink illustration, expressive brush edges and hatching, high-contrast monochrome player with small lime highlights, not photography or photorealism.\nComposition/framing: LEFT 56% is strong clean typography, RIGHT 44% is the player. Show a dynamic forward-driving low dribble, torso leaning slightly forward and knees bent, head turned three-quarter toward the viewer so likeness is readable. One hand over a lime-and-black basketball at hip height near the right edge, the other bent naturally for balance. Keep head, both hands and ball fully within the image; natural adult anatomy, no duplicated fingers or limbs. Crop the lower body deliberately around mid-thigh if needed. Wear a plain unbranded black basketball jersey with off-white edges, no names, no jersey numbers, no team/league/sponsor logos. A conceptual playing pose, NOT a recreation of the actual dated game or proof of his participation.\nText (verbatim, only these strings):\n- Small rectangular lime category badge in the upper-left: \"試合結果\"\n- Two very large headline lines below it, well separated: \"12/15\" then \"試合結果\"\n- Small secondary qualifier below headline: \"一部の公式記録は未確定\"\n- Smaller time just below qualifier: \"21:30時点\"\n- Bottom left footer, readable with generous edge padding: \"イラスト（AI生成）\"\n- Next to that footer: \"イメージ\"\nTypography: enormous bold condensed 12/15 in lime with subtle brush texture; 試合結果 in very heavy off-white Japanese Gothic lettering. Main headline has exactly TWO lines. All other text is clearly secondary; badge remains small. Keep every glyph correct and uncut; 5% safe margins around text. No slash artifacts, extra characters, English slogans, scores or player/team names.\nConstraints: Article covers multiple matches with pending records, so show NO final score, NO winning-team name, no player statistics, no TOP3 or ranking. Do not imply all games are finished. Keep only the specified black, lime and off-white visual palette. Deliver one polished thumbnail with accurate Japanese labels and clear editorial hierarchy.\n\nONE ALLOWED REVISION PROMPT\nEdit the first image, keeping its typography, all wording, colors and graphic composition intact. The first image is the thumbnail to edit. The second image is ONLY the official likeness reference for the real basketball player Shinnosuke Tokugawa (德川慎之介); do not paste any part of that photograph.\n\nMake ONE targeted correction: improve the PLAYER ILLUSTRATION and its fit inside the canvas. Give his entire head and hair at least 4% canvas-height top clearance and keep the ball and rightmost fingertips at least 3% canvas-width from the right edge, by scaling and positioning the player illustration slightly smaller within the right half. Keep his dynamic low dribble and natural hands, and the left-side headline unchanged. His head must not be clipped.\n\nMatch the official portrait more closely: short black straight hair, flatter and less voluminous than the current thumbnail, a compact side-swept slightly tousled top, short temples, much less pompadour height. An elongated oval face, soft narrow jaw and slender chin, straight moderately light eyebrows, narrow almond-shaped eyes with understated eyelids, straight slim nose, small closed mouth with slim lips, clean-shaven. Keep the facial proportions and eye spacing close to the reference. Use his lean athletic physique and long neck; reduce the exaggerated bulky arm muscles. Draw him as an unmistakable ink-and-brush illustration of this real player, no photography, no generic fashion model face.\n\nEverything else remains: black #151A18 and lime #CCF43B with off-white; sparse lime brush strokes; plain unbranded jersey without a number. Large headline stays EXACTLY two lines: \"12/15\" and \"試合結果\". Upper-left small badge \"試合結果\". Secondary copy stays \"一部の公式記録は未確定\" and \"21:30時点\". Bottom footer stays \"イラスト（AI生成）\" and \"イメージ\". Preserve all glyphs and text legibility. No team names, player name, scores, stats, logos, sponsors or extra text. This is a conceptual playing illustration, not an actual game reconstruction. Output ONE finished landscape PNG in the same approximately 16:9 aspect ratio at least 1536px wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built_in",
+      "generation_calls": 2,
+      "revision_count": 1,
+      "initial_output": "/Users/genjo/.codex/generated_images/01a279b3-105c-7823-9f23-94875a0c7a29/exec-14abc4c1-80d3-45cc-a8c2-57b41eab769b.png",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a279b3-105c-7823-9f23-94875a0c7a29/exec-11a57f70-0f7d-4e2b-adb9-db1fcc20a7a8.png",
+      "final_file": "generated.png",
+      "revision_summary": "人物の髪型・顔立ちを公式写真に近づけ、頭部と手・ボールの余白を確保。文字と配色は保持。",
+      "qa_evidence": {
+        "text_and_numbers": "最終画像を実見。小札『試合結果』、大見出し『12/15』『試合結果』、時刻『21:30』を固定原稿と照合。スコア・勝者名・選手名・成績なし。",
+        "source_qualifiers": "最終画像を実見。『一部の公式記録は未確定』『21:30時点』が読め、原稿の終了済み試合と未確定試合の併存を妨げない。『イメージ』を表示。",
+        "likeness_or_no_named_person": "実在の德川慎之介選手の公式写真と最終イラストを見比べて髪型・輪郭・目鼻・ひげなしを確認。別人名の記載なし。",
+        "layout": "最終画像を実見。約16:9の横長。大文字は2行、左上に種類の札。頭部・両手・ボールと文字が枠内。手指と腕の接続に目立つ破綻なし。下半身は意図的な画面下トリミング。チーム・リーグ・スポンサーのロゴなし。",
+        "ai_label": "最終画像下部の『イラスト（AI生成）』『イメージ』を実見して可読性を確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T12:39:03.842207+00:00",
+  "publication_approved": false
+}
