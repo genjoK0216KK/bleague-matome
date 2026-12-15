@@ -1,0 +1,104 @@
+{
+  "id": "031b5dfe098aa565bcb3",
+  "article_path": "article-analysis-sunrockers-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-sunrockers-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "25505a8a4b83271b801f2ee44277c3a87ab9d74e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8d560afdbf0fe573477376010245efce2a8c719a885d7a4cd37046de701b4af9",
+  "last_observed_blob_sha": "25505a8a4b83271b801f2ee44277c3a87ab9d74e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/031b5dfe098aa565bcb3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/031b5dfe098aa565bcb3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T03:17:00.694110+00:00",
+  "creation_event_id": "5b9244fa20ae62adbef6",
+  "event_blob_sha": "25505a8a4b83271b801f2ee44277c3a87ab9d74e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/031b5dfe098aa565bcb3/thumbnail.png",
+  "image_sha256": "0d6b6b6209e6bb2ccaaf95bd0441a623af71f042904ae5a0de90c0f0adeb7ad4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "25505a8a4b83271b801f2ee44277c3a87ab9d74e",
+    "text_lines": [
+      "試合結果",
+      "2026.12.15",
+      "直近5試合 5勝0敗",
+      "東京SR",
+      "82-72",
+      "12/13 宇都宮戦",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文・数値の根拠（固定版）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/031b5dfe098aa565bcb3/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-sunrockers-20261215.html",
+        "facts": [
+          "記事の分類表示は試合結果、主題はチーム分析。",
+          "東京サンロッカーズの直近5試合は5勝0敗。",
+          "12月13日の宇都宮戦は東京SRが82-72で勝利。",
+          "記事日付は2026.12.15。"
+        ],
+        "qualifiers": "82-72は12/13の1試合のみの結果であり、5試合の合計ではない。画像内の12/13 宇都宮戦と明確に結び付けた。順位の比較条件を省略して誤認させないよう、ランキングの文言・数値は画像に使用していない。"
+      },
+      {
+        "role": "本文の照合（固定版）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/031b5dfe098aa565bcb3/source.txt"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "黒×ライム、太い文字、手描きのインク・ブラシを参照。旧選手名・数値は流用していない。"
+      },
+      {
+        "role": "人物の容姿のみ",
+        "url": "https://www.sunrockers.jp/lp/rawle-alkins/",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1789702672/files/user/26-27_SEASON/lp/players/img/rawle_profile_img01.png",
+        "note": "公式プロフィール画像をダウンロードしてview_imageで目視確認。写真の貼付・公式ユニフォームの模写はしていない。外部資料は本文や成績の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラウリー・アルキンズ",
+        "romanized_name": "Rawle Alkins",
+        "selection": "ランダム",
+        "selection_method": "本文がチーム分析で単独の主役を特定できないため、本文に名前が出る4選手を対象にPython secrets.choiceで1回だけ等確率抽選。",
+        "selection_candidates": [
+          "ラウリー・アルキンズ",
+          "デジョン・ジャロウ",
+          "ジョシュ・ホーキンソン",
+          "ドンテ・グランタム"
+        ],
+        "official_source": "https://www.sunrockers.jp/lp/rawle-alkins/",
+        "official_image": "https://sunrockers.bl.kuroco-img.app/v=1789702672/files/user/26-27_SEASON/lp/players/img/rawle_profile_img01.png",
+        "appearance_observed": "短い黒髪と刈り上げた側頭部、幅のある輪郭、太い眉、幅のある鼻、厚めの唇、口ひげと顎ひげ、筋肉質の肩・腕、左腕の黒いスリーブ。",
+        "depiction": "ボールを両手で持ち、前へ動きながらパスしようとするイラスト。無地のユニフォーム。実際の試合場面の再現ではない。",
+        "restrictions_verified": "画像に選手名・背番号・個人成績・出場の断定なし。本文では対象期間の途中に退団した選手であり、12/13の試合出場や現所属を示す文字・ロゴは使用していない。注記はイラスト（AI生成）とイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: ONE finished Japanese basketball news article thumbnail, landscape 16:9, target 1792x1008 pixels (minimum width 1000px). This is a new article-specific illustration, not a photograph.\nReferences: Image 1 is approved BLACK/LIME brush-and-ink graphic STYLE ONLY. Replace all its old words, numbers, player and pose. Image 2 is the official profile of real professional basketball player Rawle Alkins (ラウリー・アルキンズ), LIKENESS ONLY. Do not paste or reproduce the photograph, jersey design, logos, sponsors, colors or number.\nPrimary request: Create an original energetic thumbnail in the approved black #151A18 and lime #CCF43B style, with restrained off-white/gray for the illustration and lettering. No other accent hues, no orange ball. Keep the design simple, bold and readable when small.\nSubject: ONE recognizable hand-drawn Rawle Alkins in a dynamic forward-moving two-handed chest-pass pose, leaning into a sprint. Show head, torso, both hands, held ball, and upper legs. Face clearly visible in a near-front three-quarter view. Preserve observed appearance: very short black close-cropped textured hair with faded sides, broad strong facial outline, thick dark eyebrows, broad nose, full lips, short connected mustache and shaped beard/goatee with fuller chin, broad muscular shoulders and athletic arms. His left arm has a dark compression sleeve. Render these as bold expressive ink drawing, not photorealistic. Plain unbranded neutral-black/off-white jersey and shorts without any words, insignia, number, or logos. One basketball held naturally between both hands at chest level, fingers anatomically coherent. This is a generic imagined basketball pose, never a claimed reconstruction of any game.\nComposition: Unlike the reference, place the illustrated player in the LEFT 40 percent, angled forward into the composition, with lime diagonal dry-brush strokes behind him. Reserve the RIGHT 56 percent for strong clear typography. Keep a small category badge at the overall TOP LEFT, away from his face. All text, face, hands and ball safely inside the canvas, at least 45px margins. Deliberate lower thigh crop only is acceptable. No court details, rim, spectators, charts or extra people. Readable silhouette and generous negative space.\nText: Render ONLY the following Japanese text, exactly:\n- Small top-left category badge in lime with black text: 「試合結果」\n- Small top-right date: 「2026.12.15」\n- Above the main headline, medium bold compact line: 「直近5試合 5勝0敗」\n- Main headline line 1, VERY LARGE bold off-white: 「東京SR」\n- Main headline line 2, LARGEST heavy lime numerals: 「82-72」\n- Immediately below this score, clear medium-size off-white qualifier: 「12/13 宇都宮戦」\n- Footer, legible off-white, unbroken: 「イラスト（AI生成）｜イメージ」\nNo more than three large display lines; team name and game score must dominate. The qualifier must clearly attach 82-72 to ONLY the December 13 Utsunomiya game, not to the five-game total.\nEditorial constraints: Article is a team analysis of five wins in the most recent five games. 82-72 is the latest listed game score, December 13, Tokyo SR win over Utsunomiya. These are team facts only, NOT personal statistics. The depicted athlete was randomly chosen from four named players in the fixed manuscript and must NOT have his name, jersey number, appearance record, statistics or achievement written in the image. Do not imply he played the December 13 game. Keep the explicit AI illustration and imaginary-image footer. No ranking claims, no league name, no additional statistics, no fake news, no real-game recreation.\nAvoid: official team/league/sponsor logos, watermarks, official photos, photorealism, orange/purple/new accent colors, wrong or extra text, decorative English, malformed hands, missing ball, cropped face or text. Produce exactly one finished thumbnail.",
+    "generator": {
+      "name": "image_gen__imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "generated_output": "/Users/genjo/.codex/generated_images/01a277b4-16e8-7a82-9af4-66caa3684fac/exec-d33eef29-80ec-4c70-9a97-6ca9e43dffcf.png",
+      "delivered_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/031b5dfe098aa565bcb3/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "0d6b6b6209e6bb2ccaaf95bd0441a623af71f042904ae5a0de90c0f0adeb7ad4",
+      "inspection": "生成結果の画像を実見し、固定原稿との文字・数値照合、日付を添えたスコアの限定、公式プロフィールとの容姿照合、両手とボール、文字・顔・手の見切れ、黒×ライムの構成、AI注記を確認した。胴体・脚と画面左端の腕には意図的なトリミングがあるが、顔・両手・ボール・文字は欠けていない。",
+      "delivery_scope": "ローカルPNGと検品JSONのみ。ready・git・公開・外部送信は実行しない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T03:20:13.746218+00:00",
+  "publication_approved": false
+}
