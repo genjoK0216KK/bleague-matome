@@ -1,0 +1,83 @@
+{
+  "id": "c63629b96010398137e3",
+  "article_path": "article-daily-20261004.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261004.html",
+  "source_commit": "",
+  "source_blob_sha": "15fa49fe3522efb6467f2650f9ce244166c2f308",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d18562e16e639f732eec9f89d0b036d193550b87d6310816558178decf184dcb",
+  "last_observed_blob_sha": "15fa49fe3522efb6467f2650f9ce244166c2f308",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c63629b96010398137e3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c63629b96010398137e3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T16:13:48.283895+00:00",
+  "creation_event_id": "789ac5aa82ded1806710",
+  "event_blob_sha": "15fa49fe3522efb6467f2650f9ce244166c2f308",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c63629b96010398137e3/thumbnail.png",
+  "image_sha256": "33519c6a3ed8d3193001e9e1e5ff96d931fcf2fb17c37a2384168824c558a4c1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "15fa49fe3522efb6467f2650f9ce244166c2f308",
+    "text_lines": [
+      "試合結果",
+      "2026.10.03",
+      "富山",
+      "77-67",
+      "宇都宮に勝利",
+      "報道をもとに整理",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c63629b96010398137e3/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261004.html",
+        "use": "本文の根拠。単一試合の確定結果、富山が宇都宮に77-67で勝利。原稿日付2026.10.03。試合経過・スタッツは報道をもとに整理したもの、という留保を画像に反映。HTMLのblob SHAをPython標準ライブラリで算出し指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c63629b96010398137e3/source.txt",
+        "use": "HTML本文との内容照合。選手の主役はウィリスジュニア。関連記事および外部記事は本文の根拠に使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで目視確認。黒×ライム、太い日本語、インク・ブラシ表現のみを参照。参照画像の文字・選手・成績は流用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://grouses.jp/roster/players/detail/id=24441?PlayerID=51000318",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121423/files/user/roster/696/2026-27/51000318_01.jpg",
+        "use": "富山グラウジーズ公式プロフィール掲載写真をダウンロードしてview_imageで確認。人物の容姿・同一性だけを参照。外部ページの試合成績を画像内容の根拠にしていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ダラル・ウィリス ジュニア",
+        "article_name": "ウィリスジュニア",
+        "selection": "本文の主役",
+        "selection_reason": "見出し、専用節、試合後コメントで最も大きく扱われ、富山の勝利を牽引した選手として記載されているため。ランダム選出ではない。",
+        "source": "富山グラウジーズ公式選手プロフィール",
+        "url": "https://grouses.jp/roster/players/detail/id=24441?PlayerID=51000318",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121423/files/user/roster/696/2026-27/51000318_01.jpg",
+        "observed_features": "短い黒のカールヘア、黒い四角い眼鏡、縦長の輪郭、頬骨、眉と目鼻、薄い口ひげと顎ひげ、長身の筋肉質な体格、左腕のタトゥー。",
+        "rendering": "本人の特徴をもとに、ボールを両手で持って踏み込むプレー姿のインク画。実際の試合場面の再現ではない。公式写真の貼付け、ロゴ、スポンサー文字、背番号は使用していない。",
+        "visual_review": "公式写真と生成画像を見比べ、髪型・眼鏡・輪郭・目鼻・口ひげと顎ひげが本人の特徴を反映していることを確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail as a PNG, landscape 1792 x 1024 or 1920 x 1080, approximately 16:9, all important content safely inset. This is a new image, a complete designed editorial thumbnail.\n\nApproved visual direction: the black-and-lime hand-ink basketball thumbnail previously shown in this conversation (B-culver-black-lime-v3.png) is STYLE REFERENCE ONLY. Use its bold Japanese typography, matte charcoal #151A18 field, electric lime #CCF43B brush strokes, off-white type, ink hatching and energetic brush illustration. Do not copy its player, pose, statistics, name or date. Restrict all colors to charcoal, lime, off-white and grayscale; basketball also grayscale/lime, no orange or red.\n\nSubject: draw the real basketball player Darral Willis Jr (ダラル・ウィリス ジュニア), the article's principal player, as a recognizable hand-drawn INK ILLUSTRATION. Identity reference is the official Toyama Grouses profile photograph just shown in this conversation, from https://grouses.jp/roster/players/detail/id=24441?PlayerID=51000318 and https://bleague.bl.kuroco-img.app/v=2026121423/files/user/roster/696/2026-27/51000318_01.jpg . Use the observed short tight black curls with squarish top, black rectangular glasses, long lean oval face, strong cheekbones, straight brows, broad nose, full lips, thin mustache and small chin goatee, tall muscular athletic build. His left arm has visible ink tattoos, stylize as ink marks. Preserve these individual face features. Do not paste or trace the photo as a photo; no photographic skin texture. Jersey is completely plain off-white/black with lime edge highlights, without any number, logo, sponsor, team lettering or manufacturer marks.\n\nComposition: strong asymmetry. A single large dynamic three-quarter-view figure occupies the right 43% of the image, turning his shoulders into a basketball drive, knees bent and torso leaning, with BOTH hands realistically gripping a basketball at mid-torso during a gather. His face, glasses and hairstyle are clearly visible. Express energy using 2 or 3 broad diagonal lime brush strokes behind the player. An invented illustrative basketball motion only, not a reconstruction of the actual reported game or a specific decisive shot. No opponent, no crowd, no scoreboard, no arena depiction. Keep both hands and ball completely inside the canvas, anatomically plausible fingers, no extra limbs. Intentional figure crop at mid-thigh is acceptable, never crop head, fingers, ball or text. The left 55% is clean negative space for typography; illustration must not overlap text.\n\nArticle classification: single-game final result. The sole article factual source is the supplied fixed manuscript: Toyama defeated Utsunomiya 77-67 on 2026.10.03; match progress and stats are summarized from reporting. Do not introduce any other numbers or player achievements.\nText hierarchy: small lime rectangular category chip in top-left, compact date to its right. Exactly TWO very large lines below: the winning team 富山 in off-white and the final score 77-67 in lime. This team and score must dominate the thumbnail at small sizes. Under the score a smaller but strong line 宇都宮に勝利. Keep Japanese characters intact and correctly spelled; numeral sequence exactly 77-67, using a hyphen. No player name or individual statistics displayed.\n\nExact visible text, each once, no other text:\ntop-left small chip: 「試合結果」\nsmall date next to chip: 「2026.10.03」\nfirst enormous line: 「富山」\nsecond enormous line: 「77-67」\nthird supporting line: 「宇都宮に勝利」\nsmall readable note under supporting line: 「報道をもとに整理」\nbottom footer with generous margin: 「イラスト（AI生成）」\nbeside that footer: 「成績をもとにしたイメージ」\n\nAll visible text must have strong contrast, crisp professional typesetting, comfortable line spacing, minimum 4% edge margins. Footer text readable, never obscured. No logos of any kind, no official photos, no watermark, no additional decorative lettering, no frames or collage. Aim for an energetic, simple, publication-ready ink sports illustration with only two huge lines and one supporting line.",
+    "generator": "Built-in image_gen (image_gen__imagegen); 1 generation; 0 revisions; PNG 1672x941; copied unchanged from built-in output; no API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T16:35:37.454154+00:00",
+  "publication_approved": false
+}
