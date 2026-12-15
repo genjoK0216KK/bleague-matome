@@ -1,0 +1,91 @@
+{
+  "id": "46b85e87cfa82b72bba7",
+  "article_path": "article-results-one-next-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "9440bf200bf310116046cf72485deca7ab25ff55",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fb959512d10800afd0cfe418a9bba2ed0514725e47d4c166d9e3a28299da339d",
+  "last_observed_blob_sha": "9440bf200bf310116046cf72485deca7ab25ff55",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46b85e87cfa82b72bba7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46b85e87cfa82b72bba7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T10:20:51.054633+00:00",
+  "creation_event_id": "e2635412478fe715cfc2",
+  "event_blob_sha": "9440bf200bf310116046cf72485deca7ab25ff55",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/46b85e87cfa82b72bba7/thumbnail.png",
+  "image_sha256": "292bf53f21f8d9f793a583f58470d7135ba0e1bab39b52da00e31c7b597d88ef",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9440bf200bf310116046cf72485deca7ab25ff55",
+    "text_lines": [
+      "試合結果",
+      "12/15",
+      "公式記録",
+      "確定待ち",
+      "19:11 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46b85e87cfa82b72bba7/source.html",
+        "role": "本文の根拠。12/15 試合結果（公式記録の確定待ち）。2026-12-15 19:11 JST時点、B.ONEの公式記録は未確定。スコア・勝者は記載されていない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/46b85e87cfa82b72bba7/source.txt",
+        "role": "本文の根拠。選手10人はいずれも今季平均の表に記載され、特定の1人が記事の主役ではない。出場確定を示す選出ではない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認。黒×ライム、太い日本語、インクとブラシのスタイルのみ参照。元の選手・成績・文字は不使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.rebnise.jp/team/players/detail/id=15989?PlayerID=5100000010",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121514/files/user/roster/725/2026-27/5100000010_01.jpg",
+        "role": "鹿児島レブナイズ公式の藤本巧太選手プロフィール画像を取得し、view_imageで容姿を確認。容姿だけの参考であり、本文・数値の根拠にはしていない。公式写真の貼付・ロゴ使用なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "藤本 巧太",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する10人（ベスト5とサブ5）を候補にPython random.SystemRandom().choiceで1人を抽選。選び直しなし。",
+        "source": "鹿児島レブナイズ公式 選手プロフィール",
+        "url": "https://www.rebnise.jp/team/players/detail/id=15989?PlayerID=5100000010",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121514/files/user/roster/725/2026-27/5100000010_01.jpg",
+        "appearance_checked": "中央付近で分けた暗い髪、額に沿う前髪、ひげなし、卵型の輪郭、頬と顎の形、太い眉、目鼻と唇を公式プロフィールと生成イラストで目視比較。",
+        "depiction": "ロゴ・番号・名前のないユニフォームでドリブルする手描きイメージ。実際の試合場面の再現ではない。",
+        "text_restriction": "選手名、成績、出場、活躍の主張は画像に入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished editorial basketball article thumbnail, wide 16:9 landscape, ideally 1920x1080 and at least 1000 pixels wide.\nThe previously viewed black-and-lime approved thumbnail is a STYLE REFERENCE ONLY: black #151A18, lime #CCF43B, neutral ivory-white highlights, heavy Japanese typography, energetic hand-painted ink and dry-brush marks. Do not reuse its person, words, score, pose or orange ball. The previously viewed official profile photograph is a LIKENESS REFERENCE ONLY for the real Japanese basketball player Kota Fujimoto (藤本巧太), not an image to paste. This is an entirely new hand-drawn illustration, never a photograph or photorealistic rendering.\n\nARTICLE FACTS AND QUALIFIERS: the fixed article is dated 12/15 and is a game-results article whose official records are still awaiting confirmation as of 19:11 JST. No final score or winner is available. This is NOT a no-games day and NOT a preview. The illustrated player was selected randomly from names in the fixed article. Do not imply he played or achieved anything on this date; do not print his name, statistics, shirt number or team name. The action is a generic imagined basketball pose, not a reconstruction of any real game.\n\nCOMPOSITION: left roughly 56 percent is a clean, very legible editorial headline area; right roughly 44 percent is one large real-player illustration of Kota Fujimoto in an energetic low driving dribble, three-quarter view with face clearly visible, torso angled forward, one hand naturally contacting the upper side of the ball near hip level, the other arm naturally bent for balance. Fit the face, both hands and complete ball inside the frame. Crop intentionally at the upper thigh if needed. Make his head large enough to assess his likeness. Plain black basketball vest and shorts with minimal ivory edge highlights: no brands, no sponsors, no league/team logos, no numbers, no letters on clothing. A basketball may appear only as the player's prop; render it in ivory/lime/black, without orange. No opponent or additional person. Dynamic lime dry-brush diagonal strokes stay mostly behind the player; keep text unobstructed. Avoid crowd, arena signage, hoop or scoreboard.\n\nLIKENESS: preserve Fujimoto's observed official-profile features: youthful adult Japanese man, clean-shaven, medium-length dark brown almost-black hair parted close to center, loose curved curtain fringe with a clear central part, relatively short sides, oval face with full cheeks and a gently squared jaw, straight thick brows, narrow almond-shaped dark eyes, straight medium nose and fairly full lips. Compact athletic guard build. Use bold ink contours and planar ivory highlights with crosshatching, keeping his actual facial geometry instead of a generic manga face. All anatomy natural, two arms, two hands, five fingers per hand.\n\nEXACT VISIBLE TEXT ONLY:\nSmall lime rectangular category badge in the upper-left: 「試合結果」\nThree large headline lines, left aligned:\n「12/15」\n「公式記録」\n「確定待ち」\nMake the date and status extremely readable even at small article-list size; the status is lime and the other headline lines ivory-white. No extra large headline lines.\nSmaller supporting line beneath headline: 「19:11 JST時点」\nBottom-left small but clearly legible footer: 「イラスト（AI生成）」\nAdjacent small footer note: 「イメージ」\n\nKeep Japanese characters precisely spelled. Thick clean Japanese gothic letterforms, ample tracking and line spacing, gentle brush texture only where it does not harm legibility. Use generous safe margins of at least 5 percent on all text and keep the footer fully inside the canvas. Restrict the artwork to black, lime, ivory/white and neutral gray; no other accent colors. No score, no winner, no player name, no performance claim, no brand logo, no photographic material, no watermark beyond the requested AI label.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2793b-548f-7f13-9cc6-855274f5a867/exec-4154320d-d212-4fd0-a5be-46226b2bba17.png",
+      "review": "生成画像を実際に目視。全7テキスト、未確定の留保、公式写真から確認した容姿の特徴、両手とボール、文字の見切れ、AI生成表記を確認。",
+      "editorial_note": "試合結果の記事だが固定原稿にスコアと勝者が無いため、本文の留保を優先して日付と公式記録の確定待ちを最大表示。",
+      "style_note": "黒×ライムの承認済みB画像を確認して使用。A-faison-ivory-v3.pngは指定場所に存在せず不使用。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T10:27:26.089317+00:00",
+  "publication_approved": false
+}

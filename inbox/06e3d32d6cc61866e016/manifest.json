@@ -1,0 +1,104 @@
+{
+  "id": "06e3d32d6cc61866e016",
+  "article_path": "article-games-20261215.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261215.html",
+  "source_commit": "",
+  "source_blob_sha": "a663f0f85275bc00fe54c6085c78aee0707a4036",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fb959512d10800afd0cfe418a9bba2ed0514725e47d4c166d9e3a28299da339d",
+  "last_observed_blob_sha": "a663f0f85275bc00fe54c6085c78aee0707a4036",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06e3d32d6cc61866e016/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06e3d32d6cc61866e016/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T10:20:50.252524+00:00",
+  "creation_event_id": "e2cc4fb9cca7697480e8",
+  "event_blob_sha": "a663f0f85275bc00fe54c6085c78aee0707a4036",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/06e3d32d6cc61866e016/thumbnail.png",
+  "image_sha256": "925f6952bea11159387b48269d898a54dd807370ddd0be741415385af8cbf74c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a663f0f85275bc00fe54c6085c78aee0707a4036",
+    "text_lines": [
+      "試合結果",
+      "12/15",
+      "公式記録",
+      "確定待ち",
+      "19:11 JST時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06e3d32d6cc61866e016/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261215.html",
+        "note": "固定HTMLだけを本文根拠として使用。ライブ記事の更新は取り込んでいない。本文の分類は試合結果。19:11 JST時点で全試合の公式記録が未確定のため、未記載のスコア・勝者を補わず、日付と確定待ちを主見出しにした。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06e3d32d6cc61866e016/source.txt",
+        "note": "固定TXTとHTMLを照合。記事は複数選手の今季平均を掲載し、特定の選手を主役に絞れない。今季平均を当日の成績として扱わない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで実見。黒×ライム、太い日本語文字、手描きインク・ブラシを参照。作例の記事情報・人物・数値は転用しない。もう一方のA-faison-ivory-v3.pngは指定場所に存在しなかったため使用していない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://www.volters.jp/team/players/detail/id=19825?PlayerID=51000286",
+        "note": "熊本ヴォルターズ公式選手プロフィール。本文の情報・数値の根拠には使っていない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026120811/files/user/roster/724/2026-27/51000286_01.jpg",
+        "note": "公式プロフィール掲載の肖像写真を取得しview_imageで実見。顔・髪型だけの参照。完成画像へ写真を貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャスティン・マッツ",
+        "english_name": "Justyn Mutts",
+        "selection": "ランダム",
+        "selection_method": "secrets.choice: 本文に登場する選手10人から等確率で1人をランダム選出",
+        "selection_pool": [
+          "藤本 巧太",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジャスティン・マッツ",
+          "ジョーダン・フェイゾン",
+          "ケビン・ラーセン",
+          "石川 海斗",
+          "川島 蓮",
+          "LJ・ピーク",
+          "グレゴリー・エチェニケ",
+          "ドゥシャン・リスティッチ"
+        ],
+        "selection_reason": "本文に登場する複数選手が同じ表形式で扱われ、記事全体の主役を1人に絞れないため。",
+        "source": "熊本ヴォルターズ公式プロフィール",
+        "url": "https://www.volters.jp/team/players/detail/id=19825?PlayerID=51000286",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026120811/files/user/roster/724/2026-27/51000286_01.jpg",
+        "observed_features": "短い黒髪、幅のある黒いヘッドバンド、縦長の輪郭、鼻筋と幅のある鼻先、厚みのある唇、細い口ひげと顎先のひげ、肩と腕の体格。",
+        "rendering": "本人の特徴を参照した非写実のインク画。両手でボールを持って切り込むイメージ。特定の試合の再現ではなく、当日の出場・活躍を主張しない。",
+        "image_text_restrictions": "選手名、背番号、成績、出場、活躍を示す文字は入れていない。イラスト（AI生成）／イメージを記載。",
+        "visual_qa": "修正後の生成画像を実見し、短い髪・ヘッドバンド・輪郭・口元の特徴、頭頂部の余白、両手とボール、文字の見切れなし、ロゴなしを確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: one Japanese basketball editorial website article thumbnail, landscape 16:9, 1536 x 864 pixels or larger at the same ratio, opaque PNG.\nPrimary request: Create ONE finished thumbnail in the approved black-and-lime hand-drawn ink/brush illustration style, with exceptionally clear bold Japanese type. This is a newly drawn composition, not a photograph or a photo collage.\nSource content: The frozen article is titled 「12/15 試合結果（公式記録の確定待ち）」. At 2026-12-15 19:11 JST all B.ONE official game records were unconfirmed. No final score or winner is available in this frozen source. Do not invent a score, winner, player appearance, or achievement. Do not copy the old sample's names, numbers, dates, or teams.\nStyle reference: the black/lime sample previously inspected in this conversation (B-culver-black-lime-v3.png) is a reference only for the bold typography, brushed ink marks, limited elements and expressive hand-drawn sports illustration; do not reproduce its jump-shot pose or orange ball.\nSubject: Exactly ONE real player, Justyn Mutts (ジャスティン・マッツ), randomly selected from the names in the frozen article. Use the official portrait inspected in this conversation ONLY as a likeness reference, never paste or trace the photo. His appearance: short tightly textured black hair, a plain wide black fabric headband (remove its swoosh), long oval face, relatively high forehead, focused almond-shaped eyes, a medium-long nose with broad tip, full lips, thin trimmed mustache and small pointed chin goatee, lean strong athletic shoulders and arms. Preserve those distinguishing facial features in an unmistakably hand-inked monochrome illustration. Plain black sleeveless jersey with off-white shading and minimal lime piping; no team identity, numbers, words, manufacturer marks or sponsor marks.\nComposition: Text fills the left 55 percent with generous spacing. On the right 45 percent draw a large dynamic three-quarter view of Mutts driving forward, torso twisting, both hands naturally gathering one basketball close to his right waist, head turned toward the direction of play. Show head, hands, ball, torso and bent thighs fully within the frame; the figure can dissolve into brush strokes below the thighs. Give the face enough size to recognize its features. Clear correct human anatomy, two arms only, two natural hands, no extra fingers. An energetic arc of lime brush strokes follows the movement behind him, never behind the text. No other players, no hoop needed, no crowd, no scoreboard. This is a generic imagined playing pose, not a reconstruction of an actual game or a claim that he played this date.\nColor palette: background #151A18, lime #CCF43B, off-white and grayscale only. NO orange basketball, red, blue, or other accent colors. Basketball is shaded monochrome with a lime highlight. Strong black ink shadows, confident hatching and a few rough brush edges.\nText (verbatim, Japanese):\nSmall lime category tag at top-left: 「試合結果」\nMain large text, EXACTLY THREE LINES, bold heavy Japanese Gothic font:\n「12/15」\n「公式記録」\n「確定待ち」\nMake 12/15 and 確定待ち especially large and lime; 公式記録 in off-white. These three lines should dominate and remain readable at small article-card size.\nOne smaller supporting line immediately under the large title: 「19:11 JST時点」\nBottom-left, separate from the headline, clearly readable disclosure: 「イラスト（AI生成）」\nAlongside that disclosure: 「イメージ」\nDo not print the Japanese quote brackets. Do not put Justyn Mutts's name anywhere in the artwork. Do not add a team name, player number, player statistics, scores, extra copy or a logo.\nLayout: quiet clean dark area behind all type, safe margins at least 4% of the canvas on every edge; no clipped text, no cropped fingers, no cropped ball or head. Disclosure must be legible and have adequate bottom margin. Professional sports-news thumbnail with sparse hierarchy, strong scale and movement; avoid an overloaded poster.\nConstraints: use the real player's observed likeness with a fresh drawn action pose. No official photographs inside the result. No official team/league/sponsor logos, no watermark. Text must preserve the frozen article's uncertainty, with official records pending as the main message.\n\n\nONE PERMITTED REVISION\nUse case: identity-preserve.\nEdit the first attached image, the black-and-lime basketball thumbnail. The second attached image is the official portrait of real player Justyn Mutts and is for facial/hair reference ONLY, never paste photographic pixels into the artwork.\nMake a single targeted correction to the player's head: keep his entire head and hair safely inside the canvas, with at least 4% of canvas height of uninterrupted dark background above the highest point of his hair. His current tall spiky/twisted hairstyle is incorrect. Change it to the very short, close-cut, softly rounded natural black hair seen in the official portrait, only a low compact cap above the plain black headband. Preserve the official portrait's long oval face, long nose with broad tip, full lips, thin mustache and small narrow chin goatee; no thick extended beard. Keep the headband completely plain with no swoosh or any logo.\nMaintain the fully hand-drawn monochrome ink-and-brush illustration treatment of the face, matching the existing body. You may shift the whole player slightly down and reduce him a little if needed for that head safety margin, while preserving the action pose and keeping the ball and both hands fully visible.\nKeep everything else unchanged: exactly one real player, two correct hands holding one ball, expressive driving pose, left-side text hierarchy and exact text, no player name or player numbers, no logos, opaque black #151A18 / lime #CCF43B / off-white palette, no additional accent colors, approximately 16:9 at least 1536 pixels wide.\nAll existing Japanese and numeric text MUST remain unchanged and fully legible:\nsmall top-left tag: 試合結果\nlarge title in three lines: 12/15 / 公式記録 / 確定待ち\nsupporting line: 19:11 JST時点\nbottom disclosure: イラスト（AI生成）\nbottom second note: イメージ\nThis remains an imagined playing illustration, not an actual game scene or a claim that this player played on 12/15. Return ONE corrected final PNG.\n",
+    "generator": "built-in image_gen.imagegen only; initial generation + 1 revision; final PNG 1672x941; first candidate corrected for head cropping and hair length; no API/CLI generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T10:24:21.036490+00:00",
+  "publication_approved": false
+}
