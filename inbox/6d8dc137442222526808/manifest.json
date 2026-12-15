@@ -1,0 +1,113 @@
+{
+  "id": "6d8dc137442222526808",
+  "article_path": "article-results-one-next-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "e04176e049f51b876032ae45ed9d6bc41b407a82",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f6e2e7c71929a7eaa7cea080911536f70ca2e05dbeae75c0d97ce1b232f54191",
+  "last_observed_blob_sha": "e04176e049f51b876032ae45ed9d6bc41b407a82",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6d8dc137442222526808/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6d8dc137442222526808/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T16:13:45.633946+00:00",
+  "creation_event_id": "1a5ff6b5c680a822dc1c",
+  "event_blob_sha": "e04176e049f51b876032ae45ed9d6bc41b407a82",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6d8dc137442222526808/thumbnail.png",
+  "image_sha256": "68978f3b1b691df711a9cde99d9c0a48af45791860e41936ab1d112435e189a6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e04176e049f51b876032ae45ed9d6bc41b407a82",
+    "text_lines": [
+      "バスケまとめ",
+      "12/16",
+      "今季平均EFF",
+      "ベスト5",
+      "登録選手から選出",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6d8dc137442222526808/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+        "source_blob_sha": "e04176e049f51b876032ae45ed9d6bc41b407a82",
+        "title": "12/16 登録選手の今季平均EFFベスト5",
+        "role": "本文内容の根拠"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6d8dc137442222526808/source.txt",
+        "role": "本文内容の根拠",
+        "qualifiers": [
+          "当日の全試合の公式記録は確定待ち。画像に当日の成績・スコア・勝利チームを記載していない。",
+          "対象試合の登録選手を資料取得時点の今季平均EFFで選ぶ一覧。出場確定を示す選出ではない。",
+          "複数選手の一覧が主題のため種類の札は付けていない。",
+          "選手個人の名前・成績・出場・活躍を画像の文字に含めていない。"
+        ]
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "view_imageで確認した黒×ライム、太い文字、手描きインク・ブラシのスタイル参照。文字・人物・成績は転用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://grouses.jp/team/players/detail/id%3D24443?PlayerID=51000682",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121601/files/user/roster/696/2026-27/51000682_01.jpg",
+        "role": "人物の容姿だけの参照。記事の数値・主題の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブライアン・アンゴラ",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に登場する10選手を候補に、Python secrets.choiceで1人を抽選。",
+        "candidates": [
+          "マーク・スミス",
+          "ジャレット・カルバー",
+          "ドウェイン・エバンス",
+          "ニック・ケイ",
+          "コフィ・コーバーン",
+          "デジョン・ジャロウ",
+          "ブライアン・アンゴラ",
+          "アンジェロ・カロイアロ",
+          "ナシール・リトル",
+          "チャールズ・ジャクソン"
+        ],
+        "source": "富山グラウジーズ公式プロフィール",
+        "source_url": "https://grouses.jp/team/players/detail/id%3D24443?PlayerID=51000682",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121601/files/user/roster/696/2026-27/51000682_01.jpg",
+        "reference_visually_inspected": true,
+        "appearance": "後方へ編んだコーンロウ、首後方へ垂れる細い編み髪、縦長の輪郭、目鼻と唇、口ひげと短い顎ひげ、左腕のタトゥーを公式写真と照合。",
+        "depiction": "ドライブをするプレー姿の手描きイラスト。公式写真を貼り付けず、無地ユニフォームで描画。特定の実際の試合の再現ではない。",
+        "image_caption": "イラスト（AI生成）／イメージ"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one Japanese basketball editorial thumbnail, landscape 16:9, target 1536 x 864 or larger, opaque PNG.\n\nCreate one finished designed image in the approved visual style shown earlier: near-black #151A18 background, electric lime #CCF43B dry-brush strokes, ivory-white typography, hand-drawn expressive ink illustration, powerful Japanese bold Gothic typography and sparse composition. The only chromatic accent is lime; do not add orange, red or any other accent. Reference B-culver-black-lime-v3.png is STYLE ONLY: never repeat its words, dates, numbers, player or pose.\n\nEditorial meaning: the article is a LIST of registered players selected using CURRENT-SEASON AVERAGE EFF for 12/16, including best five and substitutes. It does NOT report completed games; official results are still pending. This is not an individual player performance story. No article-type badge, no score, no team name, no player name, no player statistics, no jersey number.\n\nSubject: ONE real basketball player, Braian Angola (ブライアン・アンゴラ), randomly selected from the players named in the supplied article. Base facial likeness on the official Toyama Grouses portrait viewed earlier: dark tightly braided cornrows running back from a high rounded forehead, close-cut temples, several thin braids hanging behind the neck; medium-long oval face, almond-shaped dark eyes, defined broad nose, full lips, short neat full black beard and connected moustache. Lean athletic long-limbed build; left arm has black tattoos, right arm mostly clear. Render him entirely as clearly hand-drawn black-and-ivory ink and brush illustration, not a photo and not photorealistic. Plain unbranded black-and-ivory basketball jersey and shorts, without letters, numbers, crest, sponsors or logo. The official photo is only an appearance reference; do not paste, trace or reproduce the photograph, its red jersey, or its pose.\n\nComposition: keep generous readable headline space on the LEFT 56%. On RIGHT 44%, illustrate Angola in a dynamic three-quarter basketball drive toward the center, low bent knees and forward leaning torso, his right hand controlling a single basketball near hip height, left arm naturally extended for balance. Show his face clearly large enough for recognizable features. The ball is a personal prop and is ivory/black with a little lime, no orange. Head, both hands, ball and elbows fully visible with breathing room; crop the lower legs deliberately if needed. Correct two-arm anatomy and believable hands without extra fingers. A few broad sweeping lime brush marks behind him create motion. No hoop, opponent, crowd, scoreboard or real-game scene recreation.\n\nExact text, proofread Japanese, no additional words:\nSmall upper-left masthead: \"バスケまとめ\"\nThree main headline lines on left, huge and readable at small thumbnail size:\n\"12/16\"\n\"今季平均EFF\"\n\"ベスト5\"\nUse ivory for first two lines and vivid lime for ベスト5; make ベスト5 strongest. Keep all three lines within safe margins.\nBelow headline, modest secondary line: \"登録選手から選出\"\nBelow that in small but clear ivory text: \"出場確定を示す選出ではありません\"\nBottom-left footer, clearly legible: \"イラスト（AI生成）\"\nAdjacent footer text: \"イメージ\"\n\nConstraints: retain the distinction of season averages and unconfirmed participation. The chosen athlete is visual imagery only; no implication of his particular result or selection in the top five. No named-person caption, no fake data, no match score, no date other than 12/16, no league or team logo, no sponsor text, no watermark, no decorative English, no photo pasted anywhere. All text must have good contrast on black, no overlap with figure, at least 4% outer safe margin. Output exactly one finished thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6d8dc137442222526808/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "内蔵生成ツールの出力画像を目視。保存ファイルは出力元PNGとSHA-256で同一確認。文字・日付・数値、今季平均と出場未確定の留保、公式参照との容姿、手指、文字と人物の配置、AI生成表記を確認。",
+      "style_reference_note": "黒×ライムの承認済みB画像を使用。白地A-faison-ivory-v3.pngは指定場所に存在せず、今回の黒×ライム案では使用していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T16:20:31.081435+00:00",
+  "publication_approved": false
+}

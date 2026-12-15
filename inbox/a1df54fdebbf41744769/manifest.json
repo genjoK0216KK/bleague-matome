@@ -1,0 +1,80 @@
+{
+  "id": "a1df54fdebbf41744769",
+  "article_path": "article-games-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "99be4e32134def172c9d5e92947d0b5938f80b61",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f6e2e7c71929a7eaa7cea080911536f70ca2e05dbeae75c0d97ce1b232f54191",
+  "last_observed_blob_sha": "99be4e32134def172c9d5e92947d0b5938f80b61",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a1df54fdebbf41744769/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a1df54fdebbf41744769/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T16:13:45.028680+00:00",
+  "creation_event_id": "f993af3eb26a688a79b1",
+  "event_blob_sha": "99be4e32134def172c9d5e92947d0b5938f80b61",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a1df54fdebbf41744769/thumbnail.png",
+  "image_sha256": "2a0506dabde54bb758d263ecd3c9f0689dd202b86a95f58873d9a4f22bdac7d1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "99be4e32134def172c9d5e92947d0b5938f80b61",
+    "text_lines": [
+      "バスケまとめ",
+      "12/16",
+      "登録選手の",
+      "今季平均EFF",
+      "ベスト5",
+      "当日の公式記録は確定待ち",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "role": "記事本文の根拠・固定版HTML",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a1df54fdebbf41744769/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261216.html",
+        "note": "記事URLの現行本文は参照せず、固定版のみを使用。タイトルは12/16 登録選手の今季平均EFFベスト5。全試合の公式記録確定待ち。"
+      },
+      {
+        "role": "記事本文の根拠・固定版TXT",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a1df54fdebbf41744769/source.txt",
+        "note": "今季平均EFFによる登録選手一覧。出場確定を示す選出ではない。単一選手分析・単一試合結果ではないため、種類札・スコア・勝利チーム名・個人名・個人成績を画像に記載しない。"
+      },
+      {
+        "role": "承認済みスタイル参照",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで確認。黒#151A18、ライム#CCF43B、太い日本語、インク・ブラシ。旧画像の名前・得点・日付は流用していない。"
+      },
+      {
+        "role": "選手の容姿確認のみ",
+        "url": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517",
+        "image_url": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg",
+        "note": "公式プロフィール写真を取得しview_imageで実見。写真は貼り付けず、イラストの顔・髪型・体格を確認する資料として使用。外部ページの数値は記事内容の根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ナシール・リトル",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に登場する10選手を候補にPython random.SystemRandom().choiceで1人選出。記事は複数選手を扱う一覧で、単一の主役に絞れないため。",
+        "reference_source": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517",
+        "reference_image": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg",
+        "appearance_checked": "公式写真の短い縮れた髪、短い側頭部、縦長の輪郭、目鼻、厚めの唇、口ひげと顎ひげ、筋肉質の肩・腕を実見し、生成画像と照合。",
+        "depiction": "ロゴ・番号・スポンサー文字のない衣装でボールを運ぶプレー姿のイラスト。実際の試合の再現ではない。",
+        "image_text_policy": "選手名・個人成績・出場・活躍を記載しない。「イラスト（AI生成）」「イメージ」を明記。"
+      }
+    ],
+    "prompt": "【初回生成で実使用したプロンプト】\nUse case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, preferably 1920x1080 or 1536x864, at least 1000 pixels wide.\n\nArt direction: Approved バスケまとめ house style: near-black #151A18 field, acid-lime #CCF43B dry-brush swashes, ivory white heavy Japanese typography, expressive hand-inked athletic illustration, coarse charcoal and screenprint texture. Black, lime and ivory/grays ONLY; do not add orange, blue, red, or any other accent color. Sparse, punchy, readable at card size. Strong editorial composition, not a photograph, not photorealistic, not 3D.\n\nSubject: Draw the REAL professional basketball player NASSIR LITTLE (ナシール・リトル), a recognizable ink illustration of him, on the right half, dynamically leaning forward in a powerful low driving move, controlling a basketball with one hand. Waist-to-thigh action portrait with his full head, both arms, hands, and ball comfortably inside the canvas. Both hands anatomically coherent, five fingers each when visible, only two arms. He has a compact short tightly curled afro with a slightly squared/flat top and short sides, strong broad athletic shoulders and muscular arms, an oblong face, high cheekbones, full lips, a broad nose, deep-set almond eyes, a small mustache and short chin goatee. His official Saga Ballooners portrait shows these features and dense tattoo motifs along the visible arm. Preserve his recognizable facial proportions instead of drawing a generic player. Face in a three-quarter view and large enough for likeness inspection. Render dark skin with ivory/grayscale ink highlights, no skin-color accent. Plain dark sleeveless basketball kit with ivory edges. No writing, numbers, logos, league marks, team crests, sponsor marks, or shoe brands on any clothing or ball. Basketball is a grayscale/ivory prop held/controlled by him. A few lime diagonal strokes behind the figure create motion. No other people or silhouettes.\n\nMeaning: This is an IMAGINED basketball action illustration, NOT a recreation of any actual December 16 game. The article is a list of registered players chosen using season-average EFF, not a single-player analysis and not a confirmed match result. The illustrated person was selected at random among the names in the manuscript, so do NOT print his name, club, individual stats, scoring claims, appearance claims, or ranking. No scoreline, no winner. Do NOT imply he is one of the top five. Use NO article-category badge and no boxed label.\n\nTypography/layout: Text dominates left 53-57%, athlete occupies right. Keep all text and his face/hands clear of overlaps; minimum 5% safe margins. Main headline has exactly THREE large lines:\n\"12/16\"\n\"今季平均EFF\"\n\"ベスト5\"\nMake line 3 the biggest lime brush-bold headline; line 1 very large ivory date; line 2 heavy readable ivory Japanese sans-serif. Add the small unboxed kicker \"登録選手の\" immediately above line 2. Align all left. Make EFF perfectly legible with exactly two Fs. No decorative extra numbers. At top-left add small plain \"バスケまとめ\" site text (not a logo), well separated from the headline.\n\nBelow main headline, set two smaller readable ivory qualifier lines:\n\"当日の公式記録は確定待ち\"\n\"出場確定を示す選出ではありません\"\n\nAcross the lower safe margin, unobstructed, put this exact readable disclosure:\n\"イラスト（AI生成）　イメージ\"\n\nRender ONLY the exact quoted Japanese strings above. No player names, no English headings, no additional text. Do not copy the old style reference's date, name, score or 38-point figure. Keep the visual striking and simple with a generous near-black zone behind all type.\n\n【修正1回で実使用したプロンプト】\nUse case: identity-preserve / precise layout correction. Edit image 1 into ONE final landscape PNG, same 16:9 aspect and resolution at least 1000 pixels wide. Image 1 is the finished thumbnail to edit. Image 2 is the official portrait of Nassir Little, for checking facial likeness and short hair ONLY: never paste the photo or copy its colors, jersey writing, numbers or logos.\n\nMake one small targeted composition correction to image 1: increase safe margins. His hair currently touches the top canvas edge. Reduce the athlete-and-ball group uniformly by approximately 9 percent and reposition it down and slightly left within the right half. Keep his entire hair silhouette at least 45 pixels below the top edge, and keep the whole ball and right hand at least 45 pixels inside the right edge. His lower thighs may continue beyond the bottom as an intentional action-portrait crop. Face, head, both hands and ball must be fully visible, with natural anatomy and exactly five fingers on each visible hand. Match the close-cropped tightly curled afro and facial proportions of the official reference; keep him recognizable as Nassir Little.\n\nPreserve ALL existing Japanese text exactly, same hierarchy, same line breaks, and retain all qualifiers and disclosure. Slightly inset the text from the left to a consistent 50-pixel margin if needed, without overlap with the athlete. The exact visible text must remain:\nバスケまとめ\n12/16\n登録選手の\n今季平均EFF\nベスト5\n当日の公式記録は確定待ち\n出場確定を示す選出ではありません\nイラスト（AI生成）　イメージ\n\nPreserve the black #151A18, lime #CCF43B, ivory/grayscale palette and hand-drawn brush/ink style. Preserve the low driving pose, simple dynamic background, heavy typography, and all text legibility. Do not add any category badge, personal name, individual performance figure, scoreline, jersey number, logos, or extra text. No photographs or photorealism. This remains an imagined action illustration, not a real game scene. Output one complete final thumbnail only.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、余白調整の修正1回。最終PNG 1672×941（約16:9）。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T16:17:25.584423+00:00",
+  "publication_approved": false
+}

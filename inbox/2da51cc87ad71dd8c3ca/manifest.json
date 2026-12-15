@@ -1,0 +1,84 @@
+{
+  "id": "2da51cc87ad71dd8c3ca",
+  "article_path": "article-daily-20261002.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261002.html",
+  "source_commit": "",
+  "source_blob_sha": "4a648a0bd4ed8749e5bd12181efc93ab7a62aa9a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "93735e08911c810f09435f308997403ac99f8f60c77f1cc63e1aa26f42d29bf7",
+  "last_observed_blob_sha": "4a648a0bd4ed8749e5bd12181efc93ab7a62aa9a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2da51cc87ad71dd8c3ca/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2da51cc87ad71dd8c3ca/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T16:13:47.223531+00:00",
+  "creation_event_id": "7b7f53671f691f5d43b4",
+  "event_blob_sha": "4a648a0bd4ed8749e5bd12181efc93ab7a62aa9a",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2da51cc87ad71dd8c3ca/thumbnail.png",
+  "image_sha256": "f5919a9c5ee7f447f6b63d5bf34010cec2406f19548926ffbb058fa4a3c8bc6a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4a648a0bd4ed8749e5bd12181efc93ab7a62aa9a",
+    "text_lines": [
+      "横浜BC",
+      "マクガスティ",
+      "負傷離脱",
+      "全治2～3カ月程度",
+      "クラブ発表時点の見立て",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2da51cc87ad71dd8c3ca/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261002.html",
+        "usage": "本文の根拠。見出し、選手名、負傷離脱、全治目安2～3カ月程度、クラブ発表時点の見立てを確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2da51cc87ad71dd8c3ca/source.txt",
+        "usage": "固定HTMLとともに本文根拠として確認。外部記事や現在のプロフィール成績は本文根拠に使用していない。"
+      },
+      {
+        "type": "official_likeness_reference",
+        "url": "https://b-corsairs.com/team/players/detail/id=22898?PlayerID=51000611",
+        "image_url": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/0_MCGUSTY.jpg",
+        "usage": "公式プロフィール写真を目視し、容姿のみ参照。写真の貼り付け、ロゴ、スポンサー文字、背番号の転載なし。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒×ライム、太い日本語文字、インク・ブラシの画風のみ参照。名前・成績・日付は持ち越していない。"
+      },
+      {
+        "type": "operating_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルールを確認し、今回の本人指定を優先。負傷・復帰の選手動向記事のため4分類の札は付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キャメロン・マクガスティ",
+        "selection": "本文の主役",
+        "selection_reason": "記事見出しと冒頭で中心として扱われ、本文の解説量も最も多い選手。ランダム選出ではない。",
+        "reference_source": "横浜ビー・コルセアーズ公式プロフィール",
+        "reference_url": "https://b-corsairs.com/team/players/detail/id=22898?PlayerID=51000611",
+        "reference_image_url": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/0_MCGUSTY.jpg",
+        "observed_features": "後方へ編み込んだコーンロウ、耳の後ろから首元へ伸びる細い編み髪、縦長の輪郭、眉と目鼻、薄い口ひげとあごのひげを確認し、イラストで照合。",
+        "depiction": "実際の試合や負傷場面を再現しない、ドリブル姿のイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball news article thumbnail as a new raster illustration, landscape approximately 16:9, target 1536x864 or larger. This is a single image, not a contact sheet.\nStyle reference: the previously viewed B-culver-black-lime-v3 image is ONLY a reference for rough ink illustration, black/lime palette, massive Japanese headlines, and sparse brush texture. Never reuse its athlete, words, date, score, or stats.\nPerson reference: the previously viewed official Yokohama B-Corsairs portrait of KAMERON MCGUSTY (キャメロン・マクガスティ) is ONLY a likeness reference; never paste or reproduce the photograph. Draw this real player's recognizable likeness: lean athletic build, elongated angular face, medium-high forehead, neat cornrow braids swept back with several thin braids hanging behind the ears/neck, narrow shaped eyebrows, almond-shaped eyes, defined nose, a thin moustache and a small chin goatee, no full beard. Preserve those features in black-and-off-white ink illustration. Do not substitute a generic or fictional basketball player.\nDesign: black #151A18 background; lime #CCF43B and off-white ink only, no extra chromatic hues. Large clean reserved typography area on the LEFT about 58%, energetic three-quarter view of McGusty on the RIGHT about 42%. He leans into a controlled low dribble, one hand naturally above a basketball near his hip, the other arm bent for balance. His face is unobstructed. Ball is a lime-and-black prop in his hand. Dynamic diagonal brush slashes behind him, not behind the small text. His head and hands fully inside the frame; body may crop at mid-thigh. Natural hands and correct anatomy. Plain unbranded black/off-white basketball jersey and shorts: NO logos, NO team emblems, NO sponsor words, NO uniform number. This is a conceptual basketball action illustration, NOT a recreation of an actual game, injury, decisive shot, or return to play. No injury depiction, medical graphics, opponents, scoreboards, crowd, or photograph-like rendering.\nText, render exactly in Japanese, and render no other text:\nSmall unboxed kicker near the upper left: 「横浜BC」\nMain headline in 2 large lines:\n「マクガスティ」\n「負傷離脱」\nMake the second headline lime and the first off-white, heavy condensed Japanese gothic type with subtle ink texture, extremely legible at thumbnail size.\nThird line, medium emphasis below headline: 「全治2～3カ月程度」\nDirectly beneath it in smaller clear off-white type: 「クラブ発表時点の見立て」\nFooter at lower left, clearly legible with generous bottom safe margin: 「イラスト（AI生成）｜イメージ」\nAll typography must be fully within 5% safe margins, no overlap with athlete or ball. No category badge because this is player injury/movement news and does not fit the four designated article categories. No date, no scores, no additional numerical claims. Only 3 headline lines. Retain the words 程度 and クラブ発表時点の見立て so the recovery period is visibly an estimate.\nPolished editorial balance, strong small-list-card readability, handmade brush-and-ink illustration, confident restrained composition.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。PNG 1672×941px。コードや外部APIによる画像生成・画像加工なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T16:28:32.523376+00:00",
+  "publication_approved": false
+}

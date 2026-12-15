@@ -1,0 +1,93 @@
+{
+  "id": "c5c8ae6ecf406f4dc65e",
+  "article_path": "article-daily-20261001.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261001.html",
+  "source_commit": "",
+  "source_blob_sha": "4474d538770b14d650b7df7f8d13f731faea1998",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "58ed2e2ca2033fad87adea6af6cbfdbeb6e4ed04896fe091787ddf81559e20a2",
+  "last_observed_blob_sha": "4474d538770b14d650b7df7f8d13f731faea1998",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c5c8ae6ecf406f4dc65e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c5c8ae6ecf406f4dc65e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-15T16:13:46.695977+00:00",
+  "creation_event_id": "7b1aca1866e0a1ad17cc",
+  "event_blob_sha": "4474d538770b14d650b7df7f8d13f731faea1998",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c5c8ae6ecf406f4dc65e/thumbnail.png",
+  "image_sha256": "b7f3edea5fcfcbf545b0ea537576f840b7b741acd08ed770e77abe2df4653de7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4474d538770b14d650b7df7f8d13f731faea1998",
+    "text_lines": [
+      "Bドラフト2027",
+      "志望選手",
+      "31名に",
+      "9月30日公示時点",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c5c8ae6ecf406f4dc65e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261001.html",
+        "usage": "本文の根拠。Bドラフト2027、志望選手合計31名、9月30日の公示、志望公示は指名を保証しないという留保を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c5c8ae6ecf406f4dc65e/source.txt",
+        "usage": "HTMLと照合した本文の根拠。選手一覧更新の記事のため4分類の札は付けず、主題を3行で表記。31名は個人成績ではなく志望選手の総数。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://tenri-basketballclub.jp/team/",
+        "image_url": "https://tenri-basketballclub.jp/wp-content/uploads/2023/04/Mask-group-11.png",
+        "usage": "石井凜太郎の容姿確認だけに使用。本文の事実・数字の追加には使用していない。公式写真を完成画像へ貼り付けていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認。黒×ライム、太い日本語、インク・ブラシの絵柄だけを参照。選手名・成績・日付は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "石井凜太郎",
+        "selection": "ランダム",
+        "selection_pool": [
+          "石井凜太郎",
+          "嶋本昇太"
+        ],
+        "selection_method": "固定本文で同じ扱いの2選手からPython標準ライブラリsecrets.choiceで1名を抽選。",
+        "source": "天理大学バスケットボール部 公式ページ／選手・スタッフ",
+        "url": "https://tenri-basketballclub.jp/team/",
+        "image_url": "https://tenri-basketballclub.jp/wp-content/uploads/2023/04/Mask-group-11.png",
+        "identification": "公式ページの石井 凛太郎 / Ishii Rintarou、延岡学園高校出身のプロフィールに紐付いた写真を確認。固定原稿の名前は石井凜太郎。",
+        "appearance_observed": "黒い厚めの髪、中央付近で分かれて額にかかる前髪、濃い眉、切れ長の目、頬に幅のある輪郭、ひげなし、厚い肩と腕を目視で確認。",
+        "illustration": "本人の特徴を反映したインク画のドライブ姿。特定の実際の試合場面を再現していない。画像に選手名・個人成績・背番号・活躍の主張は入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 1920x1080 pixels, approximately 16:9, PNG. This is a brand-new illustration, not a photograph.\n\nApproved visual style: the black/lime v3 basketball thumbnail already viewed in this conversation. Use deep black #151A18 background, electric lime #CCF43B brush strokes, off-white bold Japanese type and a hand-inked black/white athlete. Restrict the image to black, lime and off-white/grayscale; no orange, blue, red, green jerseys or extra colors. Visibly hand-drawn ink, dry brush shading and limited expressive splatter. Clean powerful composition with very few elements.\n\nArticle topic: Bドラフト2027 aspirant list update. The fixed article says 31 players had declared their intention at the September 30 announcement. This is NOT a game recap, not an individual stat story, and does not mean that 31 players have been drafted. Do not add any category badge.\n\nComposition: left 56% is clear negative space for exactly THREE main headline lines:\n\"Bドラフト2027\"\n\"志望選手\"\n\"31名に\"\nAll three are large bold Japanese lettering; 31名に is the largest, with the digits and 名に lime and the first two lines off-white. Keep the word 志望 directly readable to explain the total. No split of a word across lines. Legible at thumbnail size. No other large text.\nUnder the main headline, smaller but clearly readable: \"9月30日公示時点\".\nAlong the bottom safe area, clearly legible exact text: \"イラスト（AI生成）\" followed by \"イメージ\".\nNo other visible words, dates, numbers, names, jersey numbers, letters or labels.\n\nThe only athlete must represent the REAL Japanese basketball player Rintaro Ishii, 石井凜太郎, of Tenri University, selected at random from the two equally featured named players in the fixed article. DO NOT print his name, individual statistics, scoring or other achievements.\nFor appearance use the official Tenri University club portrait viewed just before this generation: https://tenri-basketballclub.jp/wp-content/uploads/2023/04/Mask-group-11.png (official roster https://tenri-basketballclub.jp/team/).\nIdentity details observed in that portrait: young adult Japanese man; thick straight dark black hair, side-parted to slightly off-center with a large swept curved fringe and exposed central forehead, short sides; full dark fairly straight eyebrows, almond-shaped eyes, a straight medium-width nose, closed medium-full lips, clean-shaven cheeks and chin; oval face with broad cheeks and a gently squared jaw tapering to a compact chin. Strong athletic shoulders and arms. Preserve these recognizable features in expressive drawn ink, not photorealism, not a generic fictional face, no beard.\n\nOn the right, depict this one real athlete in a dynamic low attacking drive, torso leaning diagonally forward, head up with face fully visible in three-quarter front view. Waist and bent upper legs visible. His right hand is spread naturally over a basketball at waist/hip height, while left arm is bent naturally for balance. Keep ball and both hands entirely inside the canvas. Ball is a black/off-white hand-drawn prop carried by the player, not a separate hero. Plain sleeveless off-white basketball uniform shaded in black ink, no text or numbers, no logos or sponsors. Hands anatomically natural with five fingers and no duplicated limbs. One broad rising lime brush stroke behind the athlete connects the composition; the face does not cross the headline area. Keep all text within 6% margins. Leave clean bottom margin so the AI label is unobscured.\n\nThe scene is a general imagined basketball motion, NOT a depiction or recreation of any specific actual game, play, result, draft selection or award. Do not paste the official portrait, do not reproduce its pose, do not use team or league logos, do not use official photographs in the artwork, and do not carry over any text, player identity or statistics from the approved style example.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成結果と保存元PNGを実際に目視。文字・数字・留保・顔の特徴・手・見切れ・AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-15T16:25:51.205257+00:00",
+  "publication_approved": false
+}
