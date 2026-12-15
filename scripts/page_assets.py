@@ -182,3 +182,98 @@ def ensure_next_dest(text):
         return text
     pos = end + len("</article>")
     return text[:pos] + "\n" + NEXT_DEST + text[pos:]
+
+
+# 記事の検索・共有向けの情報（12/15 木村さん「やる」。GPT-6.3 Astra の改善点）。
+# head の中だけに入れる（article の中は変えないので、サムネの本文指紋は変わらない）。
+# 前からある canonical・og:title などがあれば、そちらを残して足さない。何度呼んでも同じ結果。
+SITE_URL = "https://basuke-matome.jp/"
+SITE_NAME = "バスケまとめ"
+TITLE_SUFFIXES = ("｜バスケまとめ", "｜Bリーグ まとめ")
+_META_RE = re.compile(r"<!-- AUTO:META:START -->.*?<!-- AUTO:META:END -->\n?", re.DOTALL)
+
+
+class _HeadInfoParser(HTMLParser):
+    """head の中の link・meta・script の属性と title の文字を集める（属性の順・引用符の種類を問わない）。"""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.state = "before"
+        self.links, self.metas, self.scripts, self.title = [], [], [], ""
+        self._in_title = False
+
+    def handle_starttag(self, tag, attrs):
+        a = {k.lower(): (v or "").strip() for k, v in attrs}
+        if self.state == "before" and tag == "head":
+            self.state = "head"
+        elif self.state == "head" and tag == "body":
+            self.state = "after"
+        elif self.state == "head":
+            if tag == "link":
+                self.links.append(a)
+            elif tag == "meta":
+                self.metas.append(a)
+            elif tag == "script":
+                self.scripts.append(a)
+            elif tag == "title":
+                self._in_title = True
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+        elif self.state == "head" and tag == "head":
+            self.state = "after"
+
+    def handle_data(self, data):
+        if self._in_title:
+            self.title += data
+
+
+def ensure_article_meta(text, filename):
+    """記事の head に canonical（無い時だけ）・og:title・og:description・og:site_name・og:locale・
+    Article の構造化データを足す。別名の記事は何もしない。公開日は確かな元が無いので入れない。"""
+    import json
+    end = head_end(text)
+    if end < 0:
+        return text
+    text = _META_RE.sub("", text[:end]) + text[end:]
+    end = head_end(text)
+    p = _HeadInfoParser()
+    p.feed(text[:end] + "</head>")
+    p.close()
+    rels = lambda a: a.get("rel", "").lower().split()
+    if any(m.get("name", "").lower() == "article-alias" for m in p.metas):
+        return text  # 別名の記事は本体へ canonical を向けているので、何も足さない
+    canon = next((a.get("href", "") for a in p.links if "canonical" in rels(a) and a.get("href")), "")
+    url = canon or SITE_URL + filename
+    title = p.title.strip()
+    for suf in TITLE_SUFFIXES:
+        if title.endswith(suf):
+            title = title[:-len(suf)].strip()
+            break
+    meta = lambda key, attr: next((m.get("content", "") for m in p.metas if m.get(attr, "").lower() == key), "")
+    desc, image = meta("description", "name"), meta("og:image", "property")
+    esc = lambda s: html.escape(s, quote=True)
+    tags = []
+    if not canon:
+        tags.append(f'<link rel="canonical" href="{esc(url)}">')
+    for key, val in (("og:title", title), ("og:description", desc),
+                     ("og:site_name", SITE_NAME), ("og:locale", "ja_JP")):
+        if val and not meta(key, "property"):
+            tags.append(f'<meta property="{key}" content="{esc(val)}">')
+    if title and not any(s.get("type", "").lower() == "application/ld+json" for s in p.scripts):
+        org = {"@type": "Organization", "name": SITE_NAME, "url": SITE_URL}
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": title[:110],
+              "url": url, "mainEntityOfPage": url, "inLanguage": "ja", "author": org, "publisher": org}
+        if desc:
+            ld["description"] = desc
+        if image:
+            ld["image"] = [image]
+        body = json.dumps(ld, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+        tags.append(f'<script type="application/ld+json">{body}</script>')
+    if not tags:
+        return text
+    block = "<!-- AUTO:META:START -->\n" + "\n".join(tags) + "\n<!-- AUTO:META:END -->\n"
+    return text[:end] + block + text[end:]

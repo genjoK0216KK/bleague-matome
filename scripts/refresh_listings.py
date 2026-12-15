@@ -102,6 +102,7 @@ def finalize_one(root, fn, cfg):
         text = text.replace("</head>", '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
     if fn.startswith("article-"):
         text = build.page_assets.ensure_next_dest(text)
+        text = build.page_assets.ensure_article_meta(text, fn)
     if text != original:
         _write(root, fn, text)
 

@@ -986,6 +986,7 @@ def finalize_pages(cfg, pv):
         text = page_assets.ensure(text, cfg["ga4_id"])
         if fn.startswith("article-"):
             text = page_assets.ensure_next_dest(text)
+            text = page_assets.ensure_article_meta(text, fn)
             text = ensure_pv(text, pv_of(pv["total"], fn) if pv_valid(pv) and ("/"+fn in pv["total"] or fn in pv["total"]) else None, pv_note(pv))
         if text != original:
             with open(path, "w", encoding="utf-8") as f:

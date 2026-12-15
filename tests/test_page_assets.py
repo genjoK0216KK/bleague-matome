@@ -68,5 +68,55 @@ class DefaultShareCard(unittest.TestCase):
         self.assertEqual(page_assets.head_end(out), out.index('</head><body>'))
 
 
+
+class ArticleMetaTest(unittest.TestCase):
+    PAGE = ('<html><head><title>見出し A｜バスケまとめ</title>'
+            '<meta name="description" content="説明&amp;です">'
+            '<meta property="og:image" content="https://basuke-matome.jp/t.jpg"></head>'
+            '<body><article class="article"><div class="pmeta"><span>2026.12.15</span></div>本文</article></body></html>')
+
+    def test_adds_once_and_is_idempotent(self):
+        a = page_assets.ensure_article_meta(self.PAGE, "article-x.html")
+        self.assertEqual(a, page_assets.ensure_article_meta(a, "article-x.html"))
+        self.assertIn('<link rel="canonical" href="https://basuke-matome.jp/article-x.html">', a)
+        self.assertIn('<meta property="og:title" content="見出し A">', a)
+        self.assertNotIn('datePublished', a)
+        self.assertIn('"description":"説明&です"', a)
+        self.assertEqual(a.split("<article")[1], self.PAGE.split("<article")[1])
+
+    def test_keeps_existing_canonical_and_skips_alias(self):
+        page = self.PAGE.replace("</head>", '<link href="https://basuke-matome.jp/y.html" rel="canonical"/></head>')
+        a = page_assets.ensure_article_meta(page, "article-x.html")
+        self.assertEqual(a.count('rel="canonical"'), 1)
+        self.assertIn('"url":"https://basuke-matome.jp/y.html"', a)
+        alias = page.replace("</head>", '<meta content="y.html" name="article-alias"/></head>')
+        self.assertEqual(page_assets.ensure_article_meta(alias, "article-x.html"), alias)
+
+    def test_single_quoted_alias_and_canonical(self):
+        page = self.PAGE.replace("</head>", "<link rel='canonical' href='https://basuke-matome.jp/y.html'></head>")
+        a = page_assets.ensure_article_meta(page, "article-x.html")
+        self.assertEqual(a.count("canonical"), 1)
+        alias = page.replace("</head>", "<meta name='article-alias' content='y.html'></head>")
+        self.assertEqual(page_assets.ensure_article_meta(alias, "article-x.html"), alias)
+
+    def test_head_text_in_script_and_body_is_untouched(self):
+        page = self.PAGE.replace("<title>", "<script>var s='</head>';</script><title>")
+        page = page.replace("本文", "本文<!-- AUTO:META:START -->残す<!-- AUTO:META:END -->")
+        a = page_assets.ensure_article_meta(page, "article-x.html")
+        self.assertIn("var s='</head>';", a)
+        self.assertIn("本文<!-- AUTO:META:START -->残す<!-- AUTO:META:END -->", a)
+        self.assertEqual(a, page_assets.ensure_article_meta(a, "article-x.html"))
+
+    def test_only_site_suffix_is_removed(self):
+        page = self.PAGE.replace("見出し A｜バスケまとめ", "A｜B の対戦")
+        a = page_assets.ensure_article_meta(page, "article-x.html")
+        self.assertIn('<meta property="og:title" content="A｜B の対戦">', a)
+
+    def test_script_close_is_escaped(self):
+        page = self.PAGE.replace("見出し A", "a</script><b")
+        a = page_assets.ensure_article_meta(page, "article-x.html")
+        self.assertNotIn('"headline":"a</script>', a)
+
+
 if __name__ == '__main__':
     unittest.main()
