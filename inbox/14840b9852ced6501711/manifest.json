@@ -1,0 +1,94 @@
+{
+  "id": "14840b9852ced6501711",
+  "article_path": "article-daily-20261217.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261217.html",
+  "source_commit": "",
+  "source_blob_sha": "32c6fcc3656482c7f14e7ee3d5dc60f08ee61650",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "862669610dbc18d10fd4eeae5c7cf0205c90d11080bd6c899fe02e7fb2cf4443",
+  "last_observed_blob_sha": "32c6fcc3656482c7f14e7ee3d5dc60f08ee61650",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T23:16:24.282197+00:00",
+  "creation_event_id": "fea0e519222c708a6940",
+  "event_blob_sha": "32c6fcc3656482c7f14e7ee3d5dc60f08ee61650",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/14840b9852ced6501711/thumbnail.png",
+  "image_sha256": "cc5de59814252de3696f4152165ba5aac13ee6349b0a0c4fedf60b83f3d4cb0f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "32c6fcc3656482c7f14e7ee3d5dc60f08ee61650",
+    "text_lines": [
+      "試合結果",
+      "名古屋D",
+      "101-78",
+      "千葉Jに快勝",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261217.html",
+        "use": "本文内容の根拠。単一試合の確定結果として名古屋Dが千葉Jに101対78で勝利と明記。HTMLのGit blob方式SHA-1をhashlibで照合済み。gitコマンドは不使用。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/source.txt",
+        "use": "本文内容の根拠。勝者・最終スコア・本文登場選手をHTMLと相互照合。別試合の数字、未確定情報、個人成績の見出しへの流用なし。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒#151A18、ライム#CCF43B、太い日本語、インクとブラシの表現のみ参照。過去記事の名前や成績は不使用。白地見本A-faison-ivory-v3.pngは指定場所に存在せず、使用していない。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=15221?PlayerID=5100000046",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121623/files/user/roster/729/2026-27/5100000046_01.jpg",
+        "use": "スコット・エサトンの容姿確認のみ。記事の内容や数値の根拠には使用せず、公式写真を成果物へ貼り付けていない。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121623/files/user/roster/704/2026-27/51000643_01.jpg",
+        "use": "ブランドン・ランドルフの容姿確認のみ。記事の内容や数値の根拠には使用せず、公式写真を成果物へ貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スコット・エサトン",
+        "selection": "ランダム",
+        "selection_reason": "記事はチームの試合結果と複数選手を扱うため。先に全登場選手7人からランドルフをrandom.SystemRandom().choiceで抽選し、対戦両チームを1人ずつ描くため、本文に名前のある名古屋Dの4人（齋藤拓実、アーロン・ヘンリー、スコット・エサトン、加藤嵩都）から同じ方法で抽選。",
+        "reference_source": "名古屋ダイヤモンドドルフィンズ公式プロフィール",
+        "reference_url": "https://nagoya-dolphins.jp/team/players/detail/id=15221?PlayerID=5100000046",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/references/scott-eatherton-official.jpg",
+        "observed_appearance": "明るい肌、横に流した波打つ茶髪、縦長で角のある輪郭、直線的な鼻、薄い口ひげと短いひげ。公式写真をview_imageで確認後、完成画像の左側の人物と目視照合。",
+        "depiction": "ロゴ・背番号・スポンサー文字のないユニフォーム。ランドルフとボールを競り合うイメージ。実際の試合場面の再現ではない。画像には名前や個人成績を載せない。"
+      },
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "ランダム",
+        "selection_reason": "本文の登場選手7人（齋藤拓実、アーロン・ヘンリー、スコット・エサトン、加藤嵩都、ブランドン・ランドルフ、マット・コステロ、金近廉）からrandom.SystemRandom().choiceで抽選。",
+        "reference_source": "千葉ジェッツ公式プロフィール",
+        "reference_url": "https://chibajets.jp/team/players/detail/id=26997?PlayerID=51000643",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/14840b9852ced6501711/references/brandon-randolph-official.jpg",
+        "observed_appearance": "後方へ編んだコーンロウ、短いサイド、口ひげと顎ひげ、はっきりした眉と厚めの唇、左肩から腕のタトゥー。公式写真をview_imageで確認後、完成画像の右側の人物と目視照合。",
+        "depiction": "ロゴ・背番号・スポンサー文字のないユニフォーム。エサトンとボールを競り合うイメージ。実際の試合場面の再現ではない。画像には名前や個人成績を載せない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, ideally 1536x864 or 1920x1080, PNG. All typography must be part of the generated image.\n\nSTYLE: Match the approved black-and-lime ink-and-brush sports thumbnail shown earlier (B-culver-black-lime-v3.png) only in visual language, not its old content: near-black #151A18 background, vivid lime #CCF43B rough brush sweeps, off-white bold Japanese type, hand-drawn ink and dry-brush shading. Strict palette: black, lime and neutral ivory/gray only; no orange ball, no red team colors. Few elements, dramatic but very readable at article-list size. Clearly drawn illustration, not photographic, not a photo collage.\n\nLAYOUT: Safe inset 5% around text. Left roughly 55% is calm dark space for type. Small lime category tab at upper left. Two very large headline lines in the left center: winning team in ivory, final score in lime. A smaller supporting line below those. The right side contains TWO recognizable real basketball players in a dynamic generic contested-rebound scene, waist-up or thigh-up, faces large enough to recognize, diagonal body gestures and hands touching the same ball. Players and ball never cover type. Faces, visible hands, and ball must fit fully inside the image. Lower torso may crop intentionally at bottom but never wrists or fingers. No depicted basket necessary. Do not clutter with a crowd, arena, scoreboard or extra people.\n\nSUBJECTS (both names are instructions ONLY, never render names in the image):\n1. Scott Eatherton (スコット・エサトン), the actual Nagoya player. Appearance verified from his official club profile portrait: light skin rendered in ivory/grayscale; moderately long wavy light brown hair, loosely side swept, volume at temples, slightly tousled; angular elongated face, blue/light eyes rendered grayscale, straight substantial nose, thin light moustache and short light stubble, strong jaw; tall lean muscular frame. Show him as the foreground left-of-the-pair player rising with both hands protecting the ball, face clearly visible in a three-quarter view. Unbranded ivory/black basketball uniform with minimal lime edging. No numbers, letters, logos or sponsor marks.\n2. Brandon Randolph (ブランドン・ランドルフ), the actual Chiba player. Appearance verified from his official club profile portrait: medium-dark skin rendered neutral grayscale, tight cornrow braids running back from forehead, short sides, neat moustache and short pointed goatee, pronounced brows, almond-shaped eyes, fuller lips, narrow angular jaw, lean athletic frame, tattooed left shoulder and arm rendered as simplified ink patterns. Show him to the right contesting the same ball with a raised near arm, his other arm bent naturally, face visible. Unbranded dark uniform with ivory edging. No numbers, letters, logos or sponsor marks.\n\nDraw only these real people, not invented athletes. Respect each person's distinct hairstyle, facial outline, moustache and beard. Natural five-finger hands, correct arms and shoulder joints, clearly separable bodies. Ball is only a prop held by the players. This is a fictional illustrative matchup image, not a reconstruction of an actual play or actual rebound. No suggestion of a decisive shot or specific highlight.\n\nTEXT — render exactly these strings and no other text:\nTop-left small category tab: \"試合結果\"\nLarge headline line 1: \"名古屋D\"\nLarge headline line 2 (most prominent numerals): \"101-78\"\nSmaller subline under the two big lines: \"千葉Jに快勝\"\nBottom-left readable disclosure, smaller but not tiny: \"イラスト（AI生成）\"\nNext to that disclosure: \"イメージ\"\n\nFACT BOUNDARY: The fixed manuscript explicitly says Nagoya defeated Chiba 101 to 78 in one finalized game. The headline refers to the TEAM result only. Both players were randomly selected from names in that fixed manuscript to provide an illustrative scene. Do not show either player's name, individual points, playing time, accomplishment, number, date, or any other extra data. No old scores, old names or dates from the style reference. No team or league logos, brand marks or official photos. No photos pasted or traced into the output.",
+    "generator": "内蔵 image_gen.imagegen。生成1回、修正0回。出力PNGを目視検品。API・CLI生成・新規課金・git操作・公開・外部送信・ready実行なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T23:19:08.218884+00:00",
+  "publication_approved": false
+}
