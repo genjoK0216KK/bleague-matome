@@ -1,0 +1,89 @@
+{
+  "id": "8a39dddd0bf71acc18f6",
+  "article_path": "article-results-one-next-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "0195288b281ffec36faf7ac1db3f15b052b42653",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c93857556ecf2e86d2c8c469959bc0a3cf30555275baf1ff86c71246e75d9b99",
+  "last_observed_blob_sha": "0195288b281ffec36faf7ac1db3f15b052b42653",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8a39dddd0bf71acc18f6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8a39dddd0bf71acc18f6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T13:29:52.257980+00:00",
+  "creation_event_id": "87d3036b811872d2337a",
+  "event_blob_sha": "0195288b281ffec36faf7ac1db3f15b052b42653",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8a39dddd0bf71acc18f6/thumbnail.png",
+  "image_sha256": "972df9752c03d544bfd9a22a1ef9c3a0ad9febc3473cb6297c64c8b94462b97c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0195288b281ffec36faf7ac1db3f15b052b42653",
+    "text_lines": [
+      "試合結果",
+      "12/16",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8a39dddd0bf71acc18f6/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+        "title": "12/16 試合結果・当日のEFF",
+        "article_date": "2026.12.16",
+        "source_retrieved_at": "2026-12-16 22:29 JST",
+        "verified_blob_sha": "0195288b281ffec36faf7ac1db3f15b052b42653",
+        "thumbnail_rule": "複数試合の結果記事のため、大見出しは試合結果と原稿の日付のみ。スコア・勝者・個人成績を表示しない。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8a39dddd0bf71acc18f6/source.txt"
+      },
+      {
+        "role": "承認済みスタイル参照（view_imageで確認）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "黒×ライム、太い見出し、手描きインク・ブラシ。参照画像の名前・数字は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐々木 隆成",
+        "selection": "ランダム",
+        "selection_method": "本文の当日TOP3および最高の手札に登場する重複を除いた10選手からPython secrets.choiceで1名を抽選",
+        "candidate_names": [
+          "佐々木 隆成",
+          "安藤 誓哉",
+          "加藤 嵩都",
+          "ブライアン・アンゴラ",
+          "ジャレット・カルバー",
+          "ナシール・リトル",
+          "ニック・ケイ",
+          "ネイサン・ブース",
+          "デレク・パードン",
+          "コフィ・コーバーン"
+        ],
+        "reference_source": "三遠ネオフェニックス公式：佐々木 隆成選手 契約締結（継続）のお知らせ",
+        "reference_url": "https://www.neophoenix.jp/news/detail/id=25005",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=20037",
+        "reference_image_url": "https://neophoenix.bl.kuroco-img.app/v=1757224485/files/user/2025-26_24_sasaki.jpg",
+        "reference_image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8a39dddd0bf71acc18f6/reference-sasaki-official.jpg",
+        "visual_reference_checked": true,
+        "likeness_checked": "公式写真と完成画像を目視比較。分けて立ち上げた短い髪、直線的な眉、細い目、鼻、厚めの唇、輪郭、ひげなしの特徴を確認。",
+        "depiction": "ドリブルするイメージイラスト。実際の試合場面の再現ではない。選手名・背番号・個人成績・出場や活躍の記述なし。公式写真を貼り付けず、ロゴのないユニフォームとして描画。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing\nAsset type: Japanese basketball article thumbnail, ONE finished PNG only, horizontal 16:9, 1536 x 864 pixels or larger with the same ratio.\n\nCreate one striking editorial illustration thumbnail. Use the previously viewed approved black/lime Culver thumbnail ONLY as a visual style reference: near-black #151A18 background, bright lime #CCF43B brush strokes, ivory/white ink, huge bold Japanese type, hand-drawn ink and dry brush texture, few elements. Do NOT reuse its subject, text, statistics, score, orange ball color, or exact pose. Restrict this new design to black, lime, and ivory/white, including the basketball.\n\nThe real subject is Ryusei Sasaki / 佐々木 隆成, selected randomly from named players in the fixed article. His official club portrait has just been viewed in the conversation. Use that portrait ONLY as a likeness reference; draw a fresh stylized illustration rather than embedding the photo. Preserve the observed facial features: short dark wavy hair with a raised, loosely parted front and compact sides; oval/angular face with defined jaw; fairly straight brows; narrow almond eyes; straight nose and full lips; clean-shaven face; lean muscular guard build. Do not replace him with an invented generic player. The official portrait's red jersey, logos, sponsor lettering and jersey number must NOT be copied.\n\nComposition: left roughly 55% for very large typography, right roughly 45% for the athlete. Depict Sasaki in an energetic low right-hand dribble, torso leaning forward, knees flexed, a clear three-quarter view of his face. Frame from head through knees or upper thighs, with all visible hands, fingers and the held/dribbled ball safely inside the picture; lower legs can extend naturally beyond bottom edge. His plain unbranded jersey is ivory with black brush shading and a restrained lime accent; NO name, number, badge, logo, or sponsor text. Render face and body in strong hand-drawn black/ivory brush marks, not photorealistic. One basketball only, lime/ivory with black seams, anatomically plausible contact with the dribbling hand. Keep the athlete and any energetic diagonals clear of all words. A broad diagonal lime swipe behind the player gives motion without becoming a separate object. Maintain generous 5% safe margins for lettering and head.\n\nExact visible Japanese text, and no other text:\n1. Small rectangular lime category tag in the upper-left corner: 「試合結果」 in black.\n2. Enormous lime date in the left main field: 「12/16」.\n3. Enormous ivory bold Japanese headline immediately below date: 「試合結果」.\nThese two large lines are the complete headline. Both should be legible at a small article-card size.\n4. Along the bottom-left in clearly readable small ivory type: 「イラスト（AI生成）」.\n5. Beside that disclosure, separated by space: 「イメージ」.\nRender these strings exactly, without the Japanese quotation brackets.\n\nArticle grounding: the fixed source is a multi-game results roundup titled 12/16 試合結果・当日のEFF, dated 2026.12.16. Therefore show only the category and date, NO scores, NO winning team, NO team names, NO individual statistics, NO player name and NO individual performance or appearance claim. This is an imagined generic basketball action pose, not a reconstruction of any actual game moment, deciding shot, actual opponent or victory celebration. Do not include scoreboard, court logos, league marks, official photos, watermark or additional words. Make it a polished, dynamic black/lime ink illustration with extremely clean Japanese type and correct hands.\n\nSINGLE CORRECTION PROMPT:\nEdit image 1, the generated basketball thumbnail, with image 2 as the authoritative likeness reference of the real player Ryusei Sasaki (佐々木 隆成). This is the single correction pass. Return ONE final PNG at the same approximately 16:9 dimensions (1672x941 or greater).\n\nKeep the black #151A18 / lime #CCF43B / ivory palette, energetic ink-brush illustration, left typography, all exact Japanese wording, and general dribbling composition of image 1. Exact visible text must remain: small tag 試合結果; large two-line headline 12/16 and 試合結果; footer イラスト（AI生成） and イメージ. No name, number, score, logos, sponsor text, or other writing. Keep it a clear hand-drawn illustration, not a photograph.\n\nMake only the necessary corrections to the player:\n1) Likeness: redraw his head to closely match the official real-person portrait in image 2, rendered in the same ink style. Use the photographed face proportions and features: relatively compact oval face, smooth fairly broad lower jaw, straight low eyebrows rather than dramatic arched thick eyebrows, narrow almond eyes, the actual straight nose with rounded tip, and the actual full lips held closed. Shorter, compact dark wavy hair, parted and gently raised at the front with tidy close sides, exactly as the portrait, rather than the tall wild hairstyle in image 1. Clean shaven; avoid turning him into a fictional anime hero. Keep a three-quarter angle that preserves clear resemblance. Do not paste any photo pixels.\n2) Framing and hand anatomy: the non-dribbling hand near the bottom right currently runs into the bottom edge. Move or bend that forearm/hand upward and slightly inward so the ENTIRE hand and all FIVE natural fingers are visible, with at least 45 pixels of background below the lowest fingertip. Keep both arms anatomically connected and plausible. The dribbling hand must have five fingers naturally contacting the one basketball. Keep the complete head safely inside the canvas, with at least 30 pixels above the hair, by slightly lowering or reducing the player if needed. Lower legs may extend below the frame, but never hands or head. Preserve the left-side text untouched and unobstructed.\n\nUse the second image solely for facial likeness and hair. His uniform must remain the plain unbranded black/ivory/lime illustrated uniform from image 1: no red, logos, lettering, team emblems, jersey number, or official photo content. The action is a generic imagined basketball illustration, not a depiction of any actual game event.",
+    "generator": "OpenAI built-in image_gen__imagegen. Initial generation: 1; correction: 1. Final image visually inspected. No API/CLI generation or post-generation image editing.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T13:36:12.486090+00:00",
+  "publication_approved": false
+}

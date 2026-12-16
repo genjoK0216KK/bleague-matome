@@ -1,0 +1,106 @@
+{
+  "id": "20f5095136b16106c61f",
+  "article_path": "article-games-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "c10949f616d751ec61ea79ed8fbbcab973395270",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c93857556ecf2e86d2c8c469959bc0a3cf30555275baf1ff86c71246e75d9b99",
+  "last_observed_blob_sha": "c10949f616d751ec61ea79ed8fbbcab973395270",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T13:29:51.401893+00:00",
+  "creation_event_id": "ede7bbf31514a8863db9",
+  "event_blob_sha": "c10949f616d751ec61ea79ed8fbbcab973395270",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/20f5095136b16106c61f/thumbnail.png",
+  "image_sha256": "0d94cc4c24d13ca1f897d68028a164591c011af01d13355f905978ff5f35d769",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c10949f616d751ec61ea79ed8fbbcab973395270",
+    "text_lines": [
+      "試合結果",
+      "12/16",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/source.html",
+        "role": "本文根拠・記事の種類と日付。複数試合を掲載した結果記事。blob SHA照合済み。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/source.txt",
+        "role": "本文根拠・HTMLと内容を照合。個別のスコア・勝者・選手成績を画像には転記しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照・目視確認済み。文字と選手と数値は引き継がない。"
+      },
+      {
+        "url": "https://www.89ers.jp/team/players/detail/id=16361?PlayerID=51000144",
+        "role": "選手の容姿を確かめる公式プロフィールのみ。記事内容の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ネイサン・ブース",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLの成績表・手札表に名前がある選手を重複除去し、10人からPython random.SystemRandom().choiceで1人抽選。",
+        "candidates": [
+          "佐々木 隆成",
+          "安藤 誓哉",
+          "加藤 嵩都",
+          "ブライアン・アンゴラ",
+          "ジャレット・カルバー",
+          "ナシール・リトル",
+          "ニック・ケイ",
+          "ネイサン・ブース",
+          "デレク・パードン",
+          "コフィ・コーバーン"
+        ],
+        "source": "仙台89ERS 公式選手プロフィール",
+        "url": "https://www.89ers.jp/team/players/detail/id=16361?PlayerID=51000144",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121408/files/user/roster/692/2026-27/51000144_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/references/nathan-boothe-official.jpg",
+        "observed_features": "短い濃い色の髪・やや後退した生え際、幅のある輪郭、太めの眉、明るい目、直線的な鼻、口ひげにつながる濃い短いフルビアード、幅のある肩。",
+        "use": "容姿のみ参照し、公式写真は作品へ貼り付けない。名前・背番号・チーム名・個人成績・活躍表現は画像へ入れない。実際の試合場面ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, a wide 16:9 PNG image, target 1600x900 or larger. This is a new original hand-drawn illustration and typography composition for バスケまとめ.\n\nVisual direction: match the approved black/lime brush-ink reference already shown in this conversation: near-black #151A18 background, electric lime #CCF43B dry-brush accents, off-white ink highlights. ONLY black, lime, white and their neutral shades; do not add orange or other accent colors. Bold Japanese heavy sans-serif typography, rough expressive ink contours, restrained brush texture and a few dynamic streaks, very few elements, highly legible when shown small. Clearly illustrated, never photorealistic.\n\nLayout: upper-left small compact lime category badge reading exactly 「試合結果」. On left 55% of image place just two enormous main headline lines, unobstructed:\n「12/16」\n「試合結果」\nFirst headline line lime, second off-white, both very bold and near equal visual impact. Leave clean dark negative space behind all letters. At bottom left place clearly readable small off-white disclosure exactly 「イラスト（AI生成）」 followed by 「イメージ」 with comfortable spacing. Safe margins at least 5% on every edge, no cropped text. There must be NO other words or numbers anywhere.\n\nSubject: exactly one REAL basketball player, Nathan Boothe / ネイサン・ブース, selected randomly from the frozen article's named players. Use his official Sendai 89ERS portrait already shown as visual likeness guidance only: very tall, broad strong athletic frame; light skin rendered in monochrome; short dark-brown close-cropped hair with slightly receding temples and short textured top; broad rectangular face, strong rounded-square jaw; thick eyebrows, pale blue-gray eyes, broad straight nose; dense neatly trimmed full dark beard connected to mustache, rounded at chin, slightly lighter toward the sides. His face must remain clearly visible in three-quarter view, recognizable as this real player, not a generic invented athlete.\n\nPose/composition: put Boothe on the right 45% in an energetic three-quarter knee-up basketball pivot, torso rotating and knees bent, firmly holding a single basketball with both hands near his chest/right hip as he steps into a drive. Convey power and motion with the body silhouette and sweeping lime strokes behind him. Keep head, both arms, both hands and the ball fully inside the image. Hands anatomically natural, no extra fingers or limbs. The ball is a personal prop in his hands, rendered in lime/black/off-white, not a standalone hero object. Wear a completely unmarked neutral black-and-off-white basketball jersey and shorts, with only simple lime edging. No jersey number or lettering.\n\nEditorial constraints: article covers multiple completed games on December 16. Show only the date and the generic article category, no final scores, no winner, no team names, no individual player name, stats or praise. This is an imagined basketball illustration, not a recreation or claim about an actual game moment. Do not depict a buzzer, scoreboard, arena, opponent or winning celebration. NO team/league logos, sponsor marks, watermarks or pasted photography. Do not inherit any player, text, score or date from the approved style sample. Exact visible text set is only: small badge 「試合結果」; main headline 「12/16」 and 「試合結果」; footer 「イラスト（AI生成）」 and 「イメージ」.",
+    "generator": "内蔵 image_gen.imagegen",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "生成結果と保存PNGを目視確認。左上の札「試合結果」、大見出し「12/16」「試合結果」、下端の「イラスト（AI生成）」「イメージ」を確認。追加の数字・名前・スコア・チーム名なし。",
+      "source_qualifiers": "固定原稿は複数試合の結果記事のため、個別スコア・勝者を記載しない。EFF・カード点・選手の出場や活躍を画像では主張せず、原稿の集計条件や留保と矛盾しない。プレー姿はイメージと明記。",
+      "likeness_or_no_named_person": "公式写真と生成画像を目視で比較。ネイサン・ブースの短髪・生え際・幅のある輪郭・鼻・濃いフルビアードと体格をイラストに反映。写真貼付ではない。ランダム選出のため、選手名・背番号・成績は表示しない。",
+      "layout": "黒・ライムと白のインク画。大見出し2行と左上の種類札を確認。顔、ボール、両手、本文文字に見切れなし。両手の指と腕に明らかな形状破綻なし。膝付近での構図上のトリミングあり。チーム・リーグ・スポンサーのロゴなし。",
+      "ai_label": "画像左下に「イラスト（AI生成）」「イメージ」が読み取れることを目視確認。"
+    },
+    "generation_record": {
+      "mode": "built-in",
+      "tool": "image_gen.imagegen",
+      "generated_candidates": 1,
+      "revision_count": 0,
+      "status": "passed",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/20f5095136b16106c61f/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0d94cc4c24d13ca1f897d68028a164591c011af01d13355f905978ff5f35d769"
+    }
+  },
+  "prepared_at": "2026-12-16T13:32:24.610014+00:00",
+  "publication_approved": false
+}

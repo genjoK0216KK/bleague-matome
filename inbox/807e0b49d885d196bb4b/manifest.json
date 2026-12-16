@@ -1,0 +1,91 @@
+{
+  "id": "807e0b49d885d196bb4b",
+  "article_path": "article-stats-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "a733eb4a9b40fdb9bd2ef00f0f5f0f69a7b5fb63",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6c2d2f9246e0ac0ae9f5ea23af34dd328451a53d490cf0337100bf470ff11d57",
+  "last_observed_blob_sha": "a733eb4a9b40fdb9bd2ef00f0f5f0f69a7b5fb63",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/807e0b49d885d196bb4b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/807e0b49d885d196bb4b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T13:29:52.961187+00:00",
+  "creation_event_id": "dda0646c97d8ce67de5b",
+  "event_blob_sha": "a733eb4a9b40fdb9bd2ef00f0f5f0f69a7b5fb63",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/807e0b49d885d196bb4b/thumbnail.png",
+  "image_sha256": "e936c89d010c3002cab144d51f350460024702119ba603ea27c89e094a053c2a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a733eb4a9b40fdb9bd2ef00f0f5f0f69a7b5fb63",
+    "text_lines": [
+      "12月16日",
+      "貢献度ランキング",
+      "ニック・ケイ",
+      "EFF 38",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/807e0b49d885d196bb4b/source.html",
+        "role": "固定本文。見出し・導入文・TOP3・TOP10のニック・ケイの行から日付、主題、氏名、EFF 38を確認。記事は複数選手の貢献度ランキングのため種類札なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/807e0b49d885d196bb4b/source.txt",
+        "role": "固定本文の文章版。本文の根拠はこのファイルとsource.htmlのみ。"
+      },
+      {
+        "url": "https://basuke-matome.jp/article-stats-20261216.html",
+        "role": "対象記事の識別用URL。ライブ本文は取得せず、固定版のみを使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール。最新依頼の人物選定、記事種別、保存・送信制限を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みの黒×ライム・手描きインク調のスタイル参照。view_imageで確認。"
+      },
+      {
+        "path": "/Users/genjo/Documents/Codex/2026-10-25/claude-2026-10-25/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "role": "承認済みの補助スタイル参照。手順書の移設先には存在せず、正本Notion記載の元保存先でview_image確認。"
+      },
+      {
+        "url": "https://www.susanoo-m.com/team/players/detail/id=14669?PlayerID=5100000088&Year=2025",
+        "role": "島根スサノオマジック公式。容姿だけの参照。成績や背番号等は画像に転用しない。"
+      },
+      {
+        "url": "https://www.susanoo-m.com/lp_page/roster202627_04",
+        "role": "島根スサノオマジック公式。容姿の補助参照のみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ニック・ケイ",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出しと導入文で、当日の貢献度1位として最も大きく扱われているため。ランダム選択ではない。",
+        "official_page": "https://www.susanoo-m.com/team/players/detail/id=14669?PlayerID=5100000088&Year=2025",
+        "reference_images": [
+          "https://www.susanoo-m.com/files/rcms_conv_webp/files/user/player2627/04kay.jpg_1787778499.webp?v=1787778538",
+          "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/04cR4wMm/main_kay.jpg"
+        ],
+        "visual_reference_checked": true,
+        "observed_features": "短い髪と短く刈った側頭部、横へ流れた前髪、縦長で角のある輪郭、高い額、眉間のしわと明瞭な眉、直線的な鼻、短い顎ひげと口ひげ、長い首と大柄な体格を公式画像で確認し、生成画でも比較確認。",
+        "depiction": "両手でボールを保持して体をひねるプレーのイメージ。公式写真の貼付けなし。無地のユニフォームで背番号、チーム・リーグ・スポンサーのロゴや文字なし。特定試合の実場面を再現するものではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, target 1920x1080 PNG, at least 1000 pixels wide. A brand-new hand-drawn illustration, NOT a photograph.\n\nArticle subject and ONLY permitted content: 12月16日の貢献度ランキング; the leading featured player is ニック・ケイ, whose EFF is 38. This is a multiple-player ranking article, not a single match result and not a team standings article. No category badge. Do not include any game score, victory claim, other statistic, ranking numeral, jersey number, or additional player.\n\nVisual style: approved black-and-lime Japanese sports editorial aesthetic. Charcoal black #151A18 canvas, lime #CCF43B expressive brush slashes and dry ink texture, ivory/white and neutral grey ink hatching only. Restrict all colors to this palette, including skin, ball and kit. Bold thick Japanese Gothic headline typography with highly legible forms. A small number of elements, ample controlled negative space, textured ink and brush illustration, athletic energy.\n\nComposition: left 57% is text, right 43% is ONE real player, Nick Kay, illustrated from upper thighs upward in an energetic three-quarter pivot after securing a basketball with both hands near his outer hip/chest, shoulders turning and eyes looking up toward an outlet pass. Show a clearly identifiable large face, entire head, both arms, anatomically correct hands and the entire basketball within the canvas. Hands naturally contact the ball. This is a conceptual sports action, not a depiction or recreation of any particular real-game moment. Abstract sweeping lime marks behind him, no court signage, no spectators, no other people. Strong silhouette with the torso leaning into the pivot. Plain basketball sleeveless jersey and shorts, no text, no number, no logos, no sponsors, no league marks.\n\nIdentity reference: official Shimane Susanoo Magic Nick Kay profile visually reviewed, https://www.susanoo-m.com/team/players/detail/id=14669?PlayerID=5100000088&Year=2025, portrait https://www.susanoo-m.com/files/rcms_conv_webp/files/user/player2627/04kay.jpg_1787778499.webp?v=1787778538 . Depict Nick Kay's actual recognizable features in expressive black-and-white ink: tall powerful athletic build, light skin rendered ivory, short dark brown hair with closely cropped sides and top swept forward and sideways, a few short fringes on forehead; long rectangular face, high forehead, strong brow with a slight central crease, pale deep-set eyes, straight prominent nose, broad squared jaw, neatly trimmed short full beard connecting to mustache, prominent ears, long neck. Maintain these features rather than drawing a generic invented basketball player. Do not paste or imitate a photographic surface. Official photos are for facial features only, not an asset to reproduce.\n\nExact text, carefully typeset with no other visible words:\n- Top left small unboxed date: 「12月16日」\n- LARGE line 1: 「貢献度ランキング」\n- LARGE line 2: 「ニック・ケイ」\n- LARGE line 3: 「EFF 38」. Make 38 the biggest lime element; EFF must be clearly visible immediately next to it, so 38 is never mistaken for points.\n- Bottom left modest but clearly legible: 「イラスト（AI生成）」\n- Beside or directly below that footer: 「成績をもとにしたイメージ」\n\nOnly three large text lines. The headline, name and stat should be readable in a small article-list thumbnail. Keep all text unobstructed, inside 5% safe margins, not overlapping the player or ball. Footer must be intact and readable. Do not inherit any names, dates, scores or statistics from earlier style-reference thumbnails. Do not add a category label, speech bubble, watermark, logo, or any extra text.",
+    "generator": "内蔵 image_gen__imagegen。新規生成1回、修正0回。生成PNGを実際に目視し、文字と数字、本文の留保、顔の特徴、手・ボールの形、見切れ、AI注記を確認。元ファイル: /Users/genjo/.codex/generated_images/01a27f11-580d-7e91-bf73-ad51c0ed65bb/exec-4ba8aaa3-f2b3-4ebc-8aba-653711319bdf.png",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T13:38:57.234215+00:00",
+  "publication_approved": false
+}
