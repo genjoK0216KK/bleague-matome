@@ -1,0 +1,95 @@
+{
+  "id": "6c5d0504e38fa2e7bcab",
+  "article_path": "article-analysis-shiga-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-shiga-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "a8438b28455a257d6a5137b9e64d6e5aadf92d3f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "109b5e9daea739c3fa84ddc77c322596167343b2ad0821c62c4a84b2d7c38bf7",
+  "last_observed_blob_sha": "a8438b28455a257d6a5137b9e64d6e5aadf92d3f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6c5d0504e38fa2e7bcab/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6c5d0504e38fa2e7bcab/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T03:26:43.087691+00:00",
+  "creation_event_id": "b74c06514a2566de9bf5",
+  "event_blob_sha": "a8438b28455a257d6a5137b9e64d6e5aadf92d3f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6c5d0504e38fa2e7bcab/thumbnail.png",
+  "image_sha256": "582c874ab6d78c7dcfcb8859cb107aee1c407f91d4e61538afb8fa41d707b5e9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a8438b28455a257d6a5137b9e64d6e5aadf92d3f",
+    "text_lines": [
+      "滋賀レイクス",
+      "3Pの得点差",
+      "−48点",
+      "直近5試合合計",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6c5d0504e38fa2e7bcab/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-shiga-20261216.html",
+        "use": "本文根拠。チーム分析。直近5試合の3P得点は滋賀129点、相手177点、差は-48点。総得失点差-38点とは区別。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6c5d0504e38fa2e7bcab/source.txt",
+        "use": "本文根拠。5試合合計の3P得点差を確認。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒#151A18、ライム#CCF43B、太字と手描きインク。参照の人名・日付・成績は転用していない。"
+      },
+      {
+        "type": "official_player_appearance_reference",
+        "url": "https://shigalakes.com/team/players/detail/id%3D16357?PlayerID=5100000028&Year=1074",
+        "use": "野本大智の容姿確認専用。記事本文・数値の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "野本大智",
+        "selection": "ランダム",
+        "selection_method": "固定本文に名前がある4選手からPython secrets.choiceで1人抽選。",
+        "candidate_pool": [
+          "ザック・オーガスト",
+          "ライアン・クリーナー",
+          "ゼイビア・スニード",
+          "野本大智"
+        ],
+        "source": "滋賀レイクス公式 選手プロフィール",
+        "page_url": "https://shigalakes.com/team/players/detail/id%3D16357?PlayerID=5100000028&Year=1074",
+        "reference_images": [
+          "https://shigalakes.bl.kuroco-img.app/v=1796207528/files/user/2026-27/team/player_16.jpg",
+          "https://shigalakes.bl.kuroco-img.app/v=1793783498/files/user/2026-27/team/nomoto/nomoto_00001.jpg"
+        ],
+        "visual_review": "公式正面写真と横顔写真をダウンロードしview_imageで実見。黒いセンター分けの髪、顔の輪郭、目鼻、顎中央の短いひげを確認。完成画像でも特徴を確認。",
+        "depiction": "ロゴ・背番号・スポンサーを除いた白黒のプレー姿イラスト。写真は貼り付けていない。実際の試合場面の再現ではない。",
+        "text_policy": "選手名・個人成績・出場・活躍を画像に記載していない。-48点は滋賀レイクスの直近5試合合計の3P得点差。注記はイラスト（AI生成）とイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, 1536x864 or larger. This is a NEW original illustration, not a photo or a collage.\nArt direction: match the viewed approved B-culver-black-lime-v3 reference's bold Japanese typography, rough hand-ink illustration, brush swashes and strong hierarchy. Background near-black #151A18, vivid lime #CCF43B, and warm off-white only. No additional hues, no orange ball or blue uniform. Flat print texture and confident ink strokes, very few elements, legible at small article-card size. Do NOT copy the reference's player, name, dates, scores or statistics.\nSubject: ONE real player, Daichi Nomoto (野本大智), illustrated with recognizable likeness according to the official Shiga Lakes portrait and side-view photo inspected in this conversation. He was randomly selected among players mentioned in the article; the statistics below belong to the whole Shiga team and must NOT look like his personal statistic. Do not print his name, jersey number or any individual stat. Preserve: thick black medium-short center-parted hair with two swept soft waves and short sides, visible forehead, oval narrow face tapering to chin, straight dark eyebrows, almond-shaped eyes, straight medium-long nose, closed neutral lips, a small short dark goatee confined to center of chin, no moustache, no full beard. Athletic Japanese adult guard build. Render entirely as a clearly drawn off-white-and-black ink illustration, not a photo tracing/cutout or photorealistic image. Plain basketball singlet and shorts, with NO logos, sponsors, lettering, emblems or numbers.\nComposition: left roughly 60% is clear text field, right roughly 40% shows Nomoto in an energetic low forward-driving dribble, three-quarter face readable facing toward left, bent knees and sloping torso. Ball immediately under one controlling hand, the other arm bent naturally. Natural five-finger hands, two arms, correct anatomy. Show entire head, both hands and ball within safe frame. Lower legs can naturally leave bottom composition, but do not cut at face or hands. Lime sweeping ink slash behind the player communicates motion, and a subtle lime brush underline anchors the statistic. No crowd or other people, no logos, no scoreboards, no opponent, no specific actual game recreation.\nARTICLE SCOPE: team analysis of Shiga Lakes over its last five games. The ONLY key data shown is the aggregate 3-point scoring differential of MINUS 48 points over those five games. NOT the total scoring differential, NOT a final score, NOT any player's individual record, NOT a win. Do not use a category badge: this is team analysis, not one of the four designated article categories.\nText, exact Japanese, all spelled correctly:\nMain large headline, EXACTLY THREE lines on left:\n「滋賀レイクス」\n「3Pの得点差」\n「−48点」\nMake line 1 and line 2 heavy clear off-white Japanese lettering. Line 3 is the strongest: very large lime minus sign and 48, with a clear 点 character. Keep minus sign visually unmistakable. Include a smaller but easily readable qualifier immediately next to the statistic area: 「直近5試合合計」. This qualifier describes the TEAM statistic.\nSmall footer along bottom left, in clearly readable off-white with generous inset:\n「イラスト（AI生成）」  「イメージ」\nNo other text anywhere. No name/date/score or category badge. No brand logo. Main text stays within 5% outer margins and does not overlap the player. Keep footer fully visible, crisp and high contrast. Original conceptual play illustration only.\n\nCORRECTION 1 OF 1\nEdit this existing thumbnail with ONE targeted composition correction. Preserve all existing Japanese text verbatim, its exact spelling, line breaks, hierarchy and colors; preserve the original black #151A18 / lime #CCF43B / off-white palette, bold ink style, and the same recognizable Daichi Nomoto facial likeness, center-parted black wavy hair and small chin goatee. Preserve this as a clearly non-photorealistic conceptual play illustration with no names, jersey numbers or logos.\nCorrection: slightly reduce the entire right-side illustrated player INCLUDING his ball and both hands to roughly 90% current size and reposition within the right portion so the full hair/head has a comfortable margin of at least 35 pixels from the top and the ENTIRE basketball has at least 30 pixels margin from the bottom. Keep both hands fully visible, natural five-finger anatomy and the same low driving dribble motion. Legs may leave the bottom frame naturally. Keep the face large enough to recognize. Preserve all left text unobstructed, including the qualifier 直近5試合合計; keep the footer entirely unobstructed.\nText must remain exactly:\n滋賀レイクス\n3Pの得点差\n−48点\n直近5試合合計\nイラスト（AI生成）\nイメージ\nNo other changes, no other text. Keep landscape approximately 16:9 at least 1536 pixels wide, PNG.",
+    "generator": {
+      "tool": "built-in image_gen.imagegen",
+      "mode": "1 generation and 1 corrective edit",
+      "api_or_cli_used": false,
+      "final_source_path": "/Users/genjo/.codex/generated_images/01a27ce3-5636-7273-9946-ca9d7d0c8141/exec-3484a437-e8cc-4519-a8de-4ca14c5c50de.png",
+      "correction": "初回のボール下端の見切れを修正。修正後は頭・両手・ボール全体と文字・注記の余白を実見確認。",
+      "article_presentation": "チーム分析のため種類の札なし。主題を3行で表示。試合スコア、勝者表示、個人名・個人成績はなし。",
+      "qa_review": "完成画像を実見し、文字・数値、5試合合計という範囲、顔の特徴、両手・ボール・頭の見切れ、AI表記を確認。全26チーム比較順位や日程情報は表示していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T03:32:22.561121+00:00",
+  "publication_approved": false
+}
