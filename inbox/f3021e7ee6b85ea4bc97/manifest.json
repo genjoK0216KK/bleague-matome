@@ -1,0 +1,94 @@
+{
+  "id": "f3021e7ee6b85ea4bc97",
+  "article_path": "article-results-one-next-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "726d74d9070ba6dd886e0b41557143e207c74284",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9318a371f5460dca2da8c56ed974b3a642c4c591966449a75bbd8fdbea21c702",
+  "last_observed_blob_sha": "726d74d9070ba6dd886e0b41557143e207c74284",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3021e7ee6b85ea4bc97/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3021e7ee6b85ea4bc97/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T10:18:14.631352+00:00",
+  "creation_event_id": "a51809e18428d428682d",
+  "event_blob_sha": "726d74d9070ba6dd886e0b41557143e207c74284",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f3021e7ee6b85ea4bc97/thumbnail.png",
+  "image_sha256": "38accdc489c987085698bc7be00b2eae6d4d0cb7df79a5597343a4a7b21ff5fb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "726d74d9070ba6dd886e0b41557143e207c74284",
+    "text_lines": [
+      "試合結果",
+      "12/16",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3021e7ee6b85ea4bc97/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+        "usage": "本文・日付・種類・留保の根拠。複数試合、全試合の公式記録確定待ち。最終スコア・勝者は未確定。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3021e7ee6b85ea4bc97/source.txt",
+        "usage": "固定HTMLと照合。本文に出る10選手をランダム選択の候補とした。外部情報で本文の数値や結果を更新していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121612/files/user/roster/693/2026-27/51000410_01.jpg",
+        "usage": "マーク・スミス本人の容姿だけに使用。公式写真は完成画像に貼り付けていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで目視確認。黒×ライム、太い文字、手描きインク・ブラシの参考。参照画像の名前や成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マーク・スミス",
+        "source": "秋田ノーザンハピネッツ公式プロフィール",
+        "url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121612/files/user/roster/693/2026-27/51000410_01.jpg",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する10選手から Python random.Random('f3021e7ee6b85ea4bc97').choice により一様選択。",
+        "candidate_names": [
+          "マーク・スミス",
+          "ジャレット・カルバー",
+          "ドウェイン・エバンス",
+          "ニック・ケイ",
+          "コフィ・コーバーン",
+          "デジョン・ジャロウ",
+          "ブライアン・アンゴラ",
+          "アンジェロ・カロイアロ",
+          "ナシール・リトル",
+          "チャールズ・ジャクソン"
+        ],
+        "appearance_observed": "公式写真をview_imageで確認。短く密な巻き毛、長めの楕円形の顔、太い眉、目鼻、薄い口ひげ・顎ひげを参照。修正後の顔を照合済み。",
+        "depiction": "無地のユニフォームでドリブルする手描きのイメージ。選手名・成績・出場・活躍の記述なし。特定試合の実際の場面を再現していない。",
+        "qa_observations": "初稿の濃いひげとボール下端の見切れを1回の修正で改善。最終画像では顔・髪・両手・ボールが見え、文字・注記が全て判読可能。"
+      }
+    ],
+    "prompt": {
+      "initial_generation": "Use case: ads-marketing\nAsset type: 日本語バスケットボール記事のサムネイル。横長16:9、1600×900px以上を目安、PNG、1枚だけ。\n新規の完成画像を制作する。黒 #151A18 × ライム #CCF43B が基本。人物と文字の白〜灰色のみを補助色として使う。ピンクやオレンジなど他の有彩色は使わない。\nスタイル: 承認済み B-culver-black-lime-v3 の見た目に合わせる。漆黒の背景、極太の日本語ゴシック見出し、ライムの荒いインクと大胆な斜めブラシストローク、白黒の手描きスポーツ選手。少ない要素で、一覧の小さいサムネイルでも一読できる。写真風・3Dは不可。\n\n記事の内容: 固定原稿のタイトルは「12/16 試合結果（公式記録の確定待ち）」。複数の試合が載っており、全試合の公式記録の確定待ち。最終スコアも勝者も記載しない。選手ランキング・今季平均EFFの数字も描かない。\n\nレイアウト:\n左上に小さなライムの札。黒い字で「試合結果」。\n左の約55〜58%を見出し領域にして、最大の文字は2行にまとめる:\n1行目「12/16」ライム、極太の大きな数字。\n2行目「試合結果」白、極太の大きな文字。\nその下に、十分読める中サイズのライム文字で「公式記録の確定待ち」。この留保は必ず完全に表示し、メイン見出しとの間隔を確保する。\n下端より約50px上の左側に、はっきり読める白い小さな注記「イラスト（AI生成）　イメージ」。\n外周は最低60pxの安全余白。文字は全部見切れず、人物とも重ねない。数字・文字は上記の5テキスト要素だけ。他の文字や名前、チーム名、スコア、背番号、飾り数字を入れない。\n\n主役: 実在の選手「マーク・スミス / Mark Smith」を1人だけ、右側に大きく描く。本文登場の10選手からランダムに選んだイメージイラストであり、当日の出場・成績・実際のプレーを示すものではない。名前は画像に入れない。\n本人容姿参照: 秋田ノーザンハピネッツ公式プロフィールの写真を確認済み。\n参照ページ https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410\n写真 https://bleague.bl.kuroco-img.app/v=2026121612/files/user/roster/693/2026-27/51000410_01.jpg\n顔の特徴: 短く密な黒い巻き毛で丸みのある低めのトップ、サイドも短い。額がしっかり見える。太く真っ直ぐな眉、ややアーモンド形の目、長めの楕円形の顔、すっとした鼻筋とやや広い鼻先、ほどよく厚い唇、口の上と顎にごく薄いひげ。ふさふさのひげは無い。首と肩は厚く、腕は筋肉質だが過度に巨大化しない。上記本人の特徴を維持し、架空の選手や別人にしない。顔は目・鼻・口が分かる大きさで、正面に近い3/4向き。\n\nポーズ: 右側で腰を低くし、前へ大きく踏み込みながらドリブルで抜け出す直前。頭・顔・両腕・ボールが全て画面内で明瞭。足は下部へ流れる力強い対角線。胸と顔が見えるアングル。片手は低いボールの上に自然に添え、もう片方の腕は横に曲げてバランスを取る。自然な五本指、腕は2本、手は2つ。球は人物の小道具として1つだけ。球もライム・黒・白のインク表現に統一。\n服: 無地のバスケユニフォーム、白黒とライムの縁取りだけ。実在チームのユニフォームや写真を貼り込まない。チーム・リーグ・スポンサー・メーカーのロゴ、エンブレム、名前、背番号は全て無し。\n背景: 右側の人物を囲むライムの斜めブラシとわずかなインクの飛沫。左側は静かな黒で読みやすくする。対戦相手、観客、会場、得点板は描かない。試合の決定的場面の再現に見せない。\n\n必須表示の全文:\n試合結果\n12/16\n試合結果\n公式記録の確定待ち\nイラスト（AI生成）　イメージ\n\n日本語の漢字・括弧・スラッシュを正確に描く。特に「公式記録の確定待ち」を省略・誤記しない。完成画像を1枚だけ。",
+      "single_correction": "Edit the first attached image, which is the thumbnail candidate. The second image is the official photographic appearance reference for the real player Mark Smith only, not an image to paste into the output. Create one corrected finished 16:9 PNG, at least 1600 pixels wide. This is the single permitted correction.\n\nPreserve the first image's black #151A18 and lime #CCF43B poster style, hand-drawn ink rendering, left-side hierarchy, dynamic low dribble pose, logo-free and number-free clothing, and exact Japanese wording. No additional colors or photographic finish.\n\nRequired corrections:\n1. Match Mark Smith's face to the second reference photo much more faithfully. The current drawn chin beard and thick moustache are too prominent. His actual face has only very faint fine stubble above the lip and on the chin. Remove the solid black goatee and dark moustache; use tiny sparse hatching to suggest near-clean-shaven fine stubble. Keep his longer oval face, gently tapering jaw, straight thick brows, almond eyes, nose shape and full lips, as seen in the official portrait. His hair is shorter and closer to his head than the candidate; render short, tightly curled black hair with a lower rounded top, short sides, visible forehead. Keep his robust athletic build and recognizable likeness. Do not create a generic or different player.\n2. Reduce and reposition the entire illustrated player with his ball slightly within the right side so his complete hair and entire basketball are visible with a 40–50px clear margin from top and bottom. The basketball must be a fully closed circle inside the canvas, without cropping. Both hands remain entirely visible, with five anatomically coherent fingers each, and the player has exactly two arms. Lower legs can naturally exit the bottom; do not crop his hands, face, hair or ball.\n3. Preserve all the existing text exactly and fully inside the image, with sufficient space between text, player and ball. The top-left category badge may be slightly smaller to give more surrounding space.\n\nExact text present in the image, no other text:\nSmall top-left badge: 「試合結果」\nMain headline line 1: 「12/16」\nMain headline line 2: 「試合結果」\nMedium qualifier: 「公式記録の確定待ち」\nBottom small annotation: 「イラスト（AI生成）　イメージ」\n\nThe title/date/qualifier are based solely on the provided fixed article. It covers multiple games whose official records are not finalized. Do not add scores, winners, team names, statistics, rankings, player name or jersey number. Mark Smith was selected randomly from players named in the article; this picture is an illustrative imagined playing pose, not evidence of his participation, performance or an actual moment in any specific game. Official photo is appearance reference only; do not paste it, use its jersey color, or reproduce its logos. The figure must remain unmistakably hand-drawn in black, white/gray and lime."
+    },
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初回生成1回、修正1回。外部API・CLI・新規課金なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T10:27:07.027981+00:00",
+  "publication_approved": false
+}

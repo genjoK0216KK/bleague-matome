@@ -1,0 +1,101 @@
+{
+  "id": "4cc624920069027634ff",
+  "article_path": "article-daily-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "a0300896b4e3c0c4f0294984b19de1a8dee571fc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7c988b10311179582cc2d4f02fbe7b110151d244854bb9151a029e64baab32ff",
+  "last_observed_blob_sha": "a0300896b4e3c0c4f0294984b19de1a8dee571fc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cc624920069027634ff/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cc624920069027634ff/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T10:18:13.521546+00:00",
+  "creation_event_id": "e7d97c8178118f2832c5",
+  "event_blob_sha": "a0300896b4e3c0c4f0294984b19de1a8dee571fc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4cc624920069027634ff/thumbnail.png",
+  "image_sha256": "48d9ab97ea88d813a31966e5a10df6c6a906858f1745c9de11fee8408662c979",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a0300896b4e3c0c4f0294984b19de1a8dee571fc",
+    "text_lines": [
+      "試合前予想",
+      "千葉J",
+      "VS 名古屋D",
+      "12月16日",
+      "イラスト（AI生成）・イメージ",
+      "選手の出場を示すものではありません"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cc624920069027634ff/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261216.html",
+        "usage": "固定HTML本文のみを記事内容の根拠に使用。試合前予測、千葉ジェッツ対名古屋D、12月16日。blob SHAをPythonで照合し指定値と一致。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cc624920069027634ff/source.txt",
+        "usage": "固定本文の対戦カード・日付・試合前の留保・ニカ選手のインジュアリーリスト登録を確認。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒#151A18・ライム#CCF43B・白、手描きインク、太い日本語見出し。参照画像の選手や数値は転用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://chibajets.jp/team/players/detail/id=26992?PlayerID=9345",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121612/files/user/roster/704/2026-27/9345_01.jpg",
+        "usage": "千葉ジェッツ公式プロフィールの写真をダウンロードしてview_imageで実見。本人の容姿だけを参照し、公式写真・ロゴは成果画像に使用しない。記事の数字や主題の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ウィリアムス ニカ",
+        "selection": "ランダム",
+        "candidate_pool": [
+          "ウィリアムス ニカ"
+        ],
+        "selection_reason": "記事の主題はチーム同士の試合前予想で個人を主役に絞れないため、指定順序に従って本文に名前がある選手を優先。候補は1名のみで、Python secrets.choiceにより選定。",
+        "reference_source": "千葉ジェッツ公式 選手プロフィール",
+        "reference_url": "https://chibajets.jp/team/players/detail/id=26992?PlayerID=9345",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026121612/files/user/roster/704/2026-27/9345_01.jpg",
+        "observed_features": "剃髪の頭、縦長の輪郭、しっかりした眉と目、広めの鼻、厚めの唇、口ひげから顎につながる整えられた黒いひげ、筋肉質で広い肩。",
+        "depiction": "胸元にボールを抱えて体をひねる汎用的なプレー姿のインクイラスト。選手名・背番号・個人成績は表示しない。",
+        "source_qualifier": "固定原稿では12月15日のインジュアリーリスト登録を記載。出場を意味しないイメージとして、画像に『選手の出場を示すものではありません』を併記。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, preferably 1920×1080 pixels (at least 1000 px wide), as a PNG. All artwork and Japanese lettering must be generated together. This is a brand-new illustration, not a photo collage.\n\nArticle scope: a PRE-GAME PREVIEW of 千葉ジェッツ versus 名古屋ダイヤモンドドルフィンズ on December 16. The only large editorial facts are the matchup and date. There is no final result, winner or score to show.\n\nArt direction: follow the approved black-and-lime hand-painted ink-poster style previously viewed: dark #151A18 background, electric lime #CCF43B brush strokes, off-white readable lettering and monochrome ink portrait. Limit palette to black, lime and off-white, including the basketball. Crisp, very bold Japanese Gothic headlines with restrained distressed brush edges. Few elements, strong negative space, clear at tiny article-card size. Make this a distinct dynamic post-pivot composition, not the overhead shooting pose in the approved example. Do not copy that example's player, names, scores, date or statistics.\n\nLayout: left 60% is typography, right 40% is a strong waist-up basketball action illustration. A small lime rectangular category tag at upper left. Large text is EXACTLY three lines, aligned left, with enough interline spacing and no overlap:\n「千葉J」\n「vs 名古屋D」\n「12月16日」\nThe matchup and date must dominate. Use enormous off-white for team names and lime for the date. The small category tag says exactly 「試合前予想」. Keep all essential content inside safe margins, 5% from canvas edges.\n\nPerson: depict the REAL player Nyika Williams / ウィリアムス ニカ, using the official Chiba Jets portrait just viewed for facial identity only: fully shaved bald head, dark complexion translated to bold monochrome ink, long oval skull, strong cheekbones, medium-broad nose, focused deep-set eyes with strong brows, full lips, neatly shaped full black beard along the jaw with connected mustache, slightly pointed squared beard at chin, very tall muscular broad-shouldered build. Preserve these defining features in a clearly hand-drawn ink illustration; NOT photographic or photorealistic. He turns his torso in a generic basketball post-pivot move, cradling ONE basketball firmly beside his chest with natural hands, looking toward the open court. Use a plain black and off-white basketball singlet with simple lime edge accents. NO jersey numbers, player name, team wordmark, sponsor text, badges, league logos or identifiable marks. No other people.\n\nThis player was randomly selected from the article's named players; he is NOT being presented as the article's individual star. The source says he is on the injury list. Therefore the drawing is only a generic basketball concept illustration, not a real scene from this game and not a claim of availability, appearance, performance, scoring or return from injury. Do not add a real arena, scoreboard, opponent, victory gestures or any claim about the player.\n\nFooter, readable small off-white Japanese, on two lines:\n「イラスト（AI生成）・イメージ」\n「選手の出場を示すものではありません」\n\nRender ONLY the exact permitted text above. No extra titles, names, stats, scores, dates or brand logos. Text must be correctly spelled, ungarbled and uncut. Natural anatomy and correct finger count. Keep the face, ball and both hands clear of text and safely inside the frame. Single polished final thumbnail, not a grid or mockup.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "generated_file": "/Users/genjo/.codex/generated_images/01a27e5c-199c-7ff3-b65d-cd82d153a2c9/exec-9b71fb69-37af-495e-b633-e4884f472bf3.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cc624920069027634ff/generated.png",
+      "sha256": "48d9ab97ea88d813a31966e5a10df6c6a906858f1745c9de11fee8408662c979"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "inspection": "生成ツールが表示した実画像と保存された生成画像を実見して確認。",
+      "text_and_numbers": "『試合前予想』『千葉J』『VS 名古屋D』『12月16日』と2行の注記を実画像で読取。原稿にない成績・勝者・最終スコア・選手名はなし。",
+      "source_qualifiers": "試合前記事を結果として扱っていない。実際の場面や選手の出場を断定せず、イメージと出場を示さない注記が読める。",
+      "likeness_or_no_named_person": "公式写真と照合し、剃髪、眉・目鼻、縦長の輪郭、口ひげと顎ひげ、広い肩が保たれた手描き人物であることを確認。",
+      "layout": "大見出し3行と左上の種類札、黒・ライム・白の配色。見出し・顔・ボール・手が判読可能で切れていない。手指に明らかな増殖や融合なし。1672×941px、比率1.7768で約16:9。",
+      "ai_label": "画像左下の『イラスト（AI生成）・イメージ』を実見。写真風ではなく、ロゴやスポンサー文字もない。"
+    }
+  },
+  "prepared_at": "2026-12-16T10:20:53.022016+00:00",
+  "publication_approved": false
+}
