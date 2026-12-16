@@ -1,0 +1,76 @@
+{
+  "id": "904ab77a44099ff8d80d",
+  "article_path": "article-stats-20261012.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261012.html",
+  "source_commit": "",
+  "source_blob_sha": "eae98e3caeeffcb464a076c929b78edb2c24781f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1797c8073317cbdb18433c63ebb166a0e0e1241849d2c25c35766e098f31b92b",
+  "last_observed_blob_sha": "eae98e3caeeffcb464a076c929b78edb2c24781f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/904ab77a44099ff8d80d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/904ab77a44099ff8d80d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T16:20:12.285187+00:00",
+  "creation_event_id": "63c6f267a8910d491975",
+  "event_blob_sha": "41e3757ee3267058ca8d7bd6e8dac5684ae57856",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/904ab77a44099ff8d80d/thumbnail.png",
+  "image_sha256": "b4248a86f503fa69f44fc4b3793c5f277d8544be891bc627b92d9bbab72b31c0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "eae98e3caeeffcb464a076c929b78edb2c24781f",
+    "text_lines": [
+      "10月12日",
+      "貢献度ランキング",
+      "マイク・コッツァー",
+      "横浜BC",
+      "EFF 43",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/904ab77a44099ff8d80d/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261012.html",
+        "use": "本文の根拠。見出し・リード・ランキング首位行で10月12日、マイク・コッツァー、横浜BC、EFF 43を確認。記事URLの現行本文は参照していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/904ab77a44099ff8d80d/source.txt",
+        "use": "固定HTMLとの本文照合。選手ランキングの一覧記事であり、種類の札は付けず主題を表示。国籍別ランキング未掲載の留保に反する記載、試合スコア、勝者の表現は画像に入れていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで確認。黒×ライム、太い日本語、インク・ブラシの画風のみ参照。参照画像の名前・数値・日付は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マイク・コッツァー",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出しとリードで貢献度1位として最大に扱われている選手。ランダム選択ではない。",
+        "reference_source": "横浜ビー・コルセアーズ公式選手プロフィール",
+        "reference_url": "https://b-corsairs.com/team/players/detail/id=18728?PlayerID=51000394",
+        "reference_image_url": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/21_KOTSAR.jpg",
+        "reference_image_inspected": true,
+        "appearance_checked": "短いサイドパートの髪、長めの輪郭と広い顎、直線的な鼻、細めの目、薄い口元、軽い無精ひげ、広い肩。公式画像をview_imageで目視し生成イラストと比較。",
+        "use_restriction": "容姿の確認専用。外部資料の成績は使用せず、公式写真・ユニフォームのロゴ・スポンサー文字・背番号は完成画像に使用していない。",
+        "scene": "ボールを両手で確保したプレー姿のイメージ。実際の特定の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly one finished Japanese basketball article thumbnail as an opaque PNG, landscape 16:9, ideally 1536×864 or larger. This is a new image, not a copy of either reference.\n\nReference roles: The black/lime Culver thumbnail already shown in the conversation is ONLY an approved STYLE reference: #151A18 black, #CCF43B lime, off-white Japanese heavy typography, bold hand-drawn ink and dry brush texture, few elements. Do not reuse its player, words, date, statistics, score or orange ball color. The official Yokohama B-Corsairs portrait of Maik Kotsar already shown is ONLY an APPEARANCE reference: it must not appear as a photograph or pasted asset.\n\nSubject: one real player, マイク・コッツァー (Maik Kotsar), the subject of the supplied article headline and lead. Make a recognizable hand-drawn ink illustration based on the official portrait: short straight brown hair swept to the side with a defined side part, long rectangular face, pronounced broad jaw and chin, straight nose, narrow eyes beneath straight brows, thin lips, very light beard stubble rather than a full beard, strong neck and broad shoulders. Render face and body in off-white and black ink with a restrained lime edge accent. No photorealism. Plain black basketball jersey with light edging and plain shorts, no visible writing, number, logo, sponsor or badge.\n\nAction and composition: on the right 40–43% of the canvas, show Kotsar in a dynamic three-quarter view, torso twisting while securing a basketball with BOTH hands at the upper chest after a rebound. A strong athletic bent-knee stance, image framed around upper thighs. Keep the face large and unobscured. The ball is a monochrome black/off-white prop held by the player. Anatomically correct two arms and two hands with coherent gripping fingers. No second player. Broad diagonal lime brush stroke behind him suggests movement. This is a conceptual illustration based on statistics, never a depiction of an actual photographed play. Do not add an arena scoreboard, team marks, trophies, a hoop or a dramatic specific game-winning shot.\n\nText design: editorial text on the left 55–58% of the canvas, safely inset by at least 4% from all edges. Use extremely bold, clean, readable Japanese typography with restrained ink texture. Large display copy has EXACTLY THREE lines:\n1. \"貢献度ランキング\"\n2. \"マイク・コッツァー\"\n3. \"EFF 43\"\nThe theme line must be prominent. The player name must remain on one line. Make 43 the largest lime brush numerals and put EFF immediately alongside it so the meaning cannot be mistaken for points. Do not write 得点. Keep the typography clear of the player's hands and face.\n\nSupporting text, smaller:\ntop left: \"10月12日\"\nbeneath the player name or beside the date in small lettering: \"横浜BC\"\nbottom left, clearly readable: \"イラスト（AI生成）\"\nnext to that footer label: \"成績をもとにしたイメージ\"\nThese are the ONLY words/numerals allowed in the image. No extra titles or labels.\n\nArticle classification: this is a daily player-statistics ranking/list article, not a single-game result or an individual analytical profile. Therefore no category badge (do NOT write 試合結果, 試合前予想, 選手分析, or 日程・順位). No game score, winner wording, other numerical performance values, rank number, uniform number or date/year beyond the specified text.\n\nFactual inputs come only from the supplied frozen source: 10月12日, マイク・コッツァー, 横浜BC, EFF 43. Profile is for likeness only. Palette must remain charcoal black #151A18, lime #CCF43B and neutral off-white/gray, no additional hue. Sharp editorial impact at small article-card sizes, generous spacing, beautiful vigorous ink drawing, clean readable footer.",
+    "generator": "内蔵 image_gen__imagegen（1回生成、修正0回）。API・CLI・外部画像生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T16:32:48.977820+00:00",
+  "publication_approved": false
+}

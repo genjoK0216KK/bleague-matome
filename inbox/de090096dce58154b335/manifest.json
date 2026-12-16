@@ -1,0 +1,103 @@
+{
+  "id": "de090096dce58154b335",
+  "article_path": "article-games-20261013.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261013.html",
+  "source_commit": "",
+  "source_blob_sha": "1144ce953734c2ad2684fccd5eebd366a699691c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9bf3296aab8b64ba1add1037e6ea87f290f2f7cfcf223f329bdfde509829e0b1",
+  "last_observed_blob_sha": "1144ce953734c2ad2684fccd5eebd366a699691c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de090096dce58154b335/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de090096dce58154b335/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T16:20:11.432389+00:00",
+  "creation_event_id": "459032e315f6a42f1fcc",
+  "event_blob_sha": "f590936b323fb59103bf0fa91c8653104c271398",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/de090096dce58154b335/thumbnail.png",
+  "image_sha256": "75c0e53b1142dbc47fafaa3167a7cfe13b949e9bee5003c6712eac5f79078a17",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1144ce953734c2ad2684fccd5eebd366a699691c",
+    "text_lines": [
+      "試合結果",
+      "10/13　対 立川",
+      "東京U 勝利",
+      "80–71",
+      "イラスト（AI生成）　イメージ"
+    ],
+    "sources": [
+      {
+        "kind": "article_fixed_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261013.html",
+        "facts": "試合日2026.10.13。唯一の試合daily-score：東京U 80 – 71 立川、終了。別の試合・未確定結果は掲載されていない。"
+      },
+      {
+        "kind": "article_fixed_text",
+        "path": "source.txt",
+        "use": "固定HTMLと本文・最終スコア・勝者を照合。本文根拠はこの2ファイルのみ。個人のEFFや出場を画像に表示しない。"
+      },
+      {
+        "kind": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物の選定・記事種別表示は依頼文の最新指示を優先。"
+      },
+      {
+        "kind": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "view_imageで実見。黒×ライム、インク・ブラシ、太い文字、少ない要素。作例の選手名・数値は持ち越さない。A-faison-ivory-v3.pngは指定ディレクトリに存在せず未使用。"
+      },
+      {
+        "kind": "visual_qa",
+        "artifact": "generated.png",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "sha256": "75c0e53b1142dbc47fafaa3167a7cfe13b949e9bee5003c6712eac5f79078a17",
+        "checks": "生成画像を表示して実見。東京U 勝利、80–71、10/13 対 立川、試合結果の札を照合。イラスト（AI生成）とイメージの注記あり。個人成績・選手名・番号・ロゴなし。公式肖像の巻き毛、太い眉、目鼻、ひげなしの特徴を確認。両手でボールを持つ形に明らかな余剰指・余剰腕なし。文字・頭・手・ボールの見切れなし。実試合の特定場面や個人の活躍を断定していない。",
+        "source_blob_verified_after_generation": "1144ce953734c2ad2684fccd5eebd366a699691c"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "野口 侑真",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する12名を重複排除し、Python secrets.choiceで1名を抽選。",
+        "selection_pool": [
+          "田口 暖",
+          "ストックマンJr. ケドリック",
+          "長尾 光輝",
+          "川島 蓮",
+          "東 宏輝",
+          "德川 慎之介",
+          "タッカー・ヘイモンド",
+          "野口 侑真",
+          "ジョーダン・フェイゾン",
+          "マックス・ヒサタケ",
+          "ジョーダン・ブラウン",
+          "ハリー・フローリング"
+        ],
+        "reason": "個別の選手を主題にした分析ではなく、試合結果とポジション別TOP3を列挙する記事のため。",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=51000364",
+        "official_portrait": "https://www.bleague.jp/files/user/roster/2727/2026-27/51000364_03.png",
+        "reference_use": "公式プロフィールの画像URLを確認し、ダウンロードした公式肖像をview_imageで実見。外部資料は容姿だけに使用。写真自体を成果画像へ貼り付けない。",
+        "observed_appearance": "明るい茶のボリュームある巻き毛と暗い根元、額にかかるカール、短い側頭部。太い眉、切れ長の目、丸みのある幅広の輪郭、やや四角い顎、ひげなし。",
+        "depiction": "無地ユニフォームでボールを両手に持ったピボットのイメージ。選手名・背番号・個人成績・出場・活躍の文言は入れない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial article thumbnail as a PNG, landscape 16:9, 1792 x 1024 or ideally 1920 x 1080, minimum width 1000 px. This is a new illustration, not a photograph.\n\nArticle facts, and the ONLY facts to display: October 13 (10/13), a single completed game, Tokyo United abbreviated exactly 東京U beat Tachikawa abbreviated exactly 立川, final score 80–71. No individual player stats. No EFF numbers. The large headline states the game result, not an individual player's performance.\n\nVisual direction: approved black/lime hand-ink basketball poster style. Near-black #151A18 background, electric lime #CCF43B brush strokes, off-white typography and monochrome player drawing. Do not introduce other chromatic colors: the ball too is off-white/black with lime accents, not orange. Sparse, bold, very legible in a small article card. Energetic rough brush marks and hand-drawn ink hatching, not photorealism, not a 3D render. No gradients or extra panels.\n\nTypography and composition: Left 56 percent is clean typography with generous safe margins of at least 65 px. Top-left SMALL lime rectangular category badge with black text exactly 「試合結果」. Under it a smaller off-white line exactly 「10/13　対 立川」. Two huge headline rows only: first row 「東京U 勝利」 in heavy off-white Japanese type, second row 「80–71」 in even larger lime condensed bold numerals with an en dash. Score and winner are by far the most prominent text. Headline rows do not collide with the player. No other dates, numbers, names, brands or information.\nAt the lower-left add a crisp, plainly readable off-white annotation exactly 「イラスト（AI生成）　イメージ」, at least 26 px tall on a 1920-wide canvas. Leave space around it, keep it wholly inside the canvas. Render all Japanese text faithfully.\n\nSubject: Exactly one REAL basketball player, Yuma Noguchi (野口侑真), selected at random from the players named in the article. His NAME MUST NOT APPEAR anywhere in the image. Do not claim he won or excelled. This is an illustrative action pose, not a reconstruction of this match or any actual moment.\nLikeness studied from his official B.LEAGUE portrait at https://www.bleague.jp/roster_detail/?PlayerID=51000364 and portrait https://www.bleague.jp/files/user/roster/2727/2026-27/51000364_03.png. Reflect these specific visible facial traits: young Japanese male, broad oval face and softly squared jaw, clean shaven, thick dark eyebrows, almond-shaped eyes, straight medium-width nose, full natural lips; conspicuous voluminous light-brown wavy/curly hair with darker roots, a rounded loose-tousled top and curl fringe falling over the forehead, closely shorter sides. Render hair in monochrome ink, preserving shape and curled texture. Athletic solid shoulders and arms. Do not replace him with a generic fictional player or the Black player in the style example.\nRight 44 percent: waist-up to mid-thigh action portrait of this player, face visible in front three-quarter angle, torso leaning and rotating, both hands gripping one basketball low beside his hip in a dynamic gather/pivot pose. Both hands and the whole basketball clearly fit in frame. The head, hair, shoulders and hands have comfortable margins. Anatomically plausible hands, natural bent elbows, five fingers per hand when visible, no extra limbs or detached fingers. Plain sleeveless basketball uniform in off-white/black with thin lime trim, NO lettering, NO number, NO logos, NO sponsor marks. Energetic diagonal lime dry-brush backdrop behind his figure, distinct from the exact shooting pose of the approved style sample.\n\nMust not contain team/league logos, official photographs or copied photo pixels, watermarks, flags, personal name text, fictional players, individual statistics, other games' results, scoreboards, crowd, hoop, subtitles or extra copy. Strictly one finished thumbnail.",
+    "generator": "内蔵 image_gen.imagegen（新規生成1回、修正0回、API/CLI不使用）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T16:30:52.188231+00:00",
+  "publication_approved": false
+}

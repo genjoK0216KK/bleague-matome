@@ -1,0 +1,76 @@
+{
+  "id": "7f41be9ca91ca2e62177",
+  "article_path": "article-daily-20261013-5.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261013-5.html",
+  "source_commit": "",
+  "source_blob_sha": "0e29c99e0d1c7e9368d049ad5fff5a0245ae2e82",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "de904704ff0c59db4419e5cb12a83512c43e468e970a847203ccf5a6610c2533",
+  "last_observed_blob_sha": "0e29c99e0d1c7e9368d049ad5fff5a0245ae2e82",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7f41be9ca91ca2e62177/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7f41be9ca91ca2e62177/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T16:20:09.791986+00:00",
+  "creation_event_id": "a9e1572a9d0ea0b4433c",
+  "event_blob_sha": "84cde3c62a62a2e2e697a0208b85c012bf92d5c8",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7f41be9ca91ca2e62177/thumbnail.png",
+  "image_sha256": "2ff90fe45d9ffe93afc7f49b674b3b7b10d6fc55f7b80bad49f3fcaf0edeef3e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0e29c99e0d1c7e9368d049ad5fff5a0245ae2e82",
+    "text_lines": [
+      "選手分析",
+      "ウェンバンヤマ",
+      "6アシスト",
+      "プレシーズン・チーム最多",
+      "バスケットボールキング報道に基づく",
+      "イラスト（AI生成）　成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7f41be9ca91ca2e62177/source.html",
+        "role": "本文の唯一の根拠（固定HTML。主題・名前・6アシスト・プレシーズン・チーム最多・報道に基づく旨を確認）",
+        "article_url": "https://basuke-matome.jp/article-daily-20261013-5.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7f41be9ca91ca2e62177/source.txt",
+        "role": "本文の根拠（固定文章。固定HTMLと内容を照合）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みの黒×ライム、太い文字、インク・ブラシの作風参照のみ。選手・数値・日付は転用していない"
+      },
+      {
+        "url": "https://www.nba.com/player/1641705/victor-wembanyama/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641705.png",
+        "role": "NBA公式プロフィール写真を実見した容姿参照のみ。外部ページの成績は使用せず、写真・ロゴは画像に貼り付けていない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ビクター・ウェンバンヤマ",
+        "selection": "本文の主役",
+        "selection_reason": "見出し・リード・個人成績表・分析段落の中心選手。",
+        "reference_source": "NBA公式プロフィール／公式ヘッドショット",
+        "reference_url": "https://www.nba.com/player/1641705/victor-wembanyama/profile",
+        "reference_image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1641705.png",
+        "reference_viewed": true,
+        "observed_features": "短い黒い巻き毛、縦長の顔、太い眉、目鼻の配置、薄い口ひげと顎ひげ、長い首を参照。生成画の特徴と照合。",
+        "depiction": "パス動作に入るプレー姿の手描きイラスト。実際の試合の特定場面を再現したものではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1536 x 864 pixels or larger. It must be a fully designed PNG with text and illustration.\n\nStyle reference: the black-and-lime approved basketball thumbnail already shown in this conversation (B-culver-black-lime-v3). Match its bold Japanese type, ink brush texture, charcoal-black #151A18 background, electric lime #CCF43B, and off-white ink. Do not reuse any of its names, scores, dates, text or the depicted player. Use only black, lime, and neutral white/gray; no orange or extra accent colors.\n\nSubject: ONE real player, Victor Wembanyama, recognizable as himself. The NBA official profile headshot shown in this conversation is ONLY a visual identity reference, never a pasted photograph. Short tightly curled cropped dark hair, long narrow face, thick gently arched eyebrows, wide-set almond eyes, straight substantial nose, thin moustache and a small chin goatee, long neck, exceptionally tall slim athletic proportions and very long arms. Render his face as an expressive hand-drawn black-and-white ink illustration, not a photograph or generic invented athlete. Plain white basketball uniform with black piping, no numbers, no lettering, no brand, team or league logos.\nPose and framing: player on right 40% of canvas, visible from head to upper thighs, torso slightly turning, looking across court, both long arms naturally holding a basketball at chest/waist height as he steps into a pass. Ball in grayscale/lime as a prop in his hands. Both hands anatomically coherent with natural finger grip. Leave face, hands and ball fully inside frame. Strong directional brush energy behind him, uncluttered abstract background, no invented teammate or opponent. This is a conceptual illustration of playmaking, not a recreated specific game moment.\n\nArticle content source is ONLY the supplied fixed manuscript: Wembanyama recorded a team-high six assists in a preseason game. The article presents player analysis, not a score report. The single featured statistic must be 6 assists. Do not include any other numeral, date, score, win claim, season statistic or unsupported achievement.\n\nTypography and exact Japanese text:\n- Small upper-left rectangular lime category tag, black text: 「選手分析」\n- Left 60% area: main headline in exactly TWO large lines:\n  line 1 「ウェンバンヤマ」 in strong off-white heavy Japanese gothic type, large and legible on mobile.\n  line 2 「6アシスト」 with oversized brushed lime numeral 6 and bold off-white アシスト.\n- A medium-small supporting line near the statistic, much smaller than the two headline lines: 「プレシーズン・チーム最多」\n- Bottom attribution, small but fully readable: 「バスケットボールキング報道に基づく」\n- Bottom footer disclosure, small but fully readable: 「イラスト（AI生成）　成績をもとにしたイメージ」\nRender every Japanese string verbatim, including the parentheses in AI label. Do not add any other text. Keep all text within generous 5% outer margins. No overlap with player. All major typography stays in two large lines, with distinct supporting text and small footer. The qualifier プレシーズン must remain clear, so this is never mistaken for a regular season achievement. No photorealism, pasted official photographs, logos, sponsors, watermarks, real-game reconstruction or extraneous marks.",
+    "generator": "内蔵 image_gen.imagegen（1回生成、修正0回）。PNG 1672×941px。API・CLI生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T16:25:48.206929+00:00",
+  "publication_approved": false
+}

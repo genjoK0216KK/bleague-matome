@@ -1,0 +1,91 @@
+{
+  "id": "1be77e0c88bdf1661393",
+  "article_path": "article-daily-20261013.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261013.html",
+  "source_commit": "",
+  "source_blob_sha": "fb565aae8f8f47861f15fe86696137dc8fd1afa1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ece71e3bf72cd45091a383d46ac3e5f2f0dc3eee57bc6ee146a12ca44961e4cc",
+  "last_observed_blob_sha": "fb565aae8f8f47861f15fe86696137dc8fd1afa1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T16:20:10.618285+00:00",
+  "creation_event_id": "f71154f8b736622b43d0",
+  "event_blob_sha": "4bfbbf4502771727265554662b12fce8d75e41e9",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1be77e0c88bdf1661393/thumbnail.png",
+  "image_sha256": "7c0aaf030ff32fcc1a29cd11e6c38c77e51698570426bec6c53ae73bae0eb79c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "fb565aae8f8f47861f15fe86696137dc8fd1afa1",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.10.12",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261013.html",
+        "use": "本文の根拠。複数試合の結果記事。本文掲載日は2026.10.12。スコアと勝者名は画像へ記載しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/source.txt",
+        "use": "本文の根拠。新井楽人が個人選手として最も詳しく扱われている。原稿の延長部分の個人成績は未確認という留保に合わせ、33得点や延長での得点を画像へ記載しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://b-corsairs.com/news/team_20260129_0/",
+        "image_url": "https://b-corsairs.bl.kuroco-img.app/v=1769669871/files/user/_/common/news/team/2025-26/ph_Zm75a6gp01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/references/arai-official.jpg",
+        "use": "容姿確認のみ。写真を実際に表示して確認。記事の日付・成績・試合内容の根拠には使わず、写真自体も完成画像には使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "実画像を確認。黒×ライム、白い太字、インク・ブラシ表現のみ参照。選手・名前・数値・構図は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "新井楽人",
+        "selection": "本文の主役",
+        "selection_reason": "複数試合のまとめの中で、個人の成績・出場状況・コメントまで最も詳しく扱われる選手。ランダム選出ではない。",
+        "reference_source": "横浜ビー・コルセアーズ公式『B.LEAGUE DRAFT 2026』交渉権獲得選手について",
+        "url": "https://b-corsairs.com/news/team_20260129_0/",
+        "image_url": "https://b-corsairs.bl.kuroco-img.app/v=1769669871/files/user/_/common/news/team/2025-26/ph_Zm75a6gp01.jpg",
+        "observed_features": "黒髪のセンターパート、こめかみへ落ちる厚い前髪、切れ長の目、直線的な眉、卵形であごへ絞られる輪郭、ひげなし。",
+        "depiction": "1人のドリブル姿をインク画として描いたイメージ。実際の試合・特定プレーの再現ではない。ロゴ、スポンサー、背番号なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball news thumbnail as a new original hand-drawn illustration, landscape 16:9, ideally 1792 x 1024 or 1920 x 1080, at least 1000 pixels wide. This is a multiple-game results roundup dated 2026.10.12. It must remain readable as a small article-list thumbnail.\n\nSTYLE: Match the approved black-and-lime basketball editorial visual language that was inspected: near-black #151A18 background, electric lime #CCF43B brush streaks, warm-white bold Japanese typography, energetic dry-brush black ink and scratchy pen shading. Use only black, lime and white/gray; no orange basketball, no other accent colors. Draw the player as expressive ink illustration, never photorealistic. Minimal elements, strong contrast, refined professional composition.\n\nSUBJECT: Exactly one real player, Gakuto Arai / 新井楽人, the player discussed most extensively in the fixed manuscript. His appearance was verified against the official Yokohama B-Corsairs portrait at https://b-corsairs.com/news/team_20260129_0/ (portrait https://b-corsairs.bl.kuroco-img.app/v=1769669871/files/user/_/common/news/team/2025-26/ph_Zm75a6gp01.jpg). Likeness features from the inspected portrait: young adult Japanese man, thick straight dark hair with a clear middle part and rounded curtain bangs falling toward the temples, ears partly visible, straight dark eyebrows, almond-shaped dark eyes, oval face with defined but gently tapered jaw, straight medium nose, clean-shaven face, natural medium lips, athletic shoulders. Preserve this particular face and hairstyle; do not invent a different athlete. Use black/white ink rendering of skin and hair. Plain white basketball jersey with black brush shadows and a small lime trim, plain shorts: NO team name, NO number, NO logos, NO sponsor writing.\n\nCOMPOSITION: Left 57% is clean typography; right 43% is an energetic three-quarter view of Arai driving with the basketball, torso leaning diagonally forward, from head to mid-thigh. Face clearly visible, focus and determination. The right hand controls one lime/white basketball at hip level, the other arm balances naturally. Correct anatomy, two arms, natural fingers; no extra hands or fingers. Keep the head, face, both hands and ball fully inside the frame. The body can end at the lower edge at mid-thigh. One broad diagonal lime brush sweep behind him; subtle ink splatter only on the right. Abstract backdrop, no identifiable court or opponent. This is a conceptual basketball illustration, NOT a reconstruction of an actual play, decisive shot or overtime scene.\n\nTEXT: Render ONLY the following exact Japanese text, with crisp legible glyphs:\n1. A small rectangular lime category tag at top left with black text: \"試合結果\"\n2. Main headline on left, two large lines only:\n\"試合結果\"\n\"2026.10.12\"\nMake line 1 huge extra-bold warm-white Japanese sans serif. Line 2 very large bold lime numerals. Both dominate the left area, with generous spacing and safe margins.\n3. Bottom left, smaller but clearly readable warm-white annotation in one or two short lines:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\n\nNo other text. Do NOT include any player name, score, winner, team name, individual performance number, statistic, slogan, website address or watermark. Do not transfer names, dates or scores from the approved style reference. All written numbers must be ONLY the specified article date 2026.10.12. This article covers multiple games, so there must be no score and no winner text. Maintain at least 5% safe margins around text and face. The small top-left tag and very large two-line headline must establish the results category instantly.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1be77e0c88bdf1661393/generated.png",
+      "generated_source": "/Users/genjo/.codex/generated_images/01a27fac-9ccd-78a3-89ec-52aca4cb62b5/exec-69253b9b-41cd-4679-a1b8-f8734342196d.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "sha256": "7c0aaf030ff32fcc1a29cd11e6c38c77e51698570426bec6c53ae73bae0eb79c",
+      "generation_count": 1,
+      "correction_count": 0,
+      "inspection": "生成結果および保存PNGを表示して検品。大見出し2行と左上の種類札、正しい日付、注記の判読性を確認。顔の髪型・輪郭・目鼻・ひげなしを公式写真と照合。両手と指、ボール、文字の見切れ、ロゴ不使用を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T16:28:06.473238+00:00",
+  "publication_approved": false
+}
