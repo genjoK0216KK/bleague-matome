@@ -1,0 +1,139 @@
+{
+  "id": "06069123f5220e686c30",
+  "article_path": "article-results-one-next-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "2e9212b87b741a0199e61d41c5106a9514af8dda",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "85740fc44ecc753254a324361cec0571579780300b8cb3655febfbdb7efa1f73",
+  "last_observed_blob_sha": "2e9212b87b741a0199e61d41c5106a9514af8dda",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06069123f5220e686c30/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06069123f5220e686c30/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T12:30:16.437781+00:00",
+  "creation_event_id": "7dd036ef9281efe8a947",
+  "event_blob_sha": "23417bf2cddeff9367bb5af215437668ead3d78a",
+  "repinned_at": "2026-12-16T12:37:11.132330+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/06069123f5220e686c30/thumbnail.png",
+  "image_sha256": "e6cd2960146cc70acd178c48708d2681fa0d80a35a06a2df01d85387a0da756e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2e9212b87b741a0199e61d41c5106a9514af8dda",
+    "text_lines": [
+      "試合結果",
+      "12/16",
+      "試合結果",
+      "一部の公式記録は未確定",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06069123f5220e686c30/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261216.html",
+        "usage": "記事内容の根拠。2026年12月16日の複数試合。終了済みと公式記録未確定の試合が混在。選手名の記載なし。",
+        "blob_sha_verified": true
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06069123f5220e686c30/source.txt",
+        "usage": "記事内容と表示文言の照合。大見出しは12/16・試合結果。複数試合のためスコア・勝ったチーム名は載せない。",
+        "source_qualifiers": "2026-12-16 21:33 JST時点の公式記録。資料取得は21:33〜21:34 JST。当日EFF・最高の手札は全試合の公式記録確定待ち。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認した承認済み黒×ライムのインク・ブラシ表現のみ。参照の選手名・日付・成績は転用していない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。人物の選出と記事種別の見せ方には依頼本文の最新指定を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キーファー・ラベナ",
+        "name_en": "Kiefer Ravena",
+        "team": "琉球ゴールデンキングス",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿には選手名がなく、単独の主役を絞れないため、本文登場チームから現役選手を選出。",
+        "selection_method": "Python random.Random('06069123f5220e686c30')で本文登場順24チームからchoiceし琉球を選出。同じ乱数生成器を継続して、公式選手一覧の表示順14選手からchoiceしキーファー・ラベナを選出。",
+        "team_candidates": [
+          "仙台",
+          "北海道",
+          "千葉J",
+          "名古屋D",
+          "東京SR",
+          "佐賀",
+          "横浜BC",
+          "広島",
+          "三遠",
+          "秋田",
+          "滋賀",
+          "茨城",
+          "大阪",
+          "富山",
+          "神戸",
+          "島根",
+          "長崎",
+          "A千葉",
+          "京都",
+          "群馬",
+          "三河",
+          "A東京",
+          "琉球",
+          "宇都宮"
+        ],
+        "player_candidates": [
+          "小針幸也",
+          "大浦颯太",
+          "佐土原遼",
+          "キーファー・ラベナ",
+          "松脇圭志",
+          "デイビッド・ヌワバ",
+          "脇真大",
+          "ケビン・ジョーンズ",
+          "山内盛久",
+          "グラント・ジェレット",
+          "小野寺祥太",
+          "ジャック・クーリー",
+          "佐取龍之介",
+          "川真田紘也"
+        ],
+        "roster_url": "https://goldenkings.jp/team/players/",
+        "profile_url": "https://goldenkings.jp/team/players/detail/id=26064?PlayerID=5100000062",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121621/files/user/roster/701/2026-27/5100000062_01.jpg",
+        "reference_role": "公式資料は現役所属と容姿確認のみに使用。記事内容・成績の根拠には不使用。公式写真そのものは完成画像に使用していない。",
+        "appearance_review": "公式プロフィール画像をダウンロードしview_imageで実見。短い黒髪の横流し、短いサイド、太い眉、目鼻、耳、輪郭、薄い口ひげ・顎ひげを照合。生成画像は本人の特徴を寄せた非写実のインク画。",
+        "depiction": "ボールを両手で保持し、腰を低くして前へ踏み出す汎用的なプレーのイメージ。実際の試合場面の再現ではない。名前・背番号・チーム名・成績・出場・活躍の断定は画像に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, wide 16:9 landscape, ideally 1536x864 or larger, opaque PNG, for バスケまとめ.\nArticle content source: the supplied fixed manuscript only. It is the December 16 roundup of multiple games, some completed and some official records not finalized. It is NOT a single-match result. Do NOT print any score, winning team, player name, jersey number, player statistics, EFF value, or claim of participation.\nVisual direction: approved black-and-lime Japanese sports editorial style already viewed: deep near-black #151A18 background, vivid lime #CCF43B brush strokes, ivory-white Japanese typography and monochrome hand-drawn ink athlete. Restrict palette to black, lime and neutral white/gray, including ball and skin. No orange, blue, red or gold. Bold brush and dry-ink textures, very few elements, confident readable typography. This is a fresh design, not a copy of the sample composition or its facts.\nComposition: left 56% reserved for clean type. Right 44% a large dynamic ink illustration of the REAL basketball player Kiefer Ravena (キーファー・ラベナ), selected randomly from the current Ryukyu roster. He is in a low forward-driving pose, knees flexed, torso angled slightly toward viewer, carrying a single basketball securely in two hands near his right hip, looking ahead. Three-quarter body, face large enough for likeness, forearms and all fingers clearly separated with natural anatomy. No other people. Keep head, hands, ball and lettering fully inside safe margins. Add a sweeping diagonal lime brush behind the figure, leaving lettering clear.\nLikeness reference: official Ryukyu Golden Kings profile portrait https://goldenkings.jp/team/players/detail/id=26064?PlayerID=5100000062 and its official image https://bleague.bl.kuroco-img.app/v=2026121621/files/user/roster/701/2026-27/5100000062_01.jpg, visually inspected. Preserve Kiefer Ravena's short black side-swept hair with tapered temples, broad straight eyebrows, almond-shaped dark eyes, defined cheekbones, oval-to-square jaw, straight broad nose, light thin mustache and sparse chin stubble, prominent ears, compact athletic build. Do not give him curly hair or a full beard. Draw likeness as hand-drawn ink, not a photograph, not a pasted photo. Plain light sleeveless basketball jersey over a dark short-sleeved compression shirt, no markings.\nExact text only, no additional text:\n1) Top-left small lime rectangular category badge with dark lettering: 「試合結果」\n2) Main headline line 1, extremely large lime numerals: 「12/16」\n3) Main headline line 2, extremely large ivory bold Japanese: 「試合結果」\n4) Below headline, clearly readable medium-small ivory subtitle: 「一部の公式記録は未確定」\n5) Along lower-left, visible clean footer: 「イラスト（AI生成）」 and 「イメージ」\nThe two main headline lines must dominate at small article-card sizes. Exactly two large lines. Main text and footer at least 5% away from canvas edges. Use simple thick Gothic Japanese letters, not decorative illegible calligraphy. Do not change the exact Japanese characters.\nConstraints: the scene is a generic basketball illustration, NOT a recreation of this day's actual play. Never show team logos, league logos, sponsor lettering, brands, watermark, photo elements, stadium scoreboards, opponent, winning gesture or trophy. Do not copy any player name, date or stats from the style reference. No jersey numbers. No speech bubbles. The only date is 12/16. Keep both AI-generation disclosure and イメージ visible.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06069123f5220e686c30/generated.png",
+      "original_generated_path": "/Users/genjo/.codex/generated_images/01a27edb-8065-7db0-b5f9-2b7882e10c89/exec-b3c7fd88-1033-4002-a0c9-ca8e01b3971e.png",
+      "sha256": "e6cd2960146cc70acd178c48708d2681fa0d80a35a06a2df01d85387a0da756e",
+      "inspection": "生成画像を実見して検品。大見出しは2行。全表示文言・日付が意図通りで、一部未確定の留保あり。顔・両手・ボールは見切れなし。両手の形と指、容姿、ロゴ・スポンサー表記がないこと、AI表記・イメージ表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T12:40:16.696586+00:00",
+  "publication_approved": false
+}
