@@ -1,0 +1,109 @@
+{
+  "id": "f0d61d592940321118c2",
+  "article_path": "article-games-20261217.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261217.html",
+  "source_commit": "",
+  "source_blob_sha": "d0f9e40bc88dba6a325849bf9c54ec2ab4c648c2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2d01e717bbd286839788caa718868d85201f1183a632c3b14b739edade4cd4b0",
+  "last_observed_blob_sha": "d0f9e40bc88dba6a325849bf9c54ec2ab4c648c2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f0d61d592940321118c2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f0d61d592940321118c2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T21:18:21.136498+00:00",
+  "creation_event_id": "73d457aea02bcd2c8dd4",
+  "event_blob_sha": "d0f9e40bc88dba6a325849bf9c54ec2ab4c648c2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f0d61d592940321118c2/thumbnail.png",
+  "image_sha256": "c5a38bc03e1c90c4f188e0bf81d729d2d729419fec186127263f6ec9f1d3eb8c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d0f9e40bc88dba6a325849bf9c54ec2ab4c648c2",
+    "text_lines": [
+      "日程・順位",
+      "12/17",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "資料取得 2026.12.17 06:08 JST",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f0d61d592940321118c2/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261217.html",
+        "usage": "本文の根拠。12/17 試合なし、対象はB.PREMIER・B.ONE・B.NEXT、資料取得日時2026-12-17 06:08 JST。固定HTMLのGit blob形式SHA-1をローカル計算して一致確認。gitコマンドは不使用。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f0d61d592940321118c2/source.txt",
+        "usage": "固定文章を全文確認し、HTML本文と一致する主題・日付・対象リーグ・資料取得時刻を使用。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで確認した黒×ライム、太い文字、インクとブラシのスタイルのみ参照。選手名・成績・スコアは転用していない。"
+      },
+      {
+        "type": "style_reference_unavailable",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "usage": "指定先に存在せず未使用。確認できた黒×ライムの承認済み参照を採用。"
+      },
+      {
+        "type": "person_profile_only",
+        "url": "https://www.utsunomiyabrex.com/player_lp/makoto_hiejima_base/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121706/files/user/roster/703/2026-27/8589_01.jpg",
+        "usage": "比江島慎の容姿確認に限って参照。公式写真をサムネに貼り付けていない。記事の事実・数字の根拠にはしていない。"
+      },
+      {
+        "type": "active_player_verification_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=8589",
+        "usage": "公式プロフィールの2026-27宇都宮所属を確認。外部の成績は画像に使用していない。"
+      },
+      {
+        "type": "random_pool_verification_only",
+        "url": "https://www.bleague.jp/files/user/2026-27_contract.pdf",
+        "usage": "公式検索結果の契約一覧で抽選候補の現役選手を確認。記事内容の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "比江島 慎",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名もチーム名もないため、優先順位3のB.LEAGUE現役選手から選出。",
+        "selection_method": "公式資料で確認できた候補3名（富樫勇樹・比江島慎・渡邊雄太）を対象に、Python secrets.choiceで等確率に1名抽選。抽選結果は比江島慎。",
+        "reference_source": "宇都宮ブレックス公式プロフィールと掲載されているB.LEAGUE公式プロフィール写真",
+        "reference_url": "https://www.utsunomiyabrex.com/player_lp/makoto_hiejima_base/",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026121706/files/user/roster/703/2026-27/8589_01.jpg",
+        "official_image_visually_inspected": true,
+        "observed_features": "黒くややうねる短髪と額にかかる前髪、縦長の輪郭、切れ長の目、鼻筋、薄い口ひげと顎中央の短いひげ。",
+        "depiction": "比江島慎の特徴を反映したドライブ姿の手描きイラスト。特定の試合を再現しない。選手名・背番号・成績・出場・活躍を画像の文字で表示しない。ユニフォームは無地、ロゴなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese editorial basketball article thumbnail, 2048x1152 PNG, landscape 16:9, opaque.\nArticle facts from the fixed manuscript ONLY: date 2026.12.17, headline \"12/17 試合なし\", no games in B.PREMIER・B.ONE・B.NEXT, source retrieval 2026-12-17 06:08 JST.\nArt direction: approved black-lime sports editorial ink illustration. Deep almost-black #151A18 background, electric lime #CCF43B brush strokes, neutral off-white/gray ink for face and typography. No additional chromatic colors (no orange basketball). Coarse hand-painted brush marks and expressive black ink hatching, very bold clean Japanese gothic lettering, restrained graphic elements, crisp legibility even in a tiny article-list tile.\nComposition: left 57% is clear typography; right 43% features ONE real basketball player, MAKOTO HIEJIMA (比江島慎), making a dynamic low driving step while controlling a basketball. Three-quarter front angle with face clearly visible, head in upper-right, torso leaned forward, one hand controlling the ball at hip level, other arm naturally balancing; show head, both arms/hands, torso and upper legs, natural lower-body crop beyond the knees. Keep face, ball and hands fully in frame, no overlap with words. Dynamic broad lime brush arc behind him. No actual court, hoop, crowd, opponent, scoreboard or event evidence. This is a conceptual illustration, NOT a depiction of a real match.\nIdentity: accurately illustrate the real Makoto Hiejima, as observed in his official 2026-27 B.LEAGUE profile photograph: Japanese man with a lean athletic build, oval/long face, defined cheekbones, tapered jaw, rounded chin, thick dark slightly tousled wavy short hair with irregular fringe across the forehead and shorter sides, relatively straight thick eyebrows, narrow dark eyes, medium straight nose, thin closed lips, subtle mustache and distinct short dark goatee centered under lower lip/on chin, no thick full beard. Retain his recognizable hair, face shape and goatee; never substitute a fictional generic athlete. Entire person must be expressive hand-drawn ink illustration, NOT photorealistic, no pasted official photograph.\nClothing: completely plain sleeveless black and off-white basketball jersey and shorts with small lime piping, NO team colors, team name, sponsor, brand mark, logo, player name, jersey number or any lettering. Basketball a monochrome off-white/lime ink prop with black seams.\nExact visible text ONLY, carefully render every Japanese character:\n- Small upper-left lime badge with black lettering: \"日程・順位\"\n- Main headline, TWO huge lines, largest visual elements in the left block:\n\"12/17\"\n\"試合なし\"\nMake the date huge lime condensed numerals and \"試合なし\" huge off-white heavy Japanese lettering, strongly readable without line wrapping.\n- Small supporting line below headline: \"B.PREMIER・B.ONE・B.NEXT\"\n- Small source-time line, legible and unobtrusive: \"資料取得 2026.12.17 06:08 JST\"\n- Bottom-left caption in clear small off-white lettering: \"イラスト（AI生成）\"\n- Immediately beside or underneath that caption: \"イメージ\"\nAll text and badge have generous safe margins of at least 5% of the canvas. No other text, not even the player's name. No score, winner, achievements, appearances, player stats or invented numbers. Do not copy the name/statistics from any style reference. Do not add any official or unofficial logos. Keep the layout uncluttered and polished.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "generated_file": "/Users/genjo/.codex/generated_images/01a280b8-7287-79c0-b2bf-d0c98bd82d4e/exec-3f2ecd3e-29e2-4ff6-bcac-c498f11ff3ef.png",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f0d61d592940321118c2/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "c5a38bc03e1c90c4f188e0bf81d729d2d729419fec186127263f6ec9f1d3eb8c",
+      "visual_inspection": "内蔵画像生成の表示画像を実見。文字と数字、固定原稿の対象リーグと取得時刻、公式写真と比較した髪型・輪郭・顎ひげ、手の形、見切れ、文字と人物の配置、AI生成とイメージ表記を確認。頭部・顔・手・ボール・全テキストが識別可能。スコア・勝者・選手名・成績・ロゴ・公式写真の貼付なし。PNG全チャンクのCRCも確認。",
+      "boundaries": "外部APIでの画像生成、新しい課金、git操作、公開、外部送信、thumbnail_queue.py ready は行っていない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T21:21:13.292053+00:00",
+  "publication_approved": false
+}
