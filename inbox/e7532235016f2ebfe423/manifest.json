@@ -1,0 +1,89 @@
+{
+  "id": "e7532235016f2ebfe423",
+  "article_path": "article-games-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "aaf87bbcaefee5f42b6120fe4b99bf099f498575",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "16ab24297019737ced5167c0faf76e8cc9b6ef1c8caee9ac647d674465927d25",
+  "last_observed_blob_sha": "aaf87bbcaefee5f42b6120fe4b99bf099f498575",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7532235016f2ebfe423/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e7532235016f2ebfe423/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T12:30:15.743679+00:00",
+  "creation_event_id": "4b59cab57ef620051d15",
+  "event_blob_sha": "aaf87bbcaefee5f42b6120fe4b99bf099f498575",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e7532235016f2ebfe423/thumbnail.png",
+  "image_sha256": "6c948410ee1508752d924745795835fa1286969c49f4327f35f9609947b6cf0c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aaf87bbcaefee5f42b6120fe4b99bf099f498575",
+    "text_lines": [
+      "試合結果",
+      "12/16",
+      "試合結果",
+      "公式記録未確定あり",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261216.html",
+        "used_for": "本文・日付・記事分類・留保。固定HTMLのみを根拠とする。"
+      },
+      {
+        "type": "article_body",
+        "path": "source.txt",
+        "used_for": "固定文章の照合。複数試合、一部の公式記録未確定、EFFは全試合の公式記録確定待ち。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "used_for": "目視確認した黒×ライム・手描きインクの承認済みスタイル。文章や数値は転用しない。"
+      },
+      {
+        "type": "official_player_roster",
+        "url": "https://b-corsairs.com/team/players/",
+        "used_for": "本文の登場チーム横浜BCの現役選手をランダム選択するためのみ。"
+      },
+      {
+        "type": "official_player_appearance",
+        "url": "https://b-corsairs.com/team/players/detail/id=20114?PlayerID=51000591",
+        "image_url": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/6_ARAI.jpg",
+        "used_for": "容姿のみ。公式プロフィール写真をダウンロードしview_imageで目視確認。成績・番号は画像に使わない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "新井楽人",
+        "team": "横浜BC",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文中の24チームからsecrets.choiceで横浜BCを抽選。次に公式選手一覧の13名からsecrets.choiceで新井楽人を抽選。",
+        "source": "https://b-corsairs.com/team/players/detail/id=20114?PlayerID=51000591",
+        "reference_image": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/6_ARAI.jpg",
+        "appearance_observed": "中央分けで耳付近へ流れるボリュームある暗い髪、卵形の輪郭、太めでまっすぐの眉、切れ長の目、まっすぐの鼻、ひげなし。",
+        "depiction": "ドリブルする姿のイラスト。特定試合の再現ではない。選手名・成績・出場・活躍は文字にしない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1792x1024 or 1920x1080, minimum width 1000px. Use case: illustration-story / editorial thumbnail.\n\nUse the previously viewed approved black-and-lime thumbnail only as a STYLE reference: nearly black #151A18 background, electric lime #CCF43B dry-brush accents, warm off-white typography and monochrome ink illustration, bold Japanese headline, very few elements. Do not transfer its text, name, statistics, orange ball, pose, or player. The separate official portrait shown is APPEARANCE REFERENCE ONLY for the real basketball player Gakuto Arai (新井楽人), Yokohama B-Corsairs. Create an original hand-drawn illustration, never paste or reproduce the photo.\n\nSubject: exactly one recognizable illustrated Gakuto Arai. He has a youthful clean-shaven oval face, gently defined jaw, straight thick eyebrows, almond-shaped dark eyes, straight small nose, slight full lips, and prominent dark center-parted curtain hair with volume and soft waves hanging toward the ears. Hair and facial proportions should follow the official portrait seen in the conversation. Athletic lean strong build. Pose is an energetic low dribble/drive, torso leaning diagonally forward, face visible in a three-quarter near-frontal view, one hand naturally controlling a basketball, the free arm bent naturally for balance. The action is a generic imagined basketball movement, NOT a depiction of the December 16 game, no celebratory or scoring claim. Crop legs intentionally at the lower thighs, keeping head, face, both arms, hands and the ball fully inside the frame. Anatomically coherent hands with natural fingers. Plain unbranded black/off-white basketball jersey and shorts, lime piping only. NO shirt numbers, player name, team name, logos, sponsor lettering, badges, league marks, watermarks, other athletes or photographic textures. Basketball uses the same monochrome/off-white/lime palette, no orange or additional accent color.\n\nLayout: dark clean left 53% reserved for text; expressive player illustration on right 47%. A few broad lime ink-brush streaks diagonally behind the player add movement, but do not interfere with copy or face. Strong poster composition and energetic ink hatching. Warm off-white light areas on the figure, dark hair, simplified graphic shading. The image must unmistakably be a drawing, not a photo or photorealistic portrait.\n\nThe ONLY visible text must be these exact strings:\n1. Small lime rectangular category badge at top left: \"試合結果\" in black.\n2. Huge lime date as the first headline row on the left: \"12/16\"\n3. Huge off-white heavy Japanese headline as the second row on the left: \"試合結果\"\n4. A smaller clearly legible off-white qualifier beneath the headline: \"公式記録未確定あり\"\n5. At bottom left in readable off-white type: \"イラスト（AI生成）\"\n6. Beside that footer label: \"イメージ\"\nNo other text. Exactly two large headline rows. Category badge is small; headline text and date dominate and are readable as a tiny article-list thumbnail. All text remains within a generous 5% outer safe margin, no cut-off glyphs, no collision with the player. Footer also remains safely above the bottom edge.\n\nContent grounding: the fixed manuscript is a December 16 multi-game results roundup with some official records pending. Therefore show NO scores, NO winner, NO team names, NO player names, NO personal statistics, NO EFF numbers, NO ranking, NO assertion that Arai appeared or performed in a particular game. The qualifiers and illustration labels must remain visible. Deliver one polished complete PNG thumbnail.\n\nCORRECTION PROMPT (one correction):\nEdit this generated thumbnail only to repair the player framing. Keep every existing text string EXACTLY unchanged and keep its position, size, two-row headline, category badge, footer labels, black #151A18 / lime #CCF43B / off-white palette, painterly ink style, and the same real player Gakuto Arai's facial likeness and hair.\n\nThe current player's rightmost elbow touches and is clipped by the right edge, and the hair is too close to the top. Recompose the SAME player in the SAME low-dribble action at a slightly smaller scale, about 85-88% of current size, within the right portion. Make his entire head/hair, both elbows, both hands, and the entire basketball fully visible, with at least 60 pixels of breathing room from the top/right outer edges at this output size. Keep the hand controlling the ball anatomically clear with five natural digits; keep the free hand also anatomically correct. Preserve the original accurate youthful clean-shaven oval face, center-parted curtain hair, and natural features observed from Gakuto Arai's official portrait, avoiding exaggerated manga facial features. Maintain an intentional lower-thigh crop at the bottom; no detached floating figure. Keep good separation between the ball/hand and headline. Do not add any words, names, numbers, logos, sponsor graphics, colors, or new subjects. Original text must stay: badge 試合結果; big 12/16; big 試合結果; 公式記録未確定あり; イラスト（AI生成）; イメージ. This is the only permitted correction. Produce a polished 16:9 PNG with width at least 1000px.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 2,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a27ed4-fa4d-7182-b099-62b68e7f541d/exec-23d5a5b3-4b6f-465a-828c-8a27a2a60edd.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T12:33:58.265066+00:00",
+  "publication_approved": false
+}
