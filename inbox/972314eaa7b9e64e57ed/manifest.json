@@ -1,0 +1,82 @@
+{
+  "id": "972314eaa7b9e64e57ed",
+  "article_path": "article-daily-20261216.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261216.html",
+  "source_commit": "",
+  "source_blob_sha": "3061253b475f3b61acc9846254d8570f89d6141a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "917034560d66491263fa45226b2968d572a6e130601b4fd4c2016c20765556ea",
+  "last_observed_blob_sha": "3061253b475f3b61acc9846254d8570f89d6141a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/972314eaa7b9e64e57ed/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/972314eaa7b9e64e57ed/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-16T03:17:19.082527+00:00",
+  "creation_event_id": "50308d70ce217326a3fd",
+  "event_blob_sha": "3061253b475f3b61acc9846254d8570f89d6141a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/972314eaa7b9e64e57ed/thumbnail.png",
+  "image_sha256": "7b0cb21f572bcaa7e8b6959e719dcf3285b840d393e7e012a947d4453cdef4cf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "3061253b475f3b61acc9846254d8570f89d6141a",
+    "text_lines": [
+      "試合前予想",
+      "千葉ジェッツ",
+      "vs 名古屋D",
+      "12月16日",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/972314eaa7b9e64e57ed/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261216.html",
+        "use": "本文の根拠。試合前予測・独自分析。千葉ジェッツ対名古屋D、12月16日。勝者・最終スコアの記載はサムネに採用しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/972314eaa7b9e64e57ed/source.txt",
+        "use": "本文の根拠。原稿内でウィリアムス ニカ選手はインジュアリーリスト登録の文脈で登場。人物の出場・活躍をサムネで断定せず、氏名・個人成績を文字にしない。"
+      },
+      {
+        "type": "official_player_appearance_only",
+        "url": "https://chibajets.jp/team/players/detail/id=26992?PlayerID=9345",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121607/files/user/roster/704/2026-27/9345_01.jpg",
+        "use": "公式プロフィール写真を実見して容姿のみ参照。記事の事実・数値の根拠には使用しない。写真の貼り付け・写真風表現なし。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "use": "実見して黒#151A18×ライム#CCF43B、太字日本語、インク・ブラシの作風を参照。参照画像の選手名・成績は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ウィリアムス ニカ",
+        "romanized_name": "Nyika Williams",
+        "selection": "ランダム",
+        "selection_method": "チーム同士の試合前予想で個人主役を絞れないため、本人指定の優先順位1『本文に名前が出ている選手』から無作為に選択。候補が1人のため同選手が選ばれた。",
+        "candidate_pool": [
+          "ウィリアムス ニカ"
+        ],
+        "source": "千葉ジェッツ公式プロフィール",
+        "url": "https://chibajets.jp/team/players/detail/id=26992?PlayerID=9345",
+        "photo_url": "https://bleague.bl.kuroco-img.app/v=2026121607/files/user/roster/704/2026-27/9345_01.jpg",
+        "appearance_observed": "剃った頭、高く丸い額、幅のある鼻、厚めの唇、短い口ひげと顎・頬につながるひげ、太い首と大きな肩。公式写真と生成イラストを見比べて確認。",
+        "depiction": "無地・背番号なしのウェアでボールを両手に構え、体をひねる手描きのプレーイメージ。実際の試合場面の再現ではなく、当日の出場を示さない。名前・成績・出場・活躍の文言なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, wide landscape 16:9, target 1600×900 pixels or larger, opaque PNG. This is a pre-game prediction article, not a result.\nStyle: the approved Basuke Matome black-and-lime sports editorial look: near-black #151A18 background, vivid lime #CCF43B brush strokes, ivory/white lettering and monochrome ink illustration. Expressive hand-drawn ink, charcoal hatching, broad dry-brush energy, crisp big Japanese type. Strict black, lime, ivory and gray palette; no orange/red/blue accent. Few large elements and generous text breathing room.\nLayout: upper-left small lime rectangular category tag. Left 57% holds THREE large headline lines. The matchup and date are the strongest visual information, readable as a tiny article-list thumbnail. Right 43% contains one powerful real player illustration from waist/upper thighs up, in a dynamic pivot with shoulders turning left and a basketball firmly held by both hands near his right hip. Face in clear 3/4 view, looking left, whole head visible. Put a diagonal lime brush behind him without touching text. No hoop, arena, opposing players or scoreboards. Anatomically coherent two arms, natural hands and ball contact. All text and face inside 5% safe margins; no clipped letters, hands or ball.\nSubject: real professional basketball player Nyika Williams (ウィリアムス ニカ), using his official Chiba Jets roster portrait as identity guidance. He has a completely bald/shaved dome with high rounded forehead, dark skin represented in monochrome ink, broad and strongly built neck and shoulders, oval-to-rectangular face, broad nose, full lips, dark close-set almond eyes, dark straight brows and a compact full black beard connected to a short moustache, closely trimmed along the jaw and chin, no long pointed beard. Convey these specific facial traits faithfully. His official reference was inspected at https://chibajets.jp/team/players/detail/id=26992?PlayerID=9345 and its portrait https://bleague.bl.kuroco-img.app/v=2026121607/files/user/roster/704/2026-27/9345_01.jpg . Draw a NEW expressive hand-inked illustration, never a photographic cutout, never photorealistic. Generic unbranded black/ivory basketball jersey, no jersey number, no team name or logo, no sponsors.\nThis player was randomly selected from the article's named-player pool. The article mentions his injury-list registration; the drawing is a generic imagined basketball pose, NOT a depiction of this scheduled game, a claim of availability, a forecast of his performance, or a reconstruction of a real play. Do not print his name, stats, appearance claims, or injury details. Do not print a score or winner. The source article is about Chiba Jets vs Nagoya D on December 16. Print ONLY the following exact text:\nSmall top-left category tag: 「試合前予想」\nLarge headline line 1, white: 「千葉ジェッツ」\nLarge headline line 2, white with a smaller but clear 'vs': 「vs 名古屋D」\nLarge headline line 3, vivid lime and at least as tall as the team-name letters: 「12月16日」\nBottom-left clearly legible caption, white: 「イラスト（AI生成）」\nBeside that caption, clearly legible white: 「イメージ」\nDo not render the Japanese corner quotes. No additional words, numbers, logos, watermark or photo textures. Do not carry over any text, player or statistics from a style example. Keep the category visibly small and the three headline lines massive, balanced and unambiguous.\n\nSINGLE REVISION PROMPT\nEdit this finished thumbnail with ONE targeted layout correction: reduce the entire player-and-ball illustration by approximately 12% around its center and move it slightly inward so the full bald head, all fingers of both hands, and the entire basketball have at least 50 pixels of empty background to the outer top/right edges. Keep the player clearly in the right-hand portion and never overlap the headline. Keep the waist naturally cropped at the lower edge. Preserve his identity as Nyika Williams with bald head, broad face, compact full beard, and preserve the existing ink illustration style, pivot-with-ball pose, body proportions and black/ivory/lime palette. Keep the SAME wide 16:9 canvas dimensions; do not crop the canvas. Preserve ALL existing lettering EXACTLY, its positions and hierarchy: upper-left small tag 「試合前予想」; three large lines 「千葉ジェッツ」「vs 名古屋D」「12月16日」; footer 「イラスト（AI生成）」「イメージ」. No new words or numbers. Keep the jersey completely unbranded and without numbers. Keep the image explicitly an illustration rather than a photo or real game scene. The only intended change is comfortable outer-edge clearance around the player, hands, and ball.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回＋修正1回（人物を縮小し右端・上端の余白を確保）。最終画像を実見検品。API・CLI生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-16T03:20:32.912502+00:00",
+  "publication_approved": false
+}
