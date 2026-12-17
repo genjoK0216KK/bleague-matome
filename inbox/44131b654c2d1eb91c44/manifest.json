@@ -1,0 +1,109 @@
+{
+  "id": "44131b654c2d1eb91c44",
+  "article_path": "article-daily-20261217.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261217.html",
+  "source_commit": "",
+  "source_blob_sha": "68879a822fa97a01f17dc268d321bcc26e3f889c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "347224c312383cddebb49a3622433f2542679aabda52042f692af4bee2bb47c3",
+  "last_observed_blob_sha": "68879a822fa97a01f17dc268d321bcc26e3f889c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T03:17:52.601847+00:00",
+  "creation_event_id": "1916562328f6458f2aec",
+  "event_blob_sha": "68879a822fa97a01f17dc268d321bcc26e3f889c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/44131b654c2d1eb91c44/thumbnail.png",
+  "image_sha256": "f2120eceb5d667cf6c935fac6d44677eff3aec543ca4fb0de99fa9ddd0945fc6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "68879a822fa97a01f17dc268d321bcc26e3f889c",
+    "text_lines": [
+      "試合結果",
+      "名古屋D",
+      "101-78",
+      "千葉Jに快勝",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261217.html",
+        "usage": "本文の根拠。12月16日の単一試合で、名古屋Dが千葉Jに101対78で勝ったことを見出し・リード・事実の項・得点表で確認。HTMLのblob SHAをローカルで再計算し指定値と一致。ライブ記事・関連記事は本文根拠に使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/source.txt",
+        "usage": "固定HTMLと照合。個人の主役を一人に絞らず、チームの試合結果記事として分類。独自予測や分析を確定事実として画像に持ち込まず、選手の個人成績や出場情報は画像に記載しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "usage": "view_imageで実見。黒×ライム、太い見出し、手描きインク・ブラシ表現を参照。参照画像の選手名・成績・日付は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マット・コステロ",
+        "selection": "ランダム",
+        "selection_method": "source.txt本文に登場する全8名からPython random.SystemRandom().choiceで1名を選出。",
+        "candidate_pool": [
+          "齋藤拓実",
+          "アーロン・ヘンリー",
+          "スコット・エサトン",
+          "加藤嵩都",
+          "ブランドン・ランドルフ",
+          "マット・コステロ",
+          "金近廉",
+          "ウィリアムス ニカ"
+        ],
+        "source": "千葉ジェッツ公式選手プロフィール",
+        "url": "https://chibajets.jp/team/players/detail/id=26996?PlayerID=51000642",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121711/files/user/roster/704/2026-27/51000642_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/reference/matt-costello-official.jpg",
+        "reference_viewed": true,
+        "appearance": "短く刈った茶色の髪、やや後退したこめかみ、縦長で四角みのある輪郭、広い額、長い鼻、濃い口ひげと顎全体のひげ、大柄な体格を公式写真で確認し、モノクロの手描き表現へ反映。",
+        "depiction": "右奥で守るプレー姿。架空の対戦イメージであり実際の特定場面の再現ではない。",
+        "name_or_individual_stats_in_image": false
+      },
+      {
+        "name": "齋藤拓実",
+        "selection": "ランダム",
+        "selection_method": "対戦記事の両チームを1名ずつ描く構図にするため、本文に登場する名古屋Dの4名からPython random.SystemRandom().choiceで1名を選出。",
+        "candidate_pool": [
+          "齋藤拓実",
+          "アーロン・ヘンリー",
+          "スコット・エサトン",
+          "加藤嵩都"
+        ],
+        "source": "名古屋ダイヤモンドドルフィンズ公式選手プロフィール",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=14611?PlayerID=14301",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121711/files/user/roster/729/2026-27/14301_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44131b654c2d1eb91c44/reference/takumi-saito-official.jpg",
+        "reference_viewed": true,
+        "appearance": "黒い直毛の丸い前髪、細めの卵形の輪郭、すっきりした顎、切れ長の目、細い鼻筋、小柄で細身の体格を公式写真で確認し、手描き表現へ反映。",
+        "depiction": "右手前でボールを扱うプレー姿。架空の対戦イメージであり実際の特定場面の再現ではない。",
+        "name_or_individual_stats_in_image": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball news thumbnail, a new original raster illustration, wide 16:9, preferably 1792×1024 or 1920×1080 and at least 1000 px wide.\nBrand art direction: the approved black-and-lime rough ink sports thumbnail shown earlier. Background near-black #151A18, single accent lime #CCF43B, ivory-white typography and grayscale drawn people. ONLY black, lime, off-white and gray; no orange ball, no red, no additional accent colors. Thick energetic Japanese Gothic typography, expressive hand-ink lines, brush texture, sparse diagonal lime brush streaks. Clearly an illustration, never photo-real.\nARTICLE FACTS for the wording only: a SINGLE concluded game, Nagoya Diamond Dolphins defeated Chiba Jets 101-78 on December 16. Article publication December 17. Do not add any individual player performance, names, jersey numbers, standings, dates or other statistics.\nText exact, with hierarchy and position:\n- small lime rectangular category badge at the TOP LEFT: 「試合結果」\n- left-side dominant headline line 1, very large bold off-white: 「名古屋D」\n- left-side dominant headline line 2, the biggest lime numerals, unmistakable ASCII hyphen: 「101-78」\n- beneath these, smaller off-white secondary opponent line: 「千葉Jに快勝」\n- lower-left safe margin, clearly readable off-white disclosure: 「イラスト（AI生成）」\n- immediately to its right or on its own small line: 「イメージ」\nThese are the ONLY visible strings. Do not render quotation marks. Only TWO giant headline lines. Keep all text fully inside the canvas with generous padding; no collisions with people. Score is a team match score, NOT individual points.\n\nIllustration: exactly TWO REAL basketball players in a dynamic one-on-one imaginary basketball play occupying the right half, with their faces clear and recognizable as drawings. Both were chosen randomly among named players in the fixed article. This is not a reconstruction of the actual game's specific moment. No celebratory winner pose, no arena signage or scoreboard.\nForeground nearer center-right: Takumi Saito (齋藤拓実), the shorter slim Japanese point guard. Match his official profile inspected earlier: youthful narrow oval face, clear smooth jaw without facial hair, straight dark black rounded medium-short fringe/bowl hairstyle covering the forehead just above and at the eyebrows, gently tapered sides, dark almond eyes, slender straight nose, slim lips, smaller ears. Concentrated expression. He wears a completely PLAIN ivory sleeveless basketball jersey and shorts, narrow black trim, NO letters, numbers, logos, sponsors or emblems. Leaning low and moving diagonally, controlling a gray-and-ivory basketball near his waist with natural hand contact and bent knees, body in an active drive.\nBehind and to the right: Matt Costello (マット・コステロ), clearly taller and broader muscular build. Match his inspected official profile: short cropped brown hair with slightly receded temples, long somewhat rectangular face, broad high forehead, straight long nose, light eyes, trimmed thick full beard and mustache forming a squared rounded jaw. Render hair/beard with black/gray ink. He wears a completely PLAIN dark sleeveless jersey and shorts with ivory edge trim, NO text, numbers, logos or emblems. In a balanced bent-knee defensive stance, looking toward the ballhandler, one arm naturally extended sideways to defend and the other bent. Do not depict a foul or an actual recorded play.\nBoth faces three-quarter view, visible enough to recognize the individual facial and hair features; maintain natural proportions and coherent arms, elbows and hands. Hands should have anatomically correct digits without merging into the ball or each other. Figures may crop at lower thighs at the right lower edge, but do not crop faces or hands. Keep facial details hand-drawn, not photographs.\nComposition: strong negative space behind the left text (approximately 49% canvas width); dynamic two-person encounter in the right half. Sparse lime strokes behind players enhance motion. Make the score and winner readable even in a small article grid. Leave bottom 8% clear for readable disclosure. No invented people, no spectators, no team/league logos, no official photo cutouts, no player names, no individual achievements, no watermark.",
+    "generator": "image_gen.imagegen（内蔵画像生成のみ）。新規生成1回、修正0回。PNG 1672×941。画像SHA256: f2120eceb5d667cf6c935fac6d44677eff3aec543ca4fb0de99fa9ddd0945fc6",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T03:20:42.232393+00:00",
+  "publication_approved": false
+}
