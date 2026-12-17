@@ -12,6 +12,10 @@ except ImportError:
     import daily_lineups
     import game_day_rankings
     import fantasy_hand
+try:
+    from .club_color import club_attr
+except ImportError:
+    from club_color import club_attr
 
 
 def filename(date):
@@ -88,7 +92,7 @@ def score_card(g, final, state):
         win=0 if scores[0]>scores[1] else 1
     body='<a class="score-card" id="game-'+articles.esc(g['game_id'])+'" href="'+articles.esc(g['source'])+'"><small class="sc-state">'+state+'</small>'
     for i,team in enumerate((g['home'],g['away'])):
-        body+=('<span class="sc-row'+(' is-win' if win==i else '')+'"><span class="sc-team">'+articles.esc(team)+'</span>'
+        body+=('<span class="sc-row'+(' is-win' if win==i else '')+'"><span class="sc-team"'+club_attr(team)+'>'+articles.esc(team)+'</span>'
                +('<span class="sc-badge">勝利</span>' if win==i else '')
                +'<b class="sc-pts">'+(str(scores[i]) if known else '—')+'</b></span>')
     return body+'</a>'

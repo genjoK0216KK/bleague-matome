@@ -23,6 +23,10 @@ except ImportError:
     import page_assets
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     from scripts import browse_ui, schedule_calendar, home_sections, thumb_auto, thumb_requests
+try:
+    from .club_color import club_attr
+except ImportError:
+    from scripts.club_color import club_attr
 
 JST = timezone(timedelta(hours=9))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -529,8 +533,9 @@ def render_standings_card(standings):
         for row in group["rows"][:5]:
             out.append(
                 '<div class="row"><span class="r">{rank}</span>'
-                '<span class="nm">{team}</span>'
+                '<span class="nm"{club}>{team}</span>'
                 '<span class="mv">{w}勝{l}敗</span></div>'.format(
+                    club=club_attr(row.get("team")),
                     rank=esc(row.get("rank", "-")),
                     team=esc(row.get("team")),
                     w=esc(row.get("w", "-")),
@@ -570,7 +575,7 @@ def render_standings_table(standings):
         out.append("</tr></thead><tbody>")
         for row in group["rows"]:
             out.append("<tr>")
-            out += [f'<td>{esc(row.get(k, "-"))}</td>' for k in keys]
+            out += [f'<td{club_attr(row.get(k)) if k == "team" else ""}>{esc(row.get(k, "-"))}</td>' for k in keys]
             out.append("</tr>")
         out.append("</tbody></table></div>")
 

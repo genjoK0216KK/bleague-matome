@@ -7,6 +7,10 @@ try:
     from . import preview_data, official_data, next_preview, result_status
 except ImportError:
     import preview_data, official_data, next_preview, result_status
+try:
+    from .club_color import club_attr
+except ImportError:
+    from club_color import club_attr
 
 
 def summaries(root, now=None):
@@ -45,7 +49,8 @@ def match_row(game, date, now=None, fetch_failed=False):
 def team_cell(name, won):
     # 勝ったチームには「勝利」の札を付ける（色と下線だけだとリンクと見分けにくいため。チャッピー画面検品 12/15）
     text = escape(name or '未確認')
-    return ('<span class="is-win">'+text+' <b class="win-mark">勝利</b></span>') if won else '<span>'+text+'</span>'
+    club = club_attr(name)  # チーム色の短い線（12/17 color.css）
+    return ('<span class="is-win"'+club+'>'+text+' <b class="win-mark">勝利</b></span>') if won else '<span'+club+'>'+text+'</span>'
 
 
 def fetch_note(row):

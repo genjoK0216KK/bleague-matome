@@ -9,6 +9,10 @@ except ImportError:
     import preview_data as data
     import match_articles as articles
     import stats
+try:
+    from .club_color import club_attr
+except ImportError:
+    from club_color import club_attr
 
 URL = official.BASE + '/news/injury.html'
 STALE_HOURS = 12
@@ -75,13 +79,13 @@ def render(state, now, *, failed=False, offline=False):
         same = lambda r: r['team'] == row['team'] and r['name'] == row['name']
         history = any(same(r) and not r['active'] for r in records)
         badge = 'IL登録中（取得時点・抹消履歴あり）' if history else 'IL登録中（取得時点）'
-        body += '<section class="il-card" data-name="' + esc(row['name']) + '" data-team="' + esc(row['team']) + '"><span class="il-badge">' + badge + '</span><h3>' + esc(row['name']) + '</h3><p>' + esc(row['team']) + ' ／ ' + esc(row['league']) + '</p>'
+        body += '<section class="il-card" data-name="' + esc(row['name']) + '" data-team="' + esc(row['team']) + '"' + club_attr(row['team']) + '><span class="il-badge">' + badge + '</span><h3>' + esc(row['name']) + '</h3><p>' + esc(row['team']) + ' ／ ' + esc(row['league']) + '</p>'
         body += '<dl><dt>リスト登録日</dt><dd>' + esc(row['registered_date']) + '</dd><dt>公示日</dt><dd>' + esc(row['announced_date']) + '</dd><dt>抹消日</dt><dd>公示なし</dd><dt>再登録不可期日（復帰予定日ではありません）</dt><dd>' + esc(row['unavailable_until']) + '</dd></dl></section>'
     body += '</div><details><summary>IL・抹消情報の見方</summary><p>IL登録は当日の欠場発表とは別の公示です。IL抹消は実戦復帰・次戦出場の確定ではありません。再登録不可期日を過ぎても、抹消公示がない選手は登録中です。傷病の詳細・診断の推定は掲載しません。</p></details><h2 id="il-removed">抹消・再登録の確認</h2><p>公式掲載順の抹消履歴から5件。日付に年の表記がないため、当年・今季の復帰とは断定しません。IL抹消後の選手登録日・実戦復帰はこの公示だけでは確認できません。</p><div class="il-grid">'
     for row in removed:
         registered_again = any(r['active'] and r['name'] == row['name'] and r['team'] == row['team'] for r in records)
         status = '抹消履歴あり／現在は再びIL登録中' if registered_again else 'IL抹消／選手再登録・出場は未確認'
-        body += '<section class="il-card"><span class="il-badge il-return">' + status + '</span><h3>' + esc(row['name']) + '</h3><p>' + esc(row['team']) + '</p><dl><dt>IL抹消日</dt><dd>' + esc(row['removed_date']) + '</dd><dt>元のリスト登録日</dt><dd>' + esc(row['registered_date']) + '</dd></dl></section>'
+        body += '<section class="il-card"' + club_attr(row['team']) + '><span class="il-badge il-return">' + status + '</span><h3>' + esc(row['name']) + '</h3><p>' + esc(row['team']) + '</p><dl><dt>IL抹消日</dt><dd>' + esc(row['removed_date']) + '</dd><dt>元のリスト登録日</dt><dd>' + esc(row['registered_date']) + '</dd></dl></section>'
     if not removed:
         body += '<p>表示できる抹消履歴はありません。復帰者なしとは断定しません。</p>'
     body += '</div><p class="source">出典：' + articles.link(URL, 'B.LEAGUE公式インジュアリーリスト') + '。クラブ・リーグ・月日は公示時点の原表記です。</p>'

@@ -152,12 +152,14 @@ def ensure_default_og(text):
 
 
 # 12/15 木村さん「A 試合の夜」（チャッピー設計）：ほかの CSS より後に読む全体の見た目
-THEME_CSS = '<link rel="stylesheet" href="night.css?v=20261215-3">'
-_THEME_RE = re.compile(r'[ \t]*<link\b[^>]*href="night\.css[^"]*"[^>]*>\n?')
+# 12/17 木村さん「色を足して」（チャッピー設計）：color.css を night.css の後に読む
+THEME_CSS = ('<link rel="stylesheet" href="night.css?v=20261215-3">\n'
+             '<link rel="stylesheet" href="color.css?v=20261217-1">')
+_THEME_RE = re.compile(r'[ \t]*<link\b[^>]*href="(?:night|color)\.css[^"]*"[^>]*>\n?')
 
 
 def ensure_theme_css(text):
-    """night.css を head の最後（ほかの CSS より後ろ）に1つだけ置く。何度呼んでも同じ結果になる。"""
+    """night.css と color.css を head の最後（ほかの CSS より後ろ）に1つずつ置く。何度呼んでも同じ結果になる。"""
     end = head_end(text)
     if end < 0:
         return text

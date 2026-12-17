@@ -1,0 +1,403 @@
+/* ==========================================================
+   バスケまとめ
+   A「試合の夜」配色追加 2026-12-17
+   night.css の後に読み込む
+   ========================================================== */
+
+/* 01. 追加色 */
+
+:root {
+  --court-orange: #ff9955;
+  --court-blue: #70d8ff;
+  --court-violet: #d3acff;
+  --court-navy: #163850;
+}
+
+
+/* 02. トップ・今日の試合 */
+
+.wrap .home-today-c .today-date {
+  color: var(--court-blue);
+}
+
+.wrap .home-today-c .games-line {
+  box-sizing: border-box;
+  background: var(--court-navy);
+  color: #fff;
+  border: 0;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  gap: 0 12px;
+}
+
+.wrap .home-today-c .games-line p {
+  color: #fff;
+}
+
+.wrap .home-today-c .games-line .games-link {
+  color: #fff;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.wrap .home-today-c .games-line
+  .games-link:first-of-type {
+  color: var(--lime);
+}
+
+.wrap .home-today-c .games-line
+  .games-link[href*="next-games"] {
+  color: var(--court-blue);
+}
+
+.wrap .home-today-c .games-line
+  .games-link[href*="cat-kekka"] {
+  color: var(--court-orange);
+}
+
+.wrap .home-today-c .games-line
+  .games-link[href*="injury"] {
+  color: var(--court-violet);
+}
+
+
+/* 03. 最新記事 */
+
+.wrap .home-today-c .lead-article {
+  position: relative;
+  background: var(--night-panel);
+}
+
+.wrap .home-today-c .lead-article::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--court-orange);
+  border-radius: 4px 0 0 4px;
+  pointer-events: none;
+}
+
+.wrap .home-today-c .lead-article .lead-label {
+  color: var(--court-orange);
+  font-weight: 700;
+}
+
+.wrap .home-own .sec-h {
+  border-bottom-color: var(--court-orange);
+}
+
+.wrap .home-own .recent-list .recent-date {
+  color: var(--court-blue);
+}
+
+.wrap .home-updates .sec-h {
+  border-bottom-color: var(--court-blue);
+}
+
+
+/* 04. 記事一覧のカテゴリ */
+
+.wrap .feed .compact-item .tag,
+.wrap .feed .item.ext .tag {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-weight: 700;
+}
+
+.wrap .feed .compact-item .tag.kekka,
+.wrap .feed .item.ext .tag.kekka,
+.wrap .feed .compact-item .tag.sokuho,
+.wrap .feed .item.ext .tag.sokuho,
+.wrap .stats-article .pmeta .tag.kekka,
+.wrap .match-article .pmeta .tag.kekka,
+.wrap .stats-article .pmeta .tag.sokuho {
+  color: var(--court-orange);
+}
+
+.wrap .feed .compact-item .tag.data,
+.wrap .feed .item.ext .tag.data,
+.wrap .stats-article .pmeta .tag.data,
+.wrap .match-article .pmeta .tag.data {
+  color: var(--court-blue);
+}
+
+.wrap .feed .compact-item .tag.iseki,
+.wrap .feed .item.ext .tag.iseki,
+.wrap .stats-article .pmeta .tag.iseki {
+  color: var(--court-violet);
+}
+
+
+/* 05. 試合結果 */
+
+.wrap .date-panel .league-heading {
+  color: var(--court-blue);
+}
+
+.wrap .feed-heading {
+  border-top-color: var(--court-orange);
+}
+
+.wrap .stats-article .daily-results > h2 {
+  border-left-color: var(--court-orange);
+}
+
+
+/* 06. 次の試合 */
+
+.wrap .stats-article .preview-heading {
+  background: var(--court-navy);
+  color: #fff;
+  border-top-color: var(--court-blue);
+}
+
+.wrap .stats-article .preview-heading h1 {
+  color: #fff;
+}
+
+.wrap .stats-article .preview-heading .phase-label,
+.wrap .stats-article .preview-heading .fixture-date strong {
+  color: var(--court-blue);
+}
+
+.wrap .stats-article .preview-heading .note {
+  background: var(--night);
+  color: #fff;
+}
+
+.wrap .stats-article .next-fixtures > h2 {
+  border-left-color: var(--court-blue);
+}
+
+.wrap .stats-article .next-fixtures > h3,
+.wrap .stats-article .preview-selection > h2 {
+  color: var(--court-blue);
+}
+
+
+/* 07. ILカード */
+
+.wrap .il-card {
+  position: relative;
+}
+
+.wrap .il-card .il-badge {
+  background: transparent;
+  color: var(--court-violet);
+  border-color: var(--court-violet);
+}
+
+.wrap .il-card .il-badge.il-return {
+  background: var(--night);
+  color: var(--court-blue);
+  border-color: var(--court-blue);
+}
+
+
+/* 08. 順位表 */
+
+.wrap .stand .mv.up {
+  color: var(--lime);
+}
+
+.wrap .stand .mv.dn {
+  color: var(--court-orange);
+}
+
+.wrap .home-standings-sp .gname,
+.wrap .side .card .gname,
+.wrap .gname {
+  color: var(--court-blue);
+}
+
+
+/* 09. 黒地の表 */
+
+.wrap .stats-article table thead th,
+.wrap .match-article table thead th,
+.wrap .home-ranking table thead th,
+.wrap .daily-lineups table thead th,
+.wrap .game-eff table thead th,
+.wrap table.stdtbl thead th,
+.wrap .stats-article .eff-table thead th:first-child,
+.wrap .stats-article .eff-table thead th:nth-child(2),
+.wrap .stats-article .leaders-table thead th:first-child {
+  color: var(--court-blue);
+}
+
+
+/* 10. チームカラー
+   data-club には team_colors.json の short を使う。
+   既存の data-team は変更しない。
+*/
+
+[data-club="北海道"] { --club-color: #8fc31f; }
+[data-club="仙台"]   { --club-color: #e9e611; }
+[data-club="秋田"]   { --club-color: #e40073; }
+[data-club="茨城"]   { --club-color: #5b7eb9; }
+[data-club="宇都宮"] { --club-color: #657994; }
+[data-club="群馬"]   { --club-color: #ffd700; }
+
+[data-club="A千葉"]  { --club-color: #747982; }
+[data-club="千葉J"]  { --club-color: #f0001e; }
+[data-club="A東京"]  { --club-color: #ec5960; }
+[data-club="東京SR"] { --club-color: #7e6fa3; }
+[data-club="川崎"]   { --club-color: #b6597e; }
+[data-club="横浜BC"] { --club-color: #737590; }
+
+[data-club="富山"]   { --club-color: #e65959; }
+[data-club="信州"]   { --club-color: #7b7b7d; }
+[data-club="三遠"]   { --club-color: #eb0a1e; }
+[data-club="三河"]   { --club-color: #6a88bd; }
+[data-club="名古屋D"] { --club-color: #ef5965; }
+[data-club="滋賀"]   { --club-color: #5994c9; }
+
+[data-club="京都"]   { --club-color: #0088a2; }
+[data-club="大阪"]   { --club-color: #ef596b; }
+[data-club="神戸"]   { --club-color: #73887d; }
+[data-club="島根"]   { --club-color: #5980c5; }
+[data-club="広島"]   { --club-color: #e94709; }
+[data-club="佐賀"]   { --club-color: #00a9ce; }
+[data-club="長崎"]   { --club-color: #6b778e; }
+[data-club="琉球"]   { --club-color: #dbc073; }
+
+
+/* 11. スコア行のチームカラー
+   既存の3列グリッドと得点の位置を維持する。
+*/
+
+.wrap .match-row > span[data-club],
+.wrap .daily-score > span[data-club] {
+  position: relative;
+}
+
+.wrap .match-row > span[data-club]::after,
+.wrap .daily-score > span[data-club]::after {
+  content: "";
+  position: absolute;
+  bottom: -5px;
+  width: 20px;
+  height: 3px;
+  background: var(--club-color, transparent);
+  pointer-events: none;
+}
+
+.wrap .match-row > span[data-club]:first-child::after,
+.wrap .daily-score > span[data-club]:first-child::after {
+  right: 0;
+}
+
+.wrap .match-row > span[data-club]:nth-child(3)::after,
+.wrap .daily-score > span[data-club]:nth-child(3)::after {
+  left: 0;
+}
+
+
+/* 12. 試合記事内のスコアカード */
+
+.wrap .score-card .sc-team[data-club] {
+  position: relative;
+}
+
+.wrap .score-card .sc-team[data-club]::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 20px;
+  height: 3px;
+  background: var(--club-color, transparent);
+  pointer-events: none;
+}
+
+
+/* 13. トップ・サイドバーの順位表 */
+
+.wrap .stand .nm[data-club] {
+  position: relative;
+  padding-left: 10px;
+  min-width: 0;
+}
+
+.wrap .stand .nm[data-club]::before {
+  content: "";
+  position: absolute;
+  top: 0.25em;
+  left: 0;
+  width: 4px;
+  height: 16px;
+  background: var(--club-color, transparent);
+  pointer-events: none;
+}
+
+
+/* 14. 全順位表 */
+
+.wrap table.stdtbl tbody td[data-club] {
+  position: relative;
+  padding-left: 16px;
+}
+
+.wrap table.stdtbl tbody td[data-club]::before {
+  content: "";
+  position: absolute;
+  top: calc(50% - 8px);
+  left: 5px;
+  width: 4px;
+  height: 16px;
+  background: var(--club-color, transparent);
+  pointer-events: none;
+}
+
+
+/* 15. ILカードのチームカラー */
+
+.wrap .il-card[data-club]::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: var(--club-color, transparent);
+  border-radius: 4px 0 0 4px;
+  pointer-events: none;
+}
+
+
+/* 16. スマホ */
+
+@media (max-width: 600px) {
+  .wrap .home-today-c .games-line {
+    padding: 12px;
+    gap: 0 8px;
+  }
+
+  .wrap .home-today-c .games-line p {
+    flex: 1 0 100%;
+  }
+
+  .wrap .home-today-c .games-line .games-link {
+    max-width: 100%;
+    min-height: 48px;
+    overflow-wrap: anywhere;
+  }
+}
+
+
+/* 17. ハイコントラストモード
+   装飾用の線だけを消す。
+*/
+
+@media (forced-colors: active) {
+  .wrap .lead-article::before,
+  .wrap .match-row > span[data-club]::after,
+  .wrap .daily-score > span[data-club]::after,
+  .wrap .score-card .sc-team[data-club]::after,
+  .wrap .stand .nm[data-club]::before,
+  .wrap table.stdtbl tbody td[data-club]::before,
+  .wrap .il-card[data-club]::before {
+    display: none;
+  }
+}
