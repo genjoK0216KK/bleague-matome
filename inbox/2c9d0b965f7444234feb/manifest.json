@@ -1,0 +1,88 @@
+{
+  "id": "2c9d0b965f7444234feb",
+  "article_path": "article-daily-20260925.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260925.html",
+  "source_commit": "",
+  "source_blob_sha": "866b3efaa38e287ad9d8c0961f43f48da2010e67",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "3f7e38a5a105497acce947a2612a1bd7cb3de727a0b1dbc9e281c32018ebae37",
+  "last_observed_blob_sha": "866b3efaa38e287ad9d8c0961f43f48da2010e67",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c9d0b965f7444234feb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c9d0b965f7444234feb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T15:44:42.467636+00:00",
+  "creation_event_id": "b8ad707ea9b1a1cc7833",
+  "event_blob_sha": "74c1f5daff67fcf5d12ef0707a723ed07d607b0f",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2c9d0b965f7444234feb/thumbnail.png",
+  "image_sha256": "e3633a36c672f5720814213778192e4b61f81d58d844f512bbf2fea9ed64af63",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "866b3efaa38e287ad9d8c0961f43f48da2010e67",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.25",
+      "報道時点の情報",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c9d0b965f7444234feb/source.html",
+        "role": "記事内容の固定版根拠",
+        "evidence": "本文は群馬対A千葉に加えて島根対長崎、A東京対琉球の結果も扱うため複数試合の記事。pmetaの日付は2026.09.25。スコアと勝ったチーム名は画像に一切掲載せず、試合結果と記事日付を大きく掲載。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c9d0b965f7444234feb/source.txt",
+        "role": "記事内容の固定版根拠",
+        "evidence": "本文の主役はスタンリー・ジョンソン。『試合結果・スタッツは報道時点のものです』の留保を『報道時点の情報』として保持。見出しと本文にある連勝／初戦の表現の違いは画像に持ち込まない。関連記事および外部記事は記事内容の根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトル、導入、中心となる2節で最も大きく扱われている選手。",
+        "source_name": "群馬クレインサンダーズ公式 選手プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "local_reference": "/tmp/basuke-2c9d0b965f7444234feb-stanley-reference.jpg",
+        "reference_scope": "容姿のみ。公式ページの成績・背番号・経歴などを画像の文章に用いていない。",
+        "visually_checked_features": "短い密な天然カールの黒髪、太い眉、やや伏せ気味の目、幅のある鼻、厚い唇、短い口ひげと顎ひげ、厚い肩と腕を参照。修正版画像を実見して照合。",
+        "depiction": "本人をモデルとしたドライブ姿の手描きイラスト。実際の試合場面の再現ではない。公式写真の貼付、ロゴ、スポンサー文字、背番号なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1600x900 pixels or larger, PNG. Brand \"バスケまとめ\", but do not add brand text unless listed below. Use black #151A18 and lime #CCF43B, with off-white and grayscale only. No other hue. Strong hand-inked illustration, dry brush strokes, rough screen-print grain; clean bold Japanese headline, a few clear elements, readable as a small article card.\n\nContent: this article contains MULTIPLE game results. Therefore do NOT show any score, any winner/team name, any player statistics, any jersey number, any claim of a specific winning shot or winning moment. The article publication date is 2026.09.25. Do not change or abbreviate it. ONLY these six text strings may appear, spelled exactly:\n1. Small category badge top left: 「試合結果」\n2. Very large main headline on left, first line: 「試合結果」\n3. Very large main headline on left, second line: 「2026.09.25」\n4. Smaller source qualifier below the headline: 「報道時点の情報」\n5. Legible bottom left disclosure: 「イラスト（AI生成）」\n6. Next to that disclosure: 「イメージ」\nNo quotation marks printed. Exactly two main headline lines. Date and headline should dominate; do not make the qualifier headline-sized. Keep all text comfortably inside a 55px safe margin. Use excellent Japanese typesetting.\n\nMain subject: ONE real professional basketball player, Stanley Johnson (スタンリー・ジョンソン), the main subject in the supplied article. Draw him in a powerful forward-driving dribble, athletic three-quarter pose, on the RIGHT 45% of the canvas; knees bent, torso pitched forward, head turned enough toward the viewer that facial features stay clear. Basketball under one hand at waist or hip level, the other arm balancing. This is an invented GENERIC basketball illustration, not a reproduction or assertion about any real game moment. No arena, scoreboard, buzzer, clock, hoop, opponents, crowd or game identifiers.\n\nLikeness based on visually inspected official Gunma Crane Thunders profile portrait:\nhttps://g-crane-thunders.jp/roster/players/detail/stanley-johnson\nPortrait: https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg\nAppearance to depict: Black adult man with broad muscular shoulders and thick athletic arms; medium-short natural tightly textured black afro/twists rising above the forehead and fuller around crown, close-cut sides; broad forehead, strong thick dark eyebrows, slightly hooded eyes, broad nose, full lips, broad cheekbones tapering to strong chin; short trimmed mustache and compact goatee/chin beard with light closely trimmed facial hair along jaw, not a heavy full beard. His face should remain recognizable as Stanley Johnson. Use grayscale ink hatching for the skin and facial modeling, visibly drawn not photorealistic. Plain unbranded black basketball uniform with off-white/lime edging, no numbers, no lettering, no necklace, no patches, no team/league/manufacturer/sponsor logos. Ball has simple seams, no logo, rendered black/off-white/lime. Anatomically coherent arms, hands and fingers; ball and all visible fingers fully in frame. Natural waist/thigh crop allowed, no cut-off head or hands.\n\nStyle reference previously inspected: B-culver-black-lime-v3.png: dark black background, oversize heavy off-white Japanese headline, lime dry-brush accent, energetic monochrome ink basketball athlete. Match that editorial art direction but use the distinct dribbling pose and the text here. Never carry over the other athlete's face, name, date, stats or orange ball. A single diagonal lime brush trail behind the athlete provides movement; keep it out of the type so it remains clear. Preserve sparse composition, bold contrast, face readability, and generous negative space. Do not paste any official photograph or reference image into the artwork. Final deliverable is one complete polished illustration thumbnail.\n\nSINGLE CORRECTION PROMPT\nEdit the FIRST attached image, the existing black-and-lime Japanese basketball thumbnail. The SECOND image is an official portrait of Stanley Johnson, supplied only for facial and hair reference; do not paste the photo, use its lettering, logos, uniform number, pose or photographic rendering.\n\nMake one focused correction to the illustrated player's head and framing:\n- The top of his hair is currently cut by the canvas top. Reposition/scale the player and his ball slightly so the entire hair silhouette has at least 40 px black-space clearance from the top, and the outside right elbow has at least 25 px from the right edge. Both hands and ball stay completely visible; keep natural lower-body crop at bottom. Do not change the canvas size/aspect ratio.\n- Match the short compact tightly curled natural afro in the second official portrait. Remove the long protruding spike-like twists from the current illustration. Match the portrait's broader cheek and jaw proportions, broad nose, slightly hooded eyes, full lips, short mustache and trimmed goatee. Keep him recognizable as Stanley Johnson, in the same energetic forward dribble and visibly hand-drawn ink style.\nPreserve EVERYTHING else: sparse black #151A18 / lime #CCF43B / off-white palette, dry-brush backdrop, neutral unbranded uniform, ball, headline size and location, exactly two main lines, no added logos or digits. All existing Japanese text must remain exact and legible:\ntop left small badge: 試合結果\nmain large line 1: 試合結果\nmain large line 2: 2026.09.25\nsmaller qualifier: 報道時点の情報\nbottom label: イラスト（AI生成）\nbottom adjacent label: イメージ\nNo team names, scores, jersey numbers, player name or statistics. No photograph, no actual game recreation. Keep the lettering fully in frame. Output exactly ONE finished landscape PNG.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "final_artifact": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c9d0b965f7444234feb/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "transparent_background": false,
+      "approved_style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+      "approved_style_reference_inspected": true,
+      "alternative_style_reference_note": "OPERATIONS.txt記載のA-faison-ivory-v3.pngは指定場所に存在しなかった。指定の黒×ライムのB参照は実見できたため、その承認済みスタイルを使用。",
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a284b0-072e-7bd3-a008-74dff44fa446/exec-813099c4-0507-4013-a10b-6b7fa1769466.png",
+      "initial_qa_note": "髪の上端の見切れと髪型を修正対象として不採用。",
+      "selected_candidate": "/Users/genjo/.codex/generated_images/01a284b0-072e-7bd3-a008-74dff44fa446/exec-189c884f-70aa-4cee-a793-457dfe09ee92.png",
+      "final_visual_inspection": "修正後の実画像を確認。種類札、見出し2行、記事日付、留保、AI生成表記、イメージ表記は読める。スコア、勝者名、成績なし。頭、両手、ボールは枠内。手の形、短い髪と顔の特徴を確認。腰下は意図的なトリミング。黒×ライムと無彩色、ロゴなし。",
+      "source_blob_rechecked_before_save": true,
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T15:50:51.681512+00:00",
+  "publication_approved": false
+}

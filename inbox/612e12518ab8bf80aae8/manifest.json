@@ -1,0 +1,98 @@
+{
+  "id": "612e12518ab8bf80aae8",
+  "article_path": "article-daily-20260928.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260928.html",
+  "source_commit": "",
+  "source_blob_sha": "1f375622bec8b21b61e2230d6d2c3d766d16144f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e75813e9eb2483e4d567a0cbe218e05a0268a7184550b15178acafa8c0d6a6c4",
+  "last_observed_blob_sha": "1f375622bec8b21b61e2230d6d2c3d766d16144f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/612e12518ab8bf80aae8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/612e12518ab8bf80aae8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T15:44:45.245795+00:00",
+  "creation_event_id": "da51bf6b1b0c7c7aa5f3",
+  "event_blob_sha": "434e60a6808203c21fa116b8ef6d4521eb84f88c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/612e12518ab8bf80aae8/thumbnail.png",
+  "image_sha256": "4fd6ab5e233b1fb1b630c2d1ca1462a5d9ebacaabfae2ea03d9679e00c7fdf81",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1f375622bec8b21b61e2230d6d2c3d766d16144f",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.28",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/612e12518ab8bf80aae8/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260928.html",
+        "scope": "本文・記事種類・掲載日・人物選定の根拠。gitコマンドを使わずblob SHAを計算して指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/612e12518ab8bf80aae8/source.txt",
+        "scope": "本文の照合。複数試合の結果を扱うため、スコア・勝利チーム名を表示せず、試合結果と掲載日2026.09.28を大きく表示。9月27日の試合日とは区別。"
+      },
+      {
+        "type": "source_qualifier",
+        "scope": "原稿の『選手名・スタッツの表記は報道時点のもの』という留保を確認。画像には選手名・個人成績・スコア・勝利チーム名を載せず、確定した実際の場面とする表現も入れない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://b-corsairs.com/news/team_20260519_0/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026051909/files/user/roster/717/2025-26/9489_01.jpg",
+        "scope": "クラブ公式の選手プロフィール写真をダウンロードしview_imageで容姿のみ確認。記事本文・成績の根拠には使用せず、写真自体は完成画像に転載しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "scope": "view_imageで確認。黒×ライム、白のインク画、太い日本語文字、ブラシ表現のみ参照。選手名・成績・日付・構図は継承しない。"
+      },
+      {
+        "type": "style_reference_availability",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/A-faison-ivory-v3.png",
+        "scope": "指定場所に存在しないことを確認。今回の黒×ライム案には、存在し視認済みのB参照を使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "並里成",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・リード・最初の詳細節・個人成績表で最も大きく扱われているため。ランダム選定ではない。",
+        "reference_source": "横浜ビー・コルセアーズ公式『並里成選手 2026-27シーズン 選手契約締結(新規)のお知らせ』内のプロフィール写真",
+        "reference_url": "https://b-corsairs.com/news/team_20260519_0/",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026051909/files/user/roster/717/2025-26/9489_01.jpg",
+        "appearance_checked": "短い明るい髪、濃い眉、細い目、縦長の輪郭、耳・鼻・口の形、口ひげとあごひげを写真と完成イラストで照合。",
+        "depiction": "本人の容姿を参照した、ドリブル中の手描き風イラスト。特定の試合場面の再現ではない。ユニフォームは無地で番号・ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: ONE Japanese basketball editorial article thumbnail, landscape 16:9, target 1536x864 or larger, opaque PNG.\nCreate one finished illustration with integrated Japanese typography. This is a NEW artwork, not an edit of either reference.\nReference roles: the previously viewed black/lime basketball thumbnail (B-culver-black-lime-v3.png) is a STYLE reference only: charcoal black #151A18, lime #CCF43B, white ink, bold Japanese lettering, gritty hand-drawn ink and broad brush marks. Do not inherit its player, name, date, score, statistics, ball color, or exact pose. The previously viewed official portrait of Narito Namizato is an APPEARANCE reference only: never paste the photograph or reproduce the uniform branding.\nSubject: real basketball player Narito Namizato (並里成), the central player in the supplied fixed article. Draw exactly one person as a recognizable hand-inked illustration. Preserve the official portrait's very short tightly textured bleached-blond hair, dark thick arched eyebrows, narrow dark eyes, elongated oval face with defined jaw and cheekbones, prominent ears, thin dark moustache and dark short chin/goatee beard; lean compact athletic guard build. Render hair and skin in white/gray ink; no additional chromatic colors. Do not invent a generic anonymous player. Expression focused and composed.\nScene: dynamic low one-handed basketball dribble in a forward-leaning, knees-bent stance, face in three-quarter view and clearly visible. This is a conceptual basketball illustration, NOT a reconstruction of any specific game or winning shot. Wear an unbranded plain light basketball singlet and shorts with dark trim, no lettering, numbers, team insignia, sponsor marks or league logos. Ball is a prop controlled by the player, rendered in black/white/lime with basketball seams and no logo. Keep anatomy coherent, both arms readable, hands and fingers natural. One hand is dribbling just above the ball, the other arm balances the moving body.\nComposition: left ~57 percent is uncluttered type; right ~43 percent contains the player and ball. Head, hands and ball all fully inside the frame; intentional lower-thigh crop of body is acceptable. Strong diagonal lime brush strokes behind player imply movement. Flat black text region, generous margins of at least 5 percent around every text element. Ink/brush illustration with rough carved highlights, graphic editorial poster quality, NOT photographic, no realistic photo textures, no stadium, no audience or additional players.\nText: render ONLY these exact strings, no other text:\n- small upper-left lime rectangular category badge with dark text: \"試合結果\"\n- dominant large first headline line, white, left aligned: \"試合結果\"\n- dominant large second headline line, lime, left aligned: \"2026.09.28\"\n- unobtrusive but clearly readable bottom-left footer: \"イラスト（AI生成）\"\n- adjacent clearly readable footer: \"成績をもとにしたイメージ\"\nThe two main lines must occupy the left area and remain readable at small thumbnail sizes. Use heavy Japanese sans serif for the headline and strong clear numerals for date. Two large lines total. Date is the ARTICLE PUBLICATION DATE from source.html/source.txt, not a claimed match date.\nContent limits: this fixed article covers MULTIPLE games. Do not put ANY game score, winning team name, matchup, player name, statistic, jersey number or time in the image. Preserve the article's reporting-time caveat by making no definitive numeric/player-stat claim. No scoreboards, trophies, fabricated winning moment or text implying a verified game scene.\nPalette: only charcoal black #151A18, lime #CCF43B, plus white and neutral gray for ink. No orange ball, no blue uniform or other accent colors. Do not copy official photos or any logos. Keep footer AI disclosure entirely visible.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generations": 1,
+      "corrections": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "4fd6ab5e233b1fb1b630c2d1ca1462a5d9ebacaabfae2ea03d9679e00c7fdf81",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/612e12518ab8bf80aae8/generated.png",
+      "visual_inspection": "生成結果の実画像と保存元PNGをview_imageで確認。文字・数字・留保・容姿・手・見切れ・ロゴ不使用・AI注記を検品し合格。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T15:58:18.355673+00:00",
+  "publication_approved": false
+}

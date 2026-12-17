@@ -1,0 +1,83 @@
+{
+  "id": "71dfd1a91797c35d8841",
+  "article_path": "article-daily-20260927.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260927.html",
+  "source_commit": "",
+  "source_blob_sha": "139fd0fa639fe77cd55f611380250d2fa3a63b8f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8073b4543ace0d36052530e4d4f39b2d1f682d3eaeb1d8b94af6c78a4ce91a6a",
+  "last_observed_blob_sha": "139fd0fa639fe77cd55f611380250d2fa3a63b8f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfd1a91797c35d8841/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfd1a91797c35d8841/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T15:44:44.271497+00:00",
+  "creation_event_id": "0f4b8ecc0a053f7afd5d",
+  "event_blob_sha": "6b17e5711eba605ce879a0a6d39474e01f03560d",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/71dfd1a91797c35d8841/thumbnail.png",
+  "image_sha256": "d48826e9ae2db960190f31d0fc1ef9428bc0a632dad5facbcb7b3e2de8189b68",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "139fd0fa639fe77cd55f611380250d2fa3a63b8f",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "9月26日",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfd1a91797c35d8841/source.html",
+        "role": "固定原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20260927.html",
+        "classification": "試合結果・複数試合",
+        "date_basis": "本文冒頭の「9月26日」と他カード段落の「同じ9月26日」。公開日2026.09.27ではなく試合日を使用。",
+        "headline_rule": "東京SR対千葉J、宇都宮対横浜BC、名古屋D対川崎を扱うため、スコアと勝ったチーム名は表示せず「試合結果」「9月26日」の2行を大見出しにした。",
+        "qualifiers": "原稿には「選手名・スタッツの表記は報道時点のもの」とある。画像には選手名・スタッツ・スコアを記載していない。プレー姿は「成績をもとにしたイメージ」と明記し、特定の実際の場面の再現とはしていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfd1a91797c35d8841/source.txt",
+        "role": "固定原稿・本文照合"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "承認済みスタイル参照・view_imageで確認。人物、氏名、数値は流用せず、黒とライム、白、インク・ブラシ表現を参照。"
+      },
+      {
+        "url": "https://www.sunrockers.jp/lp/josh-hawkinson/",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1789703093/files/user/26-27_SEASON/lp/players/img/josh_profile_img01.png",
+        "role": "公式クラブプロフィール・容姿確認のみ。外部ページを記事内容の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョシュ・ホーキンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトル、導入、専用見出し、表の先頭で最も大きく扱われている選手。ランダム選出ではない。",
+        "source": "東京サンロッカーズ公式プロフィール",
+        "url": "https://www.sunrockers.jp/lp/josh-hawkinson/",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1789703093/files/user/26-27_SEASON/lp/players/img/josh_profile_img01.png",
+        "reference_viewed": true,
+        "appearance": "短く刈った側頭部と横へ流した長めのトップ、面長で角張った輪郭、顎の形、眉と目、通った鼻、薄めの唇、薄い無精ひげを公式写真で確認し生成画像と比較した。",
+        "depiction": "ボールを両手で確保し体をひねるプレー姿のイメージ。実際の試合場面の再現ではない。無地のユニフォームで、背番号・チームロゴ・リーグロゴ・スポンサー表記なし。公式写真自体は完成画像に使用していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly one finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or larger with the same aspect ratio, opaque PNG.\n\nEditorial content: This article summarizes MULTIPLE games played on September 26. The large headline must be exactly two lines: 「試合結果」 and 「9月26日」. Do not show any scores, winning team name, player statistics, jersey numbers, or player names. This is a multi-game roundup, not one game's scoreboard.\n\nDesign: Follow the approved black-and-lime ink-and-brush basketball thumbnail reference previously shown in this conversation, but do NOT copy its text, player, numbers, or jump-shot composition. Deep near-black #151A18 background, electric lime #CCF43B brush marks, warm white typography, grayscale ink portrait. No other chromatic colors: the ball should also be lime/black or grayscale, never orange. Bold Japanese gothic lettering, powerful hand-painted brush accents, a sparse clear composition readable at small article-card size. Text on left ~54%, one illustrated athlete on right ~46%, sweeping energetic lime diagonal brushwork behind the athlete, crisp negative space behind text. NO photo appearance.\n\nText, exact and exclusive:\n- A SMALL lime rectangular category badge in upper left with black text: 「試合結果」.\n- Main headline on two very large lines at center left: first line 「試合結果」 in warm white; second line 「9月26日」 in lime. These two lines are the largest items.\n- Footer at bottom left in readable small warm white letters: 「イラスト（AI生成）」\n- Immediately below or alongside that footer: 「成績をもとにしたイメージ」\nNo other letters, words, numbers, labels, logos, watermark or writing anywhere, including the jersey and ball. All lettering fully inside the frame with at least 55px safe margins. Exact legible Japanese characters.\n\nPerson: Draw the REAL professional basketball player Josh Hawkinson (ジョシュ・ホーキンソン), selected because he is the main player in the supplied article. Use the official club profile photo already viewed in this conversation only as a reference for likeness, not as a photo to paste or trace. His face: short dark brown hair with closely clipped sides and a longer side-swept combed top, squared elongated face, strong angular jaw, fairly straight prominent nose, defined eyebrows, relatively thin lips, essentially clean-shaven with slight stubble. Light complexion rendered solely in grayscale ink. Tall, broad-shouldered, athletic big-man build. Preserve recognizable face proportions and hairstyle. Plain unbranded dark basketball kit with simple pale/lime edging, entirely without numbers, logos or sponsors.\n\nAction/composition: One athlete only, dynamic three-quarter view, from upper thighs upward, strongly twisting his torso while securing a rebound basketball with BOTH hands at upper chest level, elbows naturally separated. His face is unobscured and clear, directed slightly toward the left-front, focused expression, head at upper-right. Both hands hold the ONE ball convincingly with correct wrists and finger anatomy. This is a conceptual athletic illustration, NOT a reconstruction of an actual play or winning moment. No hoop, scoreboard, crowd, second athlete, or arena details. Keep all important face/hand/ball contours away from the frame and away from headline. Use expressive hand-drawn black and white ink hatching and brushwork on face and uniform, visibly illustrated, never photorealistic. Anatomically coherent and recognizably Josh Hawkinson.\nDo not import any names, scores or dates from the approved style reference. Do not reproduce the purple jersey or any brand marks from the official photograph.",
+    "generator": "内蔵 image_gen.imagegen（API・CLIなし）。初回生成1回、修正0回。出力PNG 1672×941px。generatedImageと保存PNGのview_imageによる目視確認、PNG構造・寸法・固定HTMLのblob SHA照合を実施。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T15:55:35.137172+00:00",
+  "publication_approved": false
+}

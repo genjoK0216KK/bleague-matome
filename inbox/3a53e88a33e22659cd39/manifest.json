@@ -1,0 +1,120 @@
+{
+  "id": "3a53e88a33e22659cd39",
+  "article_path": "article-games-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "79fcb9b4617c2db9aea1191d0a056114932b34a8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4da1e684a7c2d6153442bec66359ed2cf09e20086c30fddf39e4e03fca779277",
+  "last_observed_blob_sha": "79fcb9b4617c2db9aea1191d0a056114932b34a8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a53e88a33e22659cd39/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a53e88a33e22659cd39/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T15:44:41.665587+00:00",
+  "creation_event_id": "8d6c06bd2041be58f9d6",
+  "event_blob_sha": "79fcb9b4617c2db9aea1191d0a056114932b34a8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3a53e88a33e22659cd39/thumbnail.png",
+  "image_sha256": "fe48a6e98032d2a599410d2db39a5ccd777cd05233bd757822ebe4cf7a34056f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "79fcb9b4617c2db9aea1191d0a056114932b34a8",
+    "text_lines": [
+      "試合結果",
+      "12/18",
+      "試合結果",
+      "公式記録確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a53e88a33e22659cd39/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261218.html",
+        "note": "本文の根拠は固定HTML/TXTのみ。公開記事は未取得。本文は複数試合を掲載し、全試合が試合前、当日EFFと最高の手札は全試合の公式記録確定待ち。主見出しは本文の試合結果欄と日付に基づく。スコア・勝者・個人成績・順位は掲載しない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a53e88a33e22659cd39/source.txt",
+        "source_as_of": "2026-12-18 00:44 JST",
+        "note": "日付12/18、試合結果、全試合の公式記録確定待ちを確認。タイトルには今季平均EFFベスト5とあるが、本文に具体的な個人成績はないため画像に個人成績を補わない。"
+      },
+      {
+        "role": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "本人の今回指定を優先し、実在選手を必ず描く。readyは実行しない。"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "note": "view_imageで確認。黒とライム、太い見出し、インクとブラシを参照。選手名、成績、日付は持ち越していない。もう一つのA-faison-ivory-v3.pngは指定場所に存在せず、白地案は使っていない。"
+      },
+      {
+        "role": "official_roster_only",
+        "url": "https://go-seahorses.jp/team/players/",
+        "note": "本文掲載チーム三河の現役登録選手候補を確認。記事内容の補完には使わない。"
+      },
+      {
+        "role": "official_likeness_only",
+        "url": "https://go-seahorses.jp/team/players/detail/id=23101?PlayerID=51000297",
+        "image_url": "https://go-seahorses.bl.kuroco-img.app/v=1789105641/files/user/team/player/2026-27/30_blue.jpg",
+        "note": "公式プロフィール画像を取得してview_imageで目視確認。顔と身体の特徴の参照のみ。公式写真は完成画像に貼り付けず、掲載されていた成績も使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アーロン・ホワイト",
+        "team": "シーホース三河",
+        "selection": "ランダム",
+        "selection_reason": "本文に個人名がないため、本文に登場するチームから三河を無作為抽選し、公式の現役選手一覧からアーロン・ホワイトを無作為抽選。",
+        "random_method": "Python random.Random('3a53e88a33e22659cd39')でチーム、続いて選手をchoice。再抽選なし。",
+        "team_pool": [
+          "千葉J",
+          "横浜BC",
+          "富山",
+          "長崎",
+          "三遠",
+          "名古屋D",
+          "大阪",
+          "宇都宮",
+          "三河",
+          "島根",
+          "福岡",
+          "福島"
+        ],
+        "player_pool": [
+          "トーマス・ケネディ",
+          "長野誠史",
+          "久保田義章",
+          "須田侑太郎",
+          "角野亮伍",
+          "西田優大",
+          "小阪彰久",
+          "矢作拓真",
+          "石井講祐",
+          "アーロン・ホワイト",
+          "平良彰吾",
+          "ショーン・オマラ",
+          "ダバンテ・ガードナー"
+        ],
+        "reference_url": "https://go-seahorses.jp/team/players/detail/id=23101?PlayerID=51000297",
+        "reference_image_url": "https://go-seahorses.bl.kuroco-img.app/v=1789105641/files/user/team/player/2026-27/30_blue.jpg",
+        "observed_features": "短いバズカット、高く広い額、細長く角のある輪郭、短く整えたひげと口ひげ、鼻筋、耳の形、長い腕、右腕のタトゥーと左腕の素肌を目視確認してイラストへ反映。",
+        "image_treatment": "両手でボールを保持して踏み込む一般的なプレーのイメージ。実際の当日試合や決勝場面を再現したものではない。画像に氏名・チーム名・背番号・成績・出場・活躍の主張は入れていない。ロゴとスポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, preferably 2048×1152 pixels (minimum width 1000 pixels). This is a fresh illustration, not a photograph or a collage.\n\nEditorial content:\nThe frozen article for December 18 covers several basketball games. Every game is pregame and official results and daily efficiency rankings are not confirmed. The text must not imply a final result, winner, score, or a player's appearance or performance. The randomly selected real athlete is Aaron White of Seahorses Mikawa, used only as an illustrative subject. Do NOT render his name, team name, jersey number, statistics, EFF, rankings, or scores anywhere.\n\nVisual style:\nMatch the previously viewed approved black-and-lime basketball thumbnail's bold ink-brush sports editorial style. Deep nearly-black #151A18 background, electric lime #CCF43B brush sweeps, warm off-white typography and monochrome player. Restrict the image to black, lime, off-white and neutral gray; no orange ball or blue jersey. Thick Japanese gothic headline letters, energetic dry-brush ink, strong hand-drawn hatching, few elements and generous negative space. Clearly an illustration, never photorealistic. Do not copy the old sample's player, name, score, or date.\n\nSubject likeness:\nDepict one real player, Aaron White, preserving the appearance inspected in his official Seahorses Mikawa profile photo at https://go-seahorses.bl.kuroco-img.app/v=1789105641/files/user/team/player/2026-27/30_blue.jpg . The photo is a likeness reference only: do not paste or reproduce the photograph or its composition, logos, background, or uniform branding. He is a tall, lean, long-limbed man with a narrow angular face, a high broad forehead, very short close buzz-cut light brown hair, short neatly trimmed reddish-brown beard and moustache, light eyes beneath fairly straight brows, straight prominent nose, slightly prominent ears. In the black-and-white ink art preserve these facial shapes, the buzz cut, and the short beard. His RIGHT arm has a dense black-and-gray tattoo sleeve; his left arm is bare. Render these tattoos as artistic grayscale texture rather than readable writing. Athletic but not excessively bulky. Plain off-white basketball singlet with black side panels and plain shorts. Absolutely no brands, insignia, logos, letters or numbers on clothing.\n\nComposition:\nLeft 54% is the text panel. Right 46% is a large dynamic three-quarter illustration of Aaron White moving forward diagonally in a low basketball driving stance, gathering a basketball near his hip with both hands, torso twisting, knees flexed. Head and face large enough to recognize, gaze toward the left edge; hands anatomically correct with five fingers each and plausible ball grip. Keep his entire head, arms, hands and ball inside frame; lower thigh crop is intentional. Use a lime brush sweep behind the player to convey movement. This is an imagined generic playing pose, not any actual December 18 game or decisive shot. No other players, hoop, arena branding, scoreboard or crowds. Do not let the player overlap the text.\n\nExact visible text only:\n1. At upper left, a SMALL lime category tag with black text: 「試合結果」\n2. Main headline line 1, very large bold lime numerals: 「12/18」\n3. Main headline line 2, very large bold off-white Japanese: 「試合結果」\n4. Directly below the headline, a clearly legible but smaller status line: 「公式記録確定待ち」\n5. At bottom left, a small yet comfortably readable footer: 「イラスト（AI生成）」\n6. Beside that footer: 「イメージ」\n\nRender these strings verbatim; the Japanese corner quotation marks are delimiters and must not be printed. Only two large headline lines. The date and 試合結果 must remain obvious when reduced to a small article-list thumbnail. The category tag should be genuinely small. Status must be plainly readable and visibly attached to the headline. Keep all text inside a 5% safe margin, no cropped letters or clipped footer, no invented microtext. Maintain a clean bottom footer strip. Produce one polished final image.",
+    "generator": "内蔵 image_gen.imagegen / 新規生成1回 / 修正0回 / PNG / API・CLI不使用",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T15:47:38.339819+00:00",
+  "publication_approved": false
+}
