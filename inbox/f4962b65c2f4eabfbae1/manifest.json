@@ -1,0 +1,105 @@
+{
+  "id": "f4962b65c2f4eabfbae1",
+  "article_path": "article-daily-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "172fec2a98c9d67f4303608f4d6b89d375af005a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a7d9502e4b49f5b83f56895521118818be19bed1d221f514e2d844adf3d822d6",
+  "last_observed_blob_sha": "172fec2a98c9d67f4303608f4d6b89d375af005a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f4962b65c2f4eabfbae1/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f4962b65c2f4eabfbae1/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T23:16:48.548167+00:00",
+  "creation_event_id": "48631afa7b8007f5687d",
+  "event_blob_sha": "172fec2a98c9d67f4303608f4d6b89d375af005a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f4962b65c2f4eabfbae1/thumbnail.png",
+  "image_sha256": "aa4d33524599d4a00ad2bff336ee052d7821b45d04b1ee4ffa30026833c8881a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "172fec2a98c9d67f4303608f4d6b89d375af005a",
+    "text_lines": [
+      "試合前予想",
+      "宇都宮 vs 大阪",
+      "12月18日",
+      "出場を示すものではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f4962b65c2f4eabfbae1/source.html",
+        "role": "本文根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20261218.html",
+        "facts_used": [
+          "本文の主題は大阪対宇都宮の試合前予測。ページの分類札「試合結果」ではなく本文で判定。",
+          "本文冒頭の試合日付は12月18日。",
+          "本文ではトレイ ケルIIIは欠場。イラストは出場・実際の試合場面を示さない。"
+        ],
+        "qualifiers_preserved": "試合前予想の札を表示。予測を結果として表示せず、勝者・スコア・成績を掲載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f4962b65c2f4eabfbae1/source.txt",
+        "role": "本文根拠（固定テキスト）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで目視確認。参照内の文字・人物・成績は転用せず。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ ケルIII（Trey Kell III）",
+        "selection": "ランダム",
+        "selection_method": "対戦カードとケル欠場・ギル加入の比較が主題で、単独選手の分析記事ではないため本文登場の4選手からPython secrets.choiceで1人を抽選。",
+        "candidate_pool": [
+          "トレイ ケルIII",
+          "LG ギル",
+          "セバスチャン サイズ",
+          "ディー・ジェイ・ステフェンズ"
+        ],
+        "sources": [
+          {
+            "title": "宇都宮ブレックス公式プロフィール",
+            "url": "https://www.utsunomiyabrex.com/player_lp/trey_kell_III_base/?PlayerID=51000524",
+            "image_url": "https://bleague.bl.kuroco-img.app/v=2026121711/files/user/roster/703/2026-27/51000524_01.jpg"
+          },
+          {
+            "title": "宇都宮ブレックス公式選手ページ",
+            "url": "https://www.utsunomiyabrex.com/player_lp/trey_kell_III/",
+            "image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789530179/files/user/lp/players/image/trey_kell_III/kv_pc.jpg"
+          }
+        ],
+        "reference_scope": "公式写真は容姿確認にのみ参照し、完成画像に貼り付けていない。外部ページを記事内容の根拠には使用していない。",
+        "appearance_observed": "短く刈った黒髪・側面のフェード、幅のある輪郭と顎、暗い目と比較的直線的な眉、細い口ひげ、顎の短いひげ、自然な肌色、肩幅のある体格。公式写真2枚をview_imageで確認。",
+        "depiction": "白と紺の無地ユニフォームでシュート動作の手描きイラスト。選手名・背番号・成績なし。実際の試合場面や出場を示さず、出場を示すものではありません／イラスト（AI生成）／イメージを明記。",
+        "likeness_check": "生成PNGをview_imageで開き、短髪・輪郭・眉と目鼻・口ひげと顎ひげ・体格を公式写真と比較。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. The article is a PRE-GAME PREVIEW, never a game result. Clean, bold, legible at small article-card size.\n\nVisual style: hand-drawn full-color ink and dry-brush sports illustration. Deep navy background #12305A fading darker into the distance, not black or white. Oversized bold slightly slanted Japanese headline typography in lime #CCF43B and white. Restrained dynamic brush streaks in lime #CCF43B and orange #F08A3C behind the player. Natural skin and hair colors, orange basketball, generic white and navy basketball uniform. Clearly illustrated angular paint planes and ink contours, never photorealistic.\n\nComposition: strong editorial text block on the left about 58% of canvas, one real recognizable player in a dynamic rising jump-shot pose on the right about 42%. Frame player from upper thighs upward, with torso twisting slightly left and the face clearly visible in three-quarter frontal view. Orange ball near and above the right shoulder, right hand under the ball, left hand gently guiding the side. Hands and ball completely inside frame; anatomically natural fingers. No opposing player or crowd, no arena or scoreboard, no actual identifiable game moment. Plenty of navy negative space around text. At least 5% edge-safe margins for every text and for the face/hands/ball.\n\nSubject: real basketball player Trey Kell III, selected from the article's named players as an illustrative subject, NOT asserting that he plays in this game. Preserve his actual likeness based on the official Utsunomiya Brex profile inspected for this task: closely cropped black hair with subtle waves and low faded sides, neat almost straight hairline, warm medium-tan skin, broad rectangular/oval face with defined jaw and rounded chin, dark eyes under fairly straight dark eyebrows, medium-broad straight nose, neat narrow black mustache and separate compact pointed goatee on chin with a small soul patch, clean cheeks. Broad shoulders and strong athletic build. White jersey with navy edging and generic navy shorts, no jersey lettering and no number. The official photo is only a likeness reference: redraw from scratch, do not paste any photo, sponsor, logo, or official uniform graphics.\n\nRender ONLY these exact Japanese strings:\n- Small top-left category badge, lime brush rectangle with navy lettering: 「試合前予想」\n- Largest headline, line 1 in white: 「宇都宮 vs 大阪」\n- Largest headline, line 2 in lime: 「12月18日」\n- Lower-left smaller but clearly readable white qualifier: 「出場を示すものではありません」\n- Bottom-left readable white disclosure: 「イラスト（AI生成）｜イメージ」\n\nThe headline must contain exactly TWO large lines. Matchup and date are the only big text. Do not add a player name, player number, points, score, win claim, statistics, injury claim, start time, year, subtitles, watermarks, branding or any other text. The image is a conceptual illustration, not a reconstruction of an actual game and not a claim of participation. The two footnote lines must be readable, correctly spelled and uncropped. Avoid logos anywhere including ball and clothes. Deliver exactly one image.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "generated_source": "/Users/genjo/.codex/generated_images/01a2864b-41a2-7cb2-8b57-115cc7555d6b/exec-4ad42fa7-58e4-40a4-9691-61ac28e00591.png",
+      "qa_method": "実際の生成画像とローカルPNGを目視。本文の文字・日付、試合前の留保、公式写真との容姿比較、手と顔と文字の見切れ、AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T23:19:20.657650+00:00",
+  "publication_approved": false
+}
