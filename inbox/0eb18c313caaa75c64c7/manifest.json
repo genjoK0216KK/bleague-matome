@@ -1,0 +1,106 @@
+{
+  "id": "0eb18c313caaa75c64c7",
+  "article_path": "article-daily-20260929.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260929.html",
+  "source_commit": "",
+  "source_blob_sha": "59c0efab59aed20922bf74f8ec3afe4b0e43b4d9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f91055e671370d133680faad2d951a6b5b65eb394838b3bf2f24becb0c36f8ab",
+  "last_observed_blob_sha": "59c0efab59aed20922bf74f8ec3afe4b0e43b4d9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0eb18c313caaa75c64c7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0eb18c313caaa75c64c7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-17T15:44:46.203512+00:00",
+  "creation_event_id": "d34b450fa8eb213b85b2",
+  "event_blob_sha": "d524747ec342e861444c4e661013ee156c553ae2",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0eb18c313caaa75c64c7/thumbnail.png",
+  "image_sha256": "d89796976ac9a442ec593dc6734b32fe9e02e7c8734a4f724d888debfffe997a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "59c0efab59aed20922bf74f8ec3afe4b0e43b4d9",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.29",
+      "開幕2連戦まとめ",
+      "報道時点の情報",
+      "イラスト（AI生成）　成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0eb18c313caaa75c64c7/source.html",
+        "role": "本文の唯一の根拠となる固定HTML",
+        "article_url": "https://basuke-matome.jp/article-daily-20260929.html",
+        "blob_sha": "59c0efab59aed20922bf74f8ec3afe4b0e43b4d9"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0eb18c313caaa75c64c7/source.txt",
+        "role": "本文の唯一の根拠となる固定テキスト",
+        "sha256": "f91055e671370d133680faad2d951a6b5b65eb394838b3bf2f24becb0c36f8ab"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/B-culver-black-lime-v3.png",
+        "role": "目視済み承認スタイル参照。色・筆致のみ参照。人物・成績・文字は転用しない。"
+      },
+      {
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "role": "公式プロフィール写真を目視し、容姿だけを参照。本文・日付・成績の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "複数試合の総括だが、選手個人として最も詳細なプレー描写と個人成績が書かれているため選択。ランダムではない。",
+        "source": "群馬クレインサンダーズ公式プロフィール",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "appearance_checked": "密な短いカール、短い側頭部、太い眉、目鼻と唇、短い口ひげ・あごひげ、顎の輪郭と肩幅を公式写真と生成後の画像で比較。",
+        "depiction": "ロゴ・背番号・スポンサー文字のないユニフォーム。ドリブルする一般的なイメージ。ブザービーターや特定試合の場面を再現したものではない。公式写真の貼付けはしていない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9 landscape, 1600x900 or larger, opaque PNG.\nThis is a new illustration, not a photo edit. Use the previously viewed approved black-and-lime thumbnail only as a STYLE reference: thick Japanese typography, bold ink and dry-brush rendering, black #151A18 and lime #CCF43B with off-white/gray ink highlights. Do not copy its player, text, score, name or date.\nSubject: ONE real player, Stanley Johnson (スタンリー・ジョンソン), based on the official Gunma Crane Thunders profile portrait just viewed, https://g-crane-thunders.jp/roster/players/detail/stanley-johnson and its official image https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg . The official photo is ONLY a likeness reference, never paste it into the design. Preserve his dense short-to-medium natural textured black curls with tapered sides, thick eyebrows, narrow focused eyes, broad nose, defined cheekbones and jaw, full lips, neat short mustache and goatee with light jaw stubble, strong neck and broad muscular shoulders. He is a real Black male professional basketball player, rendered entirely as a hand-drawn monochrome editorial ink illustration.\nComposition: clean very readable left text block taking about 56% of canvas; energetic player on right 44%, large face in upper-right and body leaning forward in a powerful dribbling drive. Show his head, torso, bent arms and upper thighs. His right hand should be naturally above and in contact with one basketball at waist height, his left arm flexed as he moves, anatomically credible five-finger hands, ball held close to body and entirely inside the canvas. Plain black sleeveless basketball uniform with small lime edging, absolutely NO numbers, letters, sponsors, team emblems, league logos, apparel logos or jewelry. Basketball charcoal with lime seams, no orange. Dynamic lime brush streak diagonally behind the figure, restrained ink splashes away from text. No crowd, scoreboard, hoop or additional people. This is an imagined generic basketball action, NOT a recreation of his buzzer beater or any identifiable game.\nExact Japanese text ONLY as follows:\n1. Small top-left rectangular lime category badge with black text: 「試合結果」\n2. Main line 1, huge bold off-white Japanese: 「試合結果」\n3. Main line 2, huge bold lime numerals: 「2026.09.29」\n4. Main line 3, smaller but bold off-white: 「開幕2連戦まとめ」\n5. Small lower-left qualifier: 「報道時点の情報」\n6. Bottom margin caption, crisp and comfortably legible: 「イラスト（AI生成）」 followed by 「成績をもとにしたイメージ」\nRender those texts verbatim without Japanese quotation brackets. Main line 1 and main line 2 are the dominant two lines; all main text remains on three lines total. Use generous spacing and 5% outer safe margins. No text touches the player. Keep bottom captions fully visible with comfortable margins.\nEditorial source constraints: the fixed manuscript is a roundup of MULTIPLE games dated 2026.09.29. Do not print any game score, winning team, player name, player stat, jersey number, or other numerical claim. The ONLY visible numerals allowed are 2026.09.29, the 2 in 開幕2連戦まとめ, and AI in its label. Current stats or other data from the official profile must not be used in the text. Main date means article date, not a single-game date. Maintain the report-time qualifier.\nOverall: premium sports editorial thumbnail with very few elements, crisp readable Japanese glyphs, high contrast at small list size, assertive ink texture, clear real-player likeness, entirely illustrated, never photorealistic. No color beyond black, lime, white and grayscale.",
+      "revision": "Edit the FIRST image (the black-and-lime basketball thumbnail). The SECOND image is ONLY the official likeness reference for Stanley Johnson, not a photo to paste. Make the single final refinement of framing and likeness while retaining the existing design, exact copy, ink illustration style and black/lime/white palette.\n\n1. Give the whole layout real breathing room: all text, including the small category badge and bottom captions, must be at least 4% of the canvas width from either side and at least 4% of the height from top/bottom. Reduce the headline block slightly as needed while keeping its very strong hierarchy and exactly the same three main lines. Leave a visible gap between the last character of 開幕2連戦まとめ and the hand/ball.\n2. Fit the player's ENTIRE head, including all hair, inside the canvas with about 5% top space. Keep the same forward-driving dribble pose and one basketball. Torso/thigh crop at bottom is intentional; head and hands must remain complete. His arm currently at the right border should fit inside or be cropped naturally at the elbow, not across the hand.\n3. Refine Stanley Johnson's hair and face to match the SECOND official portrait: compact dense natural small curls, low tapered sides, NO tall chunky spikes, NO long twisted dreadlocks. Substantial muscular neck, thick eyebrows, narrow eyes, broad nose, full lips, short mustache, short goatee and subtle jaw stubble. Keep the real person's facial proportions; render it in the same monochrome ink style. Uniform remains entirely blank, no jersey numbers, lettering, logos, sponsors or jewelry. Do not transfer any marks from the official photograph.\n\nKeep EXACTLY these text strings, no additions or changes:\nSmall top-left badge: 試合結果\nMain first line: 試合結果\nMain second line: 2026.09.29\nMain third line: 開幕2連戦まとめ\nSmall qualifier: 報道時点の情報\nFooter: イラスト（AI生成）　成績をもとにしたイメージ\n\nKeep the article-wide roundup date and title, no scores, no team or player names, no stats, no realistic game recreation. Black #151A18, lime #CCF43B and off-white/gray only. Output one full finished landscape 16:9 PNG at least 1600 pixels wide.",
+      "revision_reference_paths": [
+        "/Users/genjo/.codex/generated_images/01a284ba-0848-77c1-94b2-bd236b252994/exec-f6940073-c3b8-4686-9739-8d4353f1eb9b.png",
+        "/private/tmp/basuke-0eb18c-stanley-official.jpg"
+      ]
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "external_generation_api_used": false,
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a284ba-0848-77c1-94b2-bd236b252994/exec-6d1c288c-8624-4a45-985e-13408a7f7e41.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d89796976ac9a442ec593dc6734b32fe9e02e7c8734a4f724d888debfffe997a",
+      "qa_observations": {
+        "text_and_numbers": "修正後の画像を目視し、札・大見出し・日付2026.09.29・開幕2連戦まとめ・注記の文字を照合。個別スコア、勝利チーム、選手名・成績・背番号は表示されていない。",
+        "source_qualifiers": "複数試合の記事なので試合結果と記事日付を最大表示。報道時点の情報という留保とイメージの注記を目視確認。",
+        "likeness_or_no_named_person": "描画人物はスタンリー・ジョンソン1名。公式写真との顔・髪・ひげの比較を行い、修正後の髪型も確認。",
+        "layout": "黒×ライムの手描きイラスト。左上の種類札、大見出し3行、日付の可読性、頭頂と文字の余白、両手・ボールの収まりを確認。余計な人物・ロゴ・スポンサー文字なし。",
+        "ai_label": "イラスト（AI生成）と成績をもとにしたイメージを画像下部で目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-17T16:02:03.248446+00:00",
+  "publication_approved": false
+}
