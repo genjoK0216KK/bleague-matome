@@ -1,0 +1,95 @@
+{
+  "id": "42f02289cf234f08700f",
+  "article_path": "article-daily-20260920.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260920.html",
+  "source_commit": "",
+  "source_blob_sha": "7937b5e0d8554f0c959f5a42ab84f798618fd272",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "59a9f394b4577f4d1bffdd09037ca3e6378ca70f0497c728206510720a7473b6",
+  "last_observed_blob_sha": "7937b5e0d8554f0c959f5a42ab84f798618fd272",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:23:46.319448+00:00",
+  "creation_event_id": "976fffa4142a9f91f4b6",
+  "event_blob_sha": "566a8ec53a3e85c7e9ed145a82ccc191ed7bcc94",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/42f02289cf234f08700f/thumbnail.png",
+  "image_sha256": "2ebf9a34333251a59c777b6ec88411adb2f6046c346609e7498e5944a67adcbf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7937b5e0d8554f0c959f5a42ab84f798618fd272",
+    "text_lines": [
+      "開幕直前",
+      "緊急補強",
+      "琉球・福岡",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/source.html",
+        "role": "本文根拠（固定版）",
+        "article_url": "https://basuke-matome.jp/article-daily-20260920.html",
+        "used_content": "表題の開幕直前・緊急補強、琉球と福岡の補強。移籍・契約記事なので種類の札なし。",
+        "qualifiers": "ジェレットは全治未定、スパイクスは短期契約。画像は復帰時期・契約期間・試合結果・出場・成績を主張せず、イメージと明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/source.txt",
+        "role": "本文根拠（固定版、HTMLと照合）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。view_imageで目視確認。文字・人物・成績は転用していない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=20017",
+        "image_url": "https://www.bleague.jp/files/user/roster/701/2026-27/20017_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/references/kevin-jones-profile.png",
+        "role": "選手の容姿のみ。公式プロフィール写真をダウンロードしてview_imageで目視確認。本文の根拠には使用しない。"
+      },
+      {
+        "url": "https://goldenkings.jp/news/detail_old/id=26183",
+        "image_url": "https://goldenkings.bl.kuroco-img.app/v=1789704039/files/user/260918_21_%E5%A5%91%E7%B4%84%E7%94%BB%E5%83%8F_%E6%A8%AA.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/references/kevin-jones-official.jpg",
+        "role": "公式の補助容姿資料のみ。view_imageで目視確認。古い高めの髪型やヘッドバンドは採用せず公式プロフィールの短髪を優先。本文の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケビン・ジョーンズ",
+        "selection": "本文の主役",
+        "selection_reason": "記事の表題・導入・最初の詳細節で獲得の中心として扱われ、福岡の選手より詳しく紹介されているため。",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=20017",
+        "official_profile_image": "https://www.bleague.jp/files/user/roster/701/2026-27/20017_03.png",
+        "inspected_features": "短い黒い縮れ毛、やや縦長の輪郭、濃い眉、目鼻、口ひげから顎へつながる短く整えたひげ、肌の自然な色と肩幅を参照。",
+        "depiction": "1人のシュート動作の手描きイラスト。実際の試合や決定的場面の再現ではない。白と紺の無地ユニフォーム。ロゴ・スポンサー・背番号・公式写真の貼り付けなし。",
+        "final_visual_check": "保存したPNGをview_imageで確認。短髪・輪郭・目鼻・ひげの特徴を参照写真と照合。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing / hand-drawn editorial sports illustration.\nCreate ONE finished Japanese basketball-news thumbnail, landscape 16:9, 1536 x 864 pixels or larger. It is a new original illustration for an article about last-minute player signings, NOT a recreation of any actual match.\n\nStyle reference: the previously inspected approved C-navy-fullcolor-20261218.png. Preserve its deep navy background #12305A becoming darker in depth, heavy Japanese headline lettering, natural full-color skin and hair, bold hand-drawn ink contours and painterly brush shading. Sparse energetic diagonal brush strokes in lime #CCF43B and orange #F08A3C. No white or black background. Do not copy any of the reference's text, date, player, or claims.\n\nSubject: exactly ONE recognizable real player, Kevin Jones (ケビン・ジョーンズ), the main player in the supplied article. Use the previously inspected official B.LEAGUE profile photo (20017_03.png) for his likeness only: short tightly curled black hair, a subtly squared hairline, medium-dark warm brown skin, elongated angular face, full dark eyebrows, brown eyes, broad straight nose, full lips, close dark mustache connected to a neatly trimmed beard that is slightly longer at the chin, muscular broad-shouldered build. Use the CURRENT short hair from the profile, not the older taller hairstyle/headband in the other official signing image. Render him entirely as a hand-drawn painted illustration; no photographic cutout or photorealistic rendering.\nPose: dynamic three-quarter view on the right half, turning and rising to shoot, torso twisting slightly toward the left, face clearly visible with a focused expression, orange basketball in both hands just above and to the right of his forehead. Show anatomically correct arms, wrists, and fingers contacting the ball, with face, hands, and the entire ball comfortably inside the image. Frame from upper thighs upward; lower thighs may intentionally exit the lower edge. No second person, silhouette, or crowd. Plain white basketball uniform with navy trim, no letters, no logos, no sponsor marks, no jersey number, and no invented tattoo detail. A clean original conceptual playing pose only.\n\nComposition: excellent thumbnail-size readability. Left 55 percent is an uncluttered text area. Right 45 percent is the athlete, with sparse lime and orange brush streaks behind him. Keep all text clear of the player and all edges, at least 5 percent safe margins. No category badge: this is a transfer/contract news article and does not belong to the four defined badge categories. No scoreboard, date, statistic, league name, matchup, or winner claim.\n\nText: Render ONLY these exact Japanese strings, correctly spelled:\nMain headline on exactly TWO large lines:\n「開幕直前」 (white, very large bold Japanese lettering)\n「緊急補強」 (lime #CCF43B, equally large or larger bold Japanese lettering)\nBelow the headline, a smaller simple white supporting line:\n「琉球・福岡」\nAt the lower left, a small but clearly legible white disclosure:\n「イラスト（AI生成）｜イメージ」\nDo not render the corner quotation marks. No other text. The two headline lines must dominate. No player name in the image. No statistics or numerals anywhere.\n\nContent basis: only the fixed supplied source.html and source.txt. Those describe pre-opening signings by Ryukyu and Fukuoka; the latter is a short-term contract. The image must make no claim about contract duration, injury recovery, results, actual participation, actual scoring, or an actual recorded play. Logos and official photographs must NOT appear in the output; official imagery is a likeness reference only. Polished vivid hand-drawn editorial artwork, restrained number of elements, strong navy/lime brand consistency.\n\nONE CORRECTION PROMPT\nEdit the supplied thumbnail. Make ONE targeted composition correction only: the orange basketball nearly touches the top edge and the player's right elbow is too close to the right edge. Scale down the entire illustrated athlete AND his ball together to about 90% of their current size, anchored near the lower center of the athlete, and move them slightly inward so the ball has at least 5% of canvas-height navy breathing room above it and both elbows/hands have clear space from the right edge. His lower thighs may still be intentionally cropped by the bottom. Preserve the exact Kevin Jones facial likeness, current short hair and beard, natural skin colors, shooting pose, anatomical hands, uniform, full-color hand-drawn ink/brush style, navy background, lime and orange streaks, and every character of existing text. Do not redraw or rearrange the headline. Keep landscape 16:9 and at least 1536px wide. Text must remain exactly:\n開幕直前\n緊急補強\n琉球・福岡\nイラスト（AI生成）｜イメージ\nNo added text, numbers, names, logos, photographs, or people. This is an original conceptual playing illustration, not an actual match scene.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "correction_reason": "初回はボールが上端に近いため、人物とボールを縮小し余白を確保。",
+      "selected_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/42f02289cf234f08700f/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "2ebf9a34333251a59c777b6ec88411adb2f6046c346609e7498e5944a67adcbf",
+      "verification": "最終PNGを目視確認。見出し2行と補助行・AI注記が読め、不要な数字なし。紺背景、ライム・白文字、ライム・オレンジの筆線、肌と髪は自然色。顔・両手・ボールに見切れなし。脚の下端のみ意図的なトリミング。手の形とボールとの接触を確認。原稿の留保に反する表示なし。固定HTMLのblob SHAをgitコマンドなしで照合。",
+      "ready_executed": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:04:33.621710+00:00",
+  "publication_approved": false
+}

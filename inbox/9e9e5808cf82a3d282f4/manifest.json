@@ -1,0 +1,88 @@
+{
+  "id": "9e9e5808cf82a3d282f4",
+  "article_path": "article-stats-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "6f17ef1b8ccf6725faaf66b0ea3fd0fbea315401",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "75b624a773775a99308f8e68cc9891595c944bf54f637b2853caf8e74ddab638",
+  "last_observed_blob_sha": "6f17ef1b8ccf6725faaf66b0ea3fd0fbea315401",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9e9e5808cf82a3d282f4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9e9e5808cf82a3d282f4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T13:14:35.629568+00:00",
+  "creation_event_id": "16419cef90c21b0f0cc2",
+  "event_blob_sha": "6f17ef1b8ccf6725faaf66b0ea3fd0fbea315401",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/9e9e5808cf82a3d282f4/thumbnail.png",
+  "image_sha256": "3a0ce68e4a96be009325d452fea7508efb9fd9e33d668304253a4ffc9286b039",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6f17ef1b8ccf6725faaf66b0ea3fd0fbea315401",
+    "text_lines": [
+      "12月18日",
+      "貢献度ランキング",
+      "ブランドン・ランドルフ",
+      "EFF 33",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9e9e5808cf82a3d282f4/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261218.html",
+        "note": "本文の根拠にした固定HTML。タイトル・導入・貢献度TOP10の1行目で、対象日12月18日、ブランドン・ランドルフ、EFF 33を確認。固定HTMLのblob SHAを照合済み。"
+      },
+      {
+        "role": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9e9e5808cf82a3d282f4/source.txt",
+        "note": "本文の根拠にした固定文章。選手ランキング記事として主題を表示し、種類の札は付けない。スコア・勝者・別の成績は表示しない。国籍別ランキング未掲載の留保に反する国籍情報や分類は表示しない。"
+      },
+      {
+        "role": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。深い紺、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。参照画像の名前・日付・成績は使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿のタイトルと導入で最大の扱いを受け、貢献度ランキングの先頭に掲載されている選手。",
+        "references": [
+          {
+            "publisher": "B.LEAGUE公式",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000643",
+            "image_url": "https://www.bleague.jp/files/user/roster/704/2026-27/51000643_03.png",
+            "purpose": "公式プロフィール写真の容姿確認のみ。画像を取得しview_imageで目視。"
+          },
+          {
+            "publisher": "千葉ジェッツ公式",
+            "url": "https://chibajets.jp/news/detail/id=26951",
+            "image_url": "https://chibajets.bl.kuroco-img.app/v=1783395821/files/user/team/2025%E2%80%9026/Brandon%20Randolph.jpeg",
+            "purpose": "公式の契約告知に掲載されたプロフィール写真で顔の特徴を補足確認。画像を取得しview_imageで目視。"
+          }
+        ],
+        "observed_features": "後方へ編み込んだコーンロウ、細長い輪郭、眉と目鼻、薄い口ひげと顎先のひげ、自然な肌色、左腕のタトゥーを参照。",
+        "portrayal": "白と紺の無地ユニフォームでシュート動作をする本人の手描きイラスト。公式写真の貼付け、チーム・リーグ・スポンサーのロゴ、背番号は使用しない。特定試合の場面を再現したものではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball news thumbnail, landscape 16:9, 1600×900 pixels or larger at the same ratio. This is a new hand-painted editorial illustration, not a photograph.\n\nDesign reference already inspected: the approved C-navy-fullcolor-20261218.png thumbnail. Match its deep navy background, very bold Japanese typography, energetic ink and brush marks, full-color athlete and restrained composition. Do not inherit any words, dates, names, numbers or person from that style reference.\n\nSubject: exactly one real player, Brandon Randolph / ブランドン・ランドルフ, the main player named in this article. His appearance has been checked against the B.LEAGUE official 2026-27 portrait and Chiba Jets official announcement portrait. Preserve these facial features in an expressive ink-and-gouache likeness: warm medium-brown skin, black cornrows in clearly parted narrow rows swept backward from the forehead, neatly tapered sides, long oval face, defined cheekbones, strong dark eyebrows, almond-shaped dark brown eyes, broad nose, full lips, thin moustache and short pointed chin goatee with lightly stubbled jaw rather than a full heavy beard. Tall lean athletic build, natural skin and hair colors. Dark tattoo work is visible on his LEFT upper arm in the official portrait. Draw his face as an original illustration; never paste a photograph or logo.\nClothing: generic white basketball jersey and shorts with deep navy edging, with NO logos, NO sponsors, NO lettering, NO jersey number.\n\nAction/composition: right side, dynamic three-quarter view of Randolph rising into a jump shot, torso twisting slightly toward the left, both hands naturally supporting an orange basketball above and slightly forward of his forehead. Face remains clear in three-quarter view; believable wrists, two arms, anatomical hands and fingers. Show from head to upper thighs, with an intentional lower-body crop, leaving all hands, ball and head completely inside the frame. Face, ball and text must not overlap. This is a generic imagined basketball action, NOT a recreation of a specific game, winning shot, or decisive moment. No other player or crowd. The player occupies approximately the right 40-43 percent of the image. Use a subtly upward-moving diagonal silhouette and short lime and orange brush strokes behind him.\n\nBackground: textured deep navy #12305A, darkening into the distance; NOT black and NOT white. Brush accents ONLY lime #CCF43B and orange #F08A3C. Text uses white and lime. Full-color hand-drawn natural skin, black hair, orange ball, white/navy uniform. Bold ink edges, visible brush texture, editorial sports poster quality, no photorealism.\n\nTypography and exact copy:\nPlace a small unboxed date at the top-left: \"12月18日\".\nBelow it use exactly THREE large headline lines, all aligned left in the left 58-60% of the image:\n\"貢献度ランキング\"\n\"ブランドン・ランドルフ\"\n\"EFF 33\"\nThe ranking subject and player name must be bold, clean, easily readable Japanese, with the whole name on ONE line. EFF and 33 form a single line; make 33 the dominant numeric element and clearly pair it with EFF. Use thick slightly condensed headline lettering and white/lime contrast, like the approved style. Do not add any article-category badge: this is a player ranking/list article. Do not add a team name, victory claim, match score, rank numeral, points, rebounds, or any extra statistic. The only performance number is 33.\nAt the lower-left, legible white supporting text on two lines, at least 28 px if 1600×900:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\nRender Japanese verbatim with correct full-width parentheses and clean letterforms. No other text.\n\nContent grounding: the fixed article dated December 18 explicitly names Brandon Randolph as the main featured player and states EFF 33. Use no information from any other article or from the style-reference text.\nKeep typography within a 60px safe inset on all sides, with generous breathing room. Ensure all text is readable at thumbnail scale. No team logos, league logos, sponsor marks, official-photo pixels, watermarks, frames, charts, fake text or extra numbers. Produce exactly one image.\n\nONE REVISION PROMPT:\nEdit this existing basketball thumbnail. Make ONE targeted composition correction: the orange basketball is clipped by the top border. Scale the complete illustrated player INCLUDING his head, both arms, hands and basketball down to about 84% of its current size, keeping him anchored on the right, then position the whole figure so the ball has at least 45 pixels of clear navy space above it and all fingers, head and shoulders are inside the canvas with at least 35 pixels right clearance. Lower-body cropping at the bottom is intentional and acceptable. Keep realistic basketball shooting hand anatomy and the existing Brandon Randolph likeness: backward cornrows, long oval face, thin moustache and pointed goatee, natural brown skin and left-arm tattoo.\n\nPreserve everything else: same landscape 16:9 PNG dimensions (1672×941 or larger), deep navy textured background, lime/orange brush strokes, original hand-painted non-photographic style, white/navy logo-free generic uniform. Do not change text content or introduce new elements. Preserve exactly these visible text lines:\n12月18日\n貢献度ランキング\nブランドン・ランドルフ\nEFF 33\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nAll six lines must be rendered directly into the final PNG along with the entire illustrated player, not as separate layers or text metadata. Keep the three main headline lines, make all text legible and complete, maintain white/lime text colors. No category badge, no new numbers, no logos, no sponsor marks, no real-photo cutouts. Output ONE complete flattened finished thumbnail, not a background-only image.",
+    "generator": "Built-in image_gen.imagegen; 1 initial generation and 1 revision. Final PNG visually inspected after revision. No API or CLI image generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T15:58:19.996798+00:00",
+  "publication_approved": false
+}

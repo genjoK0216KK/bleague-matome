@@ -1,0 +1,93 @@
+{
+  "id": "a93377f781656da7e67d",
+  "article_path": "article-games-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "6588edf7adad1380590c5b1e24a0d165924b0884",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "34a2632faa750a38ae738b7dd93d0883fae90c078c0a6c97cd23f8d5f191a0f6",
+  "last_observed_blob_sha": "6588edf7adad1380590c5b1e24a0d165924b0884",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a93377f781656da7e67d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a93377f781656da7e67d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:53:54.589297+00:00",
+  "creation_event_id": "4692a3f84697ffb4d091",
+  "event_blob_sha": "6588edf7adad1380590c5b1e24a0d165924b0884",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a93377f781656da7e67d/thumbnail.png",
+  "image_sha256": "21e628cd0578bc8f4b64db7ef454a26385ee301625f129151e774450a5961b6e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6588edf7adad1380590c5b1e24a0d165924b0884",
+    "text_lines": [
+      "日程・順位",
+      "12/19",
+      "試合予定",
+      "全試合の公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a93377f781656da7e67d/source.html",
+        "role": "固定本文・記事構造・日付・試合状態の根拠",
+        "article_url": "https://basuke-matome.jp/article-games-20261219.html",
+        "verified_blob_sha": "6588edf7adad1380590c5b1e24a0d165924b0884",
+        "article_type": "日程・順位",
+        "evidence": [
+          "試合日 2026.12.19",
+          "試合予定",
+          "全試合が試合前、スコア欄は未確定",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "as_of": "2026-12-19 00:42〜00:43 JST"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a93377f781656da7e67d/source.txt",
+        "role": "固定本文の照合",
+        "evidence": [
+          "12/19",
+          "試合予定",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ]
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "米須玲音",
+        "team": "川崎ブレイブサンダース",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、source.htmlの重複を除いた44チームからSystemRandom.choiceで川崎を抽選。公式選手一覧の13選手から同じ方法で米須玲音を抽選。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a93377f781656da7e67d/selection.json",
+        "roster_url": "https://kawasaki-bravethunders.com/team/players/",
+        "profile_url": "https://kawasaki-bravethunders.com/team/players/detail/id=17436?PlayerID=5100000022",
+        "official_photo_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/11.jpg",
+        "reference_scope": "現役所属と容姿だけを参照。記事内容・数値の根拠には不使用。公式写真自体は成果画像に使用せず、手描きの人物イラストを生成。",
+        "appearance_reviewed": "公式写真をview_imageで実見。黒い短髪、太い眉、目鼻、若い卵形の輪郭、ひげなしを参照し、生成後の人物を確認。",
+        "portrayal": "一般的なパス動作のイメージ。特定の実際の試合の再現ではない。選手名・背番号・成績・出場・活躍は画像に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or higher. Generate exactly ONE image.\n\nCreate a polished hand-drawn ink-and-brush sports editorial illustration with exceptionally legible Japanese typography. Approved style: deep navy blue #12305A background, darker navy toward the distance; bold lime #CCF43B and white lettering; a few energetic dry-brush strokes in lime and orange #F08A3C. Full-color athlete with natural skin and black hair, orange basketball, plain white basketball uniform with navy trim. NOT a photo or photorealistic image. No black or white background. Minimal elements, high contrast, professional Japanese sports thumbnail.\n\nContent hierarchy:\nSmall upper-left lime brush-tab with the exact navy text 「日程・順位」.\nTwo enormous headline lines occupying the left 55% of the frame:\n「12/19」 in lime\n「試合予定」 in white\nBelow these, clearly readable smaller white qualifier:\n「全試合の公式記録確定待ち」\nAt the lower left, clearly readable white disclosure:\n「イラスト（AI生成）｜イメージ」\nOnly these five text blocks are allowed; render all characters exactly as written, without the quote brackets. The two headline lines must dominate the typography; the tab must be much smaller. Leave at least 50 px safe margins. No other dates, names, numbers, scores, rankings, team names, captions or English text. No player number on clothing.\n\nSubject on the right 45%: a recognizable hand-painted likeness of the REAL Japanese professional basketball player REOTO YONESU / 米須玲音, selected randomly from Kawasaki's official current roster. The official portrait was inspected: https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/11.jpg . Appearance: young adult Japanese man, short dense black hair with compact textured top and softly parted uneven fringe, short sides, no beard or moustache, prominent straight dark eyebrows, dark almond-shaped eyes, relatively broad youthful oval face narrowing to a rounded chin, defined straight nose, closed medium-full lips; natural light warm skin, athletic compact lean guard physique. Preserve these individual features, do not invent a generic player, and do not use the older bearded player from the style reference. The athlete is turned three-quarter to the left, looking intently toward an off-frame teammate, knees flexed, torso twisting, gathering an orange basketball near his right shoulder for a powerful two-handed pass. Both hands hold the ball naturally from different sides, with anatomically plausible wrists and fingers. Show the full head, shoulders, arms and ball, with enough space above and right. Crop the lower thighs intentionally at the bottom if needed. Face must be visible and unobstructed. Dynamic but anatomically credible. The ball is a prop held by the athlete, not a standalone hero object.\n\nUse drawn dark-navy contours and warm painterly shading, clear expressive facial features, textured brushwork on the uniform. A diagonal lime stroke and a separate orange stroke behind the player convey movement. Keep the background plain navy without crowd, scoreboard, hoop or court detail. All letters and disclosure remain completely unobscured by the player and brush strokes.\n\nThis is an illustrative generic basketball action, NOT a reconstruction of a real game. The frozen article contains pregame schedules only, with all results and EFF pending. Do not imply that this player appeared in, scored in, or excelled in any particular game. No score, winner, performance statistic, player name, sponsor text, team logo, league logo, manufacturer logo, watermarks or pasted official photographs.\n",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "style_reference_viewed": true,
+      "generated_file_sha256": "21e628cd0578bc8f4b64db7ef454a26385ee301625f129151e774450a5961b6e",
+      "inspection": "生成画像を表示後、保存元PNGをview_imageで再確認。文字・留保・容姿・手指と見切れ・AI注記を実見して判定。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:00:59.454963+00:00",
+  "publication_approved": false
+}

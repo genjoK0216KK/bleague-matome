@@ -1,0 +1,87 @@
+{
+  "id": "2243d2bee9e2106be9c3",
+  "article_path": "article-daily-20260921.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260921.html",
+  "source_commit": "",
+  "source_blob_sha": "4f4a4328cad4a0510fd625837cee4592570f82e9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9ef58ad84660c3cbf95bdbda750f8d5121459c3c8fbc06ed0866545106e282f9",
+  "last_observed_blob_sha": "4f4a4328cad4a0510fd625837cee4592570f82e9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2243d2bee9e2106be9c3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2243d2bee9e2106be9c3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:23:47.158555+00:00",
+  "creation_event_id": "da4bd83e51f36e5207b1",
+  "event_blob_sha": "aa5e1f26003eed678be49fe86f4509f2fb1d3334",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2243d2bee9e2106be9c3/thumbnail.png",
+  "image_sha256": "7db40b4336525094ec0789c338c86aa0e6161f4b577756290bac7a31ca509ffc",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4f4a4328cad4a0510fd625837cee4592570f82e9",
+    "text_lines": [
+      "B.PREMIER",
+      "開幕前日会見",
+      "9月21日",
+      "16:30〜",
+      "9月22日開幕｜A東京 vs 琉球",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2243d2bee9e2106be9c3/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260921.html",
+        "scope": "本文内容の根拠。指定blob SHAと生成前・検品時に一致。外部の現行記事本文は参照していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2243d2bee9e2106be9c3/source.txt",
+        "scope": "本文内容の根拠。9月21日16時30分の開幕前日会見、9月22日開幕、アルバルク東京対琉球を確認。会見案内が主題で分類が曖昧なため種類の札なし。放送・配信の予定や変更可能性を無条件な確定情報へ置き換えていない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "scope": "画像生成・検品ルール。実在選手のランダム選出と注記は今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "scope": "view_imageで確認。紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの選手。参照画像の文言・選手は転用していない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/kai_toews/",
+        "scope": "容姿確認に限定。記事の日時・数値・事実の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "テーブス海",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に登場する4選手（テーブス海、安藤周人、脇真大、ジャック・クーリー）からPython secrets.choiceで1人を選択。結果はテーブス海。",
+        "source": "アルバルク東京公式 選手紹介",
+        "url": "https://www.alvark-tokyo.jp/player_lp/kai_toews/",
+        "official_images": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441774/files/user/_/player_lp/2026-27/kai_toews/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441774/files/user/_/player_lp/2026-27/kai_toews/images/bg_section_01_sp.jpg"
+        ],
+        "visual_reference_checked": true,
+        "observed_features": "黒に近いセンターパートの髪、額を出した前髪、やや縦長の輪郭、切れ長の目、通った鼻筋、あご先の短いひげを公式写真と照合。",
+        "depiction": "白と紺の無地ユニフォームで両手パスを構えるイメージ。実際の試合場面の再現ではない。画像内に選手名・背番号・成績・出場や活躍の主張は入れていない。公式写真の貼り付けなし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape approximately 16:9, preferably 1600x900 or 1536x864 and always at least 1000 pixels wide. Opaque PNG.\n\nDesign: follow the approved navy/full-color hand-drawn basketball thumbnail style visible in the conversation. Deep navy #12305A background darkening into the distance, bold lime #CCF43B and white Japanese typography, just a few energetic dry-brush streaks in lime and orange #F08A3C. Natural full-color skin and hair. High contrast, strong small-thumbnail readability, deliberate expressive ink linework and painted planes, visibly an illustration and never photorealistic. Do not copy the reference image's player or text.\n\nEditorial topic: B.PREMIER opening-game eve press conference. The fixed article states a press conference scheduled for September 21 at 16:30 and the opening game on September 22, Alvark Tokyo versus Ryukyu. This is an announcement, not a score report, not a player analysis, and not a game prediction. NO category badge.\n\nLayout: reserve roughly the left 60 percent for text and the right 40 percent for the athlete. On the left use a small white plain-text eyebrow \"B.PREMIER\", followed by exactly THREE large headline lines, in this order:\n\"開幕前日会見\"\n\"9月21日\"\n\"16:30〜\"\nMake the event title bold white and the date/time bold lime. The date and time should read immediately even as a small article card. Below in a clearly smaller white line:\n\"9月22日開幕｜A東京 vs 琉球\"\nAt bottom left, comfortably inside safe margins and legible:\n\"イラスト（AI生成）｜イメージ\"\nRender all text exactly, crisp Japanese glyphs, no substituted characters. This is the complete text inventory. Do not add any other words, labels, numbers, signature, logo or watermark. All text must be within generous 5 percent outer margins and never overlap the face, hands or ball.\n\nAthlete: depict the REAL basketball player Kai Toews / テーブス海, selected randomly from the four players named in the article. Official Alvark Tokyo 2026-27 profile portrait has been visually inspected. His facial identity must match that portrait: straight glossy very dark brown/black hair, center part with softly swept curtain-like bangs to the temples, shorter sides, tall forehead, oval slightly elongated face tapering to a defined chin, straight strong nose, dark almond-shaped eyes, dark fairly straight eyebrows, thin subtle chin stubble/goatee concentrated below the lower lip and on the point of the chin, almost clean-shaven cheeks and upper lip, light natural warm skin. Athletic lean muscular build. Do not depict the bearded wavy-haired person in the style reference. Do not invent a generic player.\n\nPose: dynamic three-quarter waist-to-upper-thigh view, rotating the torso into a forceful two-handed chest pass, knees flexed and torso leaning, gaze directed across toward the left. The orange basketball is held securely by both hands in front of his torso, below his face; fingers naturally wrap around its two sides with believable anatomy. Keep both hands, all of the ball, the full head and hair inside the frame; crop only the legs below mid-thigh. The face is prominent and clearly visible, not hidden by the ball. Uniform is generic white with navy trim, no team identity, no writing or numbers. Ball is orange with simple dark seams, absolutely no branding. This is a symbolic basketball action illustration, not a reconstruction of any real game moment. No opponents, microphones, arena signs, scoreboard, trophy, or extra sports equipment.\n\nConstraints: no player name anywhere in the image; no claim of his performance, participation or achievement. No real official photo pixels pasted into the composition, no photographic textures, no team/league/sponsor/equipment logos, no jersey numbers, no championship implications, no final score. Plain text B.PREMIER is an editorial title, not a logo. Keep the design uncluttered, natural facial likeness, anatomically sound two arms and two hands, fully visible basketball. Preserve the exact AI illustration disclosure.\n",
+    "generator": "内蔵 image_gen.imagegen / functions tools.image_gen__imagegen。新規生成1回、修正0回。PNG 1672x941、約16:9。外部API・CLI画像生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:07:04.728861+00:00",
+  "publication_approved": false
+}

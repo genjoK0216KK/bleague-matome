@@ -1,0 +1,99 @@
+{
+  "id": "cd54e3a8322876028036",
+  "article_path": "article-daily-20260922.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260922.html",
+  "source_commit": "",
+  "source_blob_sha": "f953927019374e37b6ff41cbcc495b7781ba88e7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "128f94f8daf2aa47462a21fd99822bc61be8ccbe92ae2200c064df5067e5e11a",
+  "last_observed_blob_sha": "f953927019374e37b6ff41cbcc495b7781ba88e7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cd54e3a8322876028036/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cd54e3a8322876028036/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:23:48.006833+00:00",
+  "creation_event_id": "a162dd0f16277824158b",
+  "event_blob_sha": "ccc908c96b95ac6e8a9fb7014712731d2bbfd76c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/cd54e3a8322876028036/thumbnail.png",
+  "image_sha256": "987e297679a9870cae8f7f08cc1e6503d8e4a77743dd5fc1cfd189b37b50f62b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f953927019374e37b6ff41cbcc495b7781ba88e7",
+    "text_lines": [
+      "試合前予想",
+      "A東京vs琉球",
+      "2026.09.22",
+      "B.PREMIER 開幕",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cd54e3a8322876028036/source.html",
+        "role": "本文・日付・対戦カードの根拠（固定版）",
+        "article_url": "https://basuke-matome.jp/article-daily-20260922.html",
+        "article_type": "試合前予想",
+        "evidence": "見出し・本文に開幕戦のアルバルク東京vs琉球、公開日2026.09.22、B.PREMIER開幕を確認。試合結果ではなく展望。",
+        "qualifiers": "放送チャンネル・配信時刻は変更される場合があるため画像には載せない。選手の出場・成績・勝敗・特定の実際のプレーを断定しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cd54e3a8322876028036/source.txt",
+        "role": "本文根拠の照合（固定版）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの画風・配色のみ参照。文字、人物、日付、成績は流用しない。"
+      },
+      {
+        "url": "https://www.alvark-tokyo.jp/player_lp/shuto_ando/",
+        "role": "容姿の公式参照のみ。記事本文の根拠には使用しない。"
+      },
+      {
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "role": "容姿の公式参照のみ。記事本文の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "安藤周人",
+        "selection": "ランダム",
+        "selection_method": "本文で単独の主役に絞れないため、本文のアルバルク東京選手名（テーブス海、安藤周人）からPython random.SystemRandom().choiceで1人選択。",
+        "source": "アルバルク東京公式 選手紹介",
+        "url": "https://www.alvark-tokyo.jp/player_lp/shuto_ando/",
+        "image_urls": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/bg_section_01_pc.jpg"
+        ],
+        "appearance_checked": "公式画像を実見。短い黒髪、短く整えた側頭部、太い眉、切れ長の目、広めの輪郭、ひげのない顔。生成画像の白いユニフォームの選手と照合。",
+        "depiction": "白×紺の無地ユニフォームでドリブルするイメージ。氏名・背番号・成績・出場の断定は画像に入れていない。"
+      },
+      {
+        "name": "ジャック・クーリー",
+        "selection": "ランダム",
+        "selection_method": "本文の琉球選手名（大浦颯太、脇真大、デイビッド・ヌワバ、ジャック・クーリー）からPython random.SystemRandom().choiceで1人選択。",
+        "source": "琉球ゴールデンキングス公式 選手プロフィール",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_urls": [
+          "https://bleague.bl.kuroco-img.app/v=2026121320/files/user/roster/701/2026-27/26914_01.jpg"
+        ],
+        "appearance_checked": "公式画像を実見。横へ流した短い茶髪、四角い輪郭、強い顎、短いひげ、通った鼻筋、明るい肌、大きく厚い体格。生成画像の紺のユニフォームの選手と照合。",
+        "depiction": "紺×白の無地ユニフォームで守るイメージ。氏名・背番号・成績・出場の断定は画像に入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, preferably 1536x864 or 1792x1024, at least 1000 pixels wide. This is an illustration for the supplied frozen article's opening-game preview, never a depiction of a verified play.\n\nArt direction: match the approved navy/full-color brush-ink thumbnail seen in context. Deep navy #12305A background darkening into blue-black depth, NOT a black background or a white background. Natural full-color skin and hair; orange basketball. White and navy generic jerseys. A few confident lime #CCF43B and orange #F08A3C diagonal dry-brush streaks. Hand-drawn ink contours and visible painterly planes, sports editorial illustration, clearly drawn, NOT a photograph, NOT photorealistic, NOT monochrome. Clean bold design, few elements, strong thumbnail legibility.\n\nComposition: roughly the left 52% reserved for typography; right 48% a dynamic one-on-one basketball matchup with TWO specific real players, Shuto Ando and Jack Cooley, rendered as recognizable illustrated likenesses. Both faces visible at three-quarter angle. Ando in the nearer foreground, lowering his stance and driving with an orange basketball under his right hand; Cooley, slightly farther right and behind, in a defensive stance with naturally separated arms. Show energetic diagonal movement. Cooley is visibly broader and taller. Keep their faces, fingers, ball and all text inside safe margins; a deliberate crop of lower legs at the lower edge is acceptable. Clear body anatomy, five plausible fingers per visible hand, no merged hands or limbs.\n\nLikeness reference ONLY, never paste in any official photograph:\nShuto Ando / 安藤周人 — appearance checked from official Alvark Tokyo profile https://www.alvark-tokyo.jp/player_lp/shuto_ando/ and its official portrait https://alvark-tokyo.bl.kuroco-img.app/v=1789441365/files/user/_/player_lp/2026-27/shuto_ando/images/kv_sp.jpg . Short black hair with close tapered sides, brushed slightly sideways on top, dark thick straight eyebrows, dark almond eyes, fairly broad oval-angular face, straight short nose, smooth clean-shaven cheeks/chin, no beard or moustache, natural warm light skin, athletic guard build. Draw him in plain white jersey with navy edging.\nJack Cooley / ジャック・クーリー — appearance checked from official Ryukyu Golden Kings profile https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026 and official portrait https://bleague.bl.kuroco-img.app/v=2026121320/files/user/roster/701/2026-27/26914_01.jpg . Short dark brown hair neatly swept sideways/back, shorter sides, broad rectangular head, strong square jaw, pale/light eyes, straight prominent nose, short light brown stubble along jaw/chin and faint moustache, fair skin, muscular broad shoulders and powerful center build. Draw him in plain navy jersey with white edging.\n\nTypography: heavy condensed Japanese gothic with slightly hand-inked edges, perfectly legible exact glyphs. Align left. Main headline has EXACTLY TWO very large lines, of comparable visual dominance:\nLine 1 in white: \"A東京 vs 琉球\"\nLine 2 in lime: \"2026.09.22\"\nAt upper-left, a SMALL lime brush tab with dark navy lettering: \"試合前予想\"\nBelow the two main lines, a distinctly smaller white subheading: \"B.PREMIER 開幕\"\nBottom-left in small but clearly readable white: \"イラスト（AI生成）｜イメージ\"\nLeave good margins and breathing room. No other visible text.\n\nBoth players were randomly selected from the article's named players, one per featured team, and are illustrative only. Do NOT put their names, jersey numbers, stats, participation claims, achievements, a score, a winner, or a decisive winning play in the image. No official team/league/sponsor logos, wordmarks or jersey lettering. No logos on ball. Do not copy any text, date, player or statistics from the approved style reference. No court scoreboard, real game photo, crowd faces, medals, trophies, border or watermark. Preserve the exact AI disclosure. Return only one finished image.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。初回生成1回、修正0回。PNG 1672×941。生成原本をそのままコピーし、最終画像の後加工なし。公式写真は容姿確認のみで貼り込みなし。生成原本と1000pxの検品用縮小表示を実見。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:10:28.027679+00:00",
+  "publication_approved": false
+}
