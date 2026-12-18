@@ -1,0 +1,98 @@
+{
+  "id": "3a2b33b667660119ac16",
+  "article_path": "article-analysis-nagoya-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-nagoya-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "aa8c79c41c4eb9a3fe2e28561fdcc2be73a849d9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "43a6dc3aa0bf1bab5692a38c05945063078fecdf46f1b8dd810d95ebf6155233",
+  "last_observed_blob_sha": "aa8c79c41c4eb9a3fe2e28561fdcc2be73a849d9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a2b33b667660119ac16/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a2b33b667660119ac16/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T03:17:13.312507+00:00",
+  "creation_event_id": "ca3495b397604e1abe55",
+  "event_blob_sha": "aa8c79c41c4eb9a3fe2e28561fdcc2be73a849d9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3a2b33b667660119ac16/thumbnail.png",
+  "image_sha256": "1dc0cd41bdc28efd06e6c707e26635cb4d78c21c7ee383fdfcc437d5077dd1d8",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aa8c79c41c4eb9a3fe2e28561fdcc2be73a849d9",
+    "text_lines": [
+      "直近5試合のチーム分析",
+      "名古屋D",
+      "ペイントと守備",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠・固定HTML",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a2b33b667660119ac16/source.html"
+      },
+      {
+        "role": "本文の根拠・固定文章",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a2b33b667660119ac16/source.txt"
+      },
+      {
+        "role": "画像生成・検品ルール",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt"
+      },
+      {
+        "role": "承認済みスタイル参照のみ・掲載文字や人物は転用しない",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "選手の容姿確認のみ・本文や成績の根拠には使用しない",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=15221?PlayerID=5100000046"
+      },
+      {
+        "role": "公式プロフィール掲載画像・容姿の参照のみ・完成画像へ写真を貼り込まない",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121623/files/user/roster/729/2026-27/5100000046_01.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スコット・エサトン",
+        "selection": "ランダム",
+        "selection_method": "Python secrets.choiceで本文に名前のある4人から1回抽選",
+        "candidates": [
+          "アーロン・ヘンリー",
+          "スコット・エサトン",
+          "ライアン・ルーサー",
+          "齋藤拓実"
+        ],
+        "selection_reason": "記事全体の主役は名古屋ダイヤモンドドルフィンズのチーム分析。個人を唯一の主役に絞らず、本文中の選手からランダムに選択。",
+        "official_reference": "https://nagoya-dolphins.jp/team/players/detail/id=15221?PlayerID=5100000046",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026121623/files/user/roster/729/2026-27/5100000046_01.jpg",
+        "reference_visually_inspected": true,
+        "appearance": "明るい肌、横へ流したやや波打つ明るい茶髪、高い額、青い目、縦長で顎のしっかりした輪郭、薄い茶色の口ひげとあごひげを公式写真と照合。",
+        "depiction": "1人のリバウンド動作を描いた手描きイラスト。実際の試合場面の再現ではない。白と紺の無地ユニフォーム。画像内に個人名・個人成績・背番号を記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball editorial thumbnail, one finished PNG, landscape 16:9, 1536x864 pixels or larger at the same ratio.\nCreate one original hand-painted sports illustration with carefully typeset Japanese headlines.\n\nReference roles: The previously viewed navy/lime/orange approved thumbnail is STYLE ONLY: match its deep navy background, bold Japanese typography, expressive hand-ink outlines and full-color painted player. Do not copy its person, dates, words, badges or statistics. The previously viewed official portrait of Scott Eatherton is LIKENESS ONLY: depict this real athlete, not an invented player; do not paste any photograph into the artwork.\n\nSubject: Scott Eatherton, the actual real basketball player. Match the official portrait: light fair skin, short-to-medium slightly wavy sandy/light brown hair parted and swept sideways, high forehead, blue eyes, broad straight nose, a somewhat long rectangular face, strong jaw, very short light reddish-brown beard stubble and moustache. Tall, lean-muscular basketball build. Natural skin and hair colors.\nScene: an energetic imagined basketball rebounding pose on the RIGHT half of the frame. Three-quarter body angled left, legs bent and torso turning, both hands naturally gripping one orange basketball above and slightly beside his shoulder. Keep his face clearly visible and unobstructed. Both hands and all fingers anatomically plausible. This is a generic editorial illustration, not a recreation of any actual match. One athlete only.\nClothes: plain white basketball jersey and shorts with navy piping, no letters, no numbers, no team/league logos, no sponsors, no sports brand marks.\n\nComposition: very readable editorial thumbnail, approximately 55% of width for text on the left, 45% for the dynamic player on the right, carefully separated. Large uncluttered typography, spacious margins. Do not crop head, ball, hands, or lettering. Player legs may extend to bottom edge like an editorial crop. A few sweeping lime and orange brush strokes behind the player. Subtle navy paint texture and minimal court suggestion. No opponent, scoreboard or other people.\nPalette: deep navy #12305A receding to darker navy, never a plain black or white background; headlines lime #CCF43B and white; decorative brush strokes only lime and orange #F08A3C. Orange basketball, natural full-color player. Hand-painted ink and brush illustration, visibly drawn, not photorealistic.\n\nExact visible text, and no other text:\nSmall unboxed scope line near upper left, white: 「直近5試合のチーム分析」\nMain large headline line 1, lime: 「名古屋D」\nMain large headline line 2, white: 「ペイントと守備」\nBottom-left readable disclosure on one line, white: 「イラスト（AI生成）｜イメージ」\n\nMake only the two main headline lines oversized. The scope line and disclosure are distinctly smaller but readable. No category badge, no colored label/pill in the upper left: this is team analysis, not a single game result, prediction, individual player analysis, schedule or rankings. Do not include the player's name or any individual performance claim. Do not include any scores, records, standings, percentages, dates, statistics or uniform numbers. The single numeral 5 in the scope line refers only to the article's five-game team analysis. No victory claim, no purported actual match moment, no photo collaging. No logo or watermark. Render the Japanese text exactly and cleanly.",
+    "generator": {
+      "name": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "1dc0cd41bdc28efd06e6c707e26635cb4d78c21c7ee383fdfcc437d5077dd1d8",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3a2b33b667660119ac16/generated.png",
+      "qa_method": "生成画像および保存後のgenerated.pngを実際に表示して確認。本文の直近5試合という範囲、文字、公式資料に基づく容姿、手の形、見切れ、ロゴ不使用、AI生成とイメージの注記を目視確認。",
+      "article_classification": "チーム分析（4種類に当たらないため種類の札なし）",
+      "source_qualifiers_check": "直近5試合のチーム分析と明記。シーズン全体の成績・確定試合場面・個人の活躍とは示していない。スコア、順位、勝敗、個人成績は掲載せず、元記事の比較条件を一般化する主張も掲載していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T03:19:49.067576+00:00",
+  "publication_approved": false
+}
