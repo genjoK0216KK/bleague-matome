@@ -1,0 +1,84 @@
+{
+  "id": "337c9a5606db8d965f43",
+  "article_path": "article-daily-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "3fb72b67eefeef71a9c9b20aae9da7b39973926f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4cc686702e25d3837a545de402ccabd0f55a83a74ae6108952cfb06835137261",
+  "last_observed_blob_sha": "3fb72b67eefeef71a9c9b20aae9da7b39973926f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/337c9a5606db8d965f43/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/337c9a5606db8d965f43/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T10:17:15.342506+00:00",
+  "creation_event_id": "222cc16ef52f187fc84f",
+  "event_blob_sha": "3fb72b67eefeef71a9c9b20aae9da7b39973926f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/337c9a5606db8d965f43/thumbnail.png",
+  "image_sha256": "c895e81bfed8a217abbdd77c54a1b6d1fb681c6504f995d544e42f3b893620b6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "3fb72b67eefeef71a9c9b20aae9da7b39973926f",
+    "text_lines": [
+      "試合前予想",
+      "宇都宮 VS 大阪",
+      "12月18日",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/337c9a5606db8d965f43/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261218.html",
+        "use": "本文の根拠。対戦カード、12月18日、試合前の予測であることを確認。HTMLのサイト分類は試合結果だが、本文の内容に従い試合前予想の札を使用。ライブ記事は本文の根拠として参照していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/337c9a5606db8d965f43/source.txt",
+        "use": "本文の根拠。宇都宮対大阪の展望。ギルの起用未発表という留保を保ち、選手名・出場・成績・活躍・スコア・勝者を画像に記載しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認した承認済みスタイル。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌色のフルカラー手描き人物。参照画像の人物と文字は転用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.utsunomiyabrex.com/contract/2026-27_26/",
+        "image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1797429009/files/user/images/players/2026-27/welcome/26_Yp2OZpNZ.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/337c9a5606db8d965f43/tmp/reference-lg-gill-official.jpg",
+        "use": "公式掲載のLG Gillプロフィール写真をview_imageで確認。容姿の参照のみ。公式写真・背景・ロゴ・スポンサー・番号は完成画像に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "LG ギル（エルジー・ギル／LG Gill）",
+        "selection": "ランダム",
+        "selection_method": "両チームを比較する試合前展望で、単独の主役に絞れないため、本文に登場する4選手からPython random.Random(job_id).choice(candidates)で1人を抽選。",
+        "seed": "337c9a5606db8d965f43",
+        "candidates": [
+          "トレイ ケルIII",
+          "LG ギル",
+          "セバスチャン サイズ",
+          "ディー・ジェイ・ステフェンズ"
+        ],
+        "source": "宇都宮ブレックス公式「#26 エルジー・ギル選手 新規契約」に掲載された公式プロフィール写真",
+        "source_url": "https://www.utsunomiyabrex.com/contract/2026-27_26/",
+        "image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1797429009/files/user/images/players/2026-27/welcome/26_Yp2OZpNZ.jpg",
+        "observed_features": "非常に短い刈り込み、整った生え際と広めの額、楕円形の輪郭、暗い目、幅のある鼻と唇、細い口ひげと短い顎ひげ、自然な褐色の肌。生成後もこれらの特徴を照合した。",
+        "depiction": "両手でボールを保持して身体をひねるプレー姿のイラスト。白と紺の無地ユニフォーム。実際の試合場面・出場・活躍を示さず、イメージと明記。人物の名前・成績・背番号は記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one Japanese basketball editorial article thumbnail, PNG, landscape 2048x1152, 16:9.\nCreate one finished hand-drawn illustrated graphic for バスケまとめ. It is a preview, not a game result.\nReference roles: the navy-background approved thumbnail previously shown is STYLE ONLY (bold Japanese typography, navy, lime and orange ink strokes, natural full-color illustrated player). Do not copy its person, text, date, or statistics. The official LG Gill portrait previously shown is LIKENESS ONLY; redraw from scratch in hand-painted ink, never paste the photo, its background, logos or typography.\nArticle-grounded copy: This fixed article previews Utsunomiya vs Osaka on December 18. Do not add any results, statistics, player names, jersey numbers, venue, performance, or participation claims.\nSubject: exactly one real basketball player, LG Gill / エルジー・ギル. Preserve the visible features of the official portrait: medium warm brown skin, extremely short close-cropped brown-black buzz cut and neat hairline, high smooth forehead, oval face with defined cheekbones, dark almond eyes, broad nose, full lips, fine dark moustache and short closely trimmed goatee/chin beard, light cheek/jaw stubble. Tall, lean muscular athletic build. No generic invented player. No earrings during play.\nPose: dynamic three-quarter, waist-and-thigh-up rebound gather, holding one orange basketball firmly with both hands slightly above the right shoulder as his torso twists toward the viewer. Face is clearly visible and focused. Natural shoulders, elbows, wrists and five fingers on each hand, fingers wrapping convincingly around the ball. Both hands and the entire ball inside frame, no duplicate limbs. This is an abstract basketball action illustration, not a reconstruction of an actual match or a prediction of playing time. Plain white sleeveless jersey and shorts with navy trim, entirely unbranded and unnumbered.\nComposition: player fills the right 42 percent; typography has the left 58 percent. Keep face, ball, hands away from headline and outer edges. Intentional crop below thighs is allowed. Generous 5 percent safe margins for every text and all crucial anatomy. Bold, clean and readable at thumbnail size, only a few elements. Show energetic diagonal lime and orange brush strokes behind the player, not across text. No crowd, no photo, no scoreboard, no watermark.\nPalette: deep navy #12305A background fading into darker navy depth, visibly blue rather than black; lime #CCF43B and white lettering; brush accents only lime and orange #F08A3C. Natural full-color skin and hair. Orange basketball. Hand-painted graphic ink and gouache shapes, visible bold brushwork, NOT photorealistic.\nText (verbatim, no other text):\nSmall top-left category badge: 「試合前予想」 in dark navy bold type on a lime brush rectangle.\nLarge headline line 1: 「宇都宮 vs 大阪」 in very heavy white Japanese lettering, with a slightly smaller lime “vs”.\nLarge headline line 2: 「12月18日」 in very heavy lime Japanese lettering.\nThe matchup and date must be the biggest elements, only these TWO large lines, clearly separated, aligned left, with balanced spacing.\nBottom-left legible small white disclosure: 「イラスト（AI生成）｜イメージ」\nAll Japanese characters must be exact, well-formed, readable. No additional words anywhere.\nConstraints: exactly one final thumbnail; real player likeness as described and observed in the official reference; no team logo, no league logo, no sponsor, no official photo incorporated, no fabricated result or score, no player name or number, no photorealism.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1回、修正0回、出力PNG 1672×941px）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T10:20:17.348546+00:00",
+  "publication_approved": false
+}
