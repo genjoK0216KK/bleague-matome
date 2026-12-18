@@ -1,0 +1,109 @@
+{
+  "id": "febac83fd309bbf0b823",
+  "article_path": "article-games-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "320e19756aeeadfda4b934e33529bbddf279d16d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f1880178fdc7c32ab35170ac1f38030525508102974e49507cbe2992d0ebc5eb",
+  "last_observed_blob_sha": "320e19756aeeadfda4b934e33529bbddf279d16d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/febac83fd309bbf0b823/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/febac83fd309bbf0b823/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T12:29:21.494411+00:00",
+  "creation_event_id": "b94d53a26acc1368e3fe",
+  "event_blob_sha": "320e19756aeeadfda4b934e33529bbddf279d16d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/febac83fd309bbf0b823/thumbnail.png",
+  "image_sha256": "57888be2ecdd10412f75457ab3973cdc32d1c94ce4e78bde030f5222b82aa728",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "320e19756aeeadfda4b934e33529bbddf279d16d",
+    "text_lines": [
+      "試合結果",
+      "12/18",
+      "試合結果",
+      "21:28時点・公式記録に未確定あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/febac83fd309bbf0b823/source.html",
+        "url": "https://basuke-matome.jp/article-games-20261218.html",
+        "note": "本文の根拠は固定HTMLとTXTのみ。複数試合、21:28時点で一部記録未確定。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/febac83fd309bbf0b823/source.txt"
+      },
+      {
+        "type": "style_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。紺、ライム見出し、白、ライムとオレンジの筆線、フルカラー人物。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://r-zephyr.com/team/players/",
+        "note": "公式現役選手一覧。本文の補完や試合内容の根拠には使用しない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://r-zephyr.com/team/players/detail/id=22115?PlayerID=51000448"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026121705/files/user/roster/753/2026-27/51000448_01.jpg",
+        "note": "公式プロフィール写真をview_imageで目視確認。写真は成果画像へ貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "野溝利一",
+        "team": "ライジングゼファー福岡",
+        "selection": "ランダム",
+        "selection_method": "固定本文に選手名がないため、本文登場12チームからPython secrets.choiceで福岡を選出し、公式現役ロスター13選手からsecrets.choiceで野溝利一を選出。",
+        "profile_url": "https://r-zephyr.com/team/players/detail/id=22115?PlayerID=51000448",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121705/files/user/roster/753/2026-27/51000448_01.jpg",
+        "visual_features": "短く密な黒い巻き髪、短いサイド、ひげなし、丸みのある卵形の輪郭、厚めの唇、暗い眉と目、コンパクトでがっしりした体格。",
+        "usage": "パス動作のイメージ。画像に選手名、背番号、成績、出場や活躍の主張を載せない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger. It is for an article covering MULTIPLE games on December 18, with some official records still unconfirmed. All article wording is fixed below; do not invent results.\n\nDesign: deep navy #12305A background fading darker toward the distance, NOT solid black or white. Thick hand-drawn ink contours, energetic visible dry-brush texture, editorial sports illustration. Lime #CCF43B and orange #F08A3C brush strokes only as sparse background accents. Large bold Japanese typography, lime and white lettering. Same visual language as the visible approved navy/full-color reference, but do not copy any reference text, dates, names, arena, statistics, or its featured person. Few elements, exceptionally legible as a small article card.\n\nLayout: left 55% reserved for text, right 45% for one dynamic illustrated player. At least 50px safe margins on all sides. Two main headline lines only. A small lime brush-tab at the upper left reads exactly \"試合結果\" in navy. Below it, enormous lime date \"12/18\". Under that, enormous white Japanese headline \"試合結果\". The date and headline are the largest elements. Smaller but clearly readable white qualifier below the main headline: \"21:28時点・公式記録に未確定あり\". At the lower left, clearly legible white label exactly \"イラスト（AI生成）｜イメージ\". Avoid any other text.\n\nSubject: the REAL basketball player Riichi Nomizo (野溝利一), randomly selected from current players of Fukuoka, a team appearing in the article. His official club profile portrait was visually checked. Preserve the visible official reference appearance: young Japanese man, dense short black tightly curled/permed hair forming a compact rounded top, short sides, no beard or moustache, dark straight eyebrows, almond-shaped dark eyes, relatively broad oval face with full cheeks, a small rounded chin, full closed lips, medium-width nose; naturally warm light tan skin. Compact, sturdy athletic point-guard build. He must resemble that actual reference person, not a fictional generic player. Draw him entirely as an unmistakable full-color hand-painted illustration with natural skin and hair colors; never paste a photograph or make the art photorealistic.\n\nAction: a powerful moving two-handed pass preparation. Three-quarter body, knees bent with a diagonal forward stride, torso twisting, both hands naturally gripping one orange basketball near the right side of his chest, focused face in a readable three-quarter view looking toward his intended pass. Hands, fingers, wrists and basketball fully visible, anatomically coherent. Do not depict a generic standing portrait. Plain white and navy basketball uniform, with no jersey number, no lettering and no markings. No other players. No recognizable arena, hoop, crowd or scoreboard. This is explicitly an imagined play illustration, not a reconstruction of any actual game event.\n\nHard constraints: no player name anywhere, no team name anywhere, no score, no ranking, no player statistics, no jersey numbers, no claim of participation or achievement, no winner claim. No team/league/sponsor logos, trademarks or official photo pixels. Do not carry over any content from the style reference. Only render the five text strings explicitly supplied above, exactly and without spelling errors. Keep all text and the face/hands/ball separate and uncropped. Deliver one completed image, not variants.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "original_output_path": "/Users/genjo/.codex/generated_images/01a28920-dde9-77c3-a08a-624948c6a2cb/exec-3c4daa7c-c29e-42d8-ba2a-850a0ab8184c.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/febac83fd309bbf0b823/generated.png",
+      "format": "PNG",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "visual_inspection": {
+        "text_and_numbers": "画像を実見。種類札「試合結果」、大見出し「12/18」「試合結果」、21:28時点の注記を確認。スコア・勝者名・成績・背番号の表示なし。",
+        "source_qualifiers": "画像を実見。「21:28時点・公式記録に未確定あり」の注記で固定本文の留保を反映。全試合確定や選手の出場・活躍の断定なし。",
+        "likeness_or_no_named_person": "公式写真と生成画像を実見。野溝利一選手の黒い密な巻き髪、短いサイド、ひげなし、丸みのある輪郭と厚めの唇を確認。名前表記なし。写真貼付けや架空選手への置換なし。",
+        "layout": "画像を実見。紺背景、ライムと白の大見出し2行、左上の種類札、フルカラー人物、ライムとオレンジの筆線を確認。顔・文字・ボール・両手に見切れなし。パス動作の関節と手の接続に目立つ破綻なし。ロゴ・スポンサー文字なし。",
+        "ai_label": "画像を実見。下部に「イラスト（AI生成）｜イメージ」が読める。"
+      },
+      "sha256": "57888be2ecdd10412f75457ab3973cdc32d1c94ce4e78bde030f5222b82aa728"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T12:32:02.224423+00:00",
+  "publication_approved": false
+}
