@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "status": "pending",
+  "status": "ready",
   "article_key": "article-results-one-next-20261218",
   "games": [
     {
@@ -5154,10 +5154,10 @@
       "competition": "BP",
       "starts_at": "2026-12-18T10:35:00+00:00",
       "ended": true,
-      "fixed": false,
+      "fixed": true,
       "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506675",
       "convention": "りそなグループ B.LEAGUE 2026-27 B.LEAGUE PREMIER リーグ戦",
-      "status": "unconfirmed",
+      "status": "final",
       "home": "三河",
       "home_full": "シーホース三河",
       "home_id": "728",
@@ -6218,7 +6218,7 @@
           "USG": 28.575958824212186
         }
       ],
-      "record_source": "https://b-league.s3.amazonaws.com/web_json/v2_genius_contexts/506675/109.json"
+      "record_source": "https://b-league.s3.amazonaws.com/web_json/v2_genius_contexts/506675/111.json"
     }
   ],
   "individual_candidates": [],
@@ -7690,7 +7690,332 @@
     "aggregation": "game_total",
     "leagues": {
       "BP": {
-        "error": "全試合の公式記録確定待ち"
+        "positions": {
+          "PG": [
+            {
+              "player_id": "14301",
+              "team_id": "729",
+              "name": "齋藤 拓実",
+              "team": "名古屋D",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506674",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=729",
+              "game_id": "506674",
+              "formula_value": 23,
+              "pts": 15,
+              "reb": 2,
+              "ast": 6,
+              "eff": 23,
+              "rank": 1
+            },
+            {
+              "player_id": "9489",
+              "team_id": "694",
+              "name": "並里 成",
+              "team": "横浜BC",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=694",
+              "game_id": "506672",
+              "formula_value": 14,
+              "pts": 13,
+              "reb": 2,
+              "ast": 4,
+              "eff": 14,
+              "rank": 2
+            },
+            {
+              "player_id": "19957",
+              "team_id": "2488",
+              "name": "熊谷 航",
+              "team": "長崎",
+              "positions": [
+                "PG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506673",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=2488",
+              "game_id": "506673",
+              "formula_value": 13,
+              "pts": 15,
+              "reb": 1,
+              "ast": 3,
+              "eff": 13,
+              "rank": 3
+            }
+          ],
+          "SG": [
+            {
+              "player_id": "51000643",
+              "team_id": "704",
+              "name": "ブランドン・ランドルフ",
+              "team": "千葉J",
+              "positions": [
+                "SG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=704",
+              "game_id": "506672",
+              "formula_value": 33,
+              "pts": 29,
+              "reb": 4,
+              "ast": 4,
+              "eff": 33,
+              "rank": 1
+            },
+            {
+              "player_id": "51000666",
+              "team_id": "720",
+              "name": "デクスター・デニス",
+              "team": "島根",
+              "positions": [
+                "SG"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506675",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=720",
+              "game_id": "506675",
+              "formula_value": 23,
+              "pts": 27,
+              "reb": 7,
+              "ast": 1,
+              "eff": 23,
+              "rank": 2
+            },
+            {
+              "player_id": "51000591",
+              "team_id": "694",
+              "name": "新井 楽人",
+              "team": "横浜BC",
+              "positions": [
+                "SG",
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=694",
+              "game_id": "506672",
+              "formula_value": 21,
+              "pts": 24,
+              "reb": 1,
+              "ast": 0,
+              "eff": 21,
+              "rank": 3
+            }
+          ],
+          "SF": [
+            {
+              "player_id": "51000268",
+              "team_id": "729",
+              "name": "アーロン・ヘンリー",
+              "team": "名古屋D",
+              "positions": [
+                "SF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506674",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=729",
+              "game_id": "506674",
+              "formula_value": 31,
+              "pts": 29,
+              "reb": 5,
+              "ast": 2,
+              "eff": 31,
+              "rank": 1
+            },
+            {
+              "player_id": "51000428",
+              "team_id": "704",
+              "name": "渡邊 雄太",
+              "team": "千葉J",
+              "positions": [
+                "SF",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=704",
+              "game_id": "506672",
+              "formula_value": 30,
+              "pts": 22,
+              "reb": 9,
+              "ast": 4,
+              "eff": 30,
+              "rank": 2
+            },
+            {
+              "player_id": "51000655",
+              "team_id": "697",
+              "name": "ジェイク・ヴァン・タバーゲン",
+              "team": "三遠",
+              "positions": [
+                "SF",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506674",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=697",
+              "game_id": "506674",
+              "formula_value": 25,
+              "pts": 18,
+              "reb": 11,
+              "ast": 1,
+              "eff": 25,
+              "rank": 3
+            }
+          ],
+          "PF": [
+            {
+              "player_id": "51000294",
+              "team_id": "700",
+              "name": "ヴォーディミル・ゲルン",
+              "team": "大阪",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506676",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=700",
+              "game_id": "506676",
+              "formula_value": 30,
+              "pts": 16,
+              "reb": 13,
+              "ast": 0,
+              "eff": 30,
+              "rank": 1
+            },
+            {
+              "player_id": "51000428",
+              "team_id": "704",
+              "name": "渡邊 雄太",
+              "team": "千葉J",
+              "positions": [
+                "SF",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=704",
+              "game_id": "506672",
+              "formula_value": 30,
+              "pts": 22,
+              "reb": 9,
+              "ast": 4,
+              "eff": 30,
+              "rank": 1
+            },
+            {
+              "player_id": "51000318",
+              "team_id": "696",
+              "name": "ダラル・ウィリス ジュニア",
+              "team": "富山",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506673",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=696",
+              "game_id": "506673",
+              "formula_value": 30,
+              "pts": 30,
+              "reb": 9,
+              "ast": 1,
+              "eff": 29,
+              "rank": 3
+            }
+          ],
+          "C": [
+            {
+              "player_id": "51000294",
+              "team_id": "700",
+              "name": "ヴォーディミル・ゲルン",
+              "team": "大阪",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506676",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=700",
+              "game_id": "506676",
+              "formula_value": 30,
+              "pts": 16,
+              "reb": 13,
+              "ast": 0,
+              "eff": 30,
+              "rank": 1
+            },
+            {
+              "player_id": "51000318",
+              "team_id": "696",
+              "name": "ダラル・ウィリス ジュニア",
+              "team": "富山",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506673",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=696",
+              "game_id": "506673",
+              "formula_value": 30,
+              "pts": 30,
+              "reb": 9,
+              "ast": 1,
+              "eff": 29,
+              "rank": 2
+            },
+            {
+              "player_id": "51000394",
+              "team_id": "694",
+              "name": "マイク・コッツァー",
+              "team": "横浜BC",
+              "positions": [
+                "C",
+                "PF"
+              ],
+              "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+              "position_source": "https://www.bleague.jp/club_detail/?TeamID=694",
+              "game_id": "506672",
+              "formula_value": 23,
+              "pts": 16,
+              "reb": 8,
+              "ast": 4,
+              "eff": 23,
+              "rank": 3
+            }
+          ]
+        },
+        "eligible_players": 111,
+        "position_retrieved_at": "2026-12-18T01:31:56.467452+00:00",
+        "formula_differences": [
+          {
+            "player_id": "51000318",
+            "name": "ダラル・ウィリス ジュニア",
+            "eff": 29,
+            "formula_value": 30,
+            "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506673"
+          },
+          {
+            "player_id": "51000395",
+            "name": "アキル・ミッチェル",
+            "eff": 10,
+            "formula_value": 11,
+            "source": "https://www.bleague.jp/game_detail/?ScheduleKey=506673"
+          }
+        ],
+        "sources": [
+          "https://www.bleague.jp/club_detail/?TeamID=2488",
+          "https://www.bleague.jp/club_detail/?TeamID=694",
+          "https://www.bleague.jp/club_detail/?TeamID=696",
+          "https://www.bleague.jp/club_detail/?TeamID=697",
+          "https://www.bleague.jp/club_detail/?TeamID=700",
+          "https://www.bleague.jp/club_detail/?TeamID=703",
+          "https://www.bleague.jp/club_detail/?TeamID=704",
+          "https://www.bleague.jp/club_detail/?TeamID=720",
+          "https://www.bleague.jp/club_detail/?TeamID=728",
+          "https://www.bleague.jp/club_detail/?TeamID=729",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=506672",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=506673",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=506674",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=506675",
+          "https://www.bleague.jp/game_detail/?ScheduleKey=506676"
+        ]
       },
       "B1": {
         "positions": {
@@ -7995,6 +8320,120 @@
     }
   },
   "fantasy_hand": {
-    "error": "全試合の公式記録確定待ち"
+    "star1": {
+      "total": 298,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "齋藤 拓実",
+          "team": "名古屋D",
+          "league": "BP",
+          "eff": 23,
+          "rare": 1,
+          "points": 46
+        },
+        {
+          "slot": "SG",
+          "name": "ブランドン・ランドルフ",
+          "team": "千葉J",
+          "league": "BP",
+          "eff": 33,
+          "rare": 1,
+          "points": 66
+        },
+        {
+          "slot": "SF",
+          "name": "アーロン・ヘンリー",
+          "team": "名古屋D",
+          "league": "BP",
+          "eff": 31,
+          "rare": 1,
+          "points": 62
+        },
+        {
+          "slot": "PF",
+          "name": "ヴォーディミル・ゲルン",
+          "team": "大阪",
+          "league": "BP",
+          "eff": 30,
+          "rare": 1,
+          "points": 60
+        },
+        {
+          "slot": "C",
+          "name": "パトリック・ガードナー",
+          "team": "福島",
+          "league": "B1",
+          "eff": 32,
+          "rare": 1,
+          "points": 64
+        }
+      ]
+    },
+    "best": {
+      "total": 391,
+      "lineup": [
+        {
+          "slot": "PG",
+          "name": "齋藤 拓実",
+          "team": "名古屋D",
+          "league": "BP",
+          "eff": 23,
+          "rare": 4,
+          "points": 62
+        },
+        {
+          "slot": "SG",
+          "name": "デクスター・デニス",
+          "team": "島根",
+          "league": "BP",
+          "eff": 23,
+          "rare": 5,
+          "points": 69
+        },
+        {
+          "slot": "SF",
+          "name": "アーロン・ヘンリー",
+          "team": "名古屋D",
+          "league": "BP",
+          "eff": 31,
+          "rare": 4,
+          "points": 83
+        },
+        {
+          "slot": "PF",
+          "name": "渡邊 雄太",
+          "team": "千葉J",
+          "league": "BP",
+          "eff": 30,
+          "rare": 5,
+          "points": 90
+        },
+        {
+          "slot": "C",
+          "name": "ダラル・ウィリス ジュニア",
+          "team": "富山",
+          "league": "BP",
+          "eff": 29,
+          "rare": 5,
+          "points": 87
+        }
+      ]
+    },
+    "uncarded": [
+      "ジャック・クラーク（福岡）",
+      "菅野 陸（福島）",
+      "ジョナサン・ウィリアムズ（千葉J）",
+      "アイラ・ブラウン（千葉J）",
+      "ジェームズ・ベル（横浜BC）",
+      "チェ ジュンヨン（長崎）",
+      "ワース・スミス（三遠）",
+      "リヴァース 怜央（三遠）",
+      "ディー・ジェイ・ステフェンズ（大阪）",
+      "エルジー・ギル（宇都宮）",
+      "横地 聖真（島根）"
+    ],
+    "cards_retrieved_at": "2026-11-22T00:04:30+09:00",
+    "cards_source": "https://api-card.bleaguepark.jp/jpbl/js_master/cards_json/2026"
   }
 }
