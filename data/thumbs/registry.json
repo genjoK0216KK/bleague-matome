@@ -8039,13 +8039,6 @@
  },
  "log": [
   {
-   "article": "article-results-one-next-20261214.html",
-   "at": "2026-12-14T19:34:30.078961+00:00",
-   "event": "imported",
-   "id": "37b398ba14d392ba7852",
-   "image": "27dfd61b2b26"
-  },
-  {
    "article": "article-results-one-next-20261215.html",
    "at": "2026-12-14T19:34:30.182010+00:00",
    "event": "imported",
@@ -8597,6 +8590,13 @@
    "event": "imported",
    "id": "0d9c8520990b89d80615",
    "image": "844d8f8c0027"
+  },
+  {
+   "at": "2026-12-18T12:06:29.852119+00:00",
+   "detail": "id が記事パスと本文指紋（または元HTML）から再計算した値と違う",
+   "event": "rejected",
+   "id": "f07198c0289784bef5cc",
+   "reason": "manifest_invalid"
   }
  ],
  "seen": {
@@ -9078,6 +9078,7 @@
   "efb80209060e7b3d3a49": "imported",
   "efcbb8cef52ecd4dbf21": "imported",
   "eff0cd60472949f93418": "superseded:03025fb41070df42fb61",
+  "f07198c0289784bef5cc": "rejected:manifest_invalid",
   "f0d61d592940321118c2": "imported",
   "f17a38e3f83c904e6b04": "superseded:f92afc73ed838d9cdaa0",
   "f3021e7ee6b85ea4bc97": "superseded:8a39dddd0bf71acc18f6",
