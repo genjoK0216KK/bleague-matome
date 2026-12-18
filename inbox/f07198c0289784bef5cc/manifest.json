@@ -1,0 +1,95 @@
+{
+  "id": "f07198c0289784bef5cc",
+  "article_path": "article-results-one-next-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "1eee3e52cdba81e890353b06ef1256d601e76e3b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "709bbc2e27c44d9dead008e32e21791e4e55f62580b0105ab28bac84ad6b730d",
+  "last_observed_blob_sha": "1eee3e52cdba81e890353b06ef1256d601e76e3b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T11:56:30.622089+00:00",
+  "creation_event_id": "9c599fb21e04e58bcdf1",
+  "event_blob_sha": "466a79d20ca04c458abe67a2ac20b4a8dc408214",
+  "repinned_at": "2026-12-18T12:02:20.848417+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f07198c0289784bef5cc/thumbnail.png",
+  "image_sha256": "ab4dd905eb6091d5ba86df643eb0f5353737b2328c8fa8c1be7fbe6482a16bd9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1eee3e52cdba81e890353b06ef1256d601e76e3b",
+    "text_lines": [
+      "試合結果",
+      "12/18",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "evidence": "12/18 試合結果（公式記録の確定待ち）。複数試合を掲載、2026-12-18 20:57 JST時点で全試合の公式記録が未確定。スコア・勝者・選手実績を画像に記載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "HTMLと同じ日付・留保および選手20名の一覧を確認。今季平均の一覧は当日の出場確定を意味しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。元の日付・文言・人物は採用しない。"
+      },
+      {
+        "url": "https://r-zephyr.com/news/detail/id=21982",
+        "role": "公式人物資料。容姿の参照だけに使用、記事本文の根拠には不使用。"
+      },
+      {
+        "url": "https://r-zephyr.bl.kuroco-img.app/v=1780535602/files/user/news/2026-27/signed/202606_news_00_nomizo_2409fio.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/references/nomizo-official.jpg",
+        "role": "上記クラブ公式ページのプロフィール写真。view_imageで実見し、顔・髪・体格だけを参照。写真・ユニフォームのロゴ・背番号・スポンサー文字は完成画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "野溝 利一",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLのstrong.pnameに記載された20名を抽出し、Python secrets.choiceで1名選択。本文で突出した単独の主役はいないため、本文に名前がある選手を優先した。",
+        "reference": "https://r-zephyr.com/news/detail/id=21982",
+        "image_reference": "https://r-zephyr.bl.kuroco-img.app/v=1780535602/files/user/news/2026-27/signed/202606_news_00_nomizo_2409fio.jpg",
+        "observed_features": "カールして額から立ち上がる黒髪、短いサイド、厚めの眉、やや切れ長の目、卵形の輪郭から細くなる顎、ひげなし。小柄で引き締まった体格。",
+        "representation": "白と紺の無地ユニフォームでボールを運ぶ手描きイラスト。選手名・背番号・成績・出場・活躍の表記はない。特定の実際の試合場面の再現ではなくイメージ。",
+        "visual_check": "公式写真と生成画像を実見し、髪型、眉・目・輪郭、ひげなしの特徴を照合。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / style-transfer.\n参照画像1の承認済みサムネを編集して、別記事用の完成サムネ1枚に作り替えてください。参照画像2は実在選手・野溝利一の公式プロフィール写真で、顔と髪と体格だけの資料です。写真自体を貼り付けたり写真のユニフォーム・ロゴ・文字を使わない。出力は1536×864pxの横長16:9 PNG、1枚のみ。\n\n編集内容：参照画像1の文字をすべて削除し、人物を参照画像2の野溝利一に置き換え、ポーズも変更。元画像の日付・選手・文言を残さない。ブランドの手描きスポーツイラストと紺×ライムの視覚スタイルは保つ。\n背景：深い紺 #12305A から奥へ暗くなる紺。黒一色や白地にしない。少数の力強いライム #CCF43B とオレンジ #F08A3C の筆の線。余計な装飾や観客・得点板を置かない。\n人物：右45%に野溝利一を1人だけ、頭から膝付近までの大きな手描きイラスト。低く腰を落とし、体をひねってボールを運ぶ動きのあるドライブ姿。顔は少し左を向き、本人の特徴が読める。ふんわりカールした黒い髪を額から立ち上げて分け、短いサイド、厚めの眉、やや切れ長の目、なめらかな卵形の輪郭、細くなる顎、ひげなし。小柄で引き締まったガードの体格。肌と髪は自然な色、白と紺の無地ユニフォーム、オレンジのボール。背番号・名前・チーム文字・ロゴ・スポンサーを一切入れない。人物と手を正しい構造で描く。2本の腕、2つの手、見える指は自然に。頭・手・ボールは画面から切らず、文字に重ねない。写真風でなく、インク線とブラシの塗りで描く。\nこれは想像上のプレーのイメージであり、この日の出場や活躍、特定の試合場面を再現するものではない。\n\n文字：左55%の紺の余白に、下記だけを誤字なく描く。太く明快な日本語ゴシックと筆の質感。端から5%ほど安全余白を取り、小さくしても主題が分かる。\n左上の小さいライムの札： 「試合結果」（紺文字）\n大見出し1行目： 「12/18」（とても大きいライム）\n大見出し2行目： 「試合結果」（とても大きい白）\nその下の中サイズの注記： 「公式記録の確定待ち」（白、明瞭、必須）\n左下の小さいが読める注記： 「イラスト（AI生成）｜イメージ」（白、必須）\n大きな文字は上の2行のみ。その他の文字は追加しない。\n\n厳守：この記事は複数試合で全試合が公式記録未確定。スコア、勝者、チーム名、選手名、選手成績、出場や活躍を示す言葉は入れない。参照元写真のコピー、写真風、チーム・リーグ・スポンサーのロゴ、透かし、架空の別選手は不可。",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "generated_file": "/Users/genjo/.codex/generated_images/01a28908-57e1-7c23-b2fb-560b8e4f942f/exec-b55da88c-bf36-4ef8-8378-79f90218a538.png",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f07198c0289784bef5cc/generated.png",
+      "inspection": "生成画像を実見。見出し・日付・確定待ちの留保・人物の容姿・両手と指・顔と手とボールの見切れなし・ロゴなし・AI表記を確認。",
+      "width": 1672,
+      "height": 941,
+      "sha256": "ab4dd905eb6091d5ba86df643eb0f5353737b2328c8fa8c1be7fbe6482a16bd9"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T12:05:08.002154+00:00",
+  "publication_approved": false
+}
