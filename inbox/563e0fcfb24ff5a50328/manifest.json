@@ -1,0 +1,109 @@
+{
+  "id": "563e0fcfb24ff5a50328",
+  "article_path": "article-daily-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "c3da80ee9810f06b328020cfaa429d660c23f1ea",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "11591621d220fbe639668d49776c11fea26fc9ce63ae974fbee24e36a0ab126b",
+  "last_observed_blob_sha": "c3da80ee9810f06b328020cfaa429d660c23f1ea",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/563e0fcfb24ff5a50328/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/563e0fcfb24ff5a50328/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T23:20:52.466662+00:00",
+  "creation_event_id": "e2bd08b1f8ab6a455a82",
+  "event_blob_sha": "c3da80ee9810f06b328020cfaa429d660c23f1ea",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/563e0fcfb24ff5a50328/thumbnail.png",
+  "image_sha256": "74234f22625acc7141e91bb05eeb59e6e8af59930385e8aec508a028ddc6593d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c3da80ee9810f06b328020cfaa429d660c23f1ea",
+    "text_lines": [
+      "試合前予想",
+      "A東京 vs 仙台",
+      "12月19日",
+      "出場選手は発表待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/563e0fcfb24ff5a50328/source.html",
+        "role": "固定原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+        "verified_blob_sha": "c3da80ee9810f06b328020cfaa429d660c23f1ea"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/563e0fcfb24ff5a50328/source.txt",
+        "role": "固定原稿・本文の根拠",
+        "basis": "本文の主題はA東京対仙台の12月19日の第1戦に関する試合前予測。導線にある試合結果の分類より本文の内容を採用。選手名は本文にない。出場選手と先発は発表待ち。勝敗・スコア・選手成績は掲載していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。今回の依頼による上書き指定を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。view_imageで確認。参照の文字・日付・選手・数字は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "大倉颯太",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文に登場するA東京の公式選手一覧に掲載された現役の人間の選手12名からPython random.SystemRandom().choiceで1名抽選。ロボットのCUE7は除外。",
+        "candidate_names": [
+          "ディー・ジェイ・ホグ",
+          "大倉颯太",
+          "テーブス海",
+          "中村浩陸",
+          "安藤周人",
+          "ザック・バランスキー",
+          "キヨンテ・ジョンソン",
+          "飯田遼",
+          "平岩玄",
+          "ライアン・ロシター",
+          "ラクラン・オルブリッチ",
+          "小酒部泰暉"
+        ],
+        "sources": [
+          {
+            "url": "https://www.alvark-tokyo.jp/team/players/",
+            "role": "抽選対象の公式選手一覧。検索結果は当日クロール。本文取得は公開待ちの古いキャッシュだったため、選ばれた選手の現所属を別の公式資料でも確認。"
+          },
+          {
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=30351",
+            "role": "2026-27 A東京の現役選手として確認。成績数値は画像に使用していない。"
+          },
+          {
+            "url": "https://www.alvark-tokyo.jp/player_lp/sota_okura/",
+            "role": "公式プロフィール。直接取得した2026-27ページの写真参照。"
+          },
+          {
+            "url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441317/files/user/_/player_lp/2026-27/sota_okura/images/kv_sp.jpg",
+            "role": "容姿参照のみ。ダウンロード後view_imageで顔写真を確認。"
+          },
+          {
+            "url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441317/files/user/_/player_lp/2026-27/sota_okura/images/bg_section_01_sp.jpg",
+            "role": "容姿・プレー時の体形の補助参照のみ。ダウンロード後view_imageで確認。"
+          }
+        ],
+        "appearance_observed": "黒からこげ茶の中央付近で分けたうねりのある髪、太めの眉、横長の目、通った鼻筋、卵形からやや角のある顎、ひげなし。生成画像で髪・輪郭・目鼻の特徴を比較確認。",
+        "illustration_context": "架空の選手ではなく実在選手のイメージイラスト。特定試合の再現ではない。選手名・背番号・成績・出場や活躍の断定は画像にない。白と紺の無地ユニフォーム。公式写真・チームロゴ・リーグロゴ・スポンサー文字の貼り付けなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a new raster illustration, landscape 16:9, 2048 x 1152 pixels. No alternate versions. It accompanies a PRE-GAME PREDICTION article, not a game result.\n\nVISUAL REFERENCE: Match the approved reference image viewed in this conversation: deep navy gradient background #12305A darkening toward the back, bright lime #CCF43B and white bold Japanese headline lettering, hand-painted ink/brush energy, sparse lime and orange #F08A3C diagonal brush strokes. Full-color hand-drawn athlete with natural skin and dark hair, orange basketball, white/navy generic uniform. Match the editorial painted texture and restraint. Do not reproduce any text, player identity, date, or stats from that style reference.\n\nPERSON AND LIKENESS: Draw the real adult professional basketball player Sota Okura (大倉颯太), randomly selected from Alvark Tokyo's official current player list. Use the official profile portrait seen in this conversation only as a facial-appearance reference, never paste or imitate the photograph. He has a youthful clean-shaven oval face with a softly squared jaw, dark almond-shaped eyes, fairly straight thick eyebrows, straight nose, natural medium-light skin, full lower lip, dark brown-black hair parted near the center with wavy curtains at his temples and shorter sides. Closely retain his facial proportions and distinctive swept curtain hairstyle. No beard or moustache. The official portrait is from https://www.alvark-tokyo.jp/player_lp/sota_okura/ . No photographic textures. No generic fictional player.\n\nCOMPOSITION: Bold large text occupies the left 58 percent. One large full-color illustrated Okura on the right 42 percent in a dynamic torso-turning basketball passing/gathering motion, both hands naturally holding one orange basketball near his upper chest, bent elbows and a forward driving athletic posture, with his face visible in three-quarter view toward the viewer/left. A waist-to-knees action crop is acceptable. Head, hair, hands, fingers and ball fully inside the canvas. Keep all type unobscured. Clear hand anatomy with five plausible digits per hand, no duplicated limbs. Plain white and navy sleeveless uniform, NO logos, NO sponsors, NO team crests, NO jersey number, NO personal name. No other people. No detailed court, hoop, scoreboard, crowd or real game scene. This is an imagined illustrative pose, never a reconstruction or assertion of an actual performance.\n\nTEXT: Render ONLY these exact strings, legible Japanese with accurate kanji. Small upper-left lime brush-label with navy text:\n「試合前予想」\nTwo very large headline lines, with team names and date having the highest visual priority:\n「A東京 vs 仙台」\n「12月19日」\nUse lime for the first headline and white for the date. Make both bold and readable at article-list size. No score, no win/loss result, no statistics, no player names, no extra numbers.\nSmall supporting note below the headlines:\n「出場選手は発表待ち」\nAt lower-left, separate from main headline and inset safely:\n「イラスト（AI生成）」\n「イメージ」\nThese two annotations must be present, fully legible and uncut.\n\nFACT BOUNDARY: The frozen source article says A東京 and 仙台 play on 12月19日, and that lineup/appearance announcements are pending. Its navigation tag says results but its actual content is pre-game prediction. Use the pre-game category. Do not claim this randomly chosen player appears in the game or has any specific performance. Never import any information from the official reference beyond appearance and player identity.\nStyle should be premium Japanese sports ink-and-brush illustration, naturally colored skin and hair. Keep generous margins of at least 4 percent for all text, and spare navy negative space. NO black or white background. NO photography. NO watermarks except the required AI label. Opaque background.\n\nONE ALLOWED REVISION\nEdit this single existing thumbnail only to repair safe margins. Keep exactly the same design, real player Sota Okura likeness, full-color hand-painted style, navy/lime/orange palette, illustrated passing pose, facial features, jersey, basketball, and ALL existing Japanese text unchanged. Do not add or remove text or statistics.\n\nIssue: The fingers at the far right are touching/cut off by the canvas edge and the hair is too close to the top edge. Pull the ENTIRE composition back slightly: reduce the foreground athlete, ball, typography and brush-label scale uniformly to about 90%, keeping their relative arrangement, and extend the existing deep navy textured background seamlessly around all edges. No border frame. Restore the complete outer contours of both hands, with natural five-finger anatomy and all fingertips visible. Keep at least 4% canvas-width clear navy safe margin beyond every finger, the ball, hair and text. The lower crop through the uniform may continue naturally to the bottom. Preserve the same text hierarchy: small upper-left category label, two very large headline lines, smaller qualifier, lower-left AI label.\n\nExact text must remain:\n試合前予想\nA東京 vs 仙台\n12月19日\n出場選手は発表待ち\nイラスト（AI生成）\nイメージ\n\nNo player name, no jersey number, no logos, no sponsors, no photographs. This remains an illustrative pre-game preview, not a reenactment or confirmed appearance. Deliver ONE finished PNG, landscape 16:9, preferably 2048x1152. Do not make a montage or variants.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、右端の指先の見切れと安全余白を修正1回。最終PNG 1672x941（約16:9、幅1000px以上）。最終ファイルSHA256: 74234f22625acc7141e91bb05eeb59e6e8af59930385e8aec508a028ddc6593d。最終生成表示を実見し、ローカルPNGと生成表示の画像データが同一であることも照合。文字・数値・留保・容姿・手指・見切れ・AI表記を確認。API/CLI生成・新規課金・git・公開・外部送信・readyの実行なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T23:28:54.027695+00:00",
+  "publication_approved": false
+}
