@@ -1,0 +1,116 @@
+{
+  "id": "104bced8ccaab98858a6",
+  "article_path": "article-results-one-next-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "696e26c6f65983e7ca2c9fd52431c6fb869adfa8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6b78e4e9ab95a730808fd3255d0d99cb4bf7e7937594a389b91ec5e23f657113",
+  "last_observed_blob_sha": "696e26c6f65983e7ca2c9fd52431c6fb869adfa8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T13:14:35.057250+00:00",
+  "creation_event_id": "f30ad80df2ef442cba81",
+  "event_blob_sha": "696e26c6f65983e7ca2c9fd52431c6fb869adfa8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/104bced8ccaab98858a6/thumbnail.png",
+  "image_sha256": "b758fc0c42545544497016d6f0a9db466cb6de8bdf385db9512e51ce8723dbbb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "696e26c6f65983e7ca2c9fd52431c6fb869adfa8",
+    "text_lines": [
+      "試合結果",
+      "12/18",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261218.html",
+        "usage": "本文根拠。12/18付の複数試合の結果記事。大見出しは日付と試合結果のみとし、個別スコア・勝者名・選手の成績は表示しない。",
+        "blob_sha_verified": "696e26c6f65983e7ca2c9fd52431c6fb869adfa8"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/source.txt",
+        "usage": "見出し、日付、複数試合の記事であること、選手名の照合。本文の根拠は固定HTML/TXTのみ。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "usage": "紺背景・フルカラー選手・ライムと白の文字・ライムとオレンジの筆線。最新の直接依頼に従い実在選手をランダムに選び、注記はイラスト（AI生成）とイメージ。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで目視。色、手描き表現、文字階層のみ参照。参照画像の人物・日付・文言・数字は転用しない。"
+      },
+      {
+        "type": "official_player_appearance",
+        "url": "https://grouses.jp/team/players/detail/id=24441?PlayerID=51000318",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121817/files/user/roster/696/2026-27/51000318_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/references/darral-willis-jr-official.jpg",
+        "usage": "富山グラウジーズ公式プロフィール写真を目視し、容姿のみ参照。本文の試合結果・数字の根拠には使用しない。"
+      },
+      {
+        "type": "official_player_appearance_supplement",
+        "url": "https://www.levanga.com/news/detail/id=17705",
+        "image_url": "https://levanga.bl.kuroco-img.app/v=1715523632/files/user/pr_photos/21_DarralWillisJR.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/references/darral-willis-jr-official-2024.jpg",
+        "usage": "2024年のレバンガ北海道公式掲載写真。眼鏡なしの目鼻・輪郭・ひげの補助資料として目視。過去の所属・ユニフォームを完成画像へ転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ダラル・ウィリス ジュニア",
+        "selection": "ランダム",
+        "selection_pool": "固定原稿の当日のEFF・ポジション別TOP3表にある重複除去後24名",
+        "selection_method": "Python secrets.choiceで1名を抽選",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/selection.json",
+        "references": [
+          {
+            "source": "富山グラウジーズ公式プロフィール",
+            "url": "https://grouses.jp/team/players/detail/id=24441?PlayerID=51000318",
+            "image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/references/darral-willis-jr-official.jpg"
+          },
+          {
+            "source": "レバンガ北海道公式ニュース内プロフィール写真（2024年、容姿の補助資料）",
+            "url": "https://www.levanga.com/news/detail/id=17705",
+            "image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/references/darral-willis-jr-official-2024.jpg"
+          }
+        ],
+        "observed_features": "短い黒い縮れ毛、縦長の輪郭、顎に向かう細まり、濃い眉、目鼻、薄い口ひげと顎ひげ、自然な褐色の肌、左腕のタトゥー。眼鏡なしの公式写真も参照。",
+        "depiction": "ボールを両手で持って体をひねるプレー姿のイラスト。実際の試合の特定場面の再現ではない。白と紺の無地ユニフォーム。氏名・背番号・成績・所属チーム名・ロゴは画像に表示しない。",
+        "visual_qa": "生成された画像を目視し、髪型・輪郭・ひげ・目鼻の特徴、2本の腕と自然な手、人物とボールが主役であることを確認。"
+      }
+    ],
+    "prompt": "Create ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1536 x 864 or larger. Hand-painted full-color sports illustration with bold brush-and-ink linework, visibly illustrated and NOT photorealistic.\n\nSTYLE: approved navy / full-color basketball-thumbnail style. Deep navy background #12305A fading into deeper navy in the distance, not a black or white background. Main typography lime #CCF43B and pure white. Only two energetic accent brush-stroke colors: lime #CCF43B and orange #F08A3C. Strong contrast, restrained elements, confident ink contours and angular hand-painted shading. Natural brown skin, natural black hair, orange basketball, clean white and navy uniform.\n\nARTICLE CONTEXT: the immutable article is a multi-game results round-up for December 18. Therefore DO NOT show any score, winning team, team name, player name, statistics, jersey number or ranking. The only date is 12/18. This is not a single-game result or a player-analysis article. The player was selected randomly from people named in the article. This image is a conceptual illustration, not a reconstruction of a documented play.\n\nSUBJECT: exactly one real player, Darral Willis Jr. (ダラル・ウィリス ジュニア), drawn with recognizable likeness based on the official Toyama Grouses player portrait and official Levanga Hokkaido portrait viewed in this conversation. He has medium-dark warm brown skin, a tall lean muscular build, a narrow elongated oval face, a tapering jaw, black short tightly curled natural afro with relatively close sides, dark almond-shaped eyes, strong dark eyebrows, a relatively long broad-based nose, full lips, thin moustache and small short pointed chin goatee; cheeks mostly clean shaven. Dark tattoo patterns on his anatomical LEFT shoulder and arm. For this imagined playing pose omit portrait eyeglasses (the second official portrait shows his unobscured eyes), no jewelry, no headband. Do not substitute the Japanese man in the style reference. Do not paste any official photograph.\n\nCOMPOSITION: generous clean left 52% for type. Player fills the right 46%, in a dynamic three-quarter pose, upper legs to head, body twisting with bent knees while gripping an orange basketball firmly in BOTH hands just above and in front of his right shoulder, as a generic rebound-gather-and-pivot practice illustration. Face clearly visible turned toward center-left, no ball or arm hiding face. Anatomically correct shoulders, elbows, wrists and fingers: exactly two arms and two hands; fingers naturally wrapped around ball. All of head, hair, hands, fingers and basketball remain fully inside the frame with safe margins. The lower thighs may naturally extend beyond the bottom frame. Plain white jersey and shorts with navy trim only; NO letters, numbers, brand marks, sponsor lettering or team/league logos anywhere. Only this one player and one basketball, no opponent or invented extra player. Two diagonal lime/orange brush strokes behind him convey motion, no court signage.\n\nTYPOGRAPHY — render ONLY the following exact strings, correctly spelled in Japanese, nothing else:\n1. Small upper-left category badge: 「試合結果」 in dark navy text on a compact lime brush rectangle. This is small, clearly separated from headline.\n2. Huge left-aligned first headline line: 「12/18」 in lime. Oversized bold condensed sports numerals.\n3. Huge left-aligned second headline line: 「試合結果」 in white. Very bold Japanese brush/sans lettering, readable at a small thumbnail size. Keep all four kanji on ONE line.\n4. Bottom-left smaller clear white disclosure: 「イラスト（AI生成）」\n5. Directly below, smaller white: 「イメージ」\n\nMain headline is exactly TWO lines. Leave approximately 4% outer safe margin around all text, keep it entirely clear of the figure. Date and main title are the dominant elements. Do not copy any dates, names or phrases from reference images. No tiny illegible text. No watermark, scoreboards, additional symbols, decorative words, logos, stars, medals or claims of a specific performance. Opaque navy background. Deliver the completed single thumbnail.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "source_output": "/Users/genjo/.codex/generated_images/01a2894e-77b3-7cf3-be9c-d61ade1361bb/exec-732f8e40-40cf-424e-b580-3769ea4201ec.png",
+      "final_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/104bced8ccaab98858a6/generated.png",
+      "sha256": "b758fc0c42545544497016d6f0a9db466cb6de8bdf385db9512e51ce8723dbbb",
+      "qa_evidence": "生成画像を実際に目視検品。上左の種類札、12/18と試合結果の2行、AI表記とイメージ、スコア・勝者名・個人成績を載せていないことを確認。文字の欠けなし。顔・髪・両手・ボールは画面内。下辺は意図した太ももの構図。紺背景とフルカラー、ライムとオレンジの筆線を確認。保存ファイルのPNGヘッダと本文blob SHAを照合。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T13:22:26.020314+00:00",
+  "publication_approved": false
+}

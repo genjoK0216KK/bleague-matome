@@ -1,0 +1,135 @@
+{
+  "id": "5de2427b5db98dfc5b76",
+  "article_path": "article-games-20261218.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261218.html",
+  "source_commit": "",
+  "source_blob_sha": "87015ef952e90f1c4d48cb1a2548644a6313c0a1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6b78e4e9ab95a730808fd3255d0d99cb4bf7e7937594a389b91ec5e23f657113",
+  "last_observed_blob_sha": "87015ef952e90f1c4d48cb1a2548644a6313c0a1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5de2427b5db98dfc5b76/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5de2427b5db98dfc5b76/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T13:14:34.490276+00:00",
+  "creation_event_id": "09ff26595ef534b3544a",
+  "event_blob_sha": "87015ef952e90f1c4d48cb1a2548644a6313c0a1",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5de2427b5db98dfc5b76/thumbnail.png",
+  "image_sha256": "7ef96c7b9e27356d4cebfdf3fc1f25cb9189522620831cb6d0cc51cafab9755d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "87015ef952e90f1c4d48cb1a2548644a6313c0a1",
+    "text_lines": [
+      "試合結果",
+      "12/18",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5de2427b5db98dfc5b76/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261218.html",
+        "used": "固定HTML。複数試合を扱う試合結果記事、日付12/18を確認。記事URLのライブ本文は参照していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5de2427b5db98dfc5b76/source.txt",
+        "used": "固定文章。12/18 試合結果・当日のEFF。複数試合のためスコア・勝利チーム名は載せない。選手名・個人成績・順位・カード点は載せない。B.NEXTのみ試合なしという留保を、全体の試合なしに拡大していない。"
+      },
+      {
+        "role": "generation_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "used": "画像生成・検品ルール。内蔵画像生成、紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描きイラスト。人物の扱いと記事種類別見せ方は今回の本人指定を優先。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used": "view_imageで目視確認。配色と手描き表現のみ参考にし、参照画像の人物・名前・日付・成績は引き継がない。"
+      },
+      {
+        "role": "official_likeness_only",
+        "url": "https://r-zephyr.com/team/players/detail/id=17023?PlayerID=8488",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121819/files/user/roster/753/2026-27/8488_01.jpg",
+        "used": "谷口光貴選手のクラブ公式プロフィール写真。髪型、輪郭、ひげのない顔、目鼻の確認にのみ使用。外部ページの成績などは画像の内容根拠に使用していない。写真自体・スポンサー・ロゴ・背番号は成果物に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "谷口 光貴",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手を扱い、本文の主役を1人に絞れないため。当日のEFF・ポジション別TOP3に記載された実在選手24名から重複を除いてrandom.SystemRandom().choiceで選択。",
+        "source": "ライジングゼファー福岡 公式選手プロフィール",
+        "url": "https://r-zephyr.com/team/players/detail/id=17023?PlayerID=8488",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121819/files/user/roster/753/2026-27/8488_01.jpg",
+        "reference_viewed": true,
+        "observed_features": "短い黒髪、やや片寄った分け目と上げた前髪、短いサイド、縦長の輪郭、明瞭な顎、切れ長の目、まっすぐな鼻、薄めの唇、ひげなし。自然な肌色。",
+        "depiction": "白と紺の無地ユニフォームでボールを保持してシュートを構える手描きイラスト。特定試合の場面を再現しない。選手名・成績・出場・活躍・背番号・チーム名の文字表示なし。",
+        "selection_details": {
+          "method": "random.SystemRandom().choice",
+          "pool_source": "source.txt 当日のEFF・ポジション別TOP3に記載された選手の重複を除く",
+          "pool": [
+            "齋藤 拓実",
+            "並里 成",
+            "熊谷 航",
+            "ブランドン・ランドルフ",
+            "デクスター・デニス",
+            "新井 楽人",
+            "アーロン・ヘンリー",
+            "渡邊 雄太",
+            "ジェイク・ヴァン・タバーゲン",
+            "ヴォーディミル・ゲルン",
+            "ダラル・ウィリス ジュニア",
+            "マイク・コッツァー",
+            "小林 遥太",
+            "菅野 陸",
+            "野溝 利一",
+            "谷口 光貴",
+            "ワイリー 光希スカイ",
+            "益子 拓己",
+            "ジャック・クラーク",
+            "ケニー・マニゴールト",
+            "ルーズベルト・アダムス",
+            "パトリック・ガードナー",
+            "ウィリアム・アルティノ",
+            "キャメロン・オリバー"
+          ],
+          "selected": "谷口 光貴"
+        }
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nAsset type: Japanese basketball editorial article thumbnail, exactly one final raster image, landscape 16:9, ideally 1600 x 900 px (width at least 1000 px).\n\nCreate a new hand-painted sports illustration thumbnail following the approved navy/full-color style image previously shown in this conversation. That image is a STYLE reference only; do not copy its player, text, dates, statistics, hairstyle, or beard.\nThe official portrait of Hiroki Taniguchi (谷口 光貴) previously shown is a LIKENESS reference only. Do not paste, trace as a photograph, or reproduce its jersey branding. Draw this specific real player as a visibly hand-painted ink-and-brush illustration.\n\nArticle facts from the supplied fixed local manuscript ONLY: it is a multi-game results roundup dated 12/18. There is no single lead player. Taniguchi was randomly selected among players named in the article. Therefore display NO player name, team name, score, individual statistic, performance claim, or jersey number. The illustration is a generic imagined basketball pose, not a reconstruction of any actual match or scored shot.\n\nLayout: a clean, bold, high-contrast thumbnail legible as a tiny article card. Left approximately 55% is typography; right approximately 43% is one large athletic player. Keep the typography completely unobstructed. Small category label at top left. The only large text is TWO lines: “12/18” then “試合結果”. Date in vivid lime #CCF43B; title in white. Huge, heavy Japanese sports lettering with slightly rough ink edges. Do not split 試合結果 into multiple lines. Both lines have comparable prominence.\nSmall top-left lime brush tag contains dark navy text “試合結果”.\nBottom-left, in smaller but clearly readable white letters, one line exactly: “イラスト（AI生成）｜イメージ”.\nNo other visible text, letters, numbers, signatures, logos, badges, scoreboards, or watermarks.\n\nSubject/pose: Hiroki Taniguchi, shown in an energetic jump-shot preparation, ball still in his hands just above forehead level, looking upward toward the imaginary basket outside the picture. Three-quarter view with face fully visible. Two anatomically correct arms, two natural hands; right shooting hand underneath/back of orange basketball and left guide hand on its side, fingers contacting it naturally. Torso upright with an athletic twist, upper legs visible; composition cropped deliberately at lower thighs. Both hands, elbows, ball, and hair entirely inside frame with generous margins. No hoop or opponent needed.\nAccurate likeness observed in the official portrait: Japanese male adult, tall lean athletic build, light warm natural skin, elongated oval/angular face and defined chin, relatively high cheekbones, straight nose, narrow dark almond eyes, dark straight eyebrows, thin lips, clean-shaven face, short black hair parted slightly off center and swept upward/back with volume on top and shorter neat sides, visible forehead and ears. Do not add beard, moustache, headband, tattoos, or long wavy hair.\nClothing: completely unbranded plain WHITE sleeveless basketball jersey and shorts with simple NAVY trims, no text or numbers.\n\nStyle/medium: full-color hand-drawn editorial sports illustration, confident dark ink contour lines, expressive dry-brush shading and painted natural skin tones, black hair, orange ball. Clearly illustrated, never photographic or photorealistic. Match the approved sample's realistic hand-drawn proportions, painterly face, bold movement, and sparse composition.\nBackdrop: deep navy #12305A fading to darker navy in the distance, never a white or black solid backdrop. A small number of energetic diagonal dry-brush streaks behind the player in lime #CCF43B and orange #F08A3C, only those two accent colors for brush streaks. Keep the date and headline on an uncluttered navy area.\nConstraints: all text exact, 4% outer safe margins, no clipped text/face/hands/ball, no logos including team/league/sponsor marks, no official photographic material in the final image. Produce just ONE thumbnail.",
+      "correction": "Edit the first reference image, the existing 12/18 試合結果 basketball thumbnail. Make this the ONE corrected final version.\nImage 1 is the edit target. Image 2 is the official portrait of Hiroki Taniguchi, likeness reference ONLY. Image 3 is the approved illustration style reference ONLY. Do not copy the text, player or beard from image 3.\n\nPreserve the existing target's navy background, lime/orange dry-brush strokes, white/navy unbranded uniform, main headline, date, Japanese typography and overall layout. Exact visible text remains:\nTop-left small category tag: 試合結果\nLarge line 1: 12/18\nLarge line 2: 試合結果\nSmall bottom-left label: イラスト（AI生成）｜イメージ\nNo additional text, names, statistics, jersey numbers or logos.\n\nCorrect the player region:\n1. Zoom the illustrated player AND ball out slightly as a single coherent pose and move them downward enough that the whole ball and every fingertip fit inside the canvas, with a clearly visible navy top margin of at least 5% of image height above the ball. The face and hands must remain large and readable, text must stay completely unobstructed, and arms must be anatomically correct. Both elbows inside the canvas. Lower thighs may be intentionally cropped.\n2. Match the actual face and hair in image 2 more closely: longer oval/angular facial shape, narrow dark eyes, straight nose, thin lips, clean-shaven cheeks, upper lip and chin, smooth natural skin with painterly shading but NO beard or stubble. Short black hair swept upward and backward with slightly off-center part and neat shorter sides. Maintain an illustrated three-quarter view and upward gaze; do not paste in the photo. This is the real player Hiroki Taniguchi, NOT the bearded player in the style sample.\nKeep a generic jump-shot preparation with the orange ball STILL HELD above the forehead by two natural hands. This is an imagined basketball pose, not a depiction of an actual game.\n\nKeep the entire image visibly hand-painted ink and brush, full-color skin and orange ball, deep navy #12305A, lime #CCF43B, orange #F08A3C. Landscape approximately 16:9 at least 1000 pixels wide. Output just ONE image."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "api_or_cli_used": false,
+      "generation_calls": 2,
+      "correction_count": 1,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "selected_builtin_output": "/Users/genjo/.codex/generated_images/01a2894a-4551-7c71-9310-77b340aa609d/exec-92bf8ece-cb1a-4ce3-8c0d-4f4827c559b7.png",
+      "qa_inspection": "生成結果の表示と、保存PNGからsipsで作成した検品用JPEGをview_imageで目視確認。最終納品PNGは変換・再描画せず、内蔵生成出力をそのまま複製。",
+      "qa_notes": {
+        "text_and_numbers": "小札「試合結果」、大見出し「12/18」「試合結果」の2行、注記を目視。スコア・勝利チーム・個人成績・選手名はない。",
+        "source_qualifiers": "複数試合をまとめた結果記事として日付と種類のみ強調。画像から特定の得点・勝利・実際のプレーを断定せず、イメージ注記あり。",
+        "likeness_or_no_named_person": "公式写真と修正版を目視比較。選手は実在の谷口光貴。顔の輪郭、目鼻、髪、ひげなしの特徴を確認。写真風でなく手描き。",
+        "layout": "1672×941、約16:9。紺×ライムと白、筆線はライムとオレンジ。ボール上に余白、顔・両手・肘・文字に見切れなし。ボールを持つ両手の形を目視。下部は意図した脚のトリミング。",
+        "ai_label": "画像左下に「イラスト（AI生成）｜イメージ」を視認。"
+      },
+      "sha256": "7ef96c7b9e27356d4cebfdf3fc1f25cb9189522620831cb6d0cc51cafab9755d"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T13:19:10.659112+00:00",
+  "publication_approved": false
+}
