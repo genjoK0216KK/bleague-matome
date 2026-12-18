@@ -1,0 +1,76 @@
+{
+  "id": "86bf7df69e9dd2a7fc4c",
+  "article_path": "article-daily-20260924.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260924.html",
+  "source_commit": "",
+  "source_blob_sha": "4f9b239c846e3316e9e7613e138a3848b3345b7e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9ab8fdd6702529a886a84962d33c9baf64ee6af6ab9c1aeb5d1abd21b5b2020b",
+  "last_observed_blob_sha": "4f9b239c846e3316e9e7613e138a3848b3345b7e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86bf7df69e9dd2a7fc4c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86bf7df69e9dd2a7fc4c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:23:49.775832+00:00",
+  "creation_event_id": "46b6408de78b73eb7b4d",
+  "event_blob_sha": "37d4668716458044df3c58088f93b96db2a44d83",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/86bf7df69e9dd2a7fc4c/thumbnail.png",
+  "image_sha256": "41f89e4c73f86d10204c9af846a378d3ddfd8b285e02a408d5ac7c4c5b98a297",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4f9b239c846e3316e9e7613e138a3848b3345b7e",
+    "text_lines": [
+      "試合結果",
+      "9月23日",
+      "試合結果",
+      "試合結果・スタッツは報道時点",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86bf7df69e9dd2a7fc4c/source.html",
+        "role": "固定原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20260924.html",
+        "evidence": "記事の種類は試合結果。本文は9月23日の2試合を扱うため、画像は試合日と「試合結果」のみを大きく表示。スコアと勝者名は表示しない。記事公開日2026.09.24とは区別する。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86bf7df69e9dd2a7fc4c/source.txt",
+        "role": "固定原稿・本文の照合",
+        "evidence": "本文冒頭とB.ONE節に9月23日。タイトル、リード、最初の節と表でデイビッド・ヌワバを大きく扱う。留保は「試合結果・スタッツは報道時点のものです」。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認済み。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの選手。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デイビッド・ヌワバ",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿のタイトル、リード、最初の節と選手成績表で中心に扱われる選手。",
+        "source": "B.LEAGUE公式選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000416",
+        "image_url": "https://www.bleague.jp/files/user/roster/701/2026-27/51000416_03.png",
+        "viewed_local_reference": "/private/tmp/basuke-86bf7-nwaba-reference.png",
+        "appearance_verified": "公式プロフィール写真をview_imageで確認。短い黒の縮れ毛と刈り上げ、濃い口ひげとあごひげ、輪郭、眉、目鼻、自然な肌色、筋肉質な肩と腕を参照。生成PNGの顔と照合済み。",
+        "usage": "容姿のみの参照。公式写真は画像へ貼り付けず、文字・数値・チーム情報の根拠には使わない。白と紺の無地ユニフォームで、ロゴ、スポンサー、背番号なし。特定の実際の試合場面を再現しないプレー姿のイメージ。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: one finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger.\nCreate a polished hand-painted ink and brush sports editorial illustration for バスケまとめ. The approved style viewed in this conversation uses a deep navy background, enormous lime/white Japanese type, a full-color illustrated player, and lime/orange brush streaks. Follow that style closely; do not copy the reference's player, name, date, or text.\n\nBACKGROUND AND STYLE: deep navy #12305A darkening into deep navy at the far edges, NEVER a black or white backdrop. Expressive hand-drawn contour ink, textured dry-brush strokes and visible painted color planes. Only sparse diagonal lime #CCF43B and orange #F08A3C brush accents behind the athlete. Full-color skin, black hair, orange basketball, white/navy uniform. Clearly illustration, not a photograph, photorealistic render, or pasted photo. Few strong elements with high contrast, readable at thumbnail size.\n\nSUBJECT: exactly one REAL basketball player: David Nwaba (デイビッド・ヌワバ), the principal player in the supplied article. Use the official B.LEAGUE profile portrait already viewed as likeness reference: https://www.bleague.jp/files/user/roster/701/2026-27/51000416_03.png . He has deep warm brown skin, a short tightly curled black top with close-faded sides, a broad oval face, strong cheekbones, thick eyebrows and almond-shaped dark eyes, a broad nose, full lips, and a dense full black beard tapering gently below his chin, connected to a trimmed moustache. Muscular broad shoulders and strong arms, subtle upper-arm tattoos, black compression sleeve on his right arm. Draw this recognizable face in natural colors and in the same hand-painted style, not a generic fictional athlete. His white sleeveless jersey and white shorts have simple navy trim and NO lettering, numbers, team logo, league logo, manufacturer branding, or sponsor marks. The official photo is ONLY an appearance reference and must never be pasted into this artwork.\n\nACTION / COMPOSITION: Right half of canvas: a dynamic three-quarter view of Nwaba rising and pulling an orange basketball into both hands around upper chest height after a generic rebound, torso twisting slightly, face large and clearly readable, gaze focused towards the left. Pose is an illustrative basketball action idea, NOT a reconstruction of an actual play or a specific game moment. Head, face, both hands and ball completely inside the frame with comfortable margins. Five natural fingers per hand; anatomically coherent wrists and elbows; exactly two arms. Lower body may be compositionally cropped at upper thigh. No other players, spectators, scoreboard, arena details, or hoop are needed.\nLeft half, with enough width to avoid overlaps: a small lime brush-edged category badge at upper left, then exactly two giant headline lines. Keep all letters inside generous safe margins (at least 5% from left/top/bottom), and let type occupy about 50% of the image while player occupies the right 45%. Typeface is very bold Japanese sports headline type with slight hand-painted distress, perfectly legible. Main date and main label must be the two most prominent text elements.\n\nTEXT (verbatim, no other visible text):\nSmall upper-left badge: 「試合結果」\nGiant headline line 1, lime: 「9月23日」\nGiant headline line 2, white: 「試合結果」\nSmall white footer line 1: 「試合結果・スタッツは報道時点」\nSmall white footer line 2: 「イラスト（AI生成）｜成績をもとにしたイメージ」\nUse the literal text inside the brackets, without the brackets themselves. Footers must remain easy to read at full resolution, fully inside the canvas, against uninterrupted navy.\n\nFACT CONSTRAINTS: This is a multiple-game results article. Show NO scores, winning team names, player names, statistics, jersey numbers, or invented claims. The date 9月23日 is the game date explicitly stated in the fixed article. The article's publish date is different and must not replace it. The illustration does not assert that this action occurred. Preserve the reporting-time qualifier in the footer.\nOUTPUT: exactly one finished PNG image.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 generation, 0 revisions; PNG 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:17:02.826432+00:00",
+  "publication_approved": false
+}

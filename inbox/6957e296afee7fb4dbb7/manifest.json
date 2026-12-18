@@ -1,0 +1,101 @@
+{
+  "id": "6957e296afee7fb4dbb7",
+  "article_path": "article-daily-20260923.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260923.html",
+  "source_commit": "",
+  "source_blob_sha": "f0c34db88e50af9408861affda39576b33ed8377",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b6bc7518cedad594372d17313a1a9fc3190f53effd1ff5cdaa83d12d447f65d8",
+  "last_observed_blob_sha": "f0c34db88e50af9408861affda39576b33ed8377",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6957e296afee7fb4dbb7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6957e296afee7fb4dbb7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T15:23:48.879002+00:00",
+  "creation_event_id": "b750f97235f009bbeae5",
+  "event_blob_sha": "5a8b1f8418eeb997a80d4650edaa28f4da2c9cd6",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6957e296afee7fb4dbb7/thumbnail.png",
+  "image_sha256": "0da7ff0bc5379cc793a9ad11317510b3c7f15dfa633d3fe46d0e0ae273236ac7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f0c34db88e50af9408861affda39576b33ed8377",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.23",
+      "報道時点の情報",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6957e296afee7fb4dbb7/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260923.html",
+        "usage": "本文の根拠。複数試合を扱う試合結果記事のため、最終スコアと勝者名は画像に不使用。2026.09.23は記事掲載日。試合の再現ではなくプレーのイメージ。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6957e296afee7fb4dbb7/source.txt",
+        "usage": "本文・日付・主役2人・報道時点という留保の照合。本文の根拠は固定HTMLとこの文章のみ。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌・髪色の手描きイラスト。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "DJ・ホグ",
+        "official_name": "D.J. Hogg",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・リード・本文で新加入コンビの一人として中心に扱われている。",
+        "reference_source": "アルバルク東京 公式選手一覧のプロフィール写真",
+        "page_url": "https://www.alvark-tokyo.jp/team/players/",
+        "image_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789465475/files/user/players/2026-27/serious/2627_01_400-500_serious.jpg",
+        "reference_usage": "公式写真を取得してview_imageで目視。容姿参照のみ。短い濃茶の巻き毛、楕円形の輪郭、太い眉、顎に沿う短いひげを確認し、修正時にも画像参照。写真・ロゴ・スポンサー文字を完成画像へ転載していない。",
+        "position": "右側奥、パスを受ける準備で動く選手"
+      },
+      {
+        "name": "キヨンテ・ジョンソン",
+        "official_name": "Keyontae Johnson",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出し・リード・本文で新加入コンビの一人として中心に扱われている。",
+        "reference_source": "アルバルク東京 公式選手一覧・公式選手紹介のプロフィール写真",
+        "page_url": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/",
+        "roster_url": "https://www.alvark-tokyo.jp/team/players/",
+        "image_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1787327354/files/user/players/2026-27/serious/2627_11_400-500_serious.jpg",
+        "reference_usage": "公式写真を取得してview_imageで目視。容姿参照のみ。短い黒の巻き毛、頬・顎・目鼻、小さな顎ひげ、左腕のタトゥーを確認し、修正時にも画像参照。写真・ロゴ・スポンサー文字を完成画像へ転載していない。",
+        "position": "右側手前、ボールを持ってドライブする選手"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story\nAsset: one finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or 2048x1152 PNG, at least 1000 pixels wide.\n\nCreate a new original fully hand-drawn sports editorial illustration. Match the previously viewed approved style-reference image C-navy-fullcolor-20261218.png in brushwork, palette, heavyweight Japanese typography, and visual clarity, but use new content and a new two-player composition. Do not reproduce any of that reference's text or its player.\n\nBackground: deep navy #12305A, darkening to midnight navy toward the back. Rough energetic lime #CCF43B and orange #F08A3C brush streaks only as sparse accents. Natural full-color skin and hair, orange basketball, white and navy plain uniforms. Inky contours, painterly hatching, visible brush edges. Clearly an illustration, never photographic.\n\nSubjects: exactly TWO real basketball players: D.J. Hogg and Keyontae Johnson. Both are central players in the supplied fixed article, not random selections. Faithfully base their distinctive appearance on the official portrait images just viewed:\n- DJ Hogg: lighter warm tan skin, short dense dark-brown curly hair close to the head with slightly higher top, pronounced eyebrows, oval slightly broad face, neatly trimmed full dark beard connected to mustache, tall broad-shouldered athletic build.\n- Keyontae Johnson: darker warm brown skin, short dense black textured curls with higher top, clean cheeks and a small short chin goatee with faint mustache, broad cheekbones and strong jaw, muscular broad shoulders, visible left-arm dark tattoos as hand-drawn texture.\n\nComposition: left roughly 52 percent is a clear text area; right roughly 48 percent is a lively two-player diagonal composition. Foreground Johnson is driving with an orange basketball controlled close to his hip, leaning forward, with face fully visible in three-quarter view. Hogg behind and above him is moving into space with hands naturally ready for a pass; his face also fully visible. Their silhouettes, arms and hands are clearly separated and anatomically coherent. Show enough torso and bent legs to convey motion. No cropped heads, no cropped fingers, no extra limbs or balls. Lower legs may continue outside the bottom edge. Two players from the same side moving together, not opposing one another. This is a conceptual illustration of basketball movement, NOT a recreated moment from an actual game or a specific scoring play. No venue details, no crowd people, no third player. Uniforms must be plain white with navy panels/trim, NO team logos, NO league logos, NO sponsor text, NO names and NO jersey numbers. Do not paste or reproduce official photos.\n\nTypography: thick energetic readable Japanese headline, clear strokes with restrained brush texture. Keep all text comfortably inside a 5% safe area, well separated from faces, limbs and the ball. Main text is only TWO large lines; title and date should be readable even at article-list thumbnail size. Date is the ARTICLE date, not a claim that the depicted play happened on that day.\n\nRender ONLY these exact Japanese text elements:\n1. A small lime category brush label at upper left, dark navy text: 「試合結果」\n2. Enormous main headline in white: 「試合結果」\n3. Enormous date directly below, in lime: 「2026.09.23」\n4. Small white qualifier toward lower left: 「報道時点の情報」\n5. Small but clearly legible white footer below it: 「イラスト（AI生成）｜イメージ」\n\nNo other text or numerals. Specifically do not include final scores, winning team names, player names, performance statistics, standings, references, URLs, logos or watermarks. The article covers multiple games, so a score/winner headline would be misleading. Maintain a clean impactful composition with just the two athletes, two large lines, small badge and two footer lines.\n\nONE PERMITTED CORRECTION\nEdit the first image, the generated basketball thumbnail. Images 2 and 3 are official portrait references ONLY for the two real athletes' likeness, not for copying uniforms, logos, numbers or photo textures.\nImage 1: current illustration to correct.\nImage 2 (hogg.jpg): DJ Hogg, the BACK athlete.\nImage 3 (johnson.jpg): Keyontae Johnson, the FRONT athlete holding the ball.\n\nMake the single final correction pass:\n1. Accurately redraw BOTH athletes' heads and faces from their respective official portraits. Match their individual facial geometry, eyes, nose, lips, hairline and beard distribution rather than a generic athlete. Hogg's hair must be SHORT, closely cropped dark brown with a modest curly top, not tall or spiky and not orange tipped. His beard is SHORT, neatly trimmed to the jaw, not long or bushy; match his lighter warm tan skin and oval face from image 2. Johnson's hair must be a compact SHORT black curly high-top as in image 3, not tall loose spikes/twists. His cheeks are clean, facial hair is only a very small short chin patch/goatee and faint mustache as in image 3. Match his medium-dark warm brown skin, broad cheekbones, eyes and lips. Preserve Johnson's left arm tattoos as simple drawn texture. Both must remain unmistakably full-color hand-painted ink-and-brush illustrations, never photographic.\n2. Improve the margins. Move Hogg's head down enough to leave a clear navy margin of at least 5% of canvas height ABOVE his hair. Inset all text to at least 4-5% of the canvas width from the LEFT edge. Scale or reposition the players slightly as needed to keep both heads and all visible fingers inside the canvas. Maintain readable dominant type with no text touching hands or faces. Make the upper-left category badge smaller than the main title.\n\nPreserve the approved deep navy #12305A background, lime #CCF43B type, white headline, lime and orange #F08A3C brush accents, natural full-color skin, white/navy plain uniforms, orange ball and dynamic two-player composition. No logos, names, shirt numbers, sponsor marks, official photo paste-ins, additional people or balls. The image represents a conceptual basketball play, not any actual moment.\n\nKeep these exact text elements and no others:\nsmall upper-left category badge: 試合結果\nlarge headline first line: 試合結果\nlarge headline second line: 2026.09.23\nsmall qualifier: 報道時点の情報\nsmall clear footer: イラスト（AI生成）｜イメージ\n\nNo final scores, winner names or performance statistics. Keep the same landscape approximately 16:9 high-resolution PNG size. Correct anatomy: two arms per person, normal hands with coherent fingers, no fused arms. Do not copy any text or logo from official portrait references.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 2,
+      "correction_count": 1,
+      "final_image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6957e296afee7fb4dbb7/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "0da7ff0bc5379cc793a9ad11317510b3c7f15dfa633d3fe46d0e0ae273236ac7",
+      "inspection": "生成画像を表示し、保存後のgenerated.pngもview_imageで目視検品。文字・数字・原稿の留保・公式写真に照らした容姿・手指と腕・頭と文字の見切れ・配色・AI表記を確認。初回の髪型・ひげと上部余白を1回修正して採用。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T16:14:33.734937+00:00",
+  "publication_approved": false
+}
