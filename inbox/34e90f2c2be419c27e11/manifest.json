@@ -1,0 +1,87 @@
+{
+  "id": "34e90f2c2be419c27e11",
+  "article_path": "article-results-one-next-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "432af0b933f92b298d55599c341d5ce06f87f7d4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "162dc25d4ef576ff2f32704b17ce4eb294d3b53db3315dd08465a9e1cf73958e",
+  "last_observed_blob_sha": "432af0b933f92b298d55599c341d5ce06f87f7d4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/34e90f2c2be419c27e11/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/34e90f2c2be419c27e11/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-18T17:55:42.308327+00:00",
+  "creation_event_id": "e8043679c66a43e195d6",
+  "event_blob_sha": "432af0b933f92b298d55599c341d5ce06f87f7d4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/34e90f2c2be419c27e11/thumbnail.png",
+  "image_sha256": "b609d9194ba607b2b4c4e7600b89816739d7f3ed7f7abe539ad967e81d4e8f39",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "432af0b933f92b298d55599c341d5ce06f87f7d4",
+    "text_lines": [
+      "12/19",
+      "今季平均EFF",
+      "ベスト5",
+      "登録選手・リーグ別",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/34e90f2c2be419c27e11/source.html",
+        "role": "本文の根拠・固定HTML",
+        "facts": [
+          "h1：12/19 登録選手の今季平均EFFベスト5",
+          "当日の公式記録は確定待ち",
+          "今季平均EFFは対象試合の実績ランキングと別集計",
+          "リーグ間は比較しない",
+          "選出は出場確定を示さない"
+        ],
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/34e90f2c2be419c27e11/source.txt",
+        "role": "本文の根拠・固定文章",
+        "note": "本文に基づく日付と記事の主題のみ表示。個人成績・勝者・スコア・出場の断定はしない。選手一覧記事のため種類の札なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの画風と配色の参照。view_imageで確認。文字・人物は流用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000505",
+        "role": "人物の容姿参照のみ。外部ページの成績・記事内容は画像の根拠に使用しない。"
+      },
+      {
+        "url": "https://firebonds.jp/roster/players/detail/id=15894?PlayerID=51000505&Year=2024",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121902/files/user/roster/711/2026-27/51000505_01.jpg",
+        "role": "公式プロフィール写真。ダウンロード後view_imageで容姿確認。写真自体は完成画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "パトリック・ガードナー",
+        "selection": "ランダム",
+        "selection_method": "source.htmlの各リーグのベスト5・サブ5に載る計30人からPython secrets.choiceで1人を選択。抽選結果：パトリック・ガードナー福島。",
+        "selection_source": "source.html / source.txt の B.ONE ベスト5 C",
+        "reference_source": "福島ファイヤーボンズ公式プロフィールおよびB.LEAGUE公式プロフィール",
+        "reference_url": "https://firebonds.jp/roster/players/detail/id=15894?PlayerID=51000505&Year=2024",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026121902/files/user/roster/711/2026-27/51000505_01.jpg",
+        "observed_features": "濃い茶色の短く密なウェーブ髪と前髪、耳の見える短い側面、縦長の輪郭、濃い眉、まっすぐな鼻、薄い口ひげと短い顎のひげ、自然な肌色。修正後の画像で照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で確保する動きのイラスト。実際の試合の再現ではない。選手名・背番号・個人成績・出場・活躍は画像内に記載しない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, 1920 × 1080 preferred (at least 1000 pixels wide).\nThis is a NEW original hand-drawn editorial illustration. Use the two reference images already viewed in this conversation only as guidance: the approved navy/lime/full-color illustration thumbnail for visual style, and the official Patrick Gardner portrait for his face. Do NOT copy any text, date, player identity, pose or statistics from the style reference. Do NOT paste or reproduce any photographic pixels from the portrait.\n\nCONTENT AND COPY:\nThe article is a LIST of registered players' season-average EFF best fives, selected separately per league, for December 19. It is NOT a completed game result or a claim that any player will appear. Exactly these text blocks must appear, with correct Japanese glyphs:\nMain headline, exactly three large lines on the LEFT:\n「12/19」\n「今季平均EFF」\n「ベスト5」\nUnder the headline, smaller white supporting copy:\n「登録選手・リーグ別」\nNear the bottom-left, comfortably legible white qualification:\n「出場確定ではありません」\nBottom-left disclosure, exact wording, clearly readable:\n「イラスト（AI生成）｜イメージ」\nNo category badge or pill. No other words, no team names, no player names, no individual statistics, no score, no jersey numbers.\n\nPERSON:\nDepict precisely ONE real basketball player: Patrick Gardner / パトリック・ガードナー, selected randomly from the article's list. He is the player in the official portrait viewed above: tall long-limbed strong build, warm light-olive skin, elongated oval face and tapered jaw, very thick dark brown wavy/curly hair with full fringe falling over the forehead, dark dense eyebrows, deep-set dark eyes, prominent straight narrow nose, thin dark mustache, light stubble and a small goatee around the chin. Make the facial likeness recognizable using these observed features. Do not use the Japanese male face from the style reference.\nShow him in a dynamic basketball movement on the RIGHT, in a three-quarter view, twisting in the air and securing an ORANGE basketball with BOTH hands near the upper chest after a generic rebound, one bent knee visible. His full head and both hands and the entire ball must remain inside the frame, his face unobscured. Athletic forward momentum, strong diagonal body silhouette. Anatomically plausible hands, distinct fingers contacting the ball, two arms only. This is a generic imagined playing pose, NOT a recreation of any actual match.\nUniform is an entirely plain WHITE basketball jersey and white shorts with NAVY edging. No team insignia, no sponsor marks, no number, no text on the uniform. Natural full-color skin and hair.\n\nVISUAL STYLE:\nMatch the approved style's bold hand-drawn ink outlines, painterly hatching and visible brushwork. Clearly an ILLUSTRATION, never photographic or photorealistic. Deep navy background anchored at #12305A, darkening in the distance, with ample quiet space for the lettering. Large heavy slightly slanted Japanese display lettering in LIME #CCF43B and WHITE. Make 今季平均EFF white and ベスト5 lime, with 12/19 lime. A few expressive dry-brush swashes in LIME #CCF43B and ORANGE #F08A3C behind the player only. Full color player, orange ball. No bright white background or flat black background.\nUse left approximately 56% for type and right approximately 44% for the illustration, allow the player's silhouette to overlap only empty background, not text. Headline very large and legible at thumbnail size, three lines maximum. Keep all text and the head/ball/hands at least 5% away from the image boundary. Place the small qualification and disclosure on calm navy, do not place them over the player or brush strokes. Minimal elements, polished sports editorial layout, no badges, no logos, no decorative icons, no extra players or spectators.\n\nONE CORRECTION PROMPT\nEdit Image 1, the generated navy basketball thumbnail, using Image 2 ONLY as the official facial identity reference for the real player Patrick Gardner. This is the sole permitted correction. Preserve every piece of Japanese text, spelling, three-line headline, typography, colors, background, plain white/navy uniform, orange ball, two-handed rebound pose, overall navy/lime/orange brush illustration style and 16:9 image format. Do not introduce any new text, numbers, logos or persons. All photo pixels, jersey letters, sponsors and team marks from Image 2 must NOT appear in the artwork.\n\nCHANGE ONLY THE PLAYER:\nReplace the current invented shaggy-haired look with Patrick Gardner's specific appearance in Image 2. His hair is SHORT and compact, dark brown with slightly wavy thick texture on top and a small forehead fringe; NOT long ringlets, not shoulder-length, NOT floppy hair around the ears or neck. His ears are visible and hair around the sides is cropped. Match the official photo's elongated lean oval face, narrow straight nose, dark eyebrows and brown eyes. Facial hair is a very THIN subtle mustache and LIGHT short chin/jaw stubble, NOT a thick goatee or full beard. His lips are relaxed and closed, the same focused expression as Image 2. Keep him clearly drawn by hand with colored ink and painterly shading, never photorealistic.\nReduce and reposition the player's head/upper body silhouette slightly so the WHOLE hair outline is visible with at least 5% canvas-height navy space above it and both hands and the entire ball are comfortably within the right/top borders. Both hands must remain anatomically coherent holding the ball, with five fingers per hand and no extra digits. Keep the dynamic torso twist and raised knee; leg cropping at the bottom is acceptable.\nThe key correction is faithful face and SHORT hair resembling Image 2, plus adequate head margin. Retain the editorial concept as a generic imagined play, not a real specific game.\nText must remain exactly:\n12/19\n今季平均EFF\nベスト5\n登録選手・リーグ別\n出場確定ではありません\nイラスト（AI生成）｜イメージ",
+    "generator": "OpenAI内蔵 image_gen.imagegen。初回生成1回＋修正1回。API/CLI画像生成は不使用。修正済みの1枚のみをgenerated.pngへ採用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-18T17:59:38.304031+00:00",
+  "publication_approved": false
+}
