@@ -1,0 +1,113 @@
+{
+  "id": "3d6978f9e9295c883059",
+  "article_path": "article-daily-20260916.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260916.html",
+  "source_commit": "",
+  "source_blob_sha": "46a6db3c4b6ee9235c08d8d8ff4f4b654f2b22af",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "41fee9bb540778fa1c5f0439f149ef5615c89521addb01db2a81b3dc2f3a87b2",
+  "last_observed_blob_sha": "46a6db3c4b6ee9235c08d8d8ff4f4b654f2b22af",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6978f9e9295c883059/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6978f9e9295c883059/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T15:03:12.512154+00:00",
+  "creation_event_id": "474cd794b0bbcb9b4ae2",
+  "event_blob_sha": "cdfc88538495e3e34d3c1255a28b426f798b1603",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3d6978f9e9295c883059/thumbnail.png",
+  "image_sha256": "489df63f7b3d9b7fec1ce71954598f3c2f6d2a3760544b8478c0dfba309a90a7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "46a6db3c4b6ee9235c08d8d8ff4f4b654f2b22af",
+    "text_lines": [
+      "試合前予想",
+      "準々決勝",
+      "日本 vs",
+      "チャイニーズ・タイペイ",
+      "9月16日 19:20",
+      "組み合わせ・日程は公式発表時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定版HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6978f9e9295c883059/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260916.html",
+        "source_blob_sha": "46a6db3c4b6ee9235c08d8d8ff4f4b654f2b22af"
+      },
+      {
+        "role": "本文の唯一の根拠（固定版文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6978f9e9295c883059/source.txt",
+        "used_facts": [
+          "男子日本代表の準々決勝の相手はチャイニーズ・タイペイ",
+          "9月16日（水）19時20分開始予定",
+          "組み合わせ・日程は大会公式発表時点"
+        ],
+        "classification": "試合前予想",
+        "classification_reason": "主題はこれから行われる準々決勝の対戦カードと見通し。1次リーグの結果は背景説明であり、試合結果記事として扱わない。"
+      },
+      {
+        "role": "制作・検品ルール",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "承認済みスタイル参照。容姿・文字・数値は転用しない。",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "選手の容姿確認だけに利用。記事の事実・数値には利用しない。",
+        "title": "アルティーリ千葉公式 黒川虎徹プロフィール",
+        "url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "黒川虎徹",
+        "selection": "ランダム",
+        "candidate_names_as_written_in_source": [
+          "黒川虎徹",
+          "カーク"
+        ],
+        "selection_method": "本文では日本代表チームと対戦カードが主題で、単独選手が主役ではないため本文に登場する2選手から選択。Python random.Random('3d6978f9e9295c883059').choice(['黒川虎徹','アレックス・カーク']) の結果は黒川虎徹。",
+        "official_reference": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "official_image": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "viewed_local_reference": "/private/tmp/basuke-3d6978f9e9295c883059-kurokawa-reference.jpg",
+        "appearance_checked": "黒いセンター分けの髪、太めの眉、目鼻、唇、顎へ細くなる顔の輪郭、ひげのない顔を公式プロフィール写真で確認。フルカラーの手描きイラストに反映。",
+        "depiction": "白と紺の無地ユニフォームでシュート姿勢のイメージ。公式写真の貼付けなし。選手名・背番号・個人成績・出場や活躍の断定なし。特定の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: バスケまとめ article thumbnail. Create exactly ONE finished PNG image, landscape 16:9, ideally 1536 x 864, minimum width 1000 pixels.\nPrimary request: Japanese basketball PRE-GAME preview thumbnail, excellent readability even in a small article list.\nReference roles: The previously viewed C-navy-fullcolor-20261218.png is ONLY a style reference: deep navy background, natural full-color hand-painted athlete, bold lime/white Japanese typography, lime and orange brush strokes. Do not carry over its player, words, statistics or dates. The previously viewed official Altiri Chiba portrait 3_kotetsu-kurokawa.jpg is ONLY an appearance reference for real athlete Kotetsu Kurokawa (黒川虎徹), not a photo to paste into the image.\nSubject: Depict exactly ONE real basketball player, Kotetsu Kurokawa, as a clearly hand-drawn full-color sports editorial illustration. Match official portrait: young Japanese man, black center-parted softly wavy curtain hair reaching the upper ears, broad straight eyebrows, dark almond eyes, straight compact nose with rounded tip, defined lips, oval face tapering to a firm chin, clean-shaven. Compact athletic guard build, natural warm skin color, no beard. Recognizable to the reference; do not borrow the bearded face from the style image.\nPose and composition: Rightmost roughly 38% is a dynamic three-quarter view of Kurokawa rising into a jump shot, turned slightly left, both hands correctly holding an orange basketball above shoulder height to the right of his head, face clearly unobstructed, elbows and visible fingers natural. Energetic forward diagonal torso and bent knees, crop naturally around mid-thigh if needed. Do not crop head, hands or ball. This is a generic illustrative basketball action, not a depiction of any actual game moment or actual shot. Plain white jersey and shorts with navy trim, absolutely no numbers, names, sponsors, team marks, league logos or national insignia.\nScene/backdrop: Deep navy #12305A blending into darker navy in the distance, never plain black or white. Minimal sports editorial background, broad hand-painted lime #CCF43B and orange #F08A3C streaks behind athlete. No crowd, scoreboard, additional people, opponent, or official photographs.\nTypography and framing: Left roughly 62% reserved for text. Bold condensed Japanese sports headline with brush texture but fully legible characters. Keep generous safe margins, no clipping or overlaps with player. Main headline exactly THREE lines, team matchup and date are the largest visual content, balanced to fit the long opponent name:\nLine 1: 「日本 vs」\nLine 2: 「チャイニーズ・タイペイ」\nLine 3: 「9月16日 19:20」\nRender the quoted text without the Japanese quotation marks. Line 1 and line 3 lime #CCF43B; line 2 white. The opponent name must remain on one line and fit cleanly. Main font sizes may vary to accommodate this name.\nTop-left small lime brush badge with dark navy text exactly 「試合前予想」.\nA small secondary white label near the top may read exactly 「準々決勝」, clearly smaller than the main 3 headline lines.\nBottom-left small but crisp readable white qualifier exactly 「組み合わせ・日程は公式発表時点」.\nBottom-left below qualifier, readable white disclosure exactly 「イラスト（AI生成）｜イメージ」.\nAll text must be accurate Japanese and exactly as specified, with no extra text. No player name or player stats anywhere. No final scores, winner claims, medal claims, 'today', or assertions that the pictured player participated or performed in this matchup.\nContent basis: frozen source.html/source.txt describe Japan vs Chinese Taipei quarterfinal scheduled September 16, 19:20; it is a pre-game article with schedule current as of official announcement. The player was randomly chosen from named players and is visual illustration only.\nStyle: confident handmade ink outlines and opaque gouache brush shading, natural skin and hair, orange basketball, rich navy and white kit. Clearly illustrated, never photographic, with the refined editorial impact and few elements of the approved navy/full-color reference.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a28ed8-858e-7bc1-871e-c3837d9c147e/exec-cfcf1c34-245c-4db5-8ad8-392ec0b8f056.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6978f9e9295c883059/generated.png",
+      "sha256": "489df63f7b3d9b7fec1ce71954598f3c2f6d2a3760544b8478c0dfba309a90a7",
+      "visual_inspection": "生成ツールが返した画像を目視。さらに保存PNGをmacOSのsipsで検品用JPEGへデコードし、同じ完成画像であることをview_imageで目視確認。検品用JPEGのみ一時フォルダへ置き、納品PNGは元の生成データを無加工でコピー。",
+      "qa_observations": {
+        "text_and_numbers": "対戦カードの日本／チャイニーズ・タイペイ、9月16日19:20、準々決勝が固定原稿と一致。主見出し3行。スコアや勝者、選手名、個人成績を記載していない。",
+        "source_qualifiers": "「組み合わせ・日程は公式発表時点」を表示。「試合前予想」と「イメージ」を明記し、実際の試合結果や特定のプレーの再現とは表示していない。",
+        "likeness_or_no_named_person": "公式写真と顔・髪型・眉・目鼻・輪郭を照合し、黒川虎徹の手描きイラストとして確認。架空の選手やスタイル参照の人物を転用していない。",
+        "layout": "約16:9の1672×941。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌と髪、白と紺のユニフォーム。文字の欠けや顔・手・ボールの見切れなし。両手の形を確認。ロゴ・スポンサー・公式写真なし。",
+        "ai_label": "「イラスト（AI生成）｜イメージ」を左下に判読できる大きさで確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T15:11:26.581987+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,83 @@
+{
+  "id": "cc0cc8dffed31cc29810",
+  "article_path": "article-daily-20260918.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260918.html",
+  "source_commit": "",
+  "source_blob_sha": "e3d823f362bf855157f7fd4358bad2d7532a51ae",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6dce98d06db84493fb78abbfe0ef08407ba0ae4d3bcb9c3544a861614b2a1469",
+  "last_observed_blob_sha": "e3d823f362bf855157f7fd4358bad2d7532a51ae",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cc0cc8dffed31cc29810/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cc0cc8dffed31cc29810/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T15:03:14.177486+00:00",
+  "creation_event_id": "96fb1305689c04f13213",
+  "event_blob_sha": "c9eb7bc71b1516ef6768780589b6a11a5128637e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/cc0cc8dffed31cc29810/thumbnail.png",
+  "image_sha256": "e75c2d89b67706b6696a29b881d70fb3606a37770dd0e6df706c4e045507f3ff",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e3d823f362bf855157f7fd4358bad2d7532a51ae",
+    "text_lines": [
+      "試合前予想",
+      "日本 vs 中国",
+      "9月18日",
+      "19:20開始",
+      "準決勝｜勝てば決勝進出",
+      "日程は大会公式発表時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cc0cc8dffed31cc29810/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260918.html",
+        "use": "本文内容の根拠。準決勝の試合前展望、日本対中国、9月18日19時20分、勝てば決勝進出、日程は大会公式発表時点。過去試合のスコアと個人成績は画像に使用しない。関連記事は本文の選手候補に含めない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cc0cc8dffed31cc29810/source.txt",
+        "use": "固定HTMLと本文の対戦カード、日付、開始時刻、条件付き表現を照合。本文内容は固定HTML/TXTのみを根拠にした。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "目視確認した承認済み作風のみを参照。深い紺背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの手描き選手。元の名前・日付・数値は流用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "use": "アルティーリ千葉公式プロフィール写真を目視し、黒川虎徹の容姿だけを参照。記事の内容の裏付け、画像への写真貼り付け、ロゴ転用には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "黒川虎徹",
+        "selection": "ランダム",
+        "selection_reason": "記事の主題は男子日本代表の準決勝展望。本文に登場する選手名から選択し、候補は黒川虎徹1人（関連記事にだけ登場する人物を除外）。",
+        "candidate_pool": [
+          "黒川虎徹"
+        ],
+        "reference_source": "アルティーリ千葉 公式選手プロフィール",
+        "reference_url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "reference_image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "appearance_checked": "中央付近で分けた短い黒髪、眉と目の形、頬骨、輪郭、鼻、口元、ひげのない顔を公式写真と照合。フルカラーの手描き表現。",
+        "depiction": "無地の白・紺ユニフォームで両手パスを準備するイメージ。実際の試合場面の再現ではない。選手名、背番号、成績、出場・活躍の断定は画像に入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing\nAsset type: one finished Japanese basketball news thumbnail, wide 16:9 PNG, target 1536 x 864 pixels or larger.\nCreate exactly one image for the fixed article about the Japan vs China men's semifinal PREVIEW. The article content is fixed at September 18, 2026. This is a preview, not a match result.\n\nStyle reference: the previously viewed approved C-navy-fullcolor-20261218.png is a STYLE REFERENCE ONLY. Follow its deep navy background, very bold Japanese sports headline typography, textured hand-painted ink strokes and full-color illustrated athlete. Do not carry over its player, date, statistics or wording.\nOfficial person reference: the previously viewed official Altiri Chiba portrait of Kotetsu Kurokawa (黒川虎徹) is for facial appearance only, never a photo insert. Draw this REAL player and nobody else. He has thick short black hair parted near the center with wavy curtains falling toward the temples, natural dark eyebrows, dark almond-shaped eyes, oval face with broad cheekbones and a defined jaw, straight nose, closed defined lips, a clean-shaven face with absolutely no beard or moustache, athletic compact point-guard proportions. Preserve those distinctive facial features. Use natural full-color skin and hair; strong illustrated ink outlines and visible painterly shading, never photorealism.\n\nComposition: left approximately 60 percent for clear type, right approximately 40 percent for one energetic hand-drawn Kurokawa, wearing a plain white basketball uniform with navy trim. Show a dynamic turning two-handed chest-pass preparation, ball held to the right side of his chest, torso twisting, one bent knee and athletic forward lean. Face unobscured in a frontal three-quarter angle. Keep head, both hands and orange basketball fully inside the image. Anatomically natural hands gripping the ball, five fingers per hand, only two arms. This is a generic illustrative basketball pose, not a reconstruction of an actual event. No other people, no hoop or scoreboard.\nBackground deep navy #12305A shaded darker into the distance, never solid black or white. Behind the player only, two loose diagonal brush streaks in lime #CCF43B and orange #F08A3C. Use few elements and generous negative space, preserve at least 5 percent safe margin for every text element. No flags, team logos, league logos, brands, jersey numbers, sponsors, player names or watermarks.\n\nText must be rendered in exact Japanese, with these exact strings only:\nSmall top-left lime brush label with dark navy lettering: 「試合前予想」\nLargest headline, line 1 in lime: 「日本 vs 中国」\nLargest headline, line 2 in white: 「9月18日」\nBelow date, smaller but prominent white text: 「19:20開始」\nCompact supporting white line: 「準決勝｜勝てば決勝進出」\nSmall readable footer qualifier: 「日程は大会公式発表時点」\nSmall readable footer disclaimer: 「イラスト（AI生成）｜イメージ」\n\nThe matchup and date must dominate at thumbnail scale. Only TWO largest text lines. Keep the supporting text substantially smaller, balanced and readable, no decorative tiny type. The type must not overlap face, hands or ball. Text area may use the upper left through center left; all footer type within safe margins.\nNo past scores or player performance statistics, no claim that the depicted player has appeared or excelled in this upcoming game, no victory claim. Do not add the player's name. Retain the conditional wording 勝てば and both disclaimers. Render all content as a polished full-color editorial illustration, not an official game photograph.\n\nONE CORRECTION PROMPT:\nUse case: identity-preserve. Edit the first image into the final single 16:9 thumbnail. Image 1 is the EDIT TARGET, the existing Japanese Japan-vs-China preview thumbnail. Image 2 is the official portrait of the REAL player Kotetsu Kurokawa, used ONLY as a face and hairstyle reference, not as a photo to paste.\n\nMake one focused correction to the illustrated player: improve his framing and faithfully match the official likeness. Reduce the entire illustrated player and basketball together by about 12 percent and reposition within the right half, leaving at least 45 pixels clear navy above ALL his hair, and at least 65 pixels clear navy to the right of the ENTIRE basketball and hands. His lower thigh may continue past the bottom edge as an intentional action crop. Keep both arms, all hands, face, head, and basketball anatomically correct and fully visible. Keep the dynamic two-handed pass preparation pose. Match image 2's shorter center-parted black hair, oval/broad cheekbones, eye shape, straight nose, lips and defined jaw more closely; no beard or moustache. Keep the character completely hand-painted in full natural color, in the same ink-brush illustration style as image 1, never photorealistic.\n\nPreserve the existing background, navy/white uniform without logos or numbers, lime and orange brushwork, typography, all wording, text hierarchy and placement. Do not add content. Exact visible text stays:\n試合前予想\n日本 vs 中国\n9月18日\n19:20開始\n準決勝｜勝てば決勝進出\n日程は大会公式発表時点\nイラスト（AI生成）｜イメージ\nDo not introduce a player name, score, performance statistic, logo, sponsor, or a claim that this scene really happened. Keep the date and matchup dominant and the qualifier and AI disclosure readable. Output one finished PNG, about 16:9, same resolution or larger.",
+    "generator": "内蔵画像生成 image_gen.imagegen。初回生成1回、修正1回。修正後のPNGを使用。API・CLIによる生成なし。PNG原本を目視し、同PNGのJPEG検品プレビューでも文字・容姿・手・余白を再確認。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T15:17:58.249431+00:00",
+  "publication_approved": false
+}

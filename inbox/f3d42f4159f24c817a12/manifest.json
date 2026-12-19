@@ -1,0 +1,94 @@
+{
+  "id": "f3d42f4159f24c817a12",
+  "article_path": "article-daily-20260917.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260917.html",
+  "source_commit": "",
+  "source_blob_sha": "05c6bf979e557ad0273576d08bc0ad65fca6c12f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "07a1507c3d66045bc4151479da6a87390af0fade741634807a54ee66e74b6574",
+  "last_observed_blob_sha": "05c6bf979e557ad0273576d08bc0ad65fca6c12f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T15:03:13.346850+00:00",
+  "creation_event_id": "1a22c2c308e2fa656cab",
+  "event_blob_sha": "3b5a43729ba9445081288398efb39d1928c62f5c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f3d42f4159f24c817a12/thumbnail.png",
+  "image_sha256": "d1c4c25661b26454735a51c11a401b12c310230023726f922e79367625d99fe7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "05c6bf979e557ad0273576d08bc0ad65fca6c12f",
+    "text_lines": [
+      "試合結果",
+      "2026.09.17",
+      "試合結果",
+      "アジア競技大会",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260917.html",
+        "use": "本文内容の正本。種別は試合結果、2026.09.17は記事の公開日。主たる試合は9月16日の準々決勝だが、本文の表に9月13日の別試合の結果と9月18日の予定もあるため、複数試合掲載時の指定に従いスコアと勝ったチーム名は表示しない。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/source.txt",
+        "use": "本文照合用。黒川虎徹はタイトル・見出し・成績説明で最も大きく扱われる選手。外部ページの成績は採用していない。"
+      },
+      {
+        "type": "source_qualifiers",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/source.html",
+        "use": "クォーターごとの詳細は公式記録の発表・更新待ち、試合展開はメディア報道をもとにした記事との留保を確認。画像にはクォーターの詳細、公式確定をうたう語句、実際の特定場面の再現を示す文言を入れていない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。本文内容の根拠には用いない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの人物。参照画像の文字・名前・成績は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "黒川虎徹",
+        "selection": "本文の主役",
+        "selection_reason": "記事タイトルに氏名があり、チーム最多得点者として独立した見出しと本文で中心的に扱われる。ランダム選択ではない。",
+        "source_title": "アルティーリ千葉公式：黒川虎徹選手 契約継続のお知らせ",
+        "source_url": "https://altiri.jp/news/2026-27/players/Kotetsu-Kurokawa",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1778646190/files/user/images/news/3_kotetsu_kurokawa_news_2627.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f3d42f4159f24c817a12/references/kotetsu-kurokawa-official.png",
+        "verification": "公式ページの肖像画像を取得してview_imageで実見。黒いセンター寄りの分け目の髪、露出した額、短いサイド、直線的な眉、目鼻、丸みのある顎、ひげのない顔を確認し、生成画像と照合。",
+        "usage": "容姿のみ参照。公式写真の貼り付け、ロゴ、スポンサー文字、背番号なし。白と紺の無地ユニフォームでオーバーヘッドパスの構えを描いたイメージ。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger, PNG. It is an editorial illustration, not a photo and not a depiction of any actual game moment.\n\nREFERENCE ROLES: The approved navy thumbnail viewed earlier is a style reference ONLY: deep navy, thick lime/white lettering, energetic hand-inked full-color player, sparse lime and orange brush strokes. Do not copy any names, statistics or dates from it. The official Altiri Chiba portrait viewed earlier (Kotetsu Kurokawa, https://altiri.jp/news/2026-27/players/Kotetsu-Kurokawa) is a likeness reference ONLY. Never paste, trace in photo texture, or reproduce its logos, jersey text, portrait layout or number.\n\nSUBJECT: Exactly one REAL player, 黒川虎徹 (Kotetsu Kurokawa). Faithful hand-drawn likeness to the official portrait: young Japanese adult man, compact athletic build, strong shoulders, smooth clean-shaven face, gently rounded rectangular jaw tapering to a short chin, straight dark eyebrows, dark open eyes, medium width straight nose, closed lips. Thick black short-to-medium hair with a clear center/near-center part, forehead exposed and curved curtain sides above ears, short sides. No beard or moustache. Natural warm skin and black hair, ink and painted brush shading. No generic replacement player.\n\nSCENE / COMPOSITION: On the RIGHT roughly 45 percent, an energetic waist-to-upper-thigh illustration of Kurokawa turning through a two-handed overhead pass preparation, shoulders and torso twisted slightly toward the viewer, face clearly visible. Both arms raised diagonally to the upper right, hands naturally gripping ONE orange basketball, full ball, both hands, fingers, head and face comfortably within the frame with margins. Anatomically sound elbows/wrists/five fingers per hand. White basketball jersey with plain navy trim and plain shorts, completely blank, no numbers, letters, sponsor marks, flags or logos. This is an imagined generic basketball movement. Do not include an opponent, court, hoop, arena, crowd, scoreboard or trophy.\nLEFT roughly 55 percent is clean, highly readable headline space. Keep all type clear of the figure. Minimum 4 percent safe margin.\n\nCOLOR / STYLE: deep navy #12305A background fading into darker NAVY, never neutral black or white; vivid lime #CCF43B and white headline; just a few dynamic lime and orange #F08A3C brush strokes behind the figure. Full-color illustrative skin, hair and orange ball. Bold hand-inked sports editorial aesthetic, visible confident ink edges and painted shadows, clearly illustration, not photorealistic. Match the approved style's readable Japanese bold type and uncluttered hierarchy.\n\nTEXT, render ONLY these exact strings:\n- Small upper-left lime rectangular brush-edged category badge with navy text: 「試合結果」\n- Main headline line 1, very large heavy lime numerals: 「2026.09.17」\n- Main headline line 2, very large heavy white Japanese: 「試合結果」\n- Smaller supporting line below the headlines, white: 「アジア競技大会」\n- Bottom-left readable white disclosure line: 「イラスト（AI生成）」\n- Immediately below disclosure in white: 「成績をもとにしたイメージ」\nDo not render Japanese quotation brackets. Exactly TWO large headline lines. The badge is small. The footer is much smaller than the headline but crisp and legible.\n\nFACT / SOURCE CONSTRAINTS: the frozen manuscript is published 2026.09.17. It contains a primary quarterfinal report, a previous match score and a future schedule table. Following the supplied multi-match safety rule, display NO final score, NO winning-team name, NO player name, NO individual statistics, NO additional numbers. The chosen player is the manuscript's most prominent named player, not randomly selected. External profile sources are for appearance only, never for article facts. Do not claim to recreate an actual play, winning basket or photograph.\nNo team/league/brand logos, no official photo material, no watermarks, no invented text, no typography errors, no cropped lettering, no extra people or limbs.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "generated.png",
+      "qa_method": "生成画像と保存元PNGを画面で実見し、全表示文字、本文の留保、公式資料と顔の特徴、手・指・ボールの形、見切れ、紺背景と文字の可読性、AI生成注記を照合。原稿blob SHAと保存したPNGのバイト一致も確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T15:13:52.667954+00:00",
+  "publication_approved": false
+}

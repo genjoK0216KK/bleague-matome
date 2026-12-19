@@ -1,0 +1,89 @@
+{
+  "id": "eb446cc566a3d4c48931",
+  "article_path": "article-games-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "3cf194ce69f8df0a7821e23aa7eb18b9106c3928",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bed80c08f3f50cee13d2f493e8410c85be1e7f8209225e70692d6a3feaf40420",
+  "last_observed_blob_sha": "3cf194ce69f8df0a7821e23aa7eb18b9106c3928",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb446cc566a3d4c48931/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb446cc566a3d4c48931/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T15:03:10.852694+00:00",
+  "creation_event_id": "76a083a60b2f78234d92",
+  "event_blob_sha": "3cf194ce69f8df0a7821e23aa7eb18b9106c3928",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/eb446cc566a3d4c48931/thumbnail.png",
+  "image_sha256": "e1ab4ca85642b31d84d954d9d4aaa3cf4da87ba83fbc236fb5efd473ad19dd90",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "3cf194ce69f8df0a7821e23aa7eb18b9106c3928",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "全試合の公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb446cc566a3d4c48931/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+        "evidence": "試合日2026.12.20。複数試合を掲載し、全試合の公式記録確定待ちと明記。最終スコア・勝者・個別選手の当日成績は未掲載。",
+        "thumbnail_type": "試合結果（複数試合・公式記録確定待ち）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb446cc566a3d4c48931/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "全試合の公式記録確定待ち。確定後に掲載します。資料取得2026-12-20 00:01〜00:02 JST。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ",
+        "inspection": "view_imageで確認。紺の背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌・髪のフルカラー手描きイラスト。参照画像の文言や人物は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "辻直人",
+        "team": "群馬クレインサンダーズ",
+        "selection": "ランダム",
+        "selection_method": "固定本文には選手名がないため、本文登場48チームから作業IDをseedとしたPython random.Randomで群馬を選出。続いて公式選手一覧の12選手を掲載順に並べ、同じ乱数列で辻直人を選出。",
+        "selection_seed": "eb446cc566a3d4c48931",
+        "roster_source": "https://g-crane-thunders.jp/team/players/",
+        "profile_source": "https://g-crane-thunders.jp/team/players/detail/id=16427?PlayerID=8487",
+        "official_photo_source": "https://g-crane-thunders.bl.kuroco-img.app/v=1788402049/files/user/260901_%EF%BC%839.jpg",
+        "reference_inspection": "公式プロフィールの写真を取得し、view_imageで実見。中央で分けた暗い茶髪、太い眉、切れ長の目、幅のある輪郭と顎、ひげのない顔を参照。",
+        "use_limit": "所属と容姿の確認だけに使用。外部ページの試合・成績情報は本文や画像の根拠に使わない。公式写真を完成画像に貼り付けない。",
+        "rendering": "右側に白と紺の無地ユニフォームでシュート動作を描写。氏名、背番号、チーム名、ロゴ、成績、当日の出場・活躍の主張は画像に載せない。実際の試合の再現ではなくイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball article thumbnail, wide 16:9, 1536x864 or larger. This is a new illustration, not an edit. Use the two images already inspected in this conversation only as visual references: the navy-and-lime approved thumbnail supplies the hand-painted editorial style and palette; the official portrait of Naoto Tsuji supplies his likeness ONLY. Do not reproduce either reference's composition or paste its pixels.\n\nSubject: ONE real basketball player, Naoto Tsuji (辻直人), based on his official Gunma portrait. Preserve the actual visible features: dark brown nearly black center-parted hair with curved short curtains exposing the forehead; tapered sides, substantial straight dark eyebrows, narrow almond-shaped dark eyes, broad oval/angular face and solid jaw, straight nose with rounded tip, closed thin-to-medium lips, completely clean-shaven face, natural warm light skin. Athletic adult build with strong but plausible arms. This athlete is randomly selected as an illustration; do not print his name, team, jersey number, statistics, or claims about his performance or appearance in today's games.\n\nComposition: bold text filling left 55%; Tsuji in right 45%, a dynamic three-quarter-view rising jump-shot pose, knees bent, torso lifted, orange basketball held above and slightly in front of his forehead, shooting hand under the ball and guide hand naturally at its side. His recognizable face must remain clearly visible, slightly turned toward the upper left. Keep the whole ball, both hands, elbows, head and all text fully inside the canvas with generous margins. Crop intentionally around lower thighs if necessary. Exactly two anatomically correct arms and hands, no extra fingers or merged fingers. Plain white basketball jersey with deep navy edging and plain matching shorts; absolutely no badges, logos, sponsors, numbers or lettering. No other people. An imagined generic basketball movement, never a recreation of an actual game, winning shot or specific event.\n\nStyle: strong, obviously hand-drawn ink and brush sports illustration with full natural skin and hair colors, orange ball, angular painted highlights, expressive ink linework, energetic lime and orange dry-brush diagonal accents behind the player. Match the approved reference's illustration quality. Not photographic, not a photo collage, not a 3D render. Main background deep navy #12305A fading into darker navy for depth, but never a black or white background. Headline lime #CCF43B and white; brush accents ONLY lime and orange #F08A3C. Limited elements and excellent thumbnail-scale readability.\n\nExact text, and no additional text:\nSmall upper-left lime brush label with navy letters: \"試合結果\"\nLarge first headline line, lime: \"12/20\"\nLarge second headline line, white: \"試合結果\"\nSmaller but clearly legible qualifier below headline, white: \"全試合の公式記録確定待ち\"\nBottom-left attribution, small but legible white: \"イラスト（AI生成）｜イメージ\"\n\nTypography: extremely bold Japanese condensed sports headline lettering, crisp readable glyphs and clean spacing, some subtle brush texture without destroying character shapes. Main headline exactly TWO lines. Preserve the qualifier as a prominent one-line statement, do not omit or abbreviate it. The bottom AI disclosure must have every Japanese character and the full-width parentheses intact. All text on unobstructed navy, not on the athlete. Safe margin at least 5 percent horizontally and 5 percent vertically.\n\nFactual boundary: the only editorial source is the supplied frozen article, which covers multiple games dated December 20 and explicitly says every game's official record is still awaiting confirmation. There are no final scores, winners or identified standout players. Do NOT depict or print scores, a winning team, ranking, EFF numbers, TOP3, best-five assertions or player names. Do not borrow any words, dates or names from the style reference. This thumbnail must clearly communicate pending results, plus the AI-generated image label. No team logos, league logos, sponsor marks or official photography anywhere.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_attempts": 1,
+      "correction_attempts": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_file": "generated.png",
+      "visual_inspection": "生成結果と保存元PNGを目視確認。全テキストと日付、確定待ちの留保、公式写真に基づく容姿、手・腕・ボールの形、重要部分の見切れがないこと、AI生成とイメージの注記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T15:05:56.158766+00:00",
+  "publication_approved": false
+}
