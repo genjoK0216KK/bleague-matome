@@ -1,0 +1,79 @@
+{
+  "id": "71dfc948639efb9cb970",
+  "article_path": "article-results-one-next-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "4e2b28f2e977e8c723304ccbae040ba99f86e500",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c00a8702866aeaa7af82f6e5717489142960f28d733b8c8d23003d17e945777f",
+  "last_observed_blob_sha": "4e2b28f2e977e8c723304ccbae040ba99f86e500",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfc948639efb9cb970/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfc948639efb9cb970/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T17:19:49.306333+00:00",
+  "creation_event_id": "248029f5df25115b3ed8",
+  "event_blob_sha": "4e2b28f2e977e8c723304ccbae040ba99f86e500",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/71dfc948639efb9cb970/thumbnail.png",
+  "image_sha256": "05c9cef71b4fc20b090fac934260143a87da66f5bb9886c1164d4978addffc5b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4e2b28f2e977e8c723304ccbae040ba99f86e500",
+    "text_lines": [
+      "12/20",
+      "今季平均EFF",
+      "ベスト5",
+      "リーグ別・登録選手",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfc948639efb9cb970/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+        "usage": "記事の主題、対象日、登録選手の今季平均EFFベスト5、当日結果の確定待ち、リーグ間は比較しないこと、出場確定を示さないという留保を確認。本文の根拠は固定HTMLとTXTのみ。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/71dfc948639efb9cb970/source.txt",
+        "usage": "固定HTMLと同じ見出しと注記を確認。選手一覧の記事として種類札なし。個人成績・勝利チーム・最終スコアは掲載しない。"
+      },
+      {
+        "type": "style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描き選手。参照画像の人物や日付・記事内容は引き継がない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=30441",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/30441_03.png",
+        "usage": "B.LEAGUE公式プロフィールと公式プロフィール写真。容姿のみを参照し、外部の成績・試合情報は本文根拠に使用していない。公式写真は完成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "髙木 慎哉",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLの.pnameから重複を除いた30人の名前を抽出し、Python secrets.choiceで1人を無作為選択。単独の主役を特定できない選手一覧記事のため。",
+        "reference_source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=30441",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/30441_03.png",
+        "reference_viewed": true,
+        "appearance": "中央で分けた黒〜茶の髪、耳の上で外向きに流れる前髪、楕円形の輪郭、黒い眉と切れ長の目、左頬の小さなほくろ、自然な肌色。公式写真と生成画像を目視比較。",
+        "depiction": "白と紺の無地ユニフォームでシュートを構える手描きイラスト。特定試合・実際のプレーの再現ではなくイメージ。画像に選手名、背番号、個人成績、出場や活躍の断定は入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536×864 or larger, PNG, opaque background. It must be a polished hand-painted ink-and-brush sports illustration with extremely readable Japanese typography, not a photograph.\n\nArt direction: match the approved navy/full-color style already viewed in this conversation. Deep navy #12305A background fading toward darker blue in the distance, never a black or white background. Lime #CCF43B and white typography. Use only a few energetic lime and orange #F08A3C brush swashes behind the athlete. Natural full-color skin and dark brown hair. White/navy plain basketball jersey and shorts. Orange basketball. Coarse ink contours and expressive dry brush shading, selective simple detail. No team, league, sponsor or sportswear logos anywhere.\n\nPerson: depict the real Japanese basketball player Shinya Takagi (髙木慎哉), whose official B.LEAGUE profile portrait was viewed. His name is for likeness guidance only and must NOT appear in the artwork. Specific likeness from the official current portrait: youthful adult Japanese man, athletic lean shoulders and arms, warm light-to-medium skin, oval face with tapered rounded jaw and smooth clean-shaven chin, no beard or moustache; fairly straight dark eyebrows, almond shaped dark eyes, straight medium nose, medium lips and slightly wide mouth. Dark brown to black medium-short hair, middle-parted curtain fringe, glossy warm brown ends, swept outward above both ears with a visible center part and forehead. One small dark mole on his left cheek near the nose. Do not resemble the different man shown in the approved style reference.\nDraw exactly one real athlete. Dynamic three-quarter medium-long view from head to upper thighs on the RIGHT 43% of the composition, preparing a jump shot, torso lightly twisted, both elbows lifted, orange basketball held by shooting hand and guide hand beside and above forehead. Face remains visible, focused eyes looking up-left. Anatomically coherent two arms and two hands; natural finger placement around the ball. Keep entire head, both hands, elbows and ball safely inside the image. No other people. Jersey is generic WHITE with NAVY edging, NO words, numbers, marks or logo, not the red jersey in his official profile photo.\nThis is an imagined basketball pose, not a depiction of any actual play or claimed appearance.\n\nLayout: left 55% is calm navy space for type. A strong asymmetrical composition with broad breathing room, not a card UI. No small category badge: this article is a list of registered players by season-average EFF, not an individual player analysis, a game recap or a matchup prediction. No scoreboard, victory claim, team names, player names or individual statistics. Main large headline has ONLY these THREE lines, left-aligned:\n\"12/20\"\n\"今季平均EFF\"\n\"ベスト5\"\nMake line 1 white and somewhat smaller than the two main subject lines; line 2 bold white; line 3 huge lime. The whole headline remains bold and legible at thumbnail size, with line 2 kept entirely on one line. Do not copy any date, title or number from the approved style sample.\n\nDirectly below, one smaller bold white line:\n\"リーグ別・登録選手\"\nBottom-left small but clearly readable white qualifier:\n\"出場確定を示す選出ではありません\"\nBottom-left final line, clear white print:\n\"イラスト（AI生成）｜イメージ\"\n\nAll Japanese strings must be reproduced accurately and exactly. No additional copy. 5% outer safe margins for all text and critical anatomy. Avoid text overlapping athlete or brush strokes. The qualifier is important: these are season averages and not same-day results. The image must not imply that the randomly selected illustrated athlete leads all leagues or is confirmed to play. Keep all text grouped as article-wide editorial headline, not as a personal stat label. No official photograph pasted in, no photorealism, no watermarks.\n\nONE PERMITTED REVISION PROMPT\nEdit this existing finished thumbnail with ONE targeted refinement: improve the athlete's safe framing. Reduce the athlete AND basketball together proportionally by about 8%, keeping the athlete anchored near the lower-right. Move his highest fingertip and the top of the ball down so there is at least 50 pixels of clear navy margin above both on this 1672×941 canvas. Keep his entire head, both hands, all elbows, and ball visible and anatomically coherent. Do not move or resize any of the typography. Preserve the composition, navy/lime/orange palette, full-color ink-brush illustration, white/navy blank jersey, Japanese text and all other elements exactly.\nIdentity must remain real Shinya Takagi with his middle-parted dark brown curtain hair, tapered oval face and small left-cheek mole. Keep his chin clean-shaven like the official portrait; remove only any beard-like stippling while preserving painted anatomical shading.\nExact text that must remain unchanged:\n12/20\n今季平均EFF\nベスト5\nリーグ別・登録選手\n出場確定を示す選出ではありません\nイラスト（AI生成）｜イメージ\nNo added names, numbers, logos, badges or captions. Keep the exact landscape aspect ratio and PNG format.",
+    "generator": "Built-in image_gen.imagegen only; 1 initial generation + 1 revision; final PNG 1672x941; no API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T17:23:11.031462+00:00",
+  "publication_approved": false
+}
