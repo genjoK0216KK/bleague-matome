@@ -1,0 +1,105 @@
+{
+  "id": "e64b9fb4f1cb6dd88fdd",
+  "article_path": "article-daily-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "9bc6aa0427f74b879e527c3258378ae84d9d497b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a31032344ea34ddfd9fef34f2b7196e852b10c7931aa9625483dd7007ba9c1d4",
+  "last_observed_blob_sha": "9bc6aa0427f74b879e527c3258378ae84d9d497b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e64b9fb4f1cb6dd88fdd/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e64b9fb4f1cb6dd88fdd/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T23:19:32.350586+00:00",
+  "creation_event_id": "e57525aa41f5055e2dcf",
+  "event_blob_sha": "9bc6aa0427f74b879e527c3258378ae84d9d497b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e64b9fb4f1cb6dd88fdd/thumbnail.png",
+  "image_sha256": "2f581dde536f5407496071fac5b5ce28ea721fcd723c12bece77098343055d88",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9bc6aa0427f74b879e527c3258378ae84d9d497b",
+    "text_lines": [
+      "試合前予想",
+      "A東京",
+      "VS 仙台",
+      "12月20日",
+      "出場選手・先発は未確定",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e64b9fb4f1cb6dd88fdd/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261220.html",
+        "note": "本文の根拠はこの固定HTMLとsource.txtのみ。本文の主題は12月20日のA東京対仙台の第2戦予測。サイトの分類ラベルは試合結果だが、見出し・本文の内容に基づいて試合前予想と判定。前日の75対73、勝者、個人成績は画像に使用していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e64b9fb4f1cb6dd88fdd/source.txt",
+        "note": "対戦カードと12月20日の根拠。当日の出場選手・先発は発表待ちである留保を画像に反映。本文に選手個人名なし。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "ユーザーの今回の明示指定を優先。ready・git・公開・外部送信は行わない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで実見。深い紺、ライムと白の文字、ライムとオレンジの筆線、自然な肌・髪のフルカラー手描きイラスト。参照の文字・数字・選手は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ディー・ジェイ・ホグ",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、本文に登場するチームの現役選手一覧から1人を選択。random.Random(job_id)で各チームの公式一覧順の選手候補からchoice。CUE7は人物ではないため候補外。",
+        "roster_source": "https://www.alvark-tokyo.jp/team/players/",
+        "official_profile": "https://www.alvark-tokyo.jp/player_lp/dj_hogg/",
+        "appearance_sources": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441913/files/user/_/player_lp/2026-27/dj_hogg/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441913/files/user/_/player_lp/2026-27/dj_hogg/images/bg_section_01_pc.jpg"
+        ],
+        "reference_check": "公式プロフィールの顔写真と公式掲載プレー写真を取得しview_imageで実見。短い暗色の巻き髪、生え際、太い眉、輪郭、鼻、口ひげと顎ひげを参照。",
+        "depiction": "白地に紺縁の無地ユニフォーム。守備姿勢のイメージ。画像に氏名・背番号・個人成績・出場や活躍の断定は入れない。"
+      },
+      {
+        "name": "渡辺 翔太",
+        "team": "仙台89ERS",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、本文に登場するチームの現役選手一覧から1人を選択。上記と同じrandom.Random(job_id)の続きでchoice。",
+        "roster_source": "https://www.89ers.jp/team/players/",
+        "official_profile": "https://www.89ers.jp/team/players/detail/id=14514?PlayerID=30526",
+        "appearance_sources": [
+          "https://bleague.bl.kuroco-img.app/v=2026121915/files/user/roster/692/2026-27/30526_01.jpg"
+        ],
+        "reference_check": "公式プロフィール写真を取得しview_imageで実見。暗色の短い束感のある髪、ヘッドバンド、ひげのない輪郭・目鼻、小柄な体格を参照。",
+        "depiction": "紺地に白縁の無地ユニフォーム、無地の紺ヘッドバンド。ボールを保護してドライブするイメージ。画像に氏名・背番号・個人成績・出場や活躍の断定は入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: ads-marketing\nAsset type: one Japanese basketball editorial thumbnail, landscape PNG, 1536 x 864 pixels (16:9). Create ONE complete finished thumbnail.\nArticle grounding: This is a PRE-GAME PREVIEW of A東京 vs 仙台 on December 20. The article does not identify individual players and says the lineup and starters are unconfirmed. Never present a final result or individual performance.\nStyle reference: the approved navy/full-color basketball thumbnail viewed earlier in this conversation. Match its hand-painted ink-and-brush illustration, bold Japanese headline, clean simple layout, deep navy #12305A background darkening into depth, lime #CCF43B and white type, and restrained lime plus orange #F08A3C brush streaks. Natural full-color skin and hair, orange basketball. The old reference's text and its player must not be carried over.\nSubject references: D.J. Hogg's official Alvark Tokyo profile portrait and Shota Watanabe's official Sendai profile portrait were viewed earlier. Use them ONLY to guide likeness; draw entirely original hand-painted illustrations, no pasted photography.\nDepict exactly two real players: D.J. Hogg (207cm, light warm brown skin, short closely cropped dark curly hair, slight widow's peak, strong dark eyebrows, brown eyes, angular oval face, straight prominent nose, neatly trimmed full beard and connected moustache) and Shota Watanabe (168cm, light natural Japanese skin, compact athletic build, clean-shaven oval face and defined jaw, dark narrow eyes, dark brown short tousled hair, plain navy cloth headband, no lettering). Preserve their distinct facial identities and height difference.\nComposition: roughly left 48% reserved for readable lettering, right 52% for a dynamic one-on-one imagined basketball scene. Watanabe in the foreground in a low driving stance, holding/protecting one orange basketball near his right hip with a natural hand. Hogg taller behind and to the right, leaning into a defensive stance with a raised arm. Both faces visible in three-quarter view, heads and hands inside the frame with safe margins. Crop lower bodies intentionally around thigh/knee level. Hogg wears a plain white jersey with navy trim; Watanabe a plain navy jersey with white trim. No uniform numbers or player names. This is a conceptual matchup illustration, not a reconstruction of any actual play. No scoreboards, no crowd faces, no other people.\nText to render VERBATIM, and no other text:\nSmall top-left lime category tab with dark navy lettering: \"試合前予想\"\nMain headline, exactly 3 large left-aligned lines:\n\"A東京\"\n\"vs 仙台\"\n\"12月20日\"\nGive both team names equally strong bold white Japanese lettering, with smaller lime \"vs\"; make the date equally large and lime. Slight brush texture but very readable at thumbnail size.\nAt bottom-left, smaller clear white note: \"出場選手・先発は未確定\"\nBelow it, clearly readable white label: \"イラスト（AI生成）｜イメージ\"\nKeep every character entirely inside at least 5% edge safe margins. Separate text cleanly from the players and motion strokes.\nConstraints: deep NAVY background, NOT black or white. Full-color visibly hand-painted illustrated players, NOT photorealistic. NO team logos, league logos, sponsor marks, shoe logos, watermarks, jersey numbers, player names, individual stats, score, winner claim or implied guaranteed participation. Exact Japanese spelling. Anatomically natural arms and hands. One ball only. Output a single finished image.\n\nSINGLE CORRECTION:\nEdit this generated basketball thumbnail once to fix only the player framing and hand clipping. Keep the exact navy/lime/orange palette, typography, all Japanese text, the two identities D.J. Hogg and Shota Watanabe, their full-color hand-painted style, uniforms without logos or numbers, and the overall one-on-one scene.\nThe tall defender's raised fingertips are clipped by the top edge. Recompose the entire TWO-PLAYER GROUP about 12 percent smaller within the right half, shifted enough inward/downward that his entire raised hand including all five fingertips has at least 45 pixels of navy space above it. Keep his full head visible. Also bring his other arm into the frame with a natural bent elbow so its hand is visible near his waist, not cut off by the right edge. Preserve the shorter player's two natural hands and the basketball fully within the frame. Crop only lower legs/lower bodies intentionally along the bottom, not heads, hands or the ball. Maintain believable anatomy and height difference. The players must not overlap any text. No extra people or extra balls. Preserve the text exactly as rendered in the original, all in-frame and readable:\n試合前予想\nA東京\nVS 仙台\n12月20日\n出場選手・先発は未確定\nイラスト（AI生成）｜イメージ\nThis remains a conceptual pre-game illustration; no score or player name. Output ONE finished landscape PNG about 16:9 and at least 1000 pixels wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_output": "/Users/genjo/.codex/generated_images/01a2909a-798e-7ed1-be2d-b91104f09195/exec-1319c1d8-e6dd-4b8a-b63c-56b0ddd3ccfd.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "visual_inspection": "最終生成画像を実見。初稿の守備側の指先見切れを1回で修正。最終版は顔・両選手の手・ボールが枠内。文字6項目と日付を照合。選手の髪・輪郭・ひげ・ヘッドバンド等を公式資料と比較。手指の形、文字と人物の重なりなし、紺背景、AI生成・イメージ注記を確認。公式写真の貼付・チーム/リーグ/スポンサーのロゴ・背番号なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T23:23:34.823696+00:00",
+  "publication_approved": false
+}
