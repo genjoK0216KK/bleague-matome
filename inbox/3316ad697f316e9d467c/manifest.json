@@ -1,0 +1,118 @@
+{
+  "id": "3316ad697f316e9d467c",
+  "article_path": "article-daily-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "c4ce0e7d49ceb6b4c6f989c2cc20984098f20607",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b15699ce21d81460605550b19a85e6728eca0d01ae5869606537f30c9c499c50",
+  "last_observed_blob_sha": "c4ce0e7d49ceb6b4c6f989c2cc20984098f20607",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T03:19:50.611639+00:00",
+  "creation_event_id": "82155f4df9a36c57cf99",
+  "event_blob_sha": "c4ce0e7d49ceb6b4c6f989c2cc20984098f20607",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3316ad697f316e9d467c/thumbnail.png",
+  "image_sha256": "5c756b07c677904666ad63ae2ffd6595fa5a72d4aad9a34f401f3d56c84ebb02",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c4ce0e7d49ceb6b4c6f989c2cc20984098f20607",
+    "text_lines": [
+      "試合前予想",
+      "A東京 vs 仙台",
+      "12月19日",
+      "出場選手は試合前発表待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/source.txt",
+        "use": "本文内容の唯一の根拠（固定HTMLと併用）。12月19日のA東京対仙台、第1戦の試合前予測。出場と先発は試合前発表待ち。"
+      },
+      {
+        "type": "article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+        "use": "固定版。カテゴリ表示は試合結果だが本文内容により試合前予想と判定。外部の試合情報は本文根拠に使用しない。"
+      },
+      {
+        "type": "style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認済み。紺背景・ライムと白の文字・ライムとオレンジの筆線・自然なフルカラーの選手。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.alvark-tokyo.jp/team/players/",
+        "use": "人物の選定・現役所属確認のみ。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.89ers.jp/team/players/",
+        "use": "人物の選定・現役所属確認のみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "テーブス 海",
+        "team": "アルバルク東京",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく、本文登場チームの公式現役名簿から選定。",
+        "selection_method": "Python random.Random('3316ad697f316e9d467c')でA東京12名（CUE7は人間でないため除外）から1名、次に仙台13名から1名を抽選。A東京の結果。",
+        "profile_url": "https://www.alvark-tokyo.jp/player_lp/kai_toews/",
+        "reference_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441774/files/user/_/player_lp/2026-27/kai_toews/images/kv_sp.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/references/kai_toews_profile.jpg",
+        "appearance_observed": "センター寄り分けの黒いカーテンヘア、濃い眉、深い目元、通った鼻、輪郭のある顎、小さく薄い顎ひげ。公式2026-27選手紹介の正面写真をview_imageで確認。",
+        "restrictions": "氏名・背番号・個人成績・出場断定を画像に書かない。写真・ロゴは貼らず手描きの容姿参照のみ。"
+      },
+      {
+        "name": "新沼 康生",
+        "team": "仙台89ERS",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく、本文登場チームの公式現役名簿から選定。",
+        "selection_method": "同じ乱数生成器の2回目の抽選。仙台公式現役名簿13名から1名。",
+        "profile_url": "https://www.89ers.jp/team/players/detail/id=17957?PlayerID=51000445",
+        "reference_url": "https://bleague.bl.kuroco-img.app/v=2026121911/files/user/roster/692/2026-27/51000445_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/references/kosei_niinuma_official.jpg",
+        "appearance_observed": "短めの黒褐色の分け髪、額を出した前髪、まっすぐな眉、細めの目元、柔らかな角のある卵形の輪郭、ひげなし。公式プロフィール写真をview_imageで確認。",
+        "restrictions": "氏名・背番号・個人成績・出場断定を画像に書かない。写真・ロゴは貼らず手描きの容姿参照のみ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball editorial thumbnail, a landscape PNG at 2048 x 1152 pixels, exactly 16:9. This is a pre-game prediction article thumbnail for A東京 vs 仙台 on 12月19日, NOT a game-result image.\nStyle reference: the approved navy/full-color hand-painted basketball thumbnail seen in this conversation. Use deep navy #12305A fading into darker navy, bold lime #CCF43B and white Japanese typography, energetic but sparse lime and orange #F08A3C ink brush strokes. Natural full-color skin and dark hair, orange basketball, white/navy uniforms. Clearly hand-drawn ink and gouache illustration, bold angular shading, visible painterly brushwork; absolutely not photographic, not a pasted photograph.\nSubjects: exactly TWO real adult basketball players, Kai Toews (テーブス海, Alvark Tokyo) and Kosei Niinuma (新沼康生, Sendai 89ERS), with specific likenesses from the official portraits viewed in the conversation. Do not depict a fictional player.\nKai Toews likeness: black near-center-parted straight medium-length curtain hair, sides tucked toward ears, distinctive strong dark slightly arched eyebrows, deep dark eyes, straight prominent nose, oval-angular face with defined jaw, narrow lips, sparse small dark chin goatee and otherwise almost clean-shaven face, light warm skin, athletic muscular guard physique.\nKosei Niinuma likeness: short dark brown/black hair with a near-center side-part and swept lifted forelock, slightly broad forehead, straight eyebrows, narrower almond-shaped dark eyes, straight medium nose, softly squared oval face, slim closed lips, clean-shaven youthful adult, light warm skin, broad shoulders and taller athletic build.\nComposition: left half is an uncluttered typography zone. On the right half show a dynamic conceptual one-on-one basketball matchup in three-quarter view. Kai in the foreground wears a plain white uniform with navy edging, knees bent and leaning into a dribble, one hand naturally over an orange basketball. Kosei behind and to the far right, wearing a plain navy uniform with white edging, faces Kai in a defensive side-step, one arm extended naturally, both faces clearly visible and individually recognizable. The entire hands and ball must be visible inside the frame; natural joints and exactly five fingers per visible hand. Both heads stay fully inside the frame. Torso to knees framing is acceptable; no awkward arm or head cropping. Leave a clear gap between the players and all text. A few sweeping lime and orange brush marks frame the action. No detailed stadium, crowd, logos, scoreboard or invented official arena details. This is an imagined illustration, not a claim that these players played or that an actual game scene occurred.\nExact typography, render ONLY the following strings. No other words or numbers anywhere, including uniforms and ball:\n1. Small top-left lime rectangular brush badge with dark navy letters: 「試合前予想」\n2. Very large bold white Japanese headline, ONE line: 「A東京 vs 仙台」\n3. Very large bold lime date below it, ONE line: 「12月19日」\n4. Smaller clear white note below the headline block: 「出場選手は試合前発表待ち」\n5. Bottom-left clear white disclosure, easily readable but subordinate: 「イラスト（AI生成）｜イメージ」\nThe matchup and date must be the largest elements; limit large text to these two lines. Bold condensed Japanese gothic / sports headline lettering with a little rough ink texture, never illegible. Full-width Japanese parentheses around AI生成. Generous safe margin of at least 60 px on every edge. All lettering must be intact, unobscured and spelled exactly. Include no player names, jersey numbers, statistics, win/loss assertion or score. Do not inherit the date or other text from the style reference. Do not include logos of teams, league, apparel or ball manufacturers, sponsor marks, watermarks or any official photograph. The background must remain navy, not plain black or white.\n\n--- 修正1回目（最終） ---\nUse case: identity-preserve.\nMake ONE corrective edit to image 1, the generated basketball thumbnail. Output one finished PNG in landscape 16:9, ideally 2048 x 1152 pixels, minimum width 1000 pixels.\nInput images:\n- Image 1 is the edit target. Keep its navy/lime/white/orange painted illustration style, two-player 1-on-1 composition, plain uniforms and entire editorial message.\n- Image 2 is the official 2026-27 portrait of Kai Toews. It is solely a facial-identity reference, NEVER a photo to paste. Replace the foreground white-uniform player's face and hair with a closer hand-drawn likeness of THIS real man. His black hair has a neat nearly central curtain part and smoother straight strands, not a shaggy curly style. Match his distinctive eye spacing, dark eyebrows, nose, mouth and jaw. His chin hair is sparse faint short stubble; remove the overly thick pointed goatee in image 1. Keep his athletic playing pose.\n- Image 3 is the official portrait of Kosei Niinuma. It is solely a facial-identity reference, NEVER a photo to paste. Refine the rear navy-uniform player's face and hair to THIS real young adult: short dark parted hair with lifted forelock, broad forehead, slender narrower almond eyes, straight brows, long softly squared oval face and clean-shaven chin. Preserve natural full color and painted ink/gouache shading.\nAlso give both heads and all text comfortable space from the edges, about 50 to 60 pixels at the final size, by scaling the whole existing composition down slightly within the same navy canvas. Keep heads, fingers, hands and ball intact. Do not introduce empty panels or change the message.\nAll visible text must be precisely these five strings, with no player names, numbers or logos added:\nSmall top-left badge: 試合前予想\nLarge white first line: A東京 vs 仙台\nLarge lime second line: 12月19日\nSmaller white note: 出場選手は試合前発表待ち\nBottom-left disclosure: イラスト（AI生成）｜イメージ\nKeep only two large text lines. No scores, winner claims, player participation claims or player stats. Preserve the natural anatomy and five fingers of each visible hand. No team, league, ball, apparel or sponsor marks. No photographic rendering. This remains an imagined matchup illustration, never a reconstruction of a real game. Do not copy any text, jersey numbers, logos, uniform designs or backgrounds from reference images 2 or 3.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "status": "passed",
+      "generated_candidates": 2,
+      "revisions": 1,
+      "revision_limit": 1,
+      "initial_image_path": "/Users/genjo/.codex/generated_images/01a28c50-1f12-70a0-bd7b-423c754b7a07/exec-575d4534-86ed-4309-af3f-88309d17f628.png",
+      "final_tool_image_path": "/Users/genjo/.codex/generated_images/01a28c50-1f12-70a0-bd7b-423c754b7a07/exec-aa966236-f3f0-4931-8ece-5e9fd114f4db.png",
+      "final_image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3316ad697f316e9d467c/generated.png",
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "png_sha256": "5c756b07c677904666ad63ae2ffd6595fa5a72d4aad9a34f401f3d56c84ebb02",
+      "inspection_method": "生成ツールが表示した最終画像を目視し、保存画像の表示およびPNG形式・寸法・指紋も確認。",
+      "revision_reason": "公式正面写真に合わせ、テーブス海の髪形・顎ひげと新沼康生の輪郭・目元を調整。",
+      "qa_observations": {
+        "text_and_numbers": "試合前予想／A東京 vs 仙台／12月19日を確認。本文と一致。スコア・勝者・個人名・背番号・個人成績なし。",
+        "source_qualifiers": "出場選手は試合前発表待ち、イメージと明記。本文の予測段階・出場未確定を保ち、実際の試合場面や出場の断定なし。",
+        "likeness_or_no_named_person": "テーブス海：中央寄り分け髪・眉・鼻・輪郭・薄い顎ひげ、新沼康生：短い分け髪・額・細い目元・長めの輪郭・ひげなしを公式写真と比較。両名を手描きで表現。写真・ロゴの貼付なし。",
+        "layout": "約16:9、幅1672px。大きな文字2行、左上の種類札、紺地とライム／白文字、ライムとオレンジの筆線。文字・顔・可視の手指・ボールの見切れや重要な重なりなし。白と紺の無地ユニフォーム、自然な肌色のイラスト。",
+        "ai_label": "下部の『イラスト（AI生成）｜イメージ』を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T03:24:47.797301+00:00",
+  "publication_approved": false
+}
