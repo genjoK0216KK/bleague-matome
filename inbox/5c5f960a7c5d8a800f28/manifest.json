@@ -1,0 +1,85 @@
+{
+  "id": "5c5f960a7c5d8a800f28",
+  "article_path": "article-analysis-chibajets-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-chibajets-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "bc1fc6d85e2c24259904cfc8b70bcf932f0123e1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f17dae06c3d0941dff9b97553d217c41d7b5c77021bab4b84e0d80a8e56968ba",
+  "last_observed_blob_sha": "bc1fc6d85e2c24259904cfc8b70bcf932f0123e1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5c5f960a7c5d8a800f28/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5c5f960a7c5d8a800f28/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T03:32:06.448701+00:00",
+  "creation_event_id": "65580f8373a2c86b7b89",
+  "event_blob_sha": "bc1fc6d85e2c24259904cfc8b70bcf932f0123e1",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5c5f960a7c5d8a800f28/thumbnail.png",
+  "image_sha256": "0448868e54a2239d579ecf060d628eccff85cdfb285b86ad167b74ca771dd17b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "bc1fc6d85e2c24259904cfc8b70bcf932f0123e1",
+    "text_lines": [
+      "直近5試合｜全26チーム比較",
+      "千葉ジェッツ",
+      "ペイント内の",
+      "失点が最多",
+      "相手の強さ・日程の違いは未調整",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5c5f960a7c5d8a800f28/source.html",
+        "role": "固定版本文の根拠。HTMLのblob SHAを照合済み。",
+        "article_type": "チーム分析。本文の主題に基づき種類の札は付けない。単一試合のスコア・勝者表示なし。",
+        "evidence": [
+          "meta analysis-team: 千葉ジェッツ",
+          "チーム分析 / 独自分析",
+          "千葉ジェッツの直近5試合 得点は2位でも失点は23位 ペイント内の失点が最多"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5c5f960a7c5d8a800f28/source.txt",
+        "role": "固定版本文の根拠。見出しと比較条件の照合。",
+        "evidence": [
+          "B.PREMIER全26チームの直近5試合と比べると、攻撃は上位で守備は下位です。特にペイント内の失点が目立ちます。",
+          "対象は12月7日の信州戦から、12月18日の横浜BC戦までの5試合です。",
+          "相手のペイント内の得点は、1試合平均44.8点です。26チームで最も多く、平均の36.1点を8.7点上回ります。",
+          "順位は B.PREMIER 各チームの直近5試合で比べたものです。相手の強さや日程の違いは調整していません。攻撃回数は両チームの平均です。"
+        ]
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "ランダム",
+        "selection_reason": "チーム分析で特定の選手が本文の主役ではないため、本文に名前がある4選手からPython random.SystemRandom().choiceで1人を選択した。",
+        "selection_pool": [
+          "ブランドン・ランドルフ",
+          "マット・コステロ",
+          "ジョナサン・ウィリアムズ",
+          "富樫勇樹"
+        ],
+        "reference_source": "千葉ジェッツ公式：2026-27シーズン ブランドン・ランドルフ 選手契約締結（新規）のお知らせ",
+        "reference_url": "https://chibajets.jp/news/detail/id=26951",
+        "profile_image_url": "https://chibajets.bl.kuroco-img.app/v=1783395821/files/user/team/2025%E2%80%9026/Brandon%20Randolph.jpeg",
+        "supporting_official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=51000643",
+        "use_scope": "外部資料は容姿・本人同定の参照だけ。記事の内容・成績の根拠には使っていない。公式写真そのものは完成画像へ使用しない。",
+        "visual_reference_checked": true,
+        "appearance": "後方に編み込んだ黒いコーンロウ、縦長の輪郭、アーモンド形の目、細い口ひげと短い顎ひげ、自然な褐色の肌を公式プロフィール写真と完成画像で照合。",
+        "depiction": "白と紺の無地ユニフォームで、両手でボールを確保し体をひねるプレーのイメージ。実際の試合場面の再現ではない。画像内に選手名・背番号・個人成績・出場や活躍の断定は入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story\nCreate ONE finished Japanese basketball editorial thumbnail, horizontal 16:9, 1600 x 900 pixels or larger in the same aspect ratio. This is a new image, not a collage or a photograph.\n\nREFERENCE ROLES:\nThe navy full-color approved thumbnail already viewed in this conversation is a STYLE REFERENCE ONLY: deep navy, large bold Japanese lettering, energetic ink and brushwork. Do not copy its person, wording, date, badge or numbers.\nThe official Chiba Jets profile portrait already viewed is a LIKENESS REFERENCE ONLY for Brandon Randolph (ブランドン・ランドルフ). Render him from scratch as a full-color hand-painted illustration. Never paste the photograph.\n\nEDITORIAL CONTENT:\nThis is a TEAM ANALYSIS of Chiba Jets over the most recent five games, compared with all 26 teams. It is not a single-game result and not a player-analysis article. No category badge at all. No score, winner declaration, date, individual player name, jersey number or individual player statistic.\nThe headline describes the team's paint points conceded, not this player's personal defensive performance. The action is a conceptual illustration, not a reconstruction of an actual game.\n\nCOMPOSITION:\nA strong three-line headline on the LEFT approximately 56% of the image. On the RIGHT a clearly recognizable Brandon Randolph in an energetic rebound-gather pose: torso twisting toward the viewer, an orange basketball held securely by both hands near the upper chest, one knee lifted. Frame head through upper shins; keep the whole head, both elbows, both hands and ball safely inside the frame. He is the only person. No opponents, crowd, hoop or extra objects. Keep his face large and readable. Place the illustration clear of the headline with generous whitespace. Keep all lettering at least 55 pixels from the canvas edges. Maintain distinct readable fingers, believable anatomy and natural ball grip.\n\nLIKENESS:\nMatch the viewed official portrait: dark-brown skin with warm natural highlights, tightly braided black cornrows radiating back from the forehead, no loose curly hairstyle; long lean oval face, defined cheekbones, almond-shaped brown eyes, arched dark eyebrows, broad straight nose, thin moustache and a short pointed dark goatee centered on chin, closely trimmed jaw. Athletic lean long-limbed build. Expression focused rather than smiling. Hair and facial proportions must resemble the portrait, not the Japanese player in the style reference.\n\nSTYLE:\nConfident hand-painted sports editorial artwork, coarse ink contours, expressive brush shading, full-color natural skin and black hair. Generic white uniform with dark navy trim and plain navy side panels. ABSOLUTELY NO team/league/sponsor/manufacturer logos, lettering, chest graphics, tattoos resembling text, or numbers on any clothing or ball. The ball is natural orange with dark seams. Not photographic, not 3D.\nBackground deep navy #12305A darkening toward the distance. Small energetic brush strokes in lime #CCF43B and orange #F08A3C behind the player, not obscuring the text. Do not turn the skin or uniform lime. No white or pure-black overall background.\n\nTEXT — render the following Japanese strings EXACTLY, with no additional text:\nSmall unboxed white context line above the headline:\n「直近5試合｜全26チーム比較」\nExactly THREE bold main headline lines, large, upright/heavily weighted Japanese sans with slight ink texture:\nLine 1, white: 「千葉ジェッツ」\nLine 2, white: 「ペイント内の」\nLine 3, lime #CCF43B, largest emphasis: 「失点が最多」\nSmall readable white qualifier below the headline:\n「相手の強さ・日程の違いは未調整」\nBottom-left readable disclosure:\n「イラスト（AI生成）｜イメージ」\n\nHIERARCHY AND FINISH:\nThe three headline lines dominate the left side and are readable at article-card size. The small context line is not inside a badge or colored rectangle. All qualifiers and AI disclosure must remain legible, uncut and accurately spelled. No further text, statistics or source citations inside the image. Produce only one polished thumbnail.\n\nONE PERMITTED REVISION PROMPT\nUse case: precise-object-edit.\nEdit the provided finished basketball thumbnail with ONE targeted layout correction only: scale the entire illustrated player together with his basketball down to approximately 90% of its present size, anchoring toward the bottom-right, and move him slightly downward so that his COMPLETE hairstyle has at least 45 pixels of clear navy background above it. Keep both hands, elbows and basketball fully inside the frame. Extend the same navy background and existing lime/orange brush texture into the vacated space naturally. Preserve the player identity as Brandon Randolph, the same cornrows, facial proportions, natural full-color skin, thin moustache and short pointed goatee, the same illustrated rebound-gather pose, the plain white/navy uniform with NO logos, letters or numbers. Keep ALL existing Japanese text, its wording, positions, typeface, size, color and line breaks unchanged. Keep the three main headline lines, context, qualifier and AI disclosure exactly as shown. Preserve the same horizontal 16:9 dimensions, hand-painted medium, colors, contrast and visual hierarchy. Do not add anything else. This is an imagined play illustration, not a real game reconstruction.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、人物の上部余白を確保する修正1回。最終画像1672x941px PNG。API・CLI画像生成は未使用。承認済みスタイル参照 C-navy-fullcolor-20261218.png をview_imageで確認。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T03:35:25.148529+00:00",
+  "publication_approved": false
+}
