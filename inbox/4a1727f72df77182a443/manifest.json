@@ -1,0 +1,95 @@
+{
+  "id": "4a1727f72df77182a443",
+  "article_path": "article-stats-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "579a622e2903a4fbb5732d6b96d5864fe68e4e0a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9ef18fcd438a253cb51a9f2ac4f0de115688d9362e651325c8b331207a8d9c40",
+  "last_observed_blob_sha": "579a622e2903a4fbb5732d6b96d5864fe68e4e0a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4a1727f72df77182a443/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4a1727f72df77182a443/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T11:51:55.094238+00:00",
+  "creation_event_id": "117b3fdb446fd2353ff9",
+  "event_blob_sha": "579a622e2903a4fbb5732d6b96d5864fe68e4e0a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4a1727f72df77182a443/thumbnail.png",
+  "image_sha256": "77e379dabcd8c90651740daec9b34471a38a0397e4803f586d0994ae6cb8e7d0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "579a622e2903a4fbb5732d6b96d5864fe68e4e0a",
+    "text_lines": [
+      "12月19日",
+      "貢献度ランキング",
+      "ジャック・クーリー",
+      "EFF 40",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4a1727f72df77182a443/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261219.html",
+        "usage": "本文・日付・名前・EFF 40の根拠。記事タイトル、lead、TOP3とTOP10を照合。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4a1727f72df77182a443/source.txt",
+        "usage": "HTMLとの本文照合。ラウリー・アルキンズもEFF 40のため単独首位の表現を使わない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景・白/ライム文字・ライム/オレンジ筆線・フルカラー人物のスタイルのみ参照。"
+      },
+      {
+        "type": "official_likeness_only",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121920/files/user/roster/701/2026-27/26914_01.jpg",
+        "usage": "容姿の確認だけに使用。外部ページの成績や番号はサムネに使用しない。公式写真は成果物へ貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャック・クーリー",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿のタイトルと導入段落で中心に扱われ、EFF 40と明記されている選手。",
+        "source": "琉球ゴールデンキングス公式選手プロフィール",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121920/files/user/roster/701/2026-27/26914_01.jpg",
+        "reference_inspection": "公式プロフィール画像をダウンロードしview_imageで実見。短い濃茶の横分け、明るい肌色、やや縦長で顎の広い輪郭、淡い目、短い無精ひげ、厚い肩幅を参照。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で確保するプレーのイメージ。実在する特定の試合場面を再現しない。",
+        "result_inspection": "生成後も公式プロフィールと照合。濃茶の横分け、明るい肌、縦長で顎の広い顔、短いひげ、淡い目、厚い肩幅がイラストに反映されていることを確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished editorial thumbnail for the Japanese basketball website バスケまとめ. Wide landscape 16:9, 1536x864 or 2048x1152, PNG, at least 1000 pixels wide. Entire artwork must be a hand-drawn full-color sports illustration, never photographic.\n\nSubject: Exactly one real player, JACK COOLEY (ジャック・クーリー), selected as the main subject of the supplied frozen article, not random. His official Ryukyu Golden Kings profile portrait was visually inspected: fair natural skin, large broad muscular shoulders and strong stocky center build, long slightly rectangular face with broad square jaw, short dark brown hair neatly swept up and across with a side part, short close-cut sides, dark straight eyebrows, light blue-gray eyes, straight prominent nose, closed medium mouth, light short brown stubble around jaw and upper lip, no long or full beard. Render these recognizable face features in ink and brush illustration. Preserve this identity, not the Japanese player shown in the style example. The reference photograph must never be pasted into the result.\n\nScene: A dynamic generic basketball rebound movement, three-quarter view, torso turned slightly, both hands firmly securing a single orange basketball above his right shoulder as he lands. His entire head, ball, hands and fingers must be visible with good margins. Natural anatomically correct arms and hands, fingers wrap realistically around the ball. Show upper body to mid-thigh; intentional lower-body crop only. His face remains visible and large. White and navy plain basketball uniform, completely blank with NO jersey numbers, NO lettering, NO team logos, NO sponsors. No second person, no scoreboard, no arena signage. This is an illustrative impression, not a reconstruction of a particular game or play.\n\nStyle: Match the approved navy/full-color example previously viewed: deep navy #12305A fading darker in the background, natural full-color skin and dark brown hair, white/navy uniform and orange basketball, confident hand-ink outlines and visible dry-brush texture. A few energetic diagonal brush strokes in lime #CCF43B and orange #F08A3C behind the player. Spacious background, very few elements, strong newspaper sports editorial impact. No white or black overall background; no green skin, no monochrome player.\n\nComposition: Text occupies the left 56 percent; Cooley occupies the right 44 percent. Keep text clear of the player's face, arms and ball. Comfortable 5 percent safe margins for all lettering and essential body parts. Head and ball are comfortably within the frame. Dynamic shape and brush directions, clear silhouette, highly readable at small article-card size.\n\nText: Render ONLY the following exact Japanese text. No other words, numbers, badges or logos.\nSmall plain date at upper left: 「12月19日」\nLarge headline line 1 in bold white Japanese lettering: 「貢献度ランキング」\nLarge headline line 2 in bold white Japanese lettering: 「ジャック・クーリー」\nLarge headline line 3 in brilliant lime, the strongest numeric focal point: 「EFF 40」\nBottom left disclosure line in small but clearly readable white: 「イラスト（AI生成）」\nSecond disclosure line below in small clearly readable white: 「成績をもとにしたイメージ」\nUse sturdy thick Japanese sans-serif headline lettering with a subtle brush texture, clean correct characters, exact punctuation and numbers. There are exactly three large headline lines. Do not create a category badge: this article is a multi-player ranking/list, so the requested exception for player lists applies. Do not add a rank, superlative, score, winning-team name, jersey number, other stat, or the date/name/stats from the style reference. EFF 40 is this player's contribution metric, not points. Avoid any claim of sole first place: another player also has EFF 40. All story facts come only from the provided frozen source.html and source.txt.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "output_file": "generated.png",
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成画像と指定先へコピーしたPNGをview_imageで実見。文字・数字、原稿の留保、公式資料に基づく顔の特徴、手・配置・見切れ、AI生成表記の5項目を確認。",
+      "article_presentation": "複数選手のランキング一覧として種類札を付けず、主題と原稿の主役・EFF 40を表示。試合スコア・勝者・単独首位の表現なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T11:54:23.068808+00:00",
+  "publication_approved": false
+}
