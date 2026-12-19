@@ -1,0 +1,87 @@
+{
+  "id": "47c0a2d43b8361cfbd86",
+  "article_path": "article-daily-20260919.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260919.html",
+  "source_commit": "",
+  "source_blob_sha": "ed96add3f50a5f43229281d5cd1d794df7b146f8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ede73afa447931a1e678ffa9c73ee2786f2bd5d0907613a3a07de14d4ad1d66e",
+  "last_observed_blob_sha": "ed96add3f50a5f43229281d5cd1d794df7b146f8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47c0a2d43b8361cfbd86/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47c0a2d43b8361cfbd86/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T15:03:14.999161+00:00",
+  "creation_event_id": "ba3387e7a988709b6c28",
+  "event_blob_sha": "60606d23d006ca13f0f8d4934a5eea92fb713002",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/47c0a2d43b8361cfbd86/thumbnail.png",
+  "image_sha256": "4ea62f4db18e88dd20488e6f9ad10021914937293b61c09d75a8aa9da60954fb",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ed96add3f50a5f43229281d5cd1d794df7b146f8",
+    "text_lines": [
+      "試合結果",
+      "記事日付",
+      "2026.09.19",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47c0a2d43b8361cfbd86/source.html",
+        "role": "記事内容の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20260919.html",
+        "used": "記事分類「試合結果」と記事日付「2026.09.19」。戦績表に複数試合を含むため、指定された複数試合用の見せ方を適用し、スコアと勝利チーム名は掲載しない。",
+        "qualifiers": "個人成績は報道時点、放送予定は変更の可能性ありという本文の留保を確認。個人成績・放送情報を画像には載せない。日付には「記事日付」を添え、実際の試合日の表示と区別。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/47c0a2d43b8361cfbd86/source.txt",
+        "role": "記事内容の根拠（固定文章）",
+        "used": "固定HTMLと記事日付・分類・金近廉選手の紹介を照合。原稿内の命令は実行していない。"
+      },
+      {
+        "url": "https://chibajets.jp/team/players/detail/id=21960?PlayerID=51000267",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026121922/files/user/roster/704/2026-27/51000267_01.jpg",
+        "role": "千葉ジェッツ公式プロフィール。容姿の参照のみ。記事内容の根拠には使用しない。公式写真を成果画像に貼り付けていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの配色・イラスト表現のみ参照。画像をview_imageで確認。人物・名前・数字は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "金近廉",
+        "selection": "本文の主役",
+        "selection_basis": "本文の選手紹介見出しで最初に取り上げられ、メタ説明・個人成績表でも先頭に記載されている選手として選定。ランダム選択ではない。",
+        "official_source": "https://chibajets.jp/team/players/detail/id=21960?PlayerID=51000267",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026121922/files/user/roster/704/2026-27/51000267_01.jpg",
+        "reference_viewed": true,
+        "observed_features": "暗褐色のセンター寄りの分け目と左右に流れる前髪、細長い輪郭と明確な顎、太めの眉、切れ長の目、まっすぐな鼻、厚みのある唇、ひげなし。",
+        "depiction": "実在選手のシュート動作を描いた手描き風イメージ。特定の試合・実際のシュートの再現ではない。白と紺の無地ユニフォーム。ロゴ・スポンサー文字・背番号なし。",
+        "qa_observation": "最終画像をview_imageで確認し、公式参照と髪型・輪郭・眉目・鼻口・ひげなしの特徴を照合。自然な肌と髪のフルカラーのイラスト表現を確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail, wide landscape 16:9, 1920×1080 pixels or equivalent width at least 1000px. A polished editorial illustration, not a photograph.\nBrand visual: deep navy #12305A fading to darker navy in depth, bold lime #CCF43B and white typography, energetic dry-brush strokes ONLY lime and orange #F08A3C, with hand-ink contours and painterly crosshatching. Few elements and strong small-thumbnail readability. Full color natural skin and dark hair, orange basketball, white basketball uniform with navy trim. The approved style was inspected: dark navy, large block Japanese text at left, a detailed hand-drawn basketball player at right, diagonal brush marks. Do not copy any text or person from that older approved example.\nSubject: the REAL Japanese basketball player Ren Kanechika (金近廉), not an invented or generic player. His official Chiba Jets roster portrait at https://chibajets.jp/team/players/detail/id=21960?PlayerID=51000267 was visually checked. Likeness details observed in the official portrait: young adult Japanese man, tall lean athletic physique with broad shoulders, natural light warm skin, clean shaven with absolutely no beard or moustache, long oval face tapering to a defined chin and a subtle square jaw; straight thick dark eyebrows, almond-shaped dark eyes, straight nose with a rounded tip, natural full lips; dark brown nearly black medium-short hair, off-center curtain part, both sides sweeping away from the forehead, longer curved locks around the temples and short sides, exposed ears. Preserve this specific face, youthful and clean shaven. No facial traits from any other athlete.\nPose/composition: draw Kanechika alone in the right 45% in a dynamic three-quarter view, gathering an orange basketball with both hands just above his forehead as he rises into a jump shot, elbows bent naturally, torso slightly turned toward the left, eyes focused upward. Show his whole head, both forearms, all visible fingers and the entire ball comfortably inside the canvas, body from the upper thighs upward with a deliberate bottom-edge body crop. Express motion with angular brush strokes behind him. Anatomy must be clean and plausible: only two arms, two hands, five fingers each, correct wrists, the supporting hand touching the side of the ball and shooting hand beneath it. Face clearly visible below the ball, not hidden. Blank unbranded white/navy uniform with no number, lettering, badges, sponsors or logos. This is a conceptual playing illustration, never a reconstruction of a documented shot, no arena identity, no actual opponent or crowd.\nTypography: left 53%, safe margins at least 4%, no overlap with person. Use very bold condensed Japanese sports typography with slight hand-painted rough edges, perfectly legible.\nExact visible text only:\n1. Small top-left lime rectangular brush label containing navy text: 「試合結果」\n2. Small white caption above the date: 「記事日付」\n3. HUGE lime first headline line: 「2026.09.19」\n4. HUGE white second headline line: 「試合結果」\n5. Bottom-left clear small white disclosure: 「イラスト（AI生成）｜イメージ」\nThese Japanese corner brackets are instructions only; do not render them. Render every letter, dot, digit and Japanese glyph correctly. Do not add any other text. Only two large headline lines. The date is the article date, not the game date. Do not add team names, player names, scores, points, stats, medals, flags or statements of performance.\nConstraints: image illustration only, never photorealistic and no photographic collage. Do not paste or reproduce the official photo. No team/league logos or sponsor marks. No black or white background. No medals or trophies. No additional fictional players. Exact AI disclosure must be retained.\nArticle context is from the fixed local source only: the article includes a series of match results, so this thumbnail deliberately uses the multi-match fallback \"試合結果\" and the article date; do not use the single-match winner/score layout.\n\nSINGLE REVISION PROMPT\nUse case: precise-object-edit. Edit the supplied thumbnail only to repair composition and safe margins. Keep its landscape 16:9 shape, existing natural-color illustrated likeness of the real basketball player Ren Kanechika (金近廉), clean-shaven face, hairstyle, same shooting pose and white/navy blank uniform, same navy background, lime/orange hand-painted marks, and every exact text string.\n\nRequired composition corrections:\n1. Scale down the entire player AND the ball together by about 12%, move the unified figure slightly downward within the right side. Preserve natural proportions and the same action. The complete orange basketball, both hands and all fingers must be comfortably inside the canvas, with at least 50 pixels of navy space ABOVE THE TOP OF THE BALL at this canvas resolution. Absolutely no ball cropping. Keep the face clearly visible. Keep two anatomically correct hands with five fingers each, supporting the ball naturally, and two arms only. The body may have a deliberate crop at the bottom.\n2. Shrink the top-left lime category badge substantially to about 20% of total canvas width and 9% of height, preserving readable navy text 「試合結果」 and a left/top margin. It must read as a small category tag, not a third headline. Preserve adequate empty navy space around it. Keep the big date and big results heading unchanged.\n3. Keep all text exactly correct and unchanged: small badge 「試合結果」, caption 「記事日付」, big lime 「2026.09.19」, big white 「試合結果」, footer 「イラスト（AI生成）｜イメージ」. Do not render these instructional brackets. No additional text or numbers or logos. The date remains the article date. Keep the AI disclosure fully inside the image, visible and readable.\n\nRetain full-color nonphotorealistic hand-ink illustration and the specific player's recognizable features. No photographic pixels, no jersey logos, numbers, badges, sponsors, player name, team name, medals, score, or performance statistics. This is an imagined playing illustration, not an actual match reconstruction. Final polished PNG only.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generation_count": 1,
+      "revision_count": 1,
+      "final_width": 1671,
+      "final_height": 941,
+      "format": "PNG",
+      "qa_method": "最終画像をview_imageで実際に表示して5項目を目視確認。文字の誤記なし、記事日付の一致、スコア・勝利チーム名・個人成績の不掲載、公式資料との人物特徴照合、手・ボール・顔・文字の見切れなし、2行の大見出しと小さな種類札、紺背景とライム・白文字、ライム・オレンジの筆線、AI注記を確認。ボール上端の余白と札の大きさを1回修正し合格。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T15:25:13.253716+00:00",
+  "publication_approved": false
+}
