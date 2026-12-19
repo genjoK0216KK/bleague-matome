@@ -1,0 +1,78 @@
+{
+  "id": "54cea960f38e7ffa07e2",
+  "article_path": "article-daily-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "d58cfe709f6849e78f766e8e084ca04e34230ffb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "123074ebbf43f086195487862f90dfe296f6a7d1a971590e9d35408f520309c8",
+  "last_observed_blob_sha": "d58cfe709f6849e78f766e8e084ca04e34230ffb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/54cea960f38e7ffa07e2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/54cea960f38e7ffa07e2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T10:28:59.522832+00:00",
+  "creation_event_id": "3f57636e210f6f3136cc",
+  "event_blob_sha": "d58cfe709f6849e78f766e8e084ca04e34230ffb",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/54cea960f38e7ffa07e2/thumbnail.png",
+  "image_sha256": "6afa1189ef75d9cfb76bdd319fb8e1c60e1a870f38f911d7fcb539c457ee1aa5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d58cfe709f6849e78f766e8e084ca04e34230ffb",
+    "text_lines": [
+      "試合前予想",
+      "A東京 vs 仙台",
+      "12月19日",
+      "出場選手は発表待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/54cea960f38e7ffa07e2/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261219.html",
+        "use": "本文の根拠。記事のタイトル・導入・予測・留保を確認。分類タグの「試合結果」ではなく本文に基づき試合前予想と判定。12月19日のA東京対仙台。最終スコア・勝者を示さず、出場選手は発表待ちと明記。保存前に指定blob SHAとの一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/54cea960f38e7ffa07e2/source.txt",
+        "use": "本文の根拠。HTMLと照合。選手候補は本文に名前のあるオルブリッチ選手1名。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。深い紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌と髪色の手描き選手。参照の文字と人物は転用しない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/",
+        "use": "人物の本人確認・容姿参照のみ。記事の数字、出場状況、成績の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ラクラン・オルブリッチ（Lachlan Olbrich）",
+        "selection": "ランダム",
+        "selection_reason": "記事の主題は両チームの比較と試合前予測で、主役の選手は絞れない。本人指定の優先順に従い、本文に名前が出ている選手の候補1名から選定。画像には選手名・背番号・成績・出場や活躍の断定を入れない。",
+        "official_profile": "https://www.alvark-tokyo.jp/player_lp/lachlan_olbrich/",
+        "reference_images": [
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/kv_sp.jpg",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1789441720/files/user/_/player_lp/2026-27/lachlan_olbrich/images/bg_section_01_sp.jpg"
+        ],
+        "observed_features": "公式プロフィール写真をview_imageで目視。白い肌、中央寄りで分かれた茶色の波打つ髪、濃い眉、長めの輪郭と鼻、茶色の口ひげと薄いあごのひげ。生成画像でもこれらの特徴を確認。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で構えるパス動作のイラスト。実際の試合の再現ではなくイメージ。公式写真の貼り付け、ロゴ、スポンサー文字は使用しない。"
+      }
+    ],
+    "prompt": "Use case: style-transfer.\nAsset type: one Japanese basketball article thumbnail, landscape 16:9, 1536x864 pixels or larger, PNG.\nEdit/redesign the approved navy thumbnail reference into ONE new finished thumbnail for this article. Preserve the approved graphic style and palette, replace ALL old text and the old player. References: image 1 is the APPROVED DESIGN STYLE only. Images 2 and 3 are OFFICIAL IDENTITY REFERENCE ONLY for real basketball player Lachlan Olbrich. Never paste or collage any photo or official graphic. Draw the person freshly in hand-painted illustration.\nARTICLE FACTS ONLY: a pre-game forecast of A東京 vs 仙台 on 12月19日. Final score and winner are unknown. Lineup and player availability await announcements. The selected player is a random illustrative representative from the sole named-player candidate in the supplied article; he is not the subject of a player-performance claim, and this image must not assert he is playing that game.\nDESIGN: deep navy #12305A background fading to deeper blue, large bold Japanese headlines in lime #CCF43B and white. Energetic dry ink/brush strokes in ONLY lime and orange #F08A3C behind the subject. Full natural skin and hair colors, orange basketball, generic white uniform with navy trim. A clean, forceful sports editorial illustration matching the first reference, not a photograph, no photo texture, no white or black background. Only a few strong elements.\nCOMPOSITION: strong clear text on the left ~57% and a large dynamic waist-up/upper-thigh player on right ~43%. Use a different pose from the dribble in the style reference: Olbrich turns his body and looks left, both hands securely holding an orange basketball at his right shoulder ready for a two-handed pass. Ball, all fingers and head fully within the frame. Forearms and fingers anatomically credible; one person and one ball only. Face clearly visible at a near-frontal three-quarter angle. Athletic long strong body. His actual features from official references: pale fair skin, medium length dark brown loosely wavy curtain-parted hair, thick brown brows, brown eyes, long angular face, long straight nose, distinct light brown moustache above the upper lip, light jaw stubble but no thick beard, defined jaw. Do not use the Japanese man's face from the style reference.\nEXACT TEXT AND HIERARCHY:\nSmall top-left lime category badge with navy letters: 「試合前予想」\nLarge main line 1, bold white with ample space: 「A東京 vs 仙台」\nLarge main line 2, bold lime, comparable visual prominence: 「12月19日」\nTwo large headline lines only. Make the matchup and date the dominant typography, readable at small thumbnail size.\nSmall white note below headlines: 「出場選手は発表待ち」\nBottom-left readable white disclosure, safely inside margin: 「イラスト（AI生成）｜イメージ」\nOnly render the text inside these Japanese quotation marks, without the quotation marks. Do not add any other words, numbers, labels, signature, watermark or statistics. No player name. No jersey numbers because absent from the article. No logos, team crests, league marks, sponsor lettering or brand marks anywhere on uniform, ball or background. No scoreboard, hoop, opponent, victory gesture or depicted actual match event. The scene is a generic imagined passing action, not a recreation of a real game. At least 5% safe margin around text; no overlap between the subject and text. Output a single finished landscape thumbnail.",
+    "generator": "image_gen.imagegen（内蔵画像生成）; 1回生成、修正0回; PNG 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T10:31:45.154311+00:00",
+  "publication_approved": false
+}
