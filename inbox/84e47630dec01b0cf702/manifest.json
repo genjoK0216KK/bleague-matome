@@ -1,0 +1,102 @@
+{
+  "id": "84e47630dec01b0cf702",
+  "article_path": "article-results-one-next-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "28d2d9bd9e135880c871a11b703d315c823a0cfa",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4a87dfff5e21c0c87141b3d97d9af8744ee020862b1f519de285c9df66263f32",
+  "last_observed_blob_sha": "28d2d9bd9e135880c871a11b703d315c823a0cfa",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-19T09:24:55.409872+00:00",
+  "creation_event_id": "2ed52cdb611b3dbf9875",
+  "event_blob_sha": "28d2d9bd9e135880c871a11b703d315c823a0cfa",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/84e47630dec01b0cf702/thumbnail.png",
+  "image_sha256": "cd937b73703ef6a1e7b2792546c84f513d256cac0c060b2893c542a4082aee4e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "28d2d9bd9e135880c871a11b703d315c823a0cfa",
+    "text_lines": [
+      "試合結果",
+      "12/19",
+      "試合結果",
+      "公式記録 一部未確定",
+      "18:11 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/source.html",
+        "role": "本文の根拠・固定HTML",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html",
+        "title": "12/19 試合結果・当日のEFF",
+        "classification": "試合結果（複数試合・公式記録一部未確定）",
+        "evidence": "h1の12/19、複数リーグの試合結果、result-asofの2026-12-19 18:11 JST、一部の開始・公式記録未確定、全試合の公式記録確定待ちを確認。単一試合のスコア・勝者は表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/source.txt",
+        "role": "本文の根拠・固定テキスト",
+        "evidence": "HTMLと同じ日付・複数試合・未確定の留保・掲載選手名を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。日付・選手・成績は引き継がない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000650",
+        "role": "公式プロフィール・容姿確認用。記事内容や数値の根拠には使用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/mybleague_list/?TeamID=2487",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=1789593914/files/user/roster/2487/2026-27/51000650_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/references/chanatip-official.png",
+        "role": "公式顔写真の参照のみ。写真・ロゴを成果画像に貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "チャナティップ・ジャクラワン",
+        "selection": "ランダム",
+        "selection_method": "random.SystemRandom().choice over distinct player names in fixed source.html",
+        "candidate_count": 12,
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/84e47630dec01b0cf702/selection.json",
+        "reason": "複数試合の結果とポジション別一覧で、単独の主役を特定できないため、固定本文中の重複を除いた選手名からランダムに1人を選択。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000650",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=1789593914/files/user/roster/2487/2026-27/51000650_03.png",
+        "reference_viewed": true,
+        "appearance_observed": "短く立ち上がる黒髪、長い卵形の輪郭、目立つ耳、細めのあご、まっすぐな鼻、黒い目、濃いひげのない顔。生成画像と目視比較した。",
+        "depiction": "白と紺の無地ユニフォームで両手にボールをつかむプレー姿のイラスト。特定試合や実際のプレーの再現ではない。",
+        "name_or_statistics_in_image": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing / style-transfer.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, horizontal 16:9, preferably 1536 x 864 or 2048 x 1152 PNG.\n\nINPUT ROLES:\nReference image 1 is the approved navy/full-color design template. Redesign it for this new article. Preserve its deep navy background, hand-painted full-color athlete illustration, thick Japanese typography and lime/orange ink brush energy. Replace ALL old text and the old athlete. Do not carry over its dates, names or facts.\nReference image 2 is the official B.LEAGUE portrait of the real athlete Chanatip Jakrawan (チャナティップ・ジャクラワン). Use only for facial identity and physical appearance. Draw him anew, do not paste or reproduce the photograph.\n\nCONTENT:\nThis is a multi-game results round-up for December 19. Some official records were still unconfirmed at 18:11 JST. It is not a single-game story. No score, no winner name, no team name, no player name, no individual statistic may appear anywhere. The athlete was randomly chosen from the fixed manuscript's named players and does not represent a singled-out star or a reconstruction of an actual game moment.\n\nDESIGN:\nDeep navy #12305A background, becoming darker into depth but clearly navy, not pure black. Lime #CCF43B and white text. Energetic hand-painted diagonal strokes only lime and orange #F08A3C. Natural full-color skin/hair, orange basketball, unbranded white uniform with navy trim.\nLeft 55%: generously spaced typography. Small lime category tag at upper left, two large headline lines below, small qualifier beneath, and readable AI disclosure at bottom left. Reserve about 5% safe margins.\nRight 45%: ONE recognizable Chanatip Jakrawan in a dynamic, powerful rebound gathering pose: both hands holding an orange basketball above and slightly beside the head, elbows bent naturally, torso twisting, face unobscured in a near frontal three-quarter view. Show upper body to thighs; compose ball and both hands fully inside the frame. Do not copy the dribbling pose from template. Ensure two anatomically correct arms, two hands, natural fingers and clear joints. No other people.\nLikeness: short upright/spiky black hair with short sides, tall lean muscular build, tan natural skin, long oval face, visible prominent ears, straight long nose, dark almond-shaped eyes, modest eyebrows, clean-shaven face with no beard or moustache. Faithfully follow the official portrait proportions, including the narrow jaw and ears. Focused game expression. Plain white/navy sleeveless jersey with no letters, numbers, logos or sponsors.\nHand-drawn ink, painterly brush shading and visible hatching, editorial sports illustration. Absolutely no photorealism.\n\nEXACT VISIBLE TEXT — render nothing else:\nSmall upper-left tag: 「試合結果」\nHuge lime headline line 1: 「12/19」\nHuge white headline line 2: 「試合結果」\nSmaller white qualifier line: 「公式記録 一部未確定」\nSmaller white as-of line: 「18:11 JST 時点」\nBottom-left clearly legible disclosure: 「イラスト（AI生成）｜イメージ」\n\nHeadlines must dominate and remain readable at small article-list size. There are only two large text lines. Do not allow athlete or brush strokes to obscure any text. Keep Japanese characters exact, crisp and complete. No logos, sponsor marks, watermarks, league insignia, scoreboards, trophies, fabricated statistics, extra text, added names, jersey numbers or claims of a decisive play. This is an illustrative image, not documentary footage.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "source_output": "/Users/genjo/.codex/generated_images/01a28da1-0c1f-7383-94c0-ae713586b091/exec-990a2658-96ff-4007-a5fd-2c27f7602d33.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "表示された生成画像を実際に目視。日付と文字・複数試合と未確定の留保・公式写真に対応する顔の特徴・両腕と両手の形・主要要素の見切れと重なり・紺とライムとオレンジの配色・AI生成とイメージの注記を確認。合格。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-19T09:31:10.919467+00:00",
+  "publication_approved": false
+}
