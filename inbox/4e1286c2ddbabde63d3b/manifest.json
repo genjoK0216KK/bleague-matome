@@ -1,0 +1,109 @@
+{
+  "id": "4e1286c2ddbabde63d3b",
+  "article_path": "article-results-one-next-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "6fe5cdeae630a4108e1d12e570fc2fa6c0373df9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1dc614e00c59ef0a2e69d86da0a1e2842b0ef0d1156bd1efebca35fe9382eb9b",
+  "last_observed_blob_sha": "6fe5cdeae630a4108e1d12e570fc2fa6c0373df9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T17:31:34.886998+00:00",
+  "creation_event_id": "25d595b17e9b040a0b2a",
+  "event_blob_sha": "6fe5cdeae630a4108e1d12e570fc2fa6c0373df9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4e1286c2ddbabde63d3b/thumbnail.png",
+  "image_sha256": "53175df44fb01bca27329e55df064cc1d9eced2327755bac02400916f3a80d99",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6fe5cdeae630a4108e1d12e570fc2fa6c0373df9",
+    "text_lines": [
+      "12/21",
+      "登録選手の",
+      "今季平均EFF",
+      "ベスト5",
+      "試合前｜出場確定ではありません",
+      "C：確認済み候補なし",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "title": "12/21 登録選手の今季平均EFFベスト5",
+        "source_blob_sha_verified": "6fe5cdeae630a4108e1d12e570fc2fa6c0373df9"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "facts_used": [
+          "対象日2026-12-21",
+          "登録選手の今季平均EFFベスト5",
+          "試合前の今季平均集計",
+          "出場確定を示す選出ではない",
+          "ベスト5・サブ5ともCは確認済み候補なし"
+        ],
+        "qualification": "当日の公式記録は確定待ち。個別選手の成績・出場・活躍、勝者、スコアを画像には表示しない。",
+        "classification": "選手一覧・今季平均EFFによる複数選手の選出。種類の札なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照（目視確認済み）。文字・選手名・成績は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐脇 考哉",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に登場する8名からPython secrets.choiceで1名を選出。selection.jsonに結果を保存。",
+        "candidate_names": [
+          "山根 響",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "サム・ティミンズ",
+          "新本 風河",
+          "佐脇 考哉",
+          "落合 知也",
+          "ジャマル・ポップラー"
+        ],
+        "reference_source": "ヴィアティン三重公式 選手プロフィール",
+        "reference_url": "https://veertien-basketball.jp/team/players/detail/id=60079?PlayerID=40163",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/2726/2026-27/40163_01.jpg",
+        "local_reference_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/references/sawaki-official.jpg",
+        "reference_scope": "容姿の確認のみ。公式写真の貼り付け、ロゴ、スポンサー文字の転用はなし。",
+        "observed_appearance": "短い黒髪と前髪、ひげなし、幅のある卵形の輪郭、すっきりした眉と細めの目、鼻と口の形を公式写真で目視確認。",
+        "final_likeness_check": "保存後の画像を目視し、短い黒髪、輪郭、目鼻口、ひげなしの特徴と手描き表現を確認。架空の別選手の設定ではない。",
+        "depiction": "白と紺の無地ユニフォームのシュート姿。試合の再現ではなくイメージ。氏名・個人成績・背番号は画像に入れない。"
+      }
+    ],
+    "prompt": "初回生成:\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, 1536 × 864 pixels, 16:9 landscape.\nUse the two images already viewed in this conversation ONLY as reference: the approved navy/lime full-color illustration thumbnail is a STYLE reference; the official front-facing photo of Takaya Sawaki (佐脇考哉) in an orange jersey is ONLY a LIKENESS reference. Do not copy any photo pixels or any reference-image words, numbers, badges or logos.\n\nDesign: deep navy #12305A background, darker navy into the distance; sparse energetic dry-brush accents in lime #CCF43B and orange #F08A3C only. Full-color hand-painted ink/brush sports illustration with natural skin, black hair, orange basketball, white uniform with navy trim. Bold readable Japanese condensed block typography, slight hand-ink edge. No photo realism. Preserve crisp readable Japanese and restrained uncluttered layout.\n\nSubject: depict the real basketball player Takaya Sawaki, recognizable from the official portrait: short straight black hair with a small swept fringe, short tidy sides, clean-shaven face, broad oval face tapering to a rounded chin, straight eyebrows, narrow almond-shaped dark eyes, compact straight nose, natural full lips, athletic shoulders. Do not depict the longer-haired bearded person in the style reference. One player only.\nPose: dynamic jump-shot preparation on the RIGHT 43% of the canvas, three-quarter view facing toward upper left, face fully visible, orange ball held just above forehead, right shooting hand behind and below the ball and left guide hand on its side, two anatomically natural arms and hands. Knees slightly bent in the air; frame from upper legs upward. Keep entire head, hands and ball inside the canvas. This is an invented illustrative pose, not a reconstruction of any game. Blank white/navy jersey: no names, numbers, logos, sponsor lettering or emblems.\n\nTypography on LEFT 55% with generous clear space from player. Three main lines exactly:\n\"12/21\"\n\"今季平均EFF\"\n\"ベスト5\"\nMake 12/21 large white; 今季平均EFF and ベスト5 very large lime; balanced powerful hierarchy. Immediately above the second line put small white plain text \"登録選手の\". Do NOT add any category badge.\nBelow the headline, smaller readable white supporting copy in two lines exactly:\n\"試合前｜出場確定ではありません\"\n\"C：確認済み候補なし\"\nBottom left, clear white disclosure exactly:\n\"イラスト（AI生成）｜イメージ\"\nKeep all text well inside 5% safe margins. No other writing at all. No player name or individual statistics. No winner, score, matchup or definitive game-result claim. The 5 belongs solely to the article's ベスト5 title, never on the uniform. No team/league logos, watermark, scoreboard, crowd or extra people.\n\n修正1（最終採用）:\nEdit this exact thumbnail. Make ONLY one layout correction: scale down the entire illustrated player AND basketball together by approximately 14%, keeping their proportions and anchoring them to the lower-right. Move them sufficiently down so the ENTIRE basketball, fingertips, both hands and hair are visible, with at least 45 pixels of navy margin ABOVE the basketball at this resolution. The ball must not touch or cross the top edge. Keep the face, likeness of Takaya Sawaki, short black hair, clean-shaven appearance, natural skin color, shooting pose, hand anatomy, white and navy blank uniform, brush illustration style and all colors otherwise unchanged. Keep every piece of existing Japanese text EXACTLY as is, in the same position and size, without adding or removing any text. Keep all background brush accents and composition except for the space needed to fit the player. Preserve 16:9 landscape format, high resolution PNG. No logos, no jersey numbers, no new text or people.",
+    "generator": {
+      "name": "built-in image_gen",
+      "tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "revision_calls": 1,
+      "revision_reason": "初回画像のボール上端が切れていたため、人物とボールを縮小して上端に余白を確保。",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4e1286c2ddbabde63d3b/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "final_visual_inspection": "generated.pngをview_imageで確認。大見出し3行、原稿の留保、顔・両腕・手・ボール、文字と顔の見切れなし、ロゴなし、AI注記を確認。下半身は意図した上腿でのトリミング。",
+      "final_prompt_scope": "本文の内容は固定source.html/source.txtのみ。外部公式資料は人物の容姿参照に限定。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T17:34:34.286676+00:00",
+  "publication_approved": false
+}
