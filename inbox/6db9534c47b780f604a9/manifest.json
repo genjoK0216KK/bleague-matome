@@ -1,0 +1,85 @@
+{
+  "id": "6db9534c47b780f604a9",
+  "article_path": "article-daily-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "6ee432713d28ba4121913828acd7c19042e13d31",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "714d4e27c6b1e1135208df2f3326eed3f8457ecffbe0599688072082ea6ee2ba",
+  "last_observed_blob_sha": "6ee432713d28ba4121913828acd7c19042e13d31",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6db9534c47b780f604a9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6db9534c47b780f604a9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T10:19:51.656019+00:00",
+  "creation_event_id": "ff5e2936ea2a418ab422",
+  "event_blob_sha": "6ee432713d28ba4121913828acd7c19042e13d31",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6db9534c47b780f604a9/thumbnail.png",
+  "image_sha256": "c8ebe45d980c08627667121f20ac7f509a43c44cb2fd94feaa9e6370e6d3af5f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6ee432713d28ba4121913828acd7c19042e13d31",
+    "text_lines": [
+      "試合結果",
+      "2026.12.20",
+      "試合結果",
+      "第2戦を検証",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6db9534c47b780f604a9/source.html",
+        "role": "固定本文。記事種別、日付、第2戦の検証、本文に登場する選手の根拠。記事URLは https://basuke-matome.jp/article-daily-20261220.html 。ライブ記事本文は参照していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6db9534c47b780f604a9/source.txt",
+        "role": "固定本文の文章版。HTMLと照合。第1戦と第2戦の双方を扱い、試合前予測も残るため、スコアと勝ったチーム名は画像に入れていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ネイサン・ブース",
+        "selection": "ランダム",
+        "selection_method": "本文で個人の主役を絞れないため、本文登場の5選手からPython random.SystemRandom().choiceで1人を抽選。",
+        "selection_pool": [
+          "キヨンテ・ジョンソン",
+          "ディー・ジェイ・ホグ",
+          "ラクラン・オルブリッチ",
+          "ジャレット・カルバー",
+          "ネイサン・ブース"
+        ],
+        "reference_source": "仙台89ERS公式プロフィール",
+        "reference_page": "https://www.89ers.jp/team/players/detail/id=16361?PlayerID=51000144",
+        "reference_image": "https://bleague.bl.kuroco-img.app/v=2026121913/files/user/roster/692/2026-27/51000144_01.jpg",
+        "viewed_reference_local": "/private/tmp/basuke-6db9534c47b780f604a9-nathan-boothe-reference.jpg",
+        "observed_features": "短い濃茶の髪、幅のある額と顎、明るい色の目、つながった口ひげと密なあごひげ、厚い肩と腕を公式写真と生成画像で確認。",
+        "usage": "公式写真は容姿の確認のみ。完成画像は白と紺の無地ユニフォームの手描きイラスト。選手名、個人成績、背番号、チーム名、ロゴは不掲載。両手でボールを保持する動作はイメージであり実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, PNG. All text must be crisp and readable as Japanese. This is an original illustration, never a photo.\n\nART DIRECTION:\nDeep navy background #12305A fading darker into the distance. Lime #CCF43B and white typography. Energetic hand-painted ink outlines and visible painterly brush texture, natural full-color skin/hair, orange basketball, plain white and navy uniform. Sparse diagonal paint strokes in lime and orange #F08A3C behind the player. High contrast, few elements, polished sports editorial composition matching the navy/full-color reference already viewed in this conversation. Do not copy any wording or the person from that style reference.\n\nPERSON:\nDraw the real professional basketball player Nathan Boothe (ネイサン・ブース), based on the official Sendai 89ERS portrait inspected in this conversation, not a fictional athlete. Appearance: tall, broad strong build, light warm skin, very short closely cropped dark brown hair, close sides, slightly higher temples, broad forehead, light blue-gray eyes beneath straight dark eyebrows, prominent straight broad nose, close dense full dark brown beard with connected mustache and a squared-rounded bottom, recognizable broad face and jaw. Official portrait reference for appearance: https://bleague.bl.kuroco-img.app/v=2026121913/files/user/roster/692/2026-27/51000144_01.jpg .\nKeep his face large, recognizable and illustrated with painterly brushwork. No photorealism and no pasted photograph.\nPlace him on the RIGHT half in a dynamic three-quarter basketball pivot stance, chest twisting toward the left, looking toward the left as if scanning a passing lane, both hands naturally holding an orange basketball near the right side of his torso. Three-quarter body composition to the upper thighs is fine. Keep whole head, both hands and ball inside the canvas. Anatomically convincing arms and hands with five fingers each and correct ball contact. Plain WHITE basketball uniform with NAVY trim and navy side panels. No words, names, numbers, team crest, league marks, sponsors, manufacturer logos or tattoos on clothing/body. No additional people. This is a generic imagined playing pose, NOT a recreation or claim about any actual game event.\n\nTEXT AND LAYOUT:\nGenerous 5% outer safe margins. Left half reserved for typography, player must not overlap text. Top-left SMALL lime brush label with navy Japanese text exactly: 「試合結果」.\nBelow the label, TWO dominant headline lines with very bold condensed Japanese display lettering, balanced to read when small:\nLine 1 in lime: 「2026.12.20」\nLine 2 in white, very large: 「試合結果」\nBelow these, one smaller supporting white line exactly: 「第2戦を検証」\nLower-left readable white disclosure text, on two lines:\n「イラスト（AI生成）」\n「イメージ」\nThese are the only words allowed in the entire image. Render the Japanese quotation contents verbatim WITHOUT quotation marks. No extra captions or English.\n\nCONTENT RULES:\nThe frozen article compares two games and also preserves a pregame prediction, so show NO score, NO winning team name, NO team names at all, NO player name, NO individual statistics, NO claimed highlight, NO victory or celebration claim. The date comes from the frozen article. The player is randomly selected from players mentioned in the article and is only illustrative. The thumbnail must remain clearly an imagined AI illustration.\nOutput one complete final thumbnail only, no mockup, no border, no alternate versions.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "candidate_count": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a292f7-04da-78d3-8aa0-7104cba75f69/exec-c24ee20d-972d-4908-a2d9-5e4f1e5fb3ce.png",
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "style_reference_viewed": true,
+      "qa_method": "view_imageで公式プロフィール写真、承認済みスタイル、生成PNGを実見。文字と日付、本文の留保、顔の特徴、手とボールの接触、見切れ、AI注記を確認。PNGヘッダーで寸法確認。固定HTMLのblob SHAを再計算して指定値と一致。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T10:22:31.547065+00:00",
+  "publication_approved": false
+}
