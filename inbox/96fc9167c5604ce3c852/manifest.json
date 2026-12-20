@@ -1,0 +1,88 @@
+{
+  "id": "96fc9167c5604ce3c852",
+  "article_path": "article-results-one-next-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "b6b3e6992bc4205cbfe860fc212d125f5708c7a4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4c8fd3731a2b96536e0998d7763a64ecb638380defde6507f213d7e1c7950fd4",
+  "last_observed_blob_sha": "b6b3e6992bc4205cbfe860fc212d125f5708c7a4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/96fc9167c5604ce3c852/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/96fc9167c5604ce3c852/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T03:23:30.153530+00:00",
+  "creation_event_id": "1150f0ba0b02320024bd",
+  "event_blob_sha": "b6b3e6992bc4205cbfe860fc212d125f5708c7a4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/96fc9167c5604ce3c852/thumbnail.png",
+  "image_sha256": "60270a09d4ce399c408f7027aed6fcd2e2329b49d267ddb8eb16d1573ac6ea6d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b6b3e6992bc4205cbfe860fc212d125f5708c7a4",
+    "text_lines": [
+      "試合結果",
+      "12/19",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261219.html",
+        "use": "記事分類・日付・本文に登場する選手名の根拠"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "source.txt",
+        "use": "複数試合を扱う試合結果記事。見出し『12/19 試合結果・当日のEFF』。スコアと勝利チーム名は表示しない"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "実画像を確認。紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラー手描き人物"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=27051",
+        "image_url": "https://www.bleague.jp/files/user/roster/719/2026-27/27051_03.png",
+        "use": "容姿の確認のみ。記事の内容・日付・成績の根拠としては使用しない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ユージーン・フェルプス",
+        "selection": "ランダム",
+        "selection_method": "固定原稿のポジション別TOP3に登場する重複除去後35選手からSystemRandom.choiceで等確率に1人抽選",
+        "source": "https://www.bleague.jp/roster_detail/?PlayerID=27051",
+        "image_url": "https://www.bleague.jp/files/user/roster/719/2026-27/27051_03.png",
+        "local_reference": "person-reference.png",
+        "appearance": "公式画像を実見。短い黒い縮毛、幅のある丸みのある輪郭、太い眉、幅のある鼻、濃く豊かな黒い口ひげとあごひげ、暖色の褐色肌、厚い肩と腕、両腕のタトゥー。",
+        "usage": "容姿のみ参照して描き起こす。氏名・成績・出場・活躍を画像の文字にしない。特定試合の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball news thumbnail, wide 16:9, preferably 2048 x 1152 pixels. Opaque PNG. This is a new original hand-painted editorial illustration.\nStyle reference already inspected: C-navy-fullcolor-20261218.png. Match its deep navy background #12305A fading darker into the distance, very bold Japanese headline, natural full-color hand-painted basketball player, ink contours and painterly angular brush texture. Use lime #CCF43B and white lettering, with only lime and orange #F08A3C energetic brush streaks behind the figure.\nSubject appearance reference already inspected: official B.LEAGUE profile portrait of Eugene Phelps at https://www.bleague.jp/files/user/roster/719/2026-27/27051_03.png . Depict this real player, NOT a fictional player and NOT the different player from the style example. Preserve Phelps's very short tightly curled black hair, broad rounded face, broad nose, dark eyes beneath thick eyebrows, thick full black beard and mustache, warm medium-brown skin, sturdy muscular build, broad shoulders, and dark tattooed arms. Use the official image for likeness only; never paste any part of the photo.\nComposition: Put a small lime brush-edged category tag at upper left. Beneath it occupy the left 52% with two exceptionally large headline lines. On the right 48%, show a dynamic three-quarter view illustration of Eugene Phelps rising to secure a rebound, gripping an orange basketball with both hands above and slightly to the right of his head, elbows bent naturally, torso twisting gently toward the left, one knee lifting. Keep his face fully visible in three-quarter frontal view, and keep the ball, fingers, elbows and hair completely in frame. Frame from head to approximately mid thighs; any lower-body crop should be intentional at the lower edge. Separate figure from text with clear negative space. One person, one basketball. Focus on correct anatomy and believable separate hands with five fingers each; fingers wrap naturally around the ball.\nWardrobe: generic white basketball uniform with navy trim, no names, no jersey numbers, no sponsor text, no team or league logo. Fully hand-painted illustration, NOT a photograph or photorealistic rendering. Skin and hair use natural full color, no lime tint on skin.\nExact visible text and hierarchy:\n1. Small upper-left category tag: 「試合結果」\n2. HUGE left headline first line in lime: 「12/19」\n3. HUGE left headline second line in white: 「試合結果」\n4. Readable modest footer at bottom left: 「イラスト（AI生成）」\n5. Immediately beside or below that footer: 「イメージ」\nRender the text between Japanese quotation marks only; do not print the quotation marks. All text must be intact, accurate and uncropped with a generous 5% safe margin. The two large lines should dominate even at small article-list size.\nEditorial context: the fixed article summarizes multiple basketball games played on December 19. It has no single leading player. Phelps was randomly chosen among names in the fixed article. The illustration is symbolic and is not a reconstruction of any actual rebound or specific game. Do not claim Phelps scored, won, appeared, or starred in this date's games.\nDo NOT add any other text, score, team name, player name, statistic, date, number, winner designation, league name, logo, watermark, arena signage, scoreboard, trophy, other people or official photograph. Do not copy any text or factual information from the style sample. Keep the final image uncluttered, punchy, crisp, and legible.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "revisions": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a29181-1205-7ef3-932c-dd594caf944d/exec-6bdacb92-ca20-4e43-af8d-da772133ff21.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_sha256": "60270a09d4ce399c408f7027aed6fcd2e2329b49d267ddb8eb16d1573ac6ea6d",
+      "visual_inspection": "生成結果と保存元PNGを実見。日付12/19・試合結果・AI生成表記・イメージ表記を確認。髪型、輪郭、ひげ、目鼻、肌色、腕の特徴を公式写真と比較。手指・ボール・顔に不自然な欠損や余剰がなく、文字の見切れなし。下半身のみ意図的なフレーミング。写真・ロゴ・スポンサー文字・スコア・チーム名・選手名・個人成績なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T03:34:02.124985+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,98 @@
+{
+  "id": "70e9e908d599b7aa9129",
+  "article_path": "article-games-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "d8bf47c3ff28f6eba7c3f40adceb2bae587c055f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e79728ad133df4c96db5965d43e965174d24fe0dd8f97ebec0a3f09952be9b5e",
+  "last_observed_blob_sha": "d8bf47c3ff28f6eba7c3f40adceb2bae587c055f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T03:23:29.598031+00:00",
+  "creation_event_id": "8066b00d4ac5fd3fa985",
+  "event_blob_sha": "d8bf47c3ff28f6eba7c3f40adceb2bae587c055f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/70e9e908d599b7aa9129/thumbnail.png",
+  "image_sha256": "632c0015127f2ebdc9a85f3d68ffb2361e032f98c19e5d26a33afd8b6837791b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d8bf47c3ff28f6eba7c3f40adceb2bae587c055f",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+        "usage": "本文の根拠。タイトルは12/20 試合結果（公式記録の確定待ち）。複数試合を掲載し、最終スコア・勝者は未確定。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/source.txt",
+        "usage": "本文の根拠。12/20、試合結果、公式記録の確定待ち、ランダム選出候補の選手名を照合。公式記録の状態は2026-12-20 12:13 JST時点。"
+      },
+      {
+        "type": "operating_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。最新ユーザー指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描き人物。参照内の文言や人物は転用しない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://tryhoop.com/news/detail/id=2026-27_signed_ReynaldoGarcia?nf=1",
+        "image_url": "https://tryhoop.com/files/user/%232_Reynaldo%20Garcia.png?v=1783056642",
+        "usage": "選手の容姿確認のみ。画像をダウンロードしてview_imageで目視。写真・ロゴは成果物に貼り付けていない。外部ページの成績は本文根拠に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "レイナルド・ガルシア",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する30選手からSystemRandomで1人をランダム抽選",
+        "candidate_count": 30,
+        "article_location": "固定原稿のB.ONEベスト5、PG欄",
+        "reference_source": "トライフープ岡山公式の選手紹介写真",
+        "reference_url": "https://tryhoop.com/news/detail/id=2026-27_signed_ReynaldoGarcia?nf=1",
+        "reference_image_url": "https://tryhoop.com/files/user/%232_Reynaldo%20Garcia.png?v=1783056642",
+        "reference_local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/person-reference.png",
+        "appearance_checked": "短く細かい巻き毛、左右を短く刈った髪、眉と目鼻、褐色の肌、口ひげから胸元へ伸びる濃い黒ひげ、本人右側（写真の左側）の赤いひげの一部、上腕のタトゥーを公式写真と照合。",
+        "depiction": "白と紺の無地ユニフォームでパスを構えるプレー姿のイラスト。実際の試合場面の再現ではない。",
+        "name_or_stats_in_image": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball news article thumbnail. Create exactly ONE finished illustration, landscape 16:9, preferably 1536 x 864 or 1792 x 1024, at least 1000 pixels wide. Opaque PNG.\nPrimary request: A bold hand-painted basketball editorial thumbnail for a MULTI-GAME RESULTS article dated 12/20 whose official records are still pending. The only article headline facts are the date, results category, and pending official records. The picture is an imagined sports illustration, never a recreation of an actual game.\nReference roles: The navy/lime full-color approved thumbnail previously shown is STYLE ONLY; do not copy its text, dates, player or pose. The official club portrait of Reynaldo Garcia previously shown is APPEARANCE REFERENCE ONLY, never paste or reproduce its photograph.\nBackground and palette: deep navy #12305A darkening into deeper navy toward the rear, hand-inked texture. Bold lime #CCF43B and white type. Only lime and orange #F08A3C diagonal expressive brush strokes behind the player. Few elements, powerful legible silhouette.\nSubject: ONE real basketball player, Reynaldo Garcia (レイナルド・ガルシア), selected randomly from players named in the supplied article. Preserve his observed official-photo features: muscular mature adult male, deep warm brown skin, very short tightly curled black hair with tapered sides, broad forehead, pronounced brow, dark brown eyes, broad straight nose, thick moustache connected to an unusually long dense black beard extending down the upper chest; a distinctive muted red-dyed patch on HIS RIGHT lower beard (the viewer's LEFT in the frontal official portrait). Beard is long and textured, not a short goatee. Some subdued dark upper-arm tattoos as in the portrait. Draw the same man, not an invented generic athlete.\nClothing: unbranded white basketball uniform with navy edging, no words, no numbers, no logos or sponsors. Natural skin and hair coloration including the small actual red beard patch. Orange basketball.\nAction and framing: player on the RIGHT half, dynamic torso twist while beginning a two-handed overhead pass, raised basketball near upper right, bent arms with credible anatomy, eyes focused toward the viewer's left, three-quarter face fully visible and beard unobscured. Frame from raised ball through upper thighs. Keep ball, both hands, all fingers and face fully inside canvas. Show convincing muscular tension, fabric motion and speed brush accents. Do not add opponent, net, spectators, scoreboards or extra balls.\nStyle: full-color hand-drawn editorial ink and brush illustration, visible lively brush marks, crisp contour lines and painted shadow planes. Not photographic, not a photo collage, not monochrome.\nComposition: strong readable text on LEFT 52%, player on RIGHT 48%; strokes can connect the layout behind them. All essential text with minimum 5% safe margins. Main headline exactly TWO large lines. Character must not cover any lettering.\nText (verbatim; no additional text):\nTop left SMALL category badge, lime paint rectangle with navy type: \"試合結果\"\nMain largest line, lime: \"12/20\"\nMain second line, very large bold white Japanese brush/gothic lettering: \"試合結果\"\nBelow headline, clear medium-size white qualifier, substantially smaller than headline but easily readable: \"公式記録の確定待ち\"\nBottom left, two clean small but legible white lines: \"イラスト（AI生成）\" and \"イメージ\"\nConstraints: Render all Japanese text exactly. The only digits are 12/20. No player name, team name, league name, scores, statistics, rankings, jersey numbers, performance or participation claims. No badges other than the specified category. No team/league logos, no watermark, no pasted official photograph. The player is an image concept only, not a claim that he played on this date. Respect the pending qualifier, make it prominent enough to read. No extra fingers, no fused hands. One polished final thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2917e-b3da-7bf1-b6f3-3b12d89bd2da/exec-8558a22d-d88d-45a3-b195-205a07779903.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/70e9e908d599b7aa9129/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成出力と保存元PNGを目視確認。見出し・数字・留保・顔の特徴・手の形・見切れ・AI表記を検品済み。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T03:31:24.642468+00:00",
+  "publication_approved": false
+}

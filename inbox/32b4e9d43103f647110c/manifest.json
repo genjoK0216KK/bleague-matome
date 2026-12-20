@@ -1,0 +1,91 @@
+{
+  "id": "32b4e9d43103f647110c",
+  "article_path": "article-games-20261219.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261219.html",
+  "source_commit": "",
+  "source_blob_sha": "7f570e7bd735a1c903ea963b1c4fab2e42db0547",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4c8fd3731a2b96536e0998d7763a64ecb638380defde6507f213d7e1c7950fd4",
+  "last_observed_blob_sha": "7f570e7bd735a1c903ea963b1c4fab2e42db0547",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32b4e9d43103f647110c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32b4e9d43103f647110c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T03:23:29.053969+00:00",
+  "creation_event_id": "ccd694620f8437930259",
+  "event_blob_sha": "7f570e7bd735a1c903ea963b1c4fab2e42db0547",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/32b4e9d43103f647110c/thumbnail.png",
+  "image_sha256": "b5764163308b88ab8085a363e6e76329c7ffa90b635ee42e5072ccda49c91f00",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7f570e7bd735a1c903ea963b1c4fab2e42db0547",
+    "text_lines": [
+      "試合結果",
+      "12/19",
+      "試合結果",
+      "当日のEFF",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32b4e9d43103f647110c/source.html",
+        "role": "本文根拠・固定版HTML。h1は「12/19 試合結果・当日のEFF」、試合日は2026.12.19。複数（22）試合を扱うためスコアと勝利チーム名は掲載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32b4e9d43103f647110c/source.txt",
+        "role": "本文根拠・固定版文章。日付、記事種別、選出候補の選手名、公式EFF・資料取得時刻等の留保を確認。個人成績やカード点を画像に掲載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ。view_imageで確認。参照の文章・選手は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケリー・ブラックシアー・ジュニア",
+        "selection": "ランダム",
+        "selection_reason": "複数試合・複数選手を扱う記事で単独の主役を絞れないため、本文の.pnameに登場する重複除外済み6名からSystemRandomで等確率に1名を抽選。",
+        "selection_pool": [
+          "ベンドラメ 礼生",
+          "アンソニー・ゲインズ・ジュニア",
+          "ジャスティン・マッツ",
+          "ケリー・ブラックシアー・ジュニア",
+          "ジャック・クーリー",
+          "富永 啓生"
+        ],
+        "official_profile": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "official_image": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/32b4e9d43103f647110c/reference-kerry-official.jpg",
+        "reference_usage": "公式写真はview_imageで容姿のみを確認。写真の貼付・公式ユニフォームのロゴ類の転用は行わず、フルカラーの手描きプレー姿として生成。",
+        "observed_features": "非常に短い黒髪、幅のある輪郭と顎、太い眉、鼻と厚い唇、顎に沿う短いひげと薄い口ひげ、自然な褐色の肌、長身で力強い体格を確認。",
+        "image_qa": "生成PNGをview_imageで確認し、髪・輪郭・眉・目鼻・口・ひげと体格の特徴を照合。両手でボールを保持するイメージ。ランダム選出につき画像内に名前・成績・出場や活躍の記述なし。特定の実試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, 1536 x 864 pixels or larger, as a PNG. It is for the article \"12/19 試合結果・当日のEFF\". The article covers MANY games on December 19, not one game.\n\nVisual reference: follow the approved navy/full-color brush illustration thumbnail shown earlier in the conversation, but do NOT copy any of its text or its Japanese player. The official portrait shown immediately before this prompt is APPEARANCE REFERENCE ONLY for real basketball player Kerry Blackshear Jr (ケリー・ブラックシアー・ジュニア). Draw only this ONE real player, not a fictional athlete. Match the observed very short close-cropped black hair, broad oval face and strong jaw, dark brown eyes under pronounced brows, broad nose, full lips, close-trimmed dark beard along jaw/chin with subtle mustache, natural deep brown skin, very tall powerful athletic body. Maintain his recognizable facial proportions. No earrings during play.\n\nComposition: left 54% reserved for very bold readable Japanese typography. Right 46% a dynamic three-quarter action illustration of Kerry Blackshear Jr rising and twisting with an orange basketball securely gripped with both hands above his right shoulder, like a rebound-and-outlet motion. Face visible, energetic concentration, shoulders and torso in motion, white sleeveless basketball jersey with plain navy trim and white/navy shorts. No number, no name, no logos, no sponsor text on uniform or ball. No other players. Frame from head to upper thighs; keep the entire head, ball, forearms and both hands comfortably inside the canvas. Anatomically natural elbows, wrists and hands, five fingers on each hand with sensible occlusion. The figure must not overlap the headline. This is an illustrative imagined basketball action, never a reconstruction of an actual game, decisive play or documented rebound. Do not depict a scoreboard, crowd or identifiable arena.\n\nStyle: full-color hand-drawn ink and painted brush sports illustration, bold clean anatomical contours, textured painterly shading, natural skin and hair colors, orange basketball. Clearly an illustration, NOT photographic or a pasted photograph. Deep navy #12305A background darkening toward the distance, never a white or black ground. A few assertive diagonal lime #CCF43B and orange #F08A3C brush streaks behind the player; restrained texture and few elements.\n\nExact text only:\n1. At upper-left a SMALL lime brush-edged category badge with dark navy lettering: \"試合結果\"\n2. Main headline line 1, huge lime bold condensed numerals: \"12/19\"\n3. Main headline line 2, huge WHITE Japanese heavy brush/gothic lettering: \"試合結果\"\n4. Smaller supporting line below the headline in white: \"当日のEFF\"\n5. Bottom-left, small but crisp readable white disclosure: \"イラスト（AI生成）\"\n6. Immediately below disclosure, white: \"イメージ\"\n\nKeep headline to these two large lines. \"12/19\" and \"試合結果\" must dominate and remain legible in a small article grid. Preserve exact Japanese lettering and exact full-width parentheses in the disclosure. Keep all text 5% inside edges with generous spacing. No other lettering anywhere. No score, winning team, team names, player name, statistics, claims of participation or individual achievements. The selected player is a random visual subject from the article's named players, and his name and performance MUST NOT appear in the image. No team, league, sponsor or manufacturer logos. No watermarks other than the required AI disclosure. Deliver one polished image only.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "revisions": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2917c-ba6f-7a80-b41e-5689ed293ed6/exec-356b0de2-9649-4764-9d59-6d93d6d14a0c.png",
+      "qa_method": "生成画像をview_imageで実見。文字・数字、原稿の留保、容姿、手の形、見切れ、配色と配置、AIラベルを確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T03:28:49.274715+00:00",
+  "publication_approved": false
+}
