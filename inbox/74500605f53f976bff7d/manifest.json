@@ -1,0 +1,80 @@
+{
+  "id": "74500605f53f976bff7d",
+  "article_path": "article-daily-20260914.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260914.html",
+  "source_commit": "",
+  "source_blob_sha": "f36ef31ee5ce5b7a4456d60c0943c793d581b8e6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b16703a40c02561944413fad7dcc31c456f75c76a7b36a2c8a932bbc4e0d021d",
+  "last_observed_blob_sha": "f36ef31ee5ce5b7a4456d60c0943c793d581b8e6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74500605f53f976bff7d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74500605f53f976bff7d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:54.202525+00:00",
+  "creation_event_id": "982c82ac1e87adca6597",
+  "event_blob_sha": "a2e78ba050fb5fa622cf2277e03f784b250079d5",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/74500605f53f976bff7d/thumbnail.png",
+  "image_sha256": "20e4b4331d0f7ce50a84f165a48adb6f5a9ba59647cede8afa9558141d42574a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f36ef31ee5ce5b7a4456d60c0943c793d581b8e6",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "記事日付",
+      "2026.09.14",
+      "男子日本代表",
+      "1次リーグ2位通過",
+      "報道時点の情報",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74500605f53f976bff7d/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260914.html",
+        "usage": "本文・記事日付・結果・留保の根拠。記事URLの現行本文や関連記事は根拠に使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/74500605f53f976bff7d/source.txt",
+        "usage": "HTMLと照合。過去3試合の結果表も含まれるため、勝者名とスコアを表示せず「試合結果」と記事日付を大きく表示。原稿の報道時点という留保を注記。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "目視確認済み。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な色の手描き選手。元画像の人物・文字・数値は流用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "usage": "黒川虎徹選手の容姿のみ。外部ページの成績・出場情報を記事内容の根拠には使用していない。"
+      }
+    ],
+    "person_reference": {
+      "name": "黒川虎徹",
+      "selection": "本文の主役",
+      "selection_basis": "固定原稿の見出しと選手別の節で最も大きく扱われる選手。",
+      "reference_source": "アルティーリ千葉公式プロフィール",
+      "reference_url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+      "reference_image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+      "appearance_checked": "公式プロフィール画像を目視。中央分けの黒髪、短い側頭部、太めの眉、目鼻、頬骨、顎の輪郭、目立つひげのない顔を参照。完成画の特徴を照合した。",
+      "portrayal": "実在選手1人のパス動作を手描きのイメージとして描写。特定試合の実際の場面を再現したものではない。白と紺の無地ユニフォーム。公式写真の貼付・チームロゴ・リーグロゴ・スポンサー文字なし。"
+    },
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger. It is an illustrated article card for バスケまとめ.\nReferences already viewed in this conversation: the navy/lime full-color approved thumbnail is a STYLE REFERENCE ONLY (do not copy its player, text, dates, achievements). The black-and-white official Altiri Chiba portrait is an IDENTITY REFERENCE ONLY for real player Kotetsu Kurokawa 黒川虎徹. Do not paste any photographic content or logos.\nBackground: deep navy #12305A fading toward darker navy, never black or white. Sparse powerful lime #CCF43B and orange #F08A3C dry-brush diagonal accents.\nSubject: ONE real player, 黒川虎徹, rendered in natural full-color hand-painted ink-and-gouache sports illustration. Closely preserve his observed facial features: short voluminous black hair with a center part and curved curtain fringe, neat short sides, straight thick brows, dark almond eyes, broad cheekbones, moderately broad nose, closed full lips, gently squared jaw, clean shaven; compact athletic guard build. Skin natural warm tan. He is on the right side, in a dynamic turning two-handed pass preparation, torso rotating, knees flexed, orange basketball held near his upper right side with both anatomically clear hands. His face is visible in a near-frontal three-quarter view and looks left. Keep entire head, both hands and ball well inside the canvas. White sleeveless jersey with navy piping and white/navy shorts, entirely plain with NO number, NO logos, NO sponsors, NO flags, NO letters. This is a conceptual play illustration, NOT a recreation of a specific play or game. No opponent or extra people. Strong hand-drawn contour lines and visible brush shapes, not photographic, not 3D, not generic anime.\nComposition: left 57 percent reserved for extremely legible Japanese text; right 43 percent illustration. The two main lines occupy most of the left-side width with ample margins. Match the punchy oversized typography and restrained information density of the approved reference, with different passing pose. No overlap of text and face, hands or ball.\nRender ONLY this exact text, with all Japanese characters correct:\n1. Small upper-left lime rectangular brush badge with navy lettering: \"試合結果\"\n2. HUGE first headline line, white heavy Japanese Gothic: \"試合結果\"\n3. Small white caption immediately above the date: \"記事日付\"\n4. HUGE second headline line, lime condensed bold numerals: \"2026.09.14\"\n5. Medium white supporting line below the main headlines: \"男子日本代表\"\n6. Medium white supporting line: \"1次リーグ2位通過\"\n7. Small readable white footer line: \"報道時点の情報\"\n8. Small readable white footer line: \"イラスト（AI生成）\"\n9. Small readable white footer line: \"成績をもとにしたイメージ\"\nOnly lines 2 and 4 are huge headline lines. Supporting lines noticeably smaller. Footer keep readable with at least 40px safe margin.\nDo NOT render any other words, player name, player stats, final scores, winner team name, arena, team/league logo, branding or watermark. The fixed manuscript includes multiple games and a reporting-time qualifier: use the generic result/date format specified above. Do not carry over any reference image text. Keep all lettering clean and well spaced. Finished polished editorial illustration, energetic yet readable in a small article grid.\n\nSINGLE CORRECTION PROMPT\nEdit the attached generated basketball thumbnail with ONE targeted layout correction: uniformly reduce only the illustrated player and the basketball together to about 88% of their current size, reposition within the right-side illustration area so that his COMPLETE hair is at least 45px below the top edge and the entire basketball and all fingers are at least 45px inside the right edge. The lower torso/shorts may extend off the bottom as before. Preserve exactly the existing two-handed passing pose, facial identity of real player Kotetsu Kurokawa, full-color hand-drawn painting style, white/navy unbranded jersey, deep navy background, lime and orange brush accents. Preserve ALL current text exactly with identical line breaks, sizes and positioning: top-left badge 試合結果; huge 試合結果; 記事日付; huge 2026.09.14; 男子日本代表; 1次リーグ2位通過; 報道時点の情報; イラスト（AI生成）; 成績をもとにしたイメージ. Do not add or remove text. No logos, no uniform numbers, no photographs. Maintain landscape 16:9 and at least the original 1672px width. The sole purpose of this correction is safe margins around the head, hands, and ball.",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen). Initial generation plus one layout correction. No API/CLI generation. Final 1672x941 PNG.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:39:25.108592+00:00",
+  "publication_approved": false
+}

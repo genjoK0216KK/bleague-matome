@@ -1,0 +1,95 @@
+{
+  "id": "fbb336d789ad72671742",
+  "article_path": "article-daily-20260912.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260912.html",
+  "source_commit": "",
+  "source_blob_sha": "5f512994738d92c340dac50598b5fe8a38d609e3",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c6a5dd891d2ea7a19e7fe37ec77df06b139ac3eae95d1f1f25b4260e09092677",
+  "last_observed_blob_sha": "5f512994738d92c340dac50598b5fe8a38d609e3",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fbb336d789ad72671742/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fbb336d789ad72671742/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:52.610988+00:00",
+  "creation_event_id": "a140709ed3b79b223679",
+  "event_blob_sha": "8f3c2a715ee3ced2e7e1114b14e0cdfc2a5e2285",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fbb336d789ad72671742/thumbnail.png",
+  "image_sha256": "15696afd122eb67fb045ad78d6f887a33fe6d9d69ed33bdbe58bc18251b011b7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5f512994738d92c340dac50598b5fe8a38d609e3",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.12",
+      "1次リーグ突破",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fbb336d789ad72671742/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260912.html",
+        "source_blob_sha_verified": true,
+        "used_for": [
+          "記事の種類：試合結果",
+          "表示日付：2026.09.12",
+          "本文の主役：アレックス・カーク",
+          "本文の記載：1次リーグ突破"
+        ],
+        "qualifiers": "複数試合の結果が掲載され、個人成績は速報段階との留保があるため、画像にスコア・勝者のチーム名・個人成績は記載していない。日付は記事表示日。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fbb336d789ad72671742/source.txt",
+        "role": "固定HTMLとの本文照合。本文内容の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの人物のみ参照。記載内容と人物は転用しない。"
+      },
+      {
+        "type": "official_person_appearance",
+        "url": "https://kawasaki-bravethunders.com/news/detail/id=25233",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1781102870/files/user/260608kirk.jpg",
+        "role": "公式プロフィール写真をview_imageで確認。容姿の参照に限定し、記事の成績や日付の根拠には使用しない。公式写真を完成画像へ貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アレックス・カーク",
+        "selection": "本文の主役",
+        "source": "川崎ブレイブサンダース公式『アレックス・カーク選手 加入のお知らせ』内のプロフィール写真",
+        "url": "https://kawasaki-bravethunders.com/news/detail/id=25233",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1781102870/files/user/260608kirk.jpg",
+        "viewed_reference_path": "/tmp/fbb336d789ad72671742-kirk-reference.jpg",
+        "appearance": "短い明るい茶色の髪、高い額と後退した生え際、長めの輪郭、淡い目、赤茶色の短いあごひげと口ひげ、広い肩を確認し、生成画像と目視照合。",
+        "portrayal": "ボールを両手で確保して身体をひねるプレーのイメージ。特定試合の実際の場面の再現ではない。白と紺の無地ユニフォーム。ロゴ・スポンサー・背番号なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, 1600x900 or larger. This is an original hand-drawn illustration and typography asset for バスケまとめ.\n\nDesign reference already inspected: C-navy-fullcolor-20261218.png. Match its deep navy background, forceful thick Japanese typography, naturally colored hand-painted athlete, and sparse lime/orange brush streaks. Do not copy its person, words, statistics or date.\nBackdrop: deep navy #12305A fading into darker navy toward the back; paper/ink texture; no white or black background.\nTypography palette: lime #CCF43B and white. Brush strokes: ONLY lime and orange #F08A3C. Skin and hair natural color; basketball orange. White basketball uniform with plain navy trim.\n\nSubject: exactly one real athlete, Alex Kirk (アレックス・カーク), selected because he is the central player in the supplied article. His official Kawasaki Brave Thunders profile portrait has been visually inspected. Reflect these appearance details faithfully: fair skin, very tall broad-shouldered substantial center build, high receding hairline, very short light brown hair with slightly darker sides, large high forehead, long rectangular-oval face, pale blue-gray eyes, relatively light eyebrows, straight prominent nose, short full reddish-brown beard connected to a reddish-brown mustache, firm jaw. He is NOT the dark-haired Japanese player in the style reference. No imaginary player.\nDraw him in an energetic three-quarter waist-to-upper-thigh view on the RIGHT side, torso turning as he secures an orange basketball with both hands near his upper chest/shoulder, looking alertly across the court. Both hands, ball, head, elbows fit inside the frame. Natural anatomy, one pair of arms and hands, realistic finger counts and contact with ball. White and navy generic unmarked jersey, no jersey number. Clearly visible expressive face with ink strokes and painterly shading, not photorealistic. Pose is a general basketball image, NOT a recreation of any actual recorded play.\n\nComposition: left 56% devoted to clean, powerful typography, right 44% athlete with the orange ball. Plenty of breathing room. A few diagonal lime and orange dry-brush marks behind the athlete. Keep essential content at least 55px inside edges. Do not overlap face or text. Intentional lower-body crop is okay. Show no other people.\n\nRender only the following exact Japanese text:\n1. Upper-left small lime badge with navy text: 「試合結果」\n2. Main large headline on the left, exactly TWO lines, both very large and dominant:\n「試合結果」\n「2026.09.12」\nMake line 1 white and line 2 lime, bold condensed Japanese display lettering with a subtly rough brushed edge. Make date fit on ONE line.\n3. Beneath main headline, medium white subheading: 「1次リーグ突破」\n4. Bottom-left, two small but legible white footer lines:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nEditorial constraints: the fixed article contains multiple match results and provisional individual statistics. Deliberately do not show any match score, winning team name, player name, individual statistic, jersey number, opponent, future fixture, actual play timestamp or claim of an exact real scene. 2026.09.12 is the article's displayed date. The phrase 1次リーグ突破 is stated in the fixed article.\nNo additional text, English, logos, team marks, league marks, sponsors, flags, watermarks, photos, photo collage, trophies, extra balls or generic substitute players. Do not reproduce official photography: only hand-drawn likeness informed by the inspected official portrait. The AI label must remain complete and easy to read.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "correction_count": 0,
+      "format": "PNG",
+      "generated_source_path": "/Users/genjo/.codex/generated_images/01a29412-c77f-7361-8ab9-67408e292d52/exec-ec3c5368-9f77-4e22-9931-17f9370986c9.png",
+      "final_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fbb336d789ad72671742/generated.png",
+      "inspection": "生成画像を実際に表示して、記載文字と日付、速報等の留保との整合、公式容姿との対応、手とボールの形、顔・文字・ボールの見切れ、紺背景と配色、AI表記を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:32:07.679879+00:00",
+  "publication_approved": false
+}

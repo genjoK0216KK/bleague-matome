@@ -1,0 +1,89 @@
+{
+  "id": "2c32c7110df04755f879",
+  "article_path": "article-daily-20260913.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260913.html",
+  "source_commit": "",
+  "source_blob_sha": "af914952b2341f29a1838420abf6dd6ac189f034",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "710bf5aad7e6643940ca8bf0582ce3748a1e9f6579042b482a2f37e88535da87",
+  "last_observed_blob_sha": "af914952b2341f29a1838420abf6dd6ac189f034",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c32c7110df04755f879/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c32c7110df04755f879/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:53.381811+00:00",
+  "creation_event_id": "1a8e3032778616abe82d",
+  "event_blob_sha": "b8f97c02acdca4c8306570b36d229f1141134e0e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2c32c7110df04755f879/thumbnail.png",
+  "image_sha256": "60ae71b40dcf3333de8fce6b8cc56b86d9f55cb90cc99203edd1282910098c1a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "af914952b2341f29a1838420abf6dd6ac189f034",
+    "text_lines": [
+      "試合前予想",
+      "日本 vs 韓国",
+      "9月13日",
+      "19:00開始予定",
+      "グループA首位決定戦",
+      "日程・時刻は変更の場合あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c32c7110df04755f879/source.html",
+        "role": "固定版の本文根拠。日本対韓国、9月13日、19:00開始予定、グループA首位決定戦、日程・時刻の変更可能性を確認。",
+        "article_url": "https://basuke-matome.jp/article-daily-20260913.html",
+        "live_article_fetched": false
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c32c7110df04755f879/source.txt",
+        "role": "固定版の文章。上記の見出し・日時・留保を照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。view_imageで確認。本文の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "イ・ヒョンジュン（Hyunjung Lee）",
+        "selection": "本文の主役",
+        "selection_basis": "本文の現在の対戦展望で独立した見出し「韓国はイ・ヒョンジュンが好調、Bリーグ経験選手にも注目」と段落で詳しく扱われる選手を採用。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000379",
+        "official_image_url": "https://www.bleague.jp/files/user/roster/2488/2025-26/51000379_03.png",
+        "reference_local_path": "/private/tmp/basuke-2c32c7110df04755f879-lee-reference.png",
+        "visually_reviewed": true,
+        "observed_features": "黒い短髪と厚めの前髪、長めの卵形の輪郭、丸みのある顎、まっすぐな眉、細めの目、ひげのない顔。",
+        "use": "容姿の参照のみ。公式写真の貼り付けなし。白と紺の無地ユニフォームでシュート動作のイメージを描写。選手名・背番号・個人成績・ロゴは画像に掲載していない。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story\nCreate exactly ONE finished Japanese basketball article thumbnail, a landscape PNG approximately 16:9, ideally 1536×864 pixels, at least 1000 pixels wide. A cohesive polished sports editorial illustration with precise integrated Japanese typography.\n\nReference roles: The already-viewed C-navy-fullcolor-20261218.png is ONLY a style reference: deep navy background, heavy lime/white typography, lime and orange brush streaks, full-color hand-drawn basketball player. Do not copy its player, words, dates or stats. The already-viewed B.LEAGUE official portrait of Hyunjung Lee (イ・ヒョンジュン), https://www.bleague.jp/files/user/roster/2488/2025-26/51000379_03.png, is ONLY a facial-appearance reference. Do not paste or reproduce the official photograph, logos, sponsors or uniform number.\n\nContent: This is a pregame preview in the fixed September 13 manuscript about Japan versus Korea. Do not invent a winner, outcome, score or individual performance. The scene is a conceptual illustration, not a recreation of a real moment.\n\nSubject: One real basketball player, Hyunjung Lee, in a dynamic rising jump-shot preparation pose on the RIGHT, holding one orange basketball above and slightly forward of his forehead, elbows and shoulders anatomically natural, eyes focused toward an off-canvas hoop. Three-quarter view, visible face and hands, torso turning slightly, bent knees, strong upward movement. Keep the ball, face and both hands completely within the canvas with margins. Use the official portrait's recognisable appearance: young Korean man, straight dense black hair with a softly parted full fringe, short tidy sides, smooth fair warm skin, long oval face with a softly rounded jaw and chin, straight dark brows, narrow dark eyes, straight nose, gently full lips, clean-shaven with no facial hair. Tall slender athletic proportions. Keep him an identifiable individual rather than a generic manga character. White basketball jersey with simple navy edging and matching white/navy shorts, completely unbranded, no names, flags, numbers, insignia or sponsor text. Natural full-color skin and hair, bold ink contours and visible painterly brush shading, clearly hand-drawn and not photorealistic.\n\nComposition: Text on the LEFT about 58% of the image; player on the RIGHT about 42%. Plenty of dark negative space around the copy. Keep generous outer safe margins of at least 4%. Main headline is exactly two large lines. First line matchup and second line date should be visually dominant and instantly readable at article-list thumbnail size. Date and matchup substantially larger than all secondary text. A small category tag is in the top left. The player and brush strokes must not obscure any letters. Energetic orange and lime diagonal brush strokes behind the player, only a few strokes. No complex arena, no spectators, no extra players, no floating basketballs, no basketball hoop required.\n\nPalette: Deep navy #12305A fading to darker navy in the distance, never pure black or white background. Lime #CCF43B and white typography. Brush streaks ONLY lime and orange #F08A3C. Full-color player with natural skin and hair. Orange ball with clean black basketball seams.\n\nRender ONLY the following exact visible text, with no additional writing:\nSmall top-left lime category tag with navy lettering: 「試合前予想」\nLargest headline line 1, white heavy Japanese display lettering: 「日本 vs 韓国」\nLargest headline line 2, lime heavy display lettering: 「9月13日」\nMedium secondary line, white, clearly smaller than the date: 「19:00開始予定」\nSmall supporting line, white: 「グループA首位決定戦」\nBottom-left small but readable note, white: 「日程・時刻は変更の場合あり」\nBottom-left final small but readable note, white: 「イラスト（AI生成）｜イメージ」\n\nTypography: Bold condensed athletic Japanese sans-serif/display, subtly rough ink edges consistent with reference, high contrast. Exact spelling and numerals. Avoid excessive slant or distorted glyphs. Bottom notes must be fully legible and not clipped. Maintain correct fingers and limbs. No official photos, no league/team/brand logos, no watermark, no badge besides the specified category tag, no additional numbers or player names.\n\nSINGLE CORRECTION PROMPT\nEdit the first supplied thumbnail image. This is the single permitted correction. Keep the finished layout, exact Japanese text, all text sizes and positions, navy/lime/orange palette, brush strokes and hand-drawn full-color illustration style unchanged.\n\nFix the framing of the right-hand player and basketball: the orange ball is clipped at the top. Scale the entire player WITH his ball, arms and hands uniformly to about 88–90% of its current size, shifting the whole figure downward if needed so there is at least 50 pixels of clear navy ABOVE the highest point of the ball on this 1672×941 image, and comfortable right margin. Keep the player's face, ball and all fingers fully inside the canvas. Preserve a natural connected jump-shot preparation pose and realistic human anatomy. Keep the figure on the right and keep all text unobscured.\n\nThe second supplied image is the B.LEAGUE official portrait of the SAME real player, Hyunjung Lee, and is a facial-appearance reference only. Maintain his short dense black fringe, long softly oval face, rounded chin, clean-shaven skin, straight brows and dark eyes. Do not paste the photo or reproduce any of its logos, sponsor text or uniform number. Keep the simple white and navy unbranded uniform in the illustration. No extra people, objects, words, statistics, logos or numbers.\n\nAll current text must remain exactly as it is:\n試合前予想\n日本 vs 韓国\n9月13日\n19:00開始予定\nグループA首位決定戦\n日程・時刻は変更の場合あり\nイラスト（AI生成）｜イメージ\n\nReturn exactly ONE corrected landscape PNG, approximately 16:9, at least 1000 pixels wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "correction_reason": "初稿のボール上端の見切れを修正。",
+      "initial_output": "/Users/genjo/.codex/generated_images/01a29414-e85c-7962-9f5a-fa5010ee414d/exec-a612cdb5-c2ae-4396-b616-d12c246ceaef.png",
+      "accepted_output": "/Users/genjo/.codex/generated_images/01a29414-e85c-7962-9f5a-fa5010ee414d/exec-681b3324-e9f2-4f78-96ad-fcbafffcb25a.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2c32c7110df04755f879/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "sha256": "60ae71b40dcf3333de8fce6b8cc56b86d9f55cb90cc99203edd1282910098c1a",
+      "inspection": "修正版をview_imageで実見。文字と数字、開始予定・変更可能性、公式資料に基づく容姿、両手とボールの収まり、文字の見切れ、配色、AI生成・イメージ表記を確認。",
+      "ready_executed": false,
+      "published": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:35:21.228365+00:00",
+  "publication_approved": false
+}
