@@ -1,0 +1,95 @@
+{
+  "id": "6a2b67915576eefd3783",
+  "article_path": "article-results-one-next-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "e72c448a63f7de45dbcee8d85168e622a272aa95",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e79728ad133df4c96db5965d43e965174d24fe0dd8f97ebec0a3f09952be9b5e",
+  "last_observed_blob_sha": "e72c448a63f7de45dbcee8d85168e622a272aa95",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2b67915576eefd3783/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2b67915576eefd3783/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T03:23:30.803391+00:00",
+  "creation_event_id": "0e276f5db1f3b3a55335",
+  "event_blob_sha": "e72c448a63f7de45dbcee8d85168e622a272aa95",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6a2b67915576eefd3783/thumbnail.png",
+  "image_sha256": "9b714f689347aa934b7e451d0f5e94525baa48ee71d880c230cacb3ec2be30b8",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e72c448a63f7de45dbcee8d85168e622a272aa95",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "公式記録の確定待ち",
+      "12:13時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2b67915576eefd3783/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+        "usage": "本文の根拠。見出しは12/20 試合結果（公式記録の確定待ち）。複数試合を扱い、12:13 JST時点で最終結果未確定。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2b67915576eefd3783/source.txt",
+        "usage": "本文の根拠。日付・留保・時点、およびランダム選出候補の氏名を照合。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。本人の今回の指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手の参考。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517",
+        "image_url": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg",
+        "usage": "容姿確認のみ。公式プロフィール画像を取得しview_imageで実見。記事内容・数値の根拠には使用せず、写真を完成画像へ貼付していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ナシール・リトル",
+        "selection": "ランダム",
+        "selection_method": "固定source.txtのポジション別選手欄に登場する30名を掲載順に抽出し、Python random.Random('6a2b67915576eefd3783').choiceで1名を選出。本文では特定の1選手を主役に絞れないため。",
+        "reference_source": "佐賀バルーナーズ公式プロフィール",
+        "reference_url": "https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517",
+        "reference_image_url": "https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg",
+        "appearance_checked": "公式写真の短い黒い巻き髪、細長い輪郭、頬骨、目鼻、薄い口ひげと顎ひげ、肌色、腕のタトゥーを実見し、生成イラストと照合。",
+        "depiction": "白と紺の無地ユニフォームで、ボールを両手に持ちシュートへ移るプレーのイメージ。特定試合の再現ではない。",
+        "image_text_restrictions": "ランダム選出のため氏名・所属・背番号・成績・出場・活躍の表示なし。注記はイラスト（AI生成）とイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, preferably 1536×864 or 2048×1152, minimum width 1000px. This is a new illustration, not a photo or collage.\nStyle reference already viewed: C-navy-fullcolor-20261218.png. Follow its deep navy background, bold oversized Japanese typography, natural full-color hand-inked athletic illustration, visible brush texture, restrained lime and orange diagonal strokes. Do not copy any of its player, names, numbers or article content.\nOfficial appearance reference already viewed: the portrait of real player Nassir Little from Saga Ballooners official player profile, https://ballooners.jp/team/players/detail/id=52152?PlayerID=51000517; photo URL https://ballooners.bl.kuroco-img.app/v=1788967093/files/user/cheer/%E3%81%AA%E3%83%BC%E3%81%9A.jpg . Use only his appearance as a guide and redraw him entirely by hand-illustration. He has dark brown skin, short tightly curled black hair with tapered sides and a slightly raised textured top, elongated face, prominent cheekbones, almond-shaped dark eyes, broad nose, full lips, a thin mustache with small closely trimmed chin goatee, muscular shoulders and tattooed arms. Do not substitute a fictional person.\nComposition: clear asymmetric editorial poster. Left 55% is clean typography. Right 45% shows Nassir Little alone, three-quarter view, dynamically rising into a jump shot while holding an orange basketball with both hands just above his right shoulder. Face remains clearly visible. White sleeveless uniform with navy trim, blank with absolutely no names, numbers, sponsors, badges or logos. Natural skin and hair colors. Athletic torso and bending legs can extend toward lower edge, but the entire head, both hands and the whole basketball must be safely inside the frame. Convincing anatomy, five fingers per hand, coherent ball grip. Energetic lime and orange brush arcs behind him; keep strokes away from text. This is a generic imagined basketball movement, not a reproduction of an actual game or decisive play. No opponent, scoreboard, arena signage or actual game cues.\nPalette: deep navy #12305A shading toward darker navy in depth; text lime #CCF43B and white; brush strokes exclusively lime and orange #F08A3C. Orange ball, white/navy clothing. Never a black or white background.\nText must be EXACTLY the following Japanese strings, and no other text:\n1. Small top-left lime category badge with dark navy text: 「試合結果」\n2. Largest headline line, lime, huge bold sports typography: 「12/20」\n3. Second largest headline line, white, huge bold Japanese typography: 「試合結果」\n4. Beneath the headline, clearly readable medium white line: 「公式記録の確定待ち」\n5. Smaller white line below it: 「12:13時点」\n6. Bottom-left disclosure, small but readable white: 「イラスト（AI生成）｜イメージ」\nThe largest headline uses only TWO lines (12/20 and 試合結果). Preserve the pending qualifier conspicuously. Keep all text in a generous 5% safe area, with no clipping, obstruction or overlapping athlete. Strong readability when scaled down to an article card.\nFacts/context: the fixed manuscript is a December 20 roundup of multiple matches whose official records are not finalized as of 12:13 JST. Never invent final scores, winners, achievements or stats. The player was randomly selected from names present in the manuscript; therefore never put his name, team, jersey number, performance, playing status or stats in the artwork. No league logos or team logos. Never paste an official photograph into the output. No photorealism. Keep the required AI disclosure and イメージ note.",
+    "generator": {
+      "mode": "built-in",
+      "tool": "image_gen.imagegen",
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a29189-f03a-7633-ae6e-978c80ea01b4/exec-99378e23-401e-4930-bec1-c2f6a7657f99.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2b67915576eefd3783/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成表示と、元PNGからsipsで作った確認用JPEGをview_imageで実見。納品は元PNGの無加工コピー。本文のblob SHAをPythonで計算し指定値との一致を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T03:43:44.588397+00:00",
+  "publication_approved": false
+}
