@@ -1,0 +1,96 @@
+{
+  "id": "ce1f4b469d10c3b16622",
+  "article_path": "article-daily-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "b468e5da4b65342ee13ba51c647faf5d4f947f9b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "df1468cfdffd1ef01f589f3f59dab4a968c6437ceed973c2e75847520cb1c3dd",
+  "last_observed_blob_sha": "b468e5da4b65342ee13ba51c647faf5d4f947f9b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T23:19:52.075784+00:00",
+  "creation_event_id": "840c6b2539795f5d8266",
+  "event_blob_sha": "b468e5da4b65342ee13ba51c647faf5d4f947f9b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ce1f4b469d10c3b16622/thumbnail.png",
+  "image_sha256": "b75bbdbaca88d52b04dcdd963e67d3367a7ae4a4a1c6040e0e7b8aa688228839",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b468e5da4b65342ee13ba51c647faf5d4f947f9b",
+    "text_lines": [
+      "試合結果",
+      "長崎ヴェルカ",
+      "101-59",
+      "富山に勝利",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/source.html",
+        "note": "固定原稿。本文の根拠。1試合のみ、12月20日の長崎対富山。長崎101対59の勝利が本文・表で一致。確定待ち・速報等の留保なし。関連記事は使用していない。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/source.txt",
+        "note": "固定テキスト。HTMLと見出し・最終スコア・勝者を照合。"
+      },
+      {
+        "type": "generation_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "note": "画像生成・検品ルールを参照。人物選定・記事種類の表示・ready禁止等は今回の本人指示を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "実画像をview_imageで確認。紺、ライム・白文字、ライムとオレンジの筆線、フルカラーの人物。参照元の見出し・人物は流用なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャレル・ブラントリー",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する7選手からsecrets.choiceで1名を無作為選択。チームが記事の主役のため。",
+        "candidate_pool": [
+          "ジャレル・ブラントリー",
+          "リーヴァイ・ランドルフ",
+          "馬場雄大",
+          "星川堅信",
+          "アキル・ミッチェル",
+          "チェ ジュンヨン",
+          "アミール・シムズ"
+        ],
+        "official_profile": "https://www.velca.jp/team/players/detail/id=46481?PlayerID=51000304&Year=2024",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026122108/files/user/roster/2488/2026-27/51000304_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/person-reference.jpg",
+        "reference_use": "公式プロフィールの選手写真を取得してview_imageで実見。容姿の参照だけに使用し、最終画像には写真・ロゴを転載していない。記事の成績は固定原稿以外を根拠としていない。",
+        "visual_features": "後方へまとめた黒い編み髪、短い襟足の束、幅のある輪郭と鼻、太い眉、厚い唇、短いひげ、濃い褐色の肌、筋肉質な肩幅を最終画像と目視照合。",
+        "depiction": "白と紺の無地ユニフォームでシュートを構えるプレー姿のイメージ。特定試合の実際の場面を再現したものではない。選手名・背番号・個人成績は画像に入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, preferably 1536x864 or 1600x900, at least 1000 pixels wide, opaque PNG.\n\nThe previously viewed approved thumbnail is a STYLE REFERENCE ONLY: deep navy background #12305A darkening into the distance, bold lime #CCF43B and white type, rough lime and orange #F08A3C brush strokes, full-color hand-drawn sports illustration. Do NOT copy the reference's date, player, names or other writing.\nThe previously viewed official portrait is the IDENTITY REFERENCE ONLY for the real player Jarrell Brantley (ジャレル・ブラントリー): muscular broad shoulders, deep brown skin, dark braided/twisted hair pulled back close to head with a few short locks at nape, broad slightly squared oval face, strong dark eyebrows, wide nose, full lips, close black beard and moustache. Draw a recognizable hand-painted illustration of THIS player, not a generic or fictional athlete. Do not paste the photo.\n\nComposition: left 57% clean bold headline block, right 43% one dynamic three-quarter-view illustration of Brantley rising into a two-handed jump-shot preparation, ball above his forehead toward upper right, both hands holding a single orange basketball. His face must remain fully visible below the ball. A powerful torso twist and one bent knee add movement. Hands and arms anatomically credible, exactly two arms and natural fingers. Keep entire head, hands and ball inside frame. His plain white uniform has navy edging; absolutely no logos, sponsor marks, player name or jersey number. Natural full-color skin/hair, ink contours, visible brush shading; clearly an illustration, never photorealistic. Stylized lime/orange speed-brush arcs behind him. No hoop, scoreboard, crowd, or extra players. This is a general playing-pose image, NOT a recreated play from the actual game.\n\nText, verbatim in Japanese, each block clean and separated:\n- Top left SMALL category tag on a lime brush rectangle: \"試合結果\".\n- Main headline line 1, very large bold white: \"長崎ヴェルカ\".\n- Main headline line 2, the largest extra-bold lime numerals: \"101-59\".\n- Below these in distinctly smaller white text: \"富山に勝利\".\n- Bottom left readable white annotation: \"イラスト（AI生成）｜イメージ\".\n\nThese are the ONLY texts allowed. Two large headline lines total. Make the winning team name and score dominant and legible when the thumbnail is small. Do not print the player's name or personal statistics anywhere. No additional numbers, date, claims, labels or English. The fixed article confirms one final game: Nagasaki Velca beat Toyama 101-59. Ensure score reads exactly 101-59, not 101-58 or 101-69. Keep text away from illustration and all text fully inside a 5% margin. The label must use the exact characters イラスト（AI生成） and イメージ. Energetic editorial sports design, sparse high-impact layout, navy background, no white or black background.\n\nONE ALLOWED CORRECTION\nEdit the supplied thumbnail, retaining the navy/lime/orange hand-painted style, exact winning team and score, text hierarchy and all existing wording. Reference image 1 is the edit target. Reference image 2 is the official Jarrell Brantley portrait for facial identity only, never paste or copy the photograph itself. Reference image 3 is the approved visual style only, never copy its text or athlete.\n\nMake this one final layout correction: reduce and reposition the player illustration on the right so the ENTIRE orange ball, both hands, head and both elbows are inside the frame with at least 5% top/right padding. Currently the ball and right elbow are clipped. Keep the jump-shot preparation pose; show his torso and part of bent knee, lower leg may be outside frame. Keep recognizable Brantley features from portrait: tight black braids swept back with only a few short nape locks, broad oval face, thick brows, broad nose, full lips, close cropped beard (short and close as official portrait, NOT a large bushy beard). Natural dark brown skin, full-color hand-drawn brush-painted illustration, plain white/navy uniform without any logos, sponsor marks, jersey number or player name.\n\nShrink the top-left \"試合結果\" tag to a SMALL category badge, around 23% of image width, keeping it clearly smaller than the main team name. Keep the MAIN TEXT EXACTLY: \"長崎ヴェルカ\" on one large white line and \"101-59\" on one huge lime line. Beneath it smaller \"富山に勝利\". Bottom-left clearly readable \"イラスト（AI生成）｜イメージ\". Preserve exact numbers and Japanese wording, no other text or new numbers. Keep text in at least 4% safe margins, do not overlap with the player. All hands must have natural fingers. This is an illustrative imagined playing pose, not a particular real moment. Preserve 16:9 landscape dimensions, output one PNG at least 1000 px wide.\n",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a295c1-227e-7af1-be2d-029badd06479/exec-8894c2e6-a088-4416-be86-312595164bf2.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ce1f4b469d10c3b16622/generated.png",
+      "width": 1671,
+      "height": 941,
+      "png_sha256": "b75bbdbaca88d52b04dcdd963e67d3367a7ae4a4a1c6040e0e7b8aa688228839",
+      "qa_observations": "最終出力を実見。試合結果の札、長崎ヴェルカ、101-59、富山に勝利、AI生成・イメージ注記を確認。大見出し2行。人物名・個人成績・追加の日付数値なし。ボール・頭・両手・両肘は枠内、手と腕の接続・指の形に目立つ破綻なし。本文の最終スコアと勝者、留保の有無を照合。写真風ではないフルカラーの筆描き、紺背景、ロゴなし。初稿のボール上端見切れを1回の修正で解消。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T23:22:39.117888+00:00",
+  "publication_approved": false
+}
