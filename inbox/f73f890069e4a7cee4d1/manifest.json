@@ -1,0 +1,92 @@
+{
+  "id": "f73f890069e4a7cee4d1",
+  "article_path": "article-games-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "71574b555b6b9abef1bf1e1e205cbbe043551c60",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2602dfb1fba23a9d61dac44d5c41febd28515c555fde0d726c5f331229dc9c51",
+  "last_observed_blob_sha": "71574b555b6b9abef1bf1e1e205cbbe043551c60",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f73f890069e4a7cee4d1/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f73f890069e4a7cee4d1/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:49.135568+00:00",
+  "creation_event_id": "3886f2006af1e5fa56d6",
+  "event_blob_sha": "71574b555b6b9abef1bf1e1e205cbbe043551c60",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f73f890069e4a7cee4d1/thumbnail.png",
+  "image_sha256": "af30ac3be0185d49aac2cd6ac4d6a7e4f32c3affb273aee40cc9443ee809cdd3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "71574b555b6b9abef1bf1e1e205cbbe043551c60",
+    "text_lines": [
+      "試合結果",
+      "12/21",
+      "試合結果",
+      "公式記録 確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261221.html"
+      },
+      {
+        "role": "article_content_only",
+        "path": "source.txt",
+        "facts": [
+          "試合日 2026.12.21",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "editorial_note": "日次の試合結果・当日EFF記事。最終スコア・勝者・当日選手成績は未確定。本人指定の確定待ち時の表記に従い日付と試合結果を大見出しにした。タイトルにある今季平均EFFベスト5は本文に具体的データがなく、画像では主張しない。"
+      },
+      {
+        "role": "style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "official_roster_only",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=748"
+      },
+      {
+        "role": "official_roster_only",
+        "url": "https://veertien-basketball.jp/team/players/"
+      },
+      {
+        "role": "official_likeness_only",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60007?PlayerID=8578"
+      },
+      {
+        "role": "official_portrait_reference_only",
+        "url": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/2726/2026-27/8578_01.jpg",
+        "local_path": "references/abe-tomokazu-official.jpg",
+        "usage": "容姿確認のみ。公式写真を完成画像に貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "阿部 友和",
+        "team": "ヴィアティン三重",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文登場2チームの公式ロスター全27人からPython SystemRandomで1人抽選。抽選記録はselection.json。",
+        "source": "https://veertien-basketball.jp/team/players/detail/id=60007?PlayerID=8578",
+        "portrait_source": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/2726/2026-27/8578_01.jpg",
+        "observed_appearance": "剃った頭、細長い卵形の輪郭、高い頬骨、やや張り出した耳、薄い眉、切れ長の目、細く通った鼻、薄い唇、ひげなし、自然な肌色、引き締まった体格。",
+        "image_claim": "氏名・背番号・成績・出場・活躍は画像に記載しない。パス動作のイメージ。",
+        "visual_verification": "公式写真と生成画像を実見比較。剃った頭、細長い輪郭、耳、鼻、薄い唇、ひげなしの特徴を確認。氏名・背番号・成績・出場の記載なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball news article thumbnail, a new image, landscape 16:9 at 2048x1152 pixels.\nSTYLE REFERENCE: the approved navy full-color basketball thumbnail already shown in this conversation (C-navy-fullcolor-20261218.png). Borrow only its hand-inked / dry-brush illustration treatment, bold Japanese typography, natural full-color skin, and restrained navy/lime/orange visual language. Do not copy its person, pose, wording, dates or numbers.\nPERSON REFERENCE: the official portrait of Tomokazu Abe (阿部友和) already shown in this conversation. Draw THIS REAL PLAYER, not an invented man. Preserve his shaved bald head, long narrow oval face, high cheekbones, slightly prominent ears, thin light eyebrows, almond-shaped dark eyes, narrow straight nose, thin lips, clean-shaven jaw and chin, naturally warm light-tan skin, and lean athletic build. Do not paste or reproduce the photograph. Render entirely as visibly hand-drawn editorial illustration.\nScene and composition: minimal deep navy #12305A background shading darker into the distance, not black or white. Left 53 percent devoted to very large crisp type, right 47 percent a large three-quarter view of Abe from head to upper thighs, pivoting with bent knees and torso twisted slightly left, holding an orange basketball naturally between both hands at chest height as he prepares a two-handed pass. Face unobscured and recognizably based on the supplied portrait. Both hands must have correct finger anatomy, naturally wrapped around different sides of the ball, exactly two arms. Dynamic flowing white jersey and shorts with navy trim, absolutely plain with no lettering, numbers, crest, sponsor or brand. Keep entire head, ball, and both hands safely inside the canvas. The lower thighs may naturally exit at bottom. Loose, energetic lime #CCF43B and orange #F08A3C brush strokes behind the player, not over his face or text. Very few elements, striking at small thumbnail size.\nTypography: bold Japanese sports headline with lightly distressed brush edges, high contrast and generous spacing. All text fits within 5 percent safe margins. No text overlaps the player. Render exactly this text and NOTHING ELSE:\n- Top-left small lime brush tab with navy text: 「試合結果」\n- Main headline left, huge lime first line: 「12/21」\n- Main headline left, huge white second line: 「試合結果」\n- Directly beneath headline, clearly readable medium-sized white single line: 「公式記録 確定待ち」\n- Bottom-left modest but plainly legible white disclaimer, one line: 「イラスト（AI生成）｜イメージ」\nRemove the Japanese quote brackets; they only delimit the required copy. Make the date and main title the largest text. The qualifier must remain conspicuous, not tiny. The source article contains no final result, no winner, and no confirmed player statistics: do not show a score, team name, player name, rank, jersey number, EFF statistic, win claim, extra date, extra phrase, or any final-outcome assertion.\nThis is a conceptual image of basketball movement, not a recreation of a documented play or a claim that this player appeared or performed on this date. No arena branding, team logos, league logos, sponsor marks, photographic effects, official photos in the final, watermarks, extra people or background crowd. Opaque navy background.",
+    "generator": "built-in image_gen.imagegen",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:17:03.006669+00:00",
+  "publication_approved": false
+}

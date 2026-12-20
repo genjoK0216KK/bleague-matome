@@ -1,0 +1,82 @@
+{
+  "id": "512bc947879d400fb639",
+  "article_path": "article-results-one-next-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "e47da29b3ed3ce0be6dbdd0bb70011304f596119",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0d93562478804847f3bc00dc74cc538603f4323f34724b3f1476e492f26fb437",
+  "last_observed_blob_sha": "e47da29b3ed3ce0be6dbdd0bb70011304f596119",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/512bc947879d400fb639/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/512bc947879d400fb639/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:49.693633+00:00",
+  "creation_event_id": "8cfd63dbb1f19fe4e64a",
+  "event_blob_sha": "e47da29b3ed3ce0be6dbdd0bb70011304f596119",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/512bc947879d400fb639/thumbnail.png",
+  "image_sha256": "be7d3dc89c73853f7ef34da239762a8f3e325719f8b5f6bf12ea7cef3f19c443",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e47da29b3ed3ce0be6dbdd0bb70011304f596119",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "当日のEFF",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/512bc947879d400fb639/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+        "title": "12/20 試合結果・当日のEFF",
+        "date": "2026.12.20",
+        "scope": "複数試合の結果記事のため、画像にスコアと勝者名を掲載しない。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/512bc947879d400fb639/source.txt",
+        "qualifiers": "当日のEFFは出場選手の公式配信値。ポジションは資料取得時点の登録であり当日の起用位置の断定ではない。カードの点はボーナスを含まずアプリ合計点とは異なる。画像にはEFFの数値、順位、カード点、出場や活躍を示す文言を掲載していない。"
+      },
+      {
+        "role": "画像生成・検品ルール",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt"
+      },
+      {
+        "role": "承認済みスタイル参照（view_imageで目視確認）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "容姿確認のみ。記事本文や成績の根拠には使用しない",
+        "url": "https://kawasaki-bravethunders.com/team/players/detail/id=17192?PlayerID=26886",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/5.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マット・ボンズ",
+        "selection": "ランダム",
+        "selection_method": "本文の「当日のEFF・ポジション別TOP3」に名前がある選手を重複排除した36人から、Python random.SystemRandom().choiceで1人を選出。",
+        "source": "川崎ブレイブサンダース公式選手プロフィール",
+        "source_url": "https://kawasaki-bravethunders.com/team/players/detail/id=17192?PlayerID=26886",
+        "reference_image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/5.jpg",
+        "reference_viewed": true,
+        "appearance_observed": "黒い中程度の長さの太いツイスト状の髪が外側へ広がる。輪郭は卵形で顎に向かって細くなる。濃い眉、幅のある鼻、厚みのある唇、口ひげと顎に厚みのある短いひげ、筋肉質の肩と腕。公式写真と生成画像を目視比較。",
+        "illustration": "白と紺の無地ユニフォーム。ボールを両手でつかむプレーのイメージ。実際の試合場面の再現ではない。選手名・背番号・成績・出場・活躍を示す文字は画像に入れていない。公式写真の貼り付け、チームやリーグのロゴは使用していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball editorial thumbnail, ONE finished image, landscape 16:9, target 1536x864 pixels or larger.\nCreate an original hand-drawn full-color ink-and-brush illustration with bold Japanese editorial typography for a multi-game results article dated 12/20. This is an illustrative image, NOT a reconstruction of any real game.\n\nSTYLE: Follow the approved reference's art direction: deep navy #12305A background fading darker toward the depth, full-color athletic figure, natural brown skin and black hair, orange basketball, white uniform with navy edging; energetic dry-brush diagonal strokes only in lime #CCF43B and orange #F08A3C. Rough ink outlines, expressive hand-painted brush shading, premium Japanese sports illustration, clearly drawn not photographic. No white or black background, no photo collage.\n\nSUBJECT: Depict exactly ONE REAL player, Matt Bonds / マット・ボンズ, chosen randomly from names in the supplied article, with a recognizable likeness based on the official Kawasaki Brave Thunders portrait inspected for this task. The official portrait shows: dark brown skin, muscular shoulders and arms, black medium-length chunky twisted natural locs flaring out in an irregular rounded halo around the head with pointed twist tips, substantial volume on top and sides, oval face tapering toward chin, dark eyes, strong dark eyebrows, medium-broad nose, full lips, a narrow moustache and a close dark beard along the jaw with a fuller slightly pointed chin beard. Keep his actual facial proportions and distinctive twisted hair; do not substitute a fictional generic athlete. Do not reproduce any official photograph. Use a plain white basketball jersey and shorts with navy trim; completely blank uniform with NO lettering, numbers, emblems, brands or sponsor marks.\n\nCOMPOSITION: On the RIGHT half, show Matt Bonds in an energetic rising rebound-catching pose: upper body rotated slightly toward the viewer, both hands securely gripping a single orange basketball just above his right shoulder, elbows naturally bent, focused face clearly visible, powerful shoulder and upper-arm anatomy. Show head, hair, hands, ball and torso clearly; torso/upper-thigh crop is intentional. Hands naturally wrap around opposite sides of the ball with credible finger placement, no extra fingers. Keep ALL of the hair, both hands and entire basketball inside frame with comfortable margins. This is a generic imagined basketball movement. No opponent, no crowd, no scoreboard, no hoop needed.\nOn the LEFT half, put strong clean large type, readable at article-list thumbnail size, no overlap with the figure. Two dominant headline lines only: lime date, white Japanese result title. Sparse diagonal lime and orange brush accents behind the player reinforce the action without obscuring text. Leave 5 percent safe margins.\n\nTEXT: Render ONLY the following Japanese text, exactly and without additional symbols or copy:\n- Top-left SMALL rectangular lime category tag with navy lettering: \"試合結果\"\n- LEFT headline, first very large line in lime: \"12/20\"\n- LEFT headline, second very large line in white: \"試合結果\"\n- Smaller white supporting line below the headline: \"当日のEFF\"\n- Bottom-left clear small white disclosure on ONE line: \"イラスト（AI生成）｜イメージ\"\nUse extra-heavy slightly condensed Japanese sans-serif lettering with lightly rough ink edges, date and headline as the largest elements. Footer must remain readable and uncut, not microscopic.\n\nCONTENT CONSTRAINTS: This article contains MANY games; absolutely NO game score, no winning team, no player name on the artwork, no individual stats, no jersey number, no claim about this player's participation or achievement. The only numeric text is \"12/20\". Do not copy the approved style reference's date, wording, person, stats, or venue. No league or team logos. No watermarks beyond the requested AI disclosure. One polished standalone image.",
+    "generator": "内蔵 image_gen.imagegen。生成1回、修正0回。PNG 1672×941（約16:9）。API・CLI画像生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:19:35.206667+00:00",
+  "publication_approved": false
+}

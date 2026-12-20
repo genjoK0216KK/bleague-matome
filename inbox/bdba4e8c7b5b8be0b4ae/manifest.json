@@ -1,0 +1,100 @@
+{
+  "id": "bdba4e8c7b5b8be0b4ae",
+  "article_path": "article-daily-20260910.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260910.html",
+  "source_commit": "",
+  "source_blob_sha": "44d3d08523f6ad455d25b5dad678f85d549140d1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e75f7004472d09d1152774c0ad0fdaae66429daafbe1e0b42f9169e335f6e199",
+  "last_observed_blob_sha": "44d3d08523f6ad455d25b5dad678f85d549140d1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdba4e8c7b5b8be0b4ae/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdba4e8c7b5b8be0b4ae/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:51.032132+00:00",
+  "creation_event_id": "ea65a537e07478c52079",
+  "event_blob_sha": "5d1f01cd3b455024428a5c9b8b05f2b35fe07f9d",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bdba4e8c7b5b8be0b4ae/thumbnail.png",
+  "image_sha256": "d776a92371a3e36981120749e50beca859b665fae63e6fa26a7c6289f2066a01",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "44d3d08523f6ad455d25b5dad678f85d549140d1",
+    "text_lines": [
+      "試合前予想",
+      "日本 vs",
+      "インドネシア",
+      "9月10日",
+      "19:00（日本時間）",
+      "試合時刻は変更の場合あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdba4e8c7b5b8be0b4ae/source.html",
+        "role": "本文の根拠（固定版）",
+        "article_url": "https://basuke-matome.jp/article-daily-20260910.html",
+        "used_facts": [
+          "試合前の日本対インドネシア戦の記事",
+          "9月10日",
+          "19:00（日本時間）",
+          "試合時刻は変更となる場合がある",
+          "川島悠翔が本文に登場する"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdba4e8c7b5b8be0b4ae/source.txt",
+        "role": "本文の根拠（固定版の文章）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ。本文の根拠には不使用"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。目視確認済み。文字・人物は転用しない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "川島悠翔",
+        "selection": "ランダム",
+        "selection_method": "本文で特定選手の扱いを一人に絞れないため、本文に登場する選手4名からPython random.Random('bdba4e8c7b5b8be0b4ae').choiceで選択",
+        "candidates": [
+          "アレックス・カーク",
+          "シェーファー アヴィ 幸樹",
+          "川島悠翔",
+          "山﨑一渉"
+        ],
+        "reference_source": "日本オリンピック委員会（JOC）公式選手プロフィール",
+        "reference_url": "https://www.joc.or.jp/athletes/kawashimayuto/index.html",
+        "reference_image_url": "https://www.joc.or.jp/games/asia/2022/assets/images/team/kawashimayuto.jpg",
+        "reference_scope": "容姿のみ。公式写真を目視確認し、修正時の顔・髪型の参照に使用。写真を完成画像へ貼り付けていない。プロフィールや外部記事の成績・日程・所属は画像に使用していない。",
+        "observed_appearance": "短い黒髪、少し中心を外した分け目、横へ流れる前髪、太く比較的まっすぐな眉、細めの目、卵形で顎がやや四角い輪郭、ひげなし",
+        "depiction": "白と紺の無地ユニフォームで、オレンジ色のボールを両手で保持して膝を上げたプレー姿。実際の試合場面の再現ではない。名前・成績・出場・活躍の文字なし。",
+        "final_visual_check": "保存済みPNGを目視確認。短髪・眉・目・輪郭を公式写真と照合。両手とボールは画面内に収まり、余分な四肢は認めない。ユニフォームに番号・ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, target 1536 x 864 or 1920 x 1080, PNG. This is a new illustration, not a photograph.\n\nDesign reference: the approved navy/full-color basketball thumbnail already shown in the conversation. Match its bold hand-painted ink illustration, textured brush marks, sparse composition and forceful Japanese typography. Do not copy any names, numbers, dates or words from that style reference.\nPalette: deep navy #12305A background fading into darker navy, lime #CCF43B and white typography. Two energetic brush strokes in lime and orange #F08A3C. Player in natural full-color skin and hair, plain white uniform with navy edging, orange basketball.\n\nSubject: one real basketball player, Yuto Kawashima (川島悠翔), chosen randomly from the players mentioned in the fixed article. Use the JOC official portrait viewed in the conversation only as a likeness reference: https://www.joc.or.jp/games/asia/2022/assets/images/team/kawashimayuto.jpg . Young Japanese man with short straight black hair with a slightly off-center part and swept fringe, thick fairly straight dark eyebrows, narrow almond-shaped dark eyes, oval face with a softly squared jaw and visible ears, straight nose, clean-shaven face, natural warm light skin. Tall athletic build. Keep these distinctive facial features rather than inventing a generic athlete. Do not paste or reproduce the photograph.\nShow him on the right 43 percent of the image in an energetic three-quarter basketball gather: body turning diagonally left, one knee raised, holding the orange basketball with two hands near the right side of his chest as he drives upward. His face must remain clearly visible. Draw convincing arms, hands and fingers, with no duplicated limbs. Keep face, ball and both hands wholly within frame. Intentional lower-thigh crop is fine. Generic plain uniform with no letters, numbers, logos or sponsors. Do not show other players. This is a conceptual basketball illustration, not a reconstruction of the actual match and not a statement that he appeared or scored.\n\nTypography and layout: preserve generous safe margins (at least 4 percent). Text occupies left 54 percent. Strong heavy Japanese gothic/brush display lettering, very readable at thumbnail size. No text over face, hands or ball.\nSmall lime category tag at upper left, exact text: 「試合前予想」.\nExactly three large headline lines, in this order:\n「日本 vs」\n「インドネシア」\n「9月10日」\nMatchup and date must dominate. First and third lines lime, second line white. All three lines bold and large; date as prominent as matchup.\nBelow headline, a smaller clear white line: 「19:00（日本時間）」.\nBottom left, smaller but clearly legible white note: 「試合時刻は変更の場合あり」.\nBottom left below that note, clearly legible exact label: 「イラスト（AI生成）｜イメージ」.\n\nThese are the only visible text strings. Do not print the player's name. Do not print score, results, statistics, winner, jersey number, extra labels or a logo. No national flags, no team or league marks, no pasted photographs, no photorealism. No invented claims or actual-game depiction.\n\nEditorial basis solely fixed source.html and source.txt: the article previews Japan vs Indonesia on September 10 at 19:00 Japan time and explicitly says the game time may change. Do not add information from any other article or from the profile.\n\n--- 修正1回（実使用プロンプト） ---\nEdit only the first image (the basketball thumbnail). The second image is ONLY the official JOC portrait of Yuto Kawashima, for face and hair reference. Never paste any photograph into the result.\n\nThis is the sole correction pass. Keep the existing 16:9 dimensions, navy/lime/orange palette, brush illustration style, all typography and ALL visible wording exactly unchanged, including:\n試合前予想\n日本 vs\nインドネシア\n9月10日\n19:00（日本時間）\n試合時刻は変更の場合あり\nイラスト（AI生成）｜イメージ\n\nFix the illustrated PLAYER ONLY:\n1. Scale his entire figure and ball down by approximately 12 percent, repositioning within the right-hand part of the composition so that the outermost fingertips and ball have at least a 60-pixel navy margin to the right edge, and the top of his hair has at least a 45-pixel margin to the top edge. No fingers, hand or ball may be cut off. Keep his head/torso/raised-knee gather pose energetic and all text unobstructed. Lower body may continue beyond the bottom edge intentionally.\n2. Improve likeness using portrait image 2. His hair is SHORT, straight black, neat off-center part, compact side-swept fringe. Remove the exaggerated long flopping strands of the initial illustration. Keep thick straight eyebrows, narrow dark almond eyes, youthful oval face, softly squared but not exaggerated chiseled jaw, straight nose, clean-shaven face and natural warm skin. Follow the facial proportions visible in the official portrait and translate them into the existing hand-painted illustration style. Do not turn it photorealistic.\n3. Ensure both hands are anatomically plausible holding the ball, with five fingers per hand (naturally occluded fingers acceptable), no extra fingers or disconnected joints.\n\nKeep the plain white uniform with navy edging, NO logos, letters, numbers, names, sponsor marks or additional text. This remains a conceptual AI-generated illustration, not a documented game scene. Leave every other part of the thumbnail unchanged.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "correction_passes": 1,
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bdba4e8c7b5b8be0b4ae/generated.png",
+      "width": 1671,
+      "height": 941,
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a2940c-23c3-7651-a3a4-8496c557c943/exec-26858863-de15-44a3-9d82-f2220a41f539.png",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2940c-23c3-7651-a3a4-8496c557c943/exec-976857d8-bc85-4075-af2f-ecf27cc9407a.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:25:46.933876+00:00",
+  "publication_approved": false
+}

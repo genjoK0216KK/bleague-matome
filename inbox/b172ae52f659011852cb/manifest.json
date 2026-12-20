@@ -1,0 +1,79 @@
+{
+  "id": "b172ae52f659011852cb",
+  "article_path": "article-stats-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "b57f93710cc4f08fba632ea3c57a1ee7e62ce8f4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "29251c231586a4f3988df2c2bf76ae17f93ce7a65c3497262cf4edcc3700cdbc",
+  "last_observed_blob_sha": "b57f93710cc4f08fba632ea3c57a1ee7e62ce8f4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b172ae52f659011852cb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b172ae52f659011852cb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:50.250598+00:00",
+  "creation_event_id": "a2dc392059ab20654d3f",
+  "event_blob_sha": "b57f93710cc4f08fba632ea3c57a1ee7e62ce8f4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b172ae52f659011852cb/thumbnail.png",
+  "image_sha256": "c39a2d5ca8cbce4957862d6317dfdd6d0f263e94521110c0025309f90283d570",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b57f93710cc4f08fba632ea3c57a1ee7e62ce8f4",
+    "text_lines": [
+      "12月20日",
+      "貢献度ランキング",
+      "デジョン・ジャロウ",
+      "EFF 39",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b172ae52f659011852cb/source.html",
+        "role": "本文の唯一の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-stats-20261220.html",
+        "verified_excerpt": "12月20日の貢献度ランキング 1位はデジョン・ジャロウ（東京SR）の39"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b172ae52f659011852cb/source.txt",
+        "role": "本文の唯一の根拠（固定テキスト）",
+        "verified_excerpt": "この日の貢献度1位は東京SRのデジョン・ジャロウです。30得点・6リバウンド・8アシストで、貢献度は39でした。",
+        "usage": "画像の成績はEFF 39のみ。得点・他選手の成績・別試合のスコアは不使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "目視確認した承認済みスタイル参照。旧画像の文言・人物・日付は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デジョン・ジャロウ",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿の見出しと導入で最も大きく扱われている貢献度1位の選手。ランダム選出ではない。",
+        "source_title": "東京サンロッカーズ公式 選手プロフィール",
+        "source_url": "https://www.sunrockers.jp/team/players/detail/id=23513",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1797488199/files/user/26-27_SEASON/player/%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B3%E3%82%AF%E3%82%99_77_Dejon-Jarreau.png",
+        "reference_local_path": "/tmp/basuke-b172ae52f659011852cb/dejon-jarreau-official.png",
+        "appearance_checked": "公式写真をview_imageで確認。後ろへ編み込んだ黒髪、濃いフルビアードと口ひげ、幅のある紺系ヘッドバンド、細長い輪郭、眉・目鼻・自然な肌色を参照し、生成画像と目視比較した。",
+        "reference_use": "容姿確認だけに使用。公式写真の貼付・チームロゴ・スポンサー文字・背番号の転載なし。白と紺の無地ユニフォームで描いた。",
+        "scene": "ボールを両手で構えながらピボットするプレーのイメージ。特定試合の実際の場面や決勝プレーとは表現しない。",
+        "article_presentation": "選手別ランキングの一覧記事として種類の札なし。主題・主役の氏名・EFF 39を3行で大きくし、日付を補足。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail PNG, landscape 16:9, ideally 1536x864 or 1600x900, minimum width 1000px.\nReference image 1 is the approved art direction only: deep navy backdrop, vivid lime and white Japanese typography, lime and orange brushstrokes, natural full-color hand-painted basketball player. Replace ALL its old text and old person. Do not carry over its date, name, claims, venue, or badge. Reference image 2 is an official appearance reference for the real basketball player DeJon Jarreau (デジョン・ジャロウ). Use his face/hair likeness only; do not paste any photo pixels, purple uniform, logos, sponsor graphics, or jersey numbers into the result.\n\nArticle subject: the December 20 contribution (EFF) player rankings. The fixed article highlights デジョン・ジャロウ and states his EFF is 39. This is a multi-player statistical ranking feature, not a single-game result. No category badge. No score, no winning-team headline, no extra statistics.\nExact visible Japanese text, with these and only these words:\nsmall date at upper left: 「12月20日」\nThree main headline lines on the left, with substantial negative space:\n「貢献度ランキング」\n「デジョン・ジャロウ」\n「EFF 39」\nBottom-left disclosure, clearly legible and fully inside the canvas, on two small lines:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\nTypeset the 3 headline lines in bold condensed Japanese display lettering, clean correct glyphs with lightly brushed edges. Make the article topic and player name large and EFF 39 especially prominent; EFF and 39 must clearly form one statistic. Use bright lime #CCF43B for the topic and statistic, white for the name. Date and disclosure white. No other text, badges, logos, icons, or watermarks.\n\nSubject on the right: one identifiable real player, DeJon Jarreau, in a dynamic low athletic pivot and two-handed ball-gather/passing stance, angled toward the left with his eyes surveying the play. Expressive intent focus. His head and facial features remain easily visible, three-quarter face. Match reference 2: deep warm brown natural skin, elongated oval face, close black cornrow/braided hair swept back with short braids visible behind the head, wide plain black/navy athletic headband across the forehead, thick black eyebrows, dark eyes, broad nose, full lips, dense full black beard with length below the chin and connected moustache. Tall lean athletic proportions and long arms. A plain white basketball jersey and shorts with navy edging over a plain navy short-sleeve base layer. Absolutely NO jersey number, lettering, team or league insignia, clothing brand, or sponsor. One orange basketball as a prop held naturally with two anatomically correct hands, five digits each, distinct thumbs, no fused hands or extra limbs. This is an imagined basketball illustration based on statistics, NOT a reconstruction of any specific real play. Do not add an opponent or background player.\n\nComposition: left roughly 57% reserved for text; right player occupies roughly 43%. Dynamic diagonal body from lower right toward center, basketball around right-center waist/chest with no overlap on text; head, hands and entire ball safely inside the edges. Intentional lower-body crop may occur near bottom thigh, no awkward amputations. All copy and face stay at least 5% from edges. Navy #12305A textured background darkening into deeper navy in the distance, never a black or white backdrop. Sparse lime #CCF43B and orange #F08A3C dry-brush action strokes behind the player, not through face or words. Strong ink contours, brush and gouache-style shading, natural skin/hair color, full-color player. Clearly hand-drawn editorial sports illustration, NOT photorealistic, not a photo collage, not a generic fictional athlete. Keep it bold, uncluttered, and instantly readable as a small article-list thumbnail.",
+    "generator": "OpenAI built-in image_gen / image_gen__imagegen（内蔵画像生成）。初回生成1回、修正0回。API・CLI画像生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:22:32.977502+00:00",
+  "publication_approved": false
+}

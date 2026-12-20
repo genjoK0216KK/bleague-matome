@@ -1,0 +1,85 @@
+{
+  "id": "61c6ddf3196542ac01fc",
+  "article_path": "article-games-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "48dd311b7384bc607996a7b367968e35c2b6538e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0d93562478804847f3bc00dc74cc538603f4323f34724b3f1476e492f26fb437",
+  "last_observed_blob_sha": "48dd311b7384bc607996a7b367968e35c2b6538e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/61c6ddf3196542ac01fc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/61c6ddf3196542ac01fc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T15:11:48.618146+00:00",
+  "creation_event_id": "ee442222d17c302e9e1b",
+  "event_blob_sha": "48dd311b7384bc607996a7b367968e35c2b6538e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/61c6ddf3196542ac01fc/thumbnail.png",
+  "image_sha256": "30f597e24a60bf348735889e52e695ed299c0fa0ebcb29f5c61f1b4ae08fc861",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "48dd311b7384bc607996a7b367968e35c2b6538e",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "kind": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/61c6ddf3196542ac01fc/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+        "usage": "本文根拠。複数試合の試合結果、見出し12/20、試合日2026.12.20。単一試合ではないためスコアと勝者名は表示しない。"
+      },
+      {
+        "kind": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/61c6ddf3196542ac01fc/source.txt",
+        "usage": "本文根拠。本文に登場する選手の抽選と日付・記事種類の照合。本文のEFFやカード点に関する注記を損なわないよう、成績数値は採用しない。"
+      },
+      {
+        "kind": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。人物選択と見出しは今回の明示指示を優先。"
+      },
+      {
+        "kind": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "目視確認。深紺、ライムと白の文字、ライムとオレンジの筆線、自然色の手描き選手。参照内の文字や人物は転用しない。"
+      },
+      {
+        "kind": "official_appearance_reference",
+        "url": "https://www.levanga.com/roster/players/detail/id=16073",
+        "image_url": "https://www.levanga.com/files/user/player_lp/image/shimatani/kv_sp.jpg",
+        "usage": "公式プロフィール画像を取得して目視確認。容姿参照のみ。記事の内容や成績の根拠には用いない。公式写真・ロゴは完成画像へ貼り込まない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "島谷 怜",
+        "selection": "ランダム",
+        "selection_method": "固定source.txtの当日EFF表に登場する重複を除いた36選手からPython random.SystemRandom().choiceで1人抽選。",
+        "selection_reason": "複数リーグ・複数試合とポジション別TOP3をまとめた記事で、単独の主役を絞れないため。",
+        "reference_source": "レバンガ北海道 公式選手プロフィール",
+        "reference_url": "https://www.levanga.com/roster/players/detail/id=16073",
+        "reference_image_url": "https://www.levanga.com/files/user/player_lp/image/shimatani/kv_sp.jpg",
+        "observed_features": "金色の分けた短髪、短いサイド、細長い卵形の輪郭、濃い眉と細めの目、まっすぐな鼻、薄めの唇、ひげなし、引き締まった体格。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に保持し、パスを出そうと上体をひねる編集イメージ。実際の試合の再現ではない。",
+        "image_text_restrictions": "選手名、背番号、個人成績、出場・活躍の主張なし。イラスト（AI生成）とイメージを明記。",
+        "visual_check": "公式写真と生成画像を目視比較。髪色・分け目・輪郭・眉目・鼻・ひげなしの特徴を確認。修正1回で右端の手とボールの余白を確保。"
+      }
+    ],
+    "prompt": "【初回生成で使用したプロンプト】\nUse case: ads-marketing\nAsset type: 日本語バスケットボール記事一覧の横長サムネイルを1枚。1536×864 px、16:9、PNG、全面不透明。\nPrimary request: 深い紺にフルカラーの手描き選手と巨大な日付・記事種類。小さなカードでも一読できる、力強いスポーツ編集イラスト。\nContent: 固定原稿の見出し「12/20 試合結果・当日のEFF」、試合日2026.12.20。複数試合の結果をまとめた記事。最終スコア・勝者名・チーム名・個人成績・選手名は一切表示しない。\nSubject: 実在する島谷怜（Ren Shimatani）1人のプレー姿。記事本文の選手群からランダム抽選で選んだ人物であり、実際の12/20の場面の再現ではなく編集イメージ。本人のクラブ公式プロフィール写真を容姿資料として確認済み。金色に染めた短めの髪、中央よりわずかに横で分けて流れた前髪、横は短く耳を出す。明るい自然な肌色、細長い卵形の顔、すっとした頬と細い顎、まっすぐ濃い眉、細めのアーモンド形の目、細くまっすぐな鼻、薄めの唇、ひげなし。小柄で引き締まった俊敏なガードの体格。この本人の特徴を保ち、架空の一般的な選手にしない。\nPose: 画面右側で一歩踏み出しながら上体を左へひねり、両手でオレンジ色のバスケットボールを胸の横に構えて斜め左へパスを出そうとしている瞬間。顔は3/4向きでよく見える。両腕と両手とボールは完全にフレーム内。自然な5本指、正しい腕の接続。脚に動きをつけ、下端は太腿の途中で意図的に切ってよい。追加人物なし。\nWardrobe: 白を基調に紺の縁取りの無地バスケユニフォーム。胸とパンツに文字、数字、ロゴ、スポンサーを絶対に入れない。\nStyle: 精緻だが明確に手描きのインクと大胆なブラシ、肌と髪は自然な色、選手フルカラー。写真風ではない。自然な顔の特徴を残しつつ、スポーツ漫画より落ち着いたエディトリアルイラスト。承認済みスタイルは深紺・ライム文字・白文字・ライムとオレンジの筆線。\nBackground and palette: 深い紺 #12305A、奥に向かってさらに暗い紺。白地や黒一色の背景は禁止。選手の背後にライム #CCF43B とオレンジ #F08A3C の勢いある斜めの筆線を少数。背景の情報量は少なく、アリーナ写真・ロゴ・得点ボードは入れない。\nComposition: 左約55%は文字、右約45%は選手。文字と人物は重ねず、余白を十分に取る。重要要素は四辺から5%以上内側。大見出しは2行だけ。文字は非常に太い日本語ゴシック、少しだけ筆の質感、明瞭で崩しすぎない。\nText (verbatim, no other text):\n- 左上に小さなライムの札、紺文字で「試合結果」\n- 左中央の第1行を最も大きくライム色で「12/20」\n- 直下の第2行を同等の視認性で白色に「試合結果」\n- 左下の安全な余白に十分読める白文字で「イラスト（AI生成）」\n- その隣または次行に白文字で「イメージ」\nConstraints: 画像の文字は上記のみ。選手名・背番号・個人成績・勝者・スコアは不要。公式写真そのものを貼り込まない。チームロゴ・リーグロゴを使わない。特定試合の決定的瞬間の再現にしない。手や顔を隠さず、文字を見切れさせない。1枚だけ生成。\n\n【修正で使用したプロンプト・1回】\nこのサムネイルの最終修正を1回だけ行う。変更は右側の人物とボールの配置・大きさだけ。右端にある奥側の手が端に接しているので、人物とボール全体を約10%小さくして右側領域の中央へ配置し直し、すべての指先とボールの外周を右端から最低50px内側に収める。頭上にも余白を確保する。顔、金髪、手描きフルカラーの画風、パスの構え、白と紺の無地ユニフォームを維持。左の文字と重ならない。手は両手とも自然な5本指で、ボールを普通に保持する。大きな文字「12/20」「試合結果」、左上札「試合結果」、左下注記「イラスト（AI生成）」「イメージ」は文字内容・大きさ・配置を変更せず完全に維持。紺の背景、ライムとオレンジの筆線も維持。新たな文字、数字、人物、ロゴを一切追加しない。横長16:9、元画像と同等の解像度。1枚だけ。",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初回生成1回、配置修正1回。API・CLI不使用。最終画像を目視検品して採用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T15:14:35.211816+00:00",
+  "publication_approved": false
+}
