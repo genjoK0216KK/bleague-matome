@@ -1,0 +1,94 @@
+{
+  "id": "a33b2dc942329d8b05f5",
+  "article_path": "article-results-one-next-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "6e1f7c74ca960d7378bfb60db45226a56125bb06",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "518c8fe3756fc806cdb274522d68d3858c38aafc918a76d6863ec31a41613228",
+  "last_observed_blob_sha": "6e1f7c74ca960d7378bfb60db45226a56125bb06",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a33b2dc942329d8b05f5/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a33b2dc942329d8b05f5/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T09:31:41.051323+00:00",
+  "creation_event_id": "6b27eb808b2a62bd64e2",
+  "event_blob_sha": "6e1f7c74ca960d7378bfb60db45226a56125bb06",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a33b2dc942329d8b05f5/thumbnail.png",
+  "image_sha256": "5a8dead0db473c327d1de2e78dadfd37c85658a414f826c72361f2124badf278",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6e1f7c74ca960d7378bfb60db45226a56125bb06",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "18:20時点｜一部公式記録未確定",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a33b2dc942329d8b05f5/source.html",
+        "role": "固定版の本文根拠",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261220.html",
+        "facts_used": [
+          "見出し：12/20 試合結果・当日のEFF",
+          "試合日：2026.12.20",
+          "各試合の状態：2026-12-20 18:20 JST 時点",
+          "複数試合を掲載。琉球対神戸、奈良対徳島は開始・公式記録未確定。B.PREMIER、B.ONEの当日EFFと最高の手札は確定待ち。"
+        ],
+        "presentation": "複数試合の結果記事のため、特定試合のスコア・勝者名は表示せず、日付と試合結果を大きく表示。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a33b2dc942329d8b05f5/source.txt",
+        "role": "固定版の文章照合",
+        "facts_used": [
+          "本文にライアン・ローガンの名前がある",
+          "単独の主役選手を特定できないため本文記載選手からランダム選択"
+        ]
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ライアン・ローガン",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLのstrong要素から抽出・重複除去した本文記載の12選手からPython random.SystemRandom().choiceで1人を選択。",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46907",
+        "official_photo_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/46907_03.png",
+        "official_photo_viewed": true,
+        "appearance_observed": "濃い茶色の波打つ分け髪、短いサイド、濃い眉、奥まった茶色の目、通った鼻筋、やや縦長の輪郭としっかりした顎、ひげなし、自然な明るい肌色。",
+        "usage": "公式資料は容姿の確認のみ。公式写真の貼り込みなし。ロゴ・スポンサー文字・背番号を省いた白と紺のユニフォームで、想像上のオーバーヘッドパス動作を手描き調で表現。画像に選手名・成績・出場・活躍の記載なし。",
+        "likeness_check": "公式プロフィール写真と生成PNGを実見し、髪・眉・鼻・顔の輪郭・ひげなしの特徴を確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 or higher, opaque PNG. It is for the article \"12/20 試合結果・当日のEFF\". All headline facts below come from the supplied fixed article, which covers multiple games with some official records still pending. This is an original illustrative image, never a recreation of a specific real game.\n\nArt direction: Follow the approved style reference already viewed in this conversation: deep NAVY #12305A background fading into darker navy, LIME #CCF43B and WHITE typography; a few dynamic coarse brush streaks in lime and ORANGE #F08A3C. Full-color expressive hand-drawn ink-and-painted sports illustration. Natural skin and hair colors, orange basketball. Bold Japanese headline, textured brush accents, clean limited elements, premium editorial sports poster. Background must clearly read as navy, never black or white.\n\nPerson: exactly one real basketball player, RYAN LOGAN (ライアン・ローガン). Use the official B.LEAGUE profile photo that has been viewed in this conversation solely as the likeness reference, never paste the photo. Appearance observed from that reference: adult athletic tall white male, light warm skin, thick dark-brown medium-short softly wavy hair with an off-center part and a little volume, short hair at the sides, strong dark eyebrows, brown deep-set eyes, a straight prominent nose, long oval face with a defined broad jaw and rounded chin, clean-shaven cheeks and chin, no beard or moustache. Keep his recognizable facial structure in an illustrated style, not a generic invented athlete. Show a focused expression. He is randomly selected from twelve named players in the fixed article, not singled out for his performance.\n\nComposition: left 52 percent is spacious large typography. Right 48 percent is a dynamic three-quarter view of Logan in a two-handed overhead passing wind-up, torso turning toward the left, one knee driving up. Orange basketball is held in both hands above and slightly to the right of his forehead, without hiding his face. Show the full head, both arms, complete hands, and entire ball, safely inside the image with comfortable outer margins. Lower legs may extend beyond the bottom as an intentional editorial crop. Natural human anatomy, two arms only, plausible five-finger hands wrapping around the ball. Plain WHITE jersey and shorts with navy trim, NO numbers, letters, logos, sponsor marks or emblems. Lime/orange diagonal brush strokes echo the passing motion behind him. No hoop, opponent, audience, scoreboard or photorealistic elements.\n\nTypography must be accurate, sharp Japanese, aligned left with a 5 percent safe margin:\n1. Small category badge at upper left, lime brush rectangle with navy lettering: \"試合結果\".\n2. Huge primary headline line 1, lime: \"12/20\".\n3. Huge primary headline line 2, white: \"試合結果\".\nThese are the ONLY two large headline lines, about equal visual emphasis and legible at small thumbnail size.\n4. Smaller white qualifier below headline: \"18:20時点｜一部公式記録未確定\".\n5. Bottom-left clear white disclosure: \"イラスト（AI生成）｜イメージ\".\nRender exactly these five text elements, with no additional words or numerals. Never include a player name, team name, score, stat, winner, all-games-final claim, or text from the old style sample. Keep qualifier and disclosure unobstructed with generous padding. This illustration depicts an imagined generic playing motion only, not evidence that this move occurred in this game.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "inspection": "生成PNGをview_imageで実見。文字と数字、原稿の留保、本人の容姿、顔・腕・手・ボールの見切れと手の形、紺背景とフルカラー、AI注記を確認。",
+      "qa_evidence": {
+        "text_and_numbers": "表示文字はtext_linesと一致。日付12/20と18:20は固定原稿に存在し、スコア・勝者名・選手名・選手成績の表示なし。",
+        "source_qualifiers": "18:20時点と一部公式記録未確定を明記し、全試合終了やEFF確定を断定していない。",
+        "likeness_or_no_named_person": "実在のライアン・ローガン選手を公式写真で容姿確認したうえで描画。",
+        "layout": "約16:9、1672×941。大見出し2行、左上種類札。顔・両手・ボールは画面内。足は下端で意図的にトリミング。文字や注記への重なりなし。",
+        "ai_label": "イラスト（AI生成）｜イメージの表記を画像左下で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T09:38:25.517372+00:00",
+  "publication_approved": false
+}

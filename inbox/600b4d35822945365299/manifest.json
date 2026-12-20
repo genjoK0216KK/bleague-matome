@@ -1,0 +1,105 @@
+{
+  "id": "600b4d35822945365299",
+  "article_path": "article-games-20261220.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261220.html",
+  "source_commit": "",
+  "source_blob_sha": "1b7d7dd40111bbe6385e43927cdd90a6edceec15",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "518c8fe3756fc806cdb274522d68d3858c38aafc918a76d6863ec31a41613228",
+  "last_observed_blob_sha": "1b7d7dd40111bbe6385e43927cdd90a6edceec15",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/600b4d35822945365299/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/600b4d35822945365299/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-20T09:31:40.535729+00:00",
+  "creation_event_id": "9d890f4591dc3095a53b",
+  "event_blob_sha": "1b7d7dd40111bbe6385e43927cdd90a6edceec15",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/600b4d35822945365299/thumbnail.png",
+  "image_sha256": "ea5ac23f5e86f5cd8c05a88dd183e62c71cf68cf63b279a23938f6fefe776ce9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1b7d7dd40111bbe6385e43927cdd90a6edceec15",
+    "text_lines": [
+      "試合結果",
+      "12/20",
+      "試合結果",
+      "18:20時点・一部の公式記録は未確定",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/600b4d35822945365299/source.html",
+        "role": "固定版本文。試合結果、12/20、18:20時点、複数試合・一部の公式記録未確定の根拠。保存直前に指定blob SHAと一致を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/600b4d35822945365299/source.txt",
+        "role": "固定本文の文章版。本文情報の根拠はこの2ファイルだけ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "目視確認した承認済みスタイル参照。固有の選手・文章・日付は転用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000650",
+        "role": "描く実在選手の公式容姿資料のみ。外部ページの成績・日程は記事内容の根拠に使用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/files/user/roster/2487/2026-27/51000650_03.png",
+        "role": "公式プロフィール写真を取得して実際に目視。写真は完成画像に使用せず、イラストの容姿の参照に限定。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "チャナティップ・ジャクラワン",
+        "romanized_name": "Chanatip Jakrawan",
+        "selection": "ランダム",
+        "selection_method": "本文に主役を1人に絞れる構成がないため、source.htmlの記事本文に掲載された重複を除く12選手からPython secrets.choiceで1人を選択。",
+        "candidates": [
+          "下田平 翔",
+          "板橋 真平",
+          "坂本 亮雅",
+          "田中 翔大",
+          "神田 壮一郎",
+          "石井 智大",
+          "イブラヒム・ディアビ",
+          "ライアン・ローガン",
+          "チャナティップ・ジャクラワン",
+          "ベルナルド・ダ・シルバ",
+          "マイク・エドワーズ",
+          "ハイデン・コヴァル"
+        ],
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000650",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/2487/2026-27/51000650_03.png",
+        "observed_appearance": "短く立ち上がった黒髪、短いサイド、長めの楕円形の顔と顎、目立つ耳、濃い眉、細めの目、まっすぐな鼻、薄い口ひげと顎先のごく薄いひげ。自然な肌色、長身の体格、左腕の黒いスリーブ。",
+        "depiction": "1人で両手でリバウンドをつかむ動きのイラスト。特定の実際の試合の再現ではない。白と紺の無地ユニフォーム、ロゴ・背番号なし。",
+        "text_policy": "ランダム選出のため画像に選手名・チーム名・選手の成績・出場・活躍の説明は載せない。イラスト（AI生成）とイメージを明記。",
+        "visual_check": "生成画像を実際に確認。初回の濃いひげとボールの上端見切れを1回の編集で修正。修正版は公式容姿の特徴、両手、文字・顔・ボールの重なりと見切れ、ロゴ不使用を確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story\nAsset type: バスケまとめの記事一覧用サムネイル、1枚のみ。横長16:9、1536×864以上のPNG。\nPrimary request: 2026年12月20日の複数試合の結果記事。読者が小さな一覧でも「12/20の試合結果」とすぐ分かる、太い日本語の文字と実在選手1人の躍動感あるイラスト。\n\nVisual reference guidance: 直前に表示された承認済みサムネの深い紺色、ライムと白の大きな文字、ライムとオレンジのブラシ、自然なフルカラーの手描きインクの質感を参考にする。ただし参照にあった選手、日付、オールスターの文言や数値は一切持ち込まない。もう1枚の公式プロフィール写真は人物の容姿確認用のみ。写真を画像に貼らず、すべて新しく描く。\n\nSubject: 実在のプロバスケットボール選手、チャナティップ・ジャクラワン（Chanatip Jakrawan）本人の手描きイラスト。公式プロフィールで見た特徴：短く黒い髪、上部が自然に立ち上がり左右は短い、前髪は短く少し分かれる。やや長い楕円形の顔、長めで引き締まった顎、はっきりした大きめの耳、太めで比較的まっすぐな黒い眉、細めのアーモンド形の濃い目、まっすぐな鼻、薄い口ひげと顎先のごく薄いひげ。自然な明るい褐色の肌。長身でたくましい体格。表情は集中したもの。人物はこの1人だけ。架空の人物にしない。\nPose: 右側45%に、大きくジャンプして頭の上から少し右側のオレンジ色のバスケットボールを両手でつかみ、リバウンドを確保する瞬間の一般的なイメージ。胴体は斜めにひねり、片膝を上げた躍動感。顔は見える3/4正面向き。両手とボールと髪の全体をフレーム内に収める。指・関節は自然で両手とも5本、余分な腕や手を作らない。白地に紺の縁の無地ユニフォーム、選手の左上腕から前腕に黒いコンプレッションスリーブ。ユニフォームに名前・背番号・ロゴ・スポンサー・チーム名を一切描かない。\nScene: 特定の実際の試合を再現しない。観客や実在会場やスコアボードは描かない。\nStyle: フルカラーの手描きスポーツエディトリアル、力強いインク線とブラシ、少ない要素、肌と髪の自然な色。写真風、写実写真、切り抜き写真、3Dを避ける。\nColor palette: 背景は深い紺 #12305A、奥に向かってさらに濃い紺。背景を白や黒にはしない。文字はライム #CCF43B と白。選手の背後だけにライムとオレンジ #F08A3C の斜めの筆の線。肌は自然な褐色、髪は黒、ボールはオレンジ、服は白と紺。\nComposition: 左55%は整理された文字領域。右45%は人物。文字と顔・手・ボールを重ねない。大見出しは2行だけで画面の主役になるほど太く大きく。外周に5%の安全余白。画面下の小さな注記も読みやすく、必ず枠内。フチや装飾を増やしすぎない。\n\nText (verbatim; only the following text):\n左上に小さなライムの筆札、紺文字：「試合結果」\n大見出し1行目、ライム、非常に大きい：「12/20」\n大見出し2行目、白、非常に大きい：「試合結果」\n左下に小さめの白い注記：「18:20時点・一部の公式記録は未確定」\nその下に白い注記：「イラスト（AI生成）｜イメージ」\n\nConstraints: 原稿は複数試合を掲載し一部の試合の公式記録が未確定。上の注記を必ず正確に表示。スコア、勝者名、チーム名、選手名、選手の成績・出場・活躍の説明は一切書かない。選手は本文の12名からランダムに選んだ人物であり、実際の活躍場面を主張しない。写真は使用しない。チームロゴ・リーグロゴ・スポンサー文字は絶対に使用しない。「イラスト（AI生成）」「イメージ」は必須。余分な文字・数字・透かしは付けない。\n\nSINGLE CORRECTION PASS\nEdit the first image (the generated Japanese basketball thumbnail). The second image is the official portrait of the SAME real player, Chanatip Jakrawan, and is reference-only for accurate facial likeness. Deliver ONE final 16:9 PNG at the same resolution or higher.\n\nMake these precise corrections only:\n1. Reframe/scale down the entire illustrated player, both arms, both hands, and ball together, slightly lower and toward the center of the right half, so the ENTIRE basketball and all fingertips have a clear navy margin above and to the right, at least 5% of the canvas height. No ball or fingertips may touch or cross the top/right image edge. Keep the same dynamic two-handed rebound pose, knee lift, athletic proportions, anatomy, black sleeve on his left arm, and plain white/navy uniform. No extra limbs or fingers.\n2. Correct the player's facial likeness to the official portrait reference: tall elongated oval face, lean tapered lower face and chin, prominent ears, short upright black hair with closely trimmed sides, dark narrow almond eyes, straight nose. The reference face is nearly clean-shaven: remove the thick moustache and heavy goatee/beard from the illustration. At most a very faint, sparse upper-lip and chin shadow. Do NOT copy the different bearded player from the earlier style reference. Depict the specific real man in the official portrait, not a generic fictional player. Keep a focused athletic expression and a clearly hand-drawn illustrated face.\n3. Preserve the existing typography, EXACT wording, original two-line headline, the navy background, lime/white text and lime/orange brush marks. Preserve the clear separation between the text on the left and player on the right. Do not enlarge the small badge. Maintain readable footnotes and margins.\n\nThe only text remains exactly:\nsmall top-left badge: 「試合結果」\ngiant lime headline line 1: 「12/20」\ngiant white headline line 2: 「試合結果」\nwhite note: 「18:20時点・一部の公式記録は未確定」\nwhite note: 「イラスト（AI生成）｜イメージ」\n\nNo scores, player names, jersey numbers, team names, claims about player performance or participation, team/league/sponsor logos. Never paste the photo; the final is entirely full-color hand-drawn ink/brush illustration with natural skin and hair colors. Generic basketball image only, no claim to reconstruct a specific game. This is the single permitted correction pass.",
+    "generator": {
+      "tool": "image_gen.imagegen (built-in)",
+      "initial_generations": 1,
+      "correction_passes": 1,
+      "final_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/600b4d35822945365299/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "final_generated_source": "/Users/genjo/.codex/generated_images/01a292ca-e8cf-7030-b56f-700969dd1856/exec-c76edc2b-f548-4d85-99af-0d1814653183.png",
+      "local_validation": "PNG signature, chunk CRCs, dimensions, exact copy equality, source blob SHA verified. No ready, API generation, git, publication, or delivery action performed."
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-20T09:35:41.605173+00:00",
+  "publication_approved": false
+}
