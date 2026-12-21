@@ -17,12 +17,12 @@ import sys
 from datetime import datetime, timedelta, timezone
 
 try:
-    from . import site_header, page_assets, browse_ui, schedule_calendar, home_sections, thumb_auto, thumb_requests
+    from . import site_header, page_assets, browse_ui, schedule_calendar, home_sections, thumb_auto, thumb_requests, fixed_pages
 except ImportError:
     import site_header
     import page_assets
     sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    from scripts import browse_ui, schedule_calendar, home_sections, thumb_auto, thumb_requests
+    from scripts import browse_ui, schedule_calendar, home_sections, thumb_auto, thumb_requests, fixed_pages
 try:
     from .club_color import club_attr
 except ImportError:
@@ -545,7 +545,7 @@ def render_standings_card(standings):
         out.append("</div>")
     out.append(
         '<div style="margin-top:10px">'
-        '<a class="more" href="cat-data.html">順位表を全部見る ›</a></div>'
+        '<a class="more" href="standings.html">順位表を全部見る ›</a></div>'
     )
     return "\n".join(out)
 
@@ -802,9 +802,11 @@ def update_category(cat, page, news, articles, standings, updated):
         lead = ''
         if n == 1 and cat == 'kekka':
             # 日付の結果と記事の一覧の間に見出しを置く（選んだ日の結果と最新記事を見分けるため。チャッピー画面検品 12/15）
-            lead = browse_ui.results(ROOT) + '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>'
+            lead = ('<p class="page-lead"><a href="results.html">今日・直近の試合のスコアは「Bリーグ 試合結果 速報」へ ›</a></p>'
+                    + browse_ui.results(ROOT) + '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>')
         if n == 1 and cat == 'data':
-            lead = schedule_calendar.render(ROOT) + render_standings_table(standings)
+            lead = ('<p class="page-lead"><a href="standings.html">東地区・西地区の順位と首位争いの次の試合は「Bリーグ 順位表」へ ›</a></p>'
+                    + schedule_calendar.render(ROOT) + render_standings_table(standings))
         content = LIST_PAGE.format(title=esc(CATEGORY_LABEL[cat]), desc=esc(CATEGORY_LABEL[cat]),
             site=SITE_URL, file=page_file(base,n), ver=CSS_VER, header=HEADER_HTML,
             heading=esc(CATEGORY_LABEL[cat]), note='', feed=lead+render_articles(part),
@@ -1104,6 +1106,9 @@ def main():
     changed |= write_matome_pages(matome, updated)
     changed |= write_article_pages(articles, updated)
     changed |= write_x_page(cfg["x_list_url"], updated)
+
+    # 12/21 固定ページ：Bリーグ 順位表（standings.html）・試合結果 速報（results.html）
+    changed |= fixed_pages.write(ROOT)
 
     changed |= finalize_pages(cfg, pv)
     write_sitemap()
