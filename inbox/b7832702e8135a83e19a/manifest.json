@@ -1,0 +1,86 @@
+{
+  "id": "b7832702e8135a83e19a",
+  "article_path": "article-daily-20260907.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260907.html",
+  "source_commit": "",
+  "source_blob_sha": "446176152eec064fed2ba20416d4d13dcb7f16d5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1a30328327def52030845b3d067d4b7be79531de54727adc824d76a861cb7f6a",
+  "last_observed_blob_sha": "446176152eec064fed2ba20416d4d13dcb7f16d5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7832702e8135a83e19a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7832702e8135a83e19a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T18:50:16.682542+00:00",
+  "creation_event_id": "a41772c522b368e65689",
+  "event_blob_sha": "0cbdcb45da15a016375fed97dded90cd0bd94aec",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b7832702e8135a83e19a/thumbnail.png",
+  "image_sha256": "265c8ab7e68f09d95fefa4a38157ac9e48890d686e7bccb03eb2bf0d4b2d359d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "446176152eec064fed2ba20416d4d13dcb7f16d5",
+    "text_lines": [
+      "試合前予想",
+      "女子日本代表",
+      "日本 vs スペイン",
+      "9月7日 24:50",
+      "日本時間",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7832702e8135a83e19a/source.html"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7832702e8135a83e19a/source.txt"
+      },
+      {
+        "role": "記事識別URL（本文参照は固定ファイルのみ）",
+        "url": "https://basuke-matome.jp/article-daily-20260907.html"
+      },
+      {
+        "role": "スタイル参照（目視確認済み）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "ランダム選出候補の公式代表名簿（記事内容の根拠には使用しない）",
+        "url": "https://www.japanbasketball.jp/japan/89096"
+      },
+      {
+        "role": "公式選手紹介・容姿参照",
+        "url": "https://www.tb-athlete.jp/basket/member/asahina-azusa/"
+      },
+      {
+        "role": "公式プロフィール画像（目視参照のみ、画像への貼付なし）",
+        "url": "https://www.tb-athlete.jp/basket/wp/wp-content/uploads/2026/01/14-detail-1.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "朝比奈あずさ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文に登場する女子日本代表の公式大会メンバー12名を候補にrandom.choiceで1名抽選。",
+        "roster_source": "https://www.japanbasketball.jp/japan/89096",
+        "reference_source": "https://www.tb-athlete.jp/basket/member/asahina-azusa/",
+        "reference_image": "https://www.tb-athlete.jp/basket/wp/wp-content/uploads/2026/01/14-detail-1.png",
+        "appearance_observed": "公式写真をview_imageで確認。肩までの暗褐色の直毛、薄い前髪、丸みのある卵形の輪郭、頬と顎、目鼻・口元、長身でしっかりした体格を参照。",
+        "depiction": "両手でボールを保持して身体をひねるプレーのイメージ。特定試合の再現ではない。画像に選手名・背番号・個人成績・出場断定は記載しない。",
+        "official_photo_reused": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished PNG thumbnail for a Japanese basketball article, landscape approximately 16:9, 1536x864 or larger. It must be a hand-drawn ink-and-brush illustration with crisp, very bold Japanese typography, not photorealistic.\n\nThe two previously viewed images are references only: the approved navy/lime full-color thumbnail determines style, and the official Toyota Boshoku profile of Azusa Asahina determines only the woman's identity and face. Do not copy either image, reference text, statistics, logos, jersey lettering, or photos into the result.\n\nDesign: deep navy #12305A, darker in the distance; lime #CCF43B and white lettering; a few energetic lime and orange #F08A3C brush strokes. Natural skin and hair colors, orange basketball, unbranded white uniform with navy edging. Spacious readable layout with safe margins at least 5%. Text in left 59%, a single large player on right 41%; her action may reach toward the center but must never cover lettering.\n\nPlayer: real Japanese women's basketball player 朝比奈あずさ (Azusa Asahina), selected randomly from Japan's official roster, NOT an invented player. Resemble the inspected official profile: tall strong athletic female build; youthful oval slightly rounded face with full cheeks, soft rounded jaw and chin; straight dark brown shoulder-length hair, wispy center-parted fringe across the forehead, dark almond-shaped eyes, subtly arched natural eyebrows, small straight nose, wide mouth. Keep recognizable natural facial proportions, no beard. Illustrate her in a dynamic three-quarter basketball pivot, knees flexed and torso turning, holding one orange basketball in both hands around waist/chest height as if preparing a pass; head angled toward the left, eyes following play. Hair moves naturally. Both hands anatomically clear, five fingers each where visible. No additional players. No recreation of a particular real match or asserted play. Do not print her name, jersey number, statistics, or participation claim. No logos, sponsor words, national emblems, flags, or league marks.\n\nJapanese text EXACTLY, with no additions:\nSmall lime tag at upper left: 「試合前予想」\nSmall white context line beneath tag: 「女子日本代表」\nMain line 1, huge bold white with a lime accent: 「日本 vs スペイン」\nMain line 2, huge bold lime: 「9月7日 24:50」\nSmall white line directly beneath date: 「日本時間」\nBottom-left legible white footer, entirely inside safe margin: 「イラスト（AI生成）｜イメージ」\nOnly TWO large text lines. The match card and date/time must dominate and remain legible as a small article-list thumbnail. Preserve the date convention 9月7日24:50 exactly as the supplied article; do not convert date or time. No score, no winner, no standings, no qualification claim, no other numbers.\nUse confident editorial brushwork and expressive full-color painted shading; avoid cartoon mascot proportions, CGI, photographic effects and excessive decorative elements. Finish as a single clean professional thumbnail.",
+    "generator": "内蔵 image_gen.imagegen / 生成1回・修正0回 / 1672x941 PNG",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T19:00:55.842293+00:00",
+  "publication_approved": false
+}

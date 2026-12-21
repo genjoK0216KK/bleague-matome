@@ -1,0 +1,90 @@
+{
+  "id": "893f1d48de306f3e5bf0",
+  "article_path": "article-daily-20260906.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260906.html",
+  "source_commit": "",
+  "source_blob_sha": "61d6774f9a5273c86aad3333324cfc9b24f1530a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9909e4a414a243927c78c18ae67c55100436232e2f39469979b28027d817cb7b",
+  "last_observed_blob_sha": "61d6774f9a5273c86aad3333324cfc9b24f1530a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/893f1d48de306f3e5bf0/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/893f1d48de306f3e5bf0/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T18:50:15.730213+00:00",
+  "creation_event_id": "520043a7b0c3915fe83c",
+  "event_blob_sha": "3f1f2db7c2e732259022f19365428e3ab2fbaa2f",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/893f1d48de306f3e5bf0/thumbnail.png",
+  "image_sha256": "0137429a2018b8e788f9c066602dd51baebb5f800c5c9338405a3726c30cf84d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "61d6774f9a5273c86aad3333324cfc9b24f1530a",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.06",
+      "女子日本代表",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/893f1d48de306f3e5bf0/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260906.html"
+      },
+      {
+        "role": "本文の唯一の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/893f1d48de306f3e5bf0/source.txt",
+        "usage": "記事区分・記事日付2026.09.06・女子日本代表・人物候補の姓を確認。ドイツ戦とマリ戦の複数の結果を掲載しているためスコアと勝者名は不掲載。速報段階の個人成績や予定・順位を画像で断定していない。"
+      },
+      {
+        "role": "制作・検品ルール",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt"
+      },
+      {
+        "role": "承認済みスタイルのみを参照",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "人物の同定と容姿参照のみ。記事の内容・試合結果の根拠には未使用",
+        "url": "https://www.hd.eneos.co.jp/news/release_information/year/2026/20260903_01_01_mr06/",
+        "image_url": "https://www.hd.eneos.co.jp/news/release_information/upload/09012.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "今野紀花",
+        "selection": "ランダム",
+        "selection_method": "チームを主題とする記事のため、本文に出てくる姓の候補［田中、髙田、今野、山本］からPython secrets.choiceで1人選択。結果は今野。公式資料で今野紀花と同定。",
+        "reference_source": "ENEOSホールディングス公式・今野紀花プロフィール写真",
+        "reference_url": "https://www.hd.eneos.co.jp/news/release_information/year/2026/20260903_01_01_mr06/",
+        "reference_image_url": "https://www.hd.eneos.co.jp/news/release_information/upload/09012.png",
+        "reference_viewed": true,
+        "appearance": "黒いボブ、短く薄い前髪、やや丸みのある頬と卵形の輪郭、黒い目、細めの眉、小さな鼻を公式写真と完成画像で照合。",
+        "depiction": "白と紺の無地ウェアでジャンプシュートに入る1人の手描きイラスト。実際の試合場面の再現ではない。名前・個人成績・背番号を記載せず、公式写真・チームロゴ・リーグロゴ・スポンサー文字は使用していない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1600 x 900 pixels (minimum width 1000), opaque PNG.\n\nContent: a game-results roundup for the women's Japan national basketball team. Article publication date 2026.09.06. The article includes multiple game results; therefore show NO scores and NO winning team. Do not add any individual performance claims. This is an illustrative scene, not a reconstruction of a real game.\n\nVisual style: match the approved navy/full-color ink-and-brush reference already viewed in this conversation. Deep navy #12305A background shading into darker navy, bold Japanese display typography in lime #CCF43B and white, energetic sparse brush strokes ONLY lime and orange #F08A3C. Natural skin and hair colors, orange basketball, white jersey with navy trim. Clearly hand-drawn colored illustration with visible ink outlines, brush shading and paper-like stroke edges, not a photograph and not photorealistic. Few strong elements, very readable at thumbnail size.\n\nPerson: depict ONE real athlete, Norika Konno (今野紀花), selected randomly from the players mentioned in the source article. Preserve her distinctive likeness as observed in the official ENEOS portrait shown in this conversation: Japanese adult woman, oval face with gently full cheeks and a rounded narrow chin, dark almond-shaped eyes, gently arched dark eyebrows, small straight nose, black straight short bob reaching just beyond the jaw toward the neck with softly flicked ends, short thin straight bangs across the forehead. Lean athletic basketball build. Do not replace her with a generic athlete. Her name must NOT be printed on the image. Official portrait is for likeness reference only: draw everything afresh and never paste any official photo.\n\nComposition: left 56 percent contains bold editorial type; right 44 percent contains Konno dynamically rising into a jump shot, torso rotated slightly toward the viewer so her face is recognizable. Both arms reach upward to hold the orange basketball just above and to the right of her head, realistic supporting hand and shooting hand, anatomically correct fingers. Frame from upper thighs upward with an intentional thigh crop, keeping entire head, both hands and the whole ball comfortably inside the canvas. Focused expression looking toward an implied basket off canvas; no actual hoop is necessary. White/navy plain sleeveless basketball jersey and shorts, NO logos, team marks, sponsor lettering, flags, names or jersey numbers. Sparse diagonal lime and orange brush strokes behind the athlete create motion without crossing the text.\n\nExact visible text ONLY, with correct Japanese and punctuation:\n1) Small lime category badge at upper left: 「試合結果」\n2) Main heading, large white, one line: 「試合結果」\n3) Main heading, equally dominant large lime, one line: 「2026.09.06」\n4) Below the large heading, modest white supporting text: 「女子日本代表」\n5) Bottom left, clearly legible white disclosure: 「イラスト（AI生成）｜イメージ」\n\nThe main headline is exactly two large lines. No quotation marks around printed text. Respect generous safe margins: all text at least 5 percent from edges, no cropped characters, no overlaps between type and player. The AI disclosure must be complete and legible. Make the small badge visibly subordinate to the two headline lines. Use the date as an editorial date, not as a fabricated score. Do not copy any dates, names, numbers or words from the style reference. No other text, no watermark, no trophy or celebration, no fictional extra people.\n\nONE PERMITTED REVISION\nEdit this existing thumbnail once. One localized correction only: the basketball is clipped by the upper canvas edge. Reduce the entire athlete-and-basketball group uniformly by about 10 percent, anchoring it near the bottom right, so that the entire basketball and all fingers have at least 45 pixels of clear navy space above them and stay clear of the right edge. Preserve the athlete's recognizable Norika Konno likeness, hairstyle, hand anatomy, jump-shot pose and full-color hand-painted ink style. The upper thighs may still be intentionally cropped at the bottom. Do not shrink or move any text. Preserve the original 16:9 aspect ratio and pixel dimensions. Preserve the navy background, lime/orange brushwork, all exact Japanese text and all numbers unchanged: small badge 試合結果; large heading 試合結果; date 2026.09.06; supporting text 女子日本代表; disclosure イラスト（AI生成）｜イメージ. Preserve the logo-free plain white/navy uniform without numbers. No new text, objects or people. Return exactly one corrected PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "inspection": "完成PNGをview_imageで目視。文字と日付、速報・予定の留保に反する記載がないこと、公式写真に照らした人物の特徴、手の形、顔・両手・ボールの見切れ解消、紺とライム・オレンジの配色、AI生成・イメージ注記を確認。原稿のblob SHAと保存PNGのバイト一致も確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T18:58:26.058275+00:00",
+  "publication_approved": false
+}

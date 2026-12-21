@@ -1,0 +1,221 @@
+{
+  "id": "5361bbc29e52a5344516",
+  "article_path": "article-games-20261222.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261222.html",
+  "source_commit": "",
+  "source_blob_sha": "95fa103c368746968221df75163b573cc81bfe3e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4d81b14bcc2703fcaccae653b733815078c87520708a51b292084b41fb6df6da",
+  "last_observed_blob_sha": "95fa103c368746968221df75163b573cc81bfe3e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5361bbc29e52a5344516/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5361bbc29e52a5344516/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T18:50:14.073730+00:00",
+  "creation_event_id": "aa7617f88efe1d25a56e",
+  "event_blob_sha": "95fa103c368746968221df75163b573cc81bfe3e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5361bbc29e52a5344516/thumbnail.png",
+  "image_sha256": "02f7992d5af60b204713ead0259255ae3af88f92f8f191ee648c3394508b049f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "95fa103c368746968221df75163b573cc81bfe3e",
+    "text_lines": [
+      "試合結果",
+      "12/22",
+      "試合結果",
+      "公式記録確定待ち",
+      "2026/12/22 03:49 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5361bbc29e52a5344516/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261222.html",
+        "used_for": "本文根拠。試合日2026.12.22、結果欄は全試合の公式記録確定待ち。最終スコアと勝者は未確定。表題に今季平均EFFベスト5とあるが、本文に選手名や確定成績はないため掲載しない。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5361bbc29e52a5344516/source.txt",
+        "used_for": "本文と留保の照合。記事本文の根拠は指定の固定HTML/TXTのみ。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "used_for": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "view_imageで確認。紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。参照の名前・日付・数字は流用しない。"
+      },
+      {
+        "type": "official_roster_selection_only",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=748",
+        "used_for": "本文に出る品川の現役選手候補を確認。外部の試合成績は本文根拠に使わない。"
+      },
+      {
+        "type": "official_roster_selection_only",
+        "url": "https://veertien-basketball.jp/team/players/",
+        "used_for": "本文に出る三重の現役選手候補を確認。"
+      },
+      {
+        "type": "official_profile_likeness_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "used_for": "選ばれた実在選手のプロフィールと公式写真を確認。数値・成績は画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "サム・ティミンズ",
+        "english_name": "Sam Timmins",
+        "team": "しながわシティバスケットボールクラブ",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく、本文登場チームである品川・三重の公式現役ロスター計27人から無作為に1人抽選。",
+        "random_draw": {
+          "method": "Math.floor(Math.random() * 27), 0-based index",
+          "index": 5,
+          "pool": [
+            [
+              "しながわシティ",
+              "東野 恒紀"
+            ],
+            [
+              "しながわシティ",
+              "ケーレン ジョエル・アレン"
+            ],
+            [
+              "しながわシティ",
+              "ジョーダン・ジャイルズ"
+            ],
+            [
+              "しながわシティ",
+              "山根 響"
+            ],
+            [
+              "しながわシティ",
+              "景井 武蔵"
+            ],
+            [
+              "しながわシティ",
+              "サム・ティミンズ"
+            ],
+            [
+              "しながわシティ",
+              "高橋 龍生"
+            ],
+            [
+              "しながわシティ",
+              "原田 大和"
+            ],
+            [
+              "しながわシティ",
+              "関野 日久"
+            ],
+            [
+              "しながわシティ",
+              "野原 暉央"
+            ],
+            [
+              "しながわシティ",
+              "アディリ クエルバン"
+            ],
+            [
+              "しながわシティ",
+              "落合 知也"
+            ],
+            [
+              "しながわシティ",
+              "下地 秀一郎"
+            ],
+            [
+              "ヴィアティン三重",
+              "佐藤 凰臥"
+            ],
+            [
+              "ヴィアティン三重",
+              "宮﨑 恭行"
+            ],
+            [
+              "ヴィアティン三重",
+              "新本 風河"
+            ],
+            [
+              "ヴィアティン三重",
+              "中嶋 正尭"
+            ],
+            [
+              "ヴィアティン三重",
+              "佐脇 考哉"
+            ],
+            [
+              "ヴィアティン三重",
+              "中村 瀬那"
+            ],
+            [
+              "ヴィアティン三重",
+              "高松 勇介"
+            ],
+            [
+              "ヴィアティン三重",
+              "大西 一輝"
+            ],
+            [
+              "ヴィアティン三重",
+              "ジェヴォニー・スコット"
+            ],
+            [
+              "ヴィアティン三重",
+              "阿部 友和"
+            ],
+            [
+              "ヴィアティン三重",
+              "ジャマル・ポップラー"
+            ],
+            [
+              "ヴィアティン三重",
+              "ジェイコブ・コナー"
+            ],
+            [
+              "ヴィアティン三重",
+              "河井 竜"
+            ],
+            [
+              "ヴィアティン三重",
+              "吉本 大心"
+            ]
+          ],
+          "selected": [
+            "しながわシティ",
+            "サム・ティミンズ"
+          ]
+        },
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "official_photo_url": "https://www.bleague.jp/files/user/roster/748/2026-27/46904_03.png",
+        "reference_viewed": true,
+        "observed_features": "短い濃茶色の巻き髪、短い側頭部、太い眉、明るい目、長めで角のある輪郭、口ひげと顎の短いひげ、自然な明るい肌、幅広い肩。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持ち、身体をひねるプレー姿の手描きイラスト。実際の試合場面の再現ではない。名前・背番号・成績・出場・活躍の記述なし。公式写真やロゴの貼り付けなし。",
+        "visual_review": "公式写真と生成画像を目視で比較し、髪型・輪郭・ひげ・目鼻の特徴を確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, PNG. Built-in image generation only.\nReference roles: the navy/lime approved thumbnail previously viewed is STYLE REFERENCE ONLY (do not reuse its player, dates, names or copy). The official Sam Timmins portrait previously viewed is LIKENESS REFERENCE ONLY; redraw the real person as an original hand-painted illustration, never paste the photograph or use its jersey graphics.\nComposition: left 53% reserved for powerful typography; right 47% features ONE real basketball player, Sam Timmins, in a dynamic three-quarter pivot with a basketball raised in both hands beside and just above his right shoulder. Torso twists as he looks left toward a possible pass. Show head, both arms and hands, ball and body through upper thighs. Keep entire head, both hands and the orange ball inside frame with safe margins. This is a generic imagined basketball movement, NOT a recreation of any actual game or decisive play.\nLikeness: tall broad-shouldered muscular man, natural fair skin, short dark-brown curly hair on top with short sides, broad elongated angular face and defined jaw, thick brown moustache, short brown beard/stubble along chin and jaw, thick eyebrows, light blue-gray eyes, prominent straight nose. Match the inspected official Sam Timmins portrait; do not depict the man from the style reference. Serious focused playing expression. Plain white basketball jersey and shorts with navy trim, NO letters, NO jersey numbers, NO logos, NO sponsorship, no visible symbols.\nStyle: full-color hand-painted sports editorial illustration, bold ink contours and textured brush shading, natural skin and hair colors, richly orange ball. Clearly drawn, absolutely not photorealistic. Deep navy #12305A backdrop darkening into distance, only a few energetic lime #CCF43B and orange #F08A3C brush strokes behind the figure; bold readable white/lime Japanese type. Match the approved reference's strong contrast and ink/brush energy. No black or white background.\nText verbatim, no extra text:\n- small lime category tab at upper-left: 「試合結果」\n- MAIN headline line 1, enormous lime: 「12/22」\n- MAIN headline line 2, enormous white: 「試合結果」\n- secondary status line under the headline, clear medium white text: 「公式記録確定待ち」\n- small source-time note below: 「2026/12/22 03:49 JST時点」\n- bottom-left clear readable white label: 「イラスト（AI生成）｜イメージ」\nThe main headline consists of only TWO lines. Use the exact Japanese characters and numerals above, no quotation marks in output. All text remains in the left area, with at least 48px exterior safe margins. Status and AI label must be legible and unoccluded. The category tab is small; date and headline dominate.\nContent constraints: fixed article contains pending official results, with no final score or winner confirmed. DO NOT show a score, winner, team name, player name, player statistics, EFF values, medals or claims of performance/appearance. Do not invent ranking or claim games are absent. No team or league logo, no official photo, no sponsor, no watermark. Keep the image clean with few elements. Anatomically plausible hands gripping a single ball, five fingers per hand, two arms.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "output_format": "PNG",
+      "original_output": "/Users/genjo/.codex/generated_images/01a299f0-b3bb-7bc0-a123-bcc0fd73e5b0/exec-42a328ab-4ec3-4da6-ba22-e7aa57f1d0fc.png",
+      "qa_method": "生成結果を表示後、元PNGをview_imageで再表示して5項目を目視検品。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T18:52:38.516544+00:00",
+  "publication_approved": false
+}

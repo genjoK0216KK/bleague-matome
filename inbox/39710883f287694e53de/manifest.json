@@ -1,0 +1,87 @@
+{
+  "id": "39710883f287694e53de",
+  "article_path": "article-daily-20260908.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260908.html",
+  "source_commit": "",
+  "source_blob_sha": "6c24f476f07c8c7ef4850e3bb7c9378f40ab52f2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "dca7253874759d228a321fbcb5b558a5c9786b4f96bc222e92787ed37139cd3a",
+  "last_observed_blob_sha": "6c24f476f07c8c7ef4850e3bb7c9378f40ab52f2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/39710883f287694e53de/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/39710883f287694e53de/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T18:50:17.480032+00:00",
+  "creation_event_id": "6bdd544ef86ae08d2ef0",
+  "event_blob_sha": "5803779acbcb6f1395886a179519208bd7ee8415",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/39710883f287694e53de/thumbnail.png",
+  "image_sha256": "33f1c4bb30ad441c6f37dc3e22e77e8c15329fbd9e1a01899720a5eedf1be5c5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6c24f476f07c8c7ef4850e3bb7c9378f40ab52f2",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.09.08",
+      "女子日本代表",
+      "速報段階の報道に基づく",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/39710883f287694e53de/source.html",
+        "role": "本文の根拠（固定版HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20260908.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/39710883f287694e53de/source.txt",
+        "role": "本文の根拠（固定版文章）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "今野紀花",
+        "article_name": "今野",
+        "selection": "ランダム",
+        "selection_method": "チームが主役の記事のため、本文に登場する田中・今野・宮澤夕貴を候補としてPython random.SystemRandom().choiceで1名抽選し、今野を選出。",
+        "official_source": "https://www.eneos.co.jp/information/20260604_01_01_mr06.html",
+        "official_image": "https://www.eneos.co.jp/information/Konno.png",
+        "reference_checked": "公式プロフィール写真をダウンロードし、view_imageで実見。茶色い髪、後ろで結った髪と薄い前髪、頬と顎の輪郭、目・眉・鼻の特徴を参照。",
+        "usage": "容姿参照のみ。写真やロゴは成果物に使わず、白と紺の無地ユニフォームのプレー姿を新規に描画。実試合の場面の再現ではない。画像に選手名・成績・出場・活躍の記述は入れない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn sports editorial thumbnail.\nProduce exactly ONE finished Japanese basketball article thumbnail, wide 16:9, 1600x900 or 1536x864 or larger. Use the supplied approved thumbnail as the STYLE TEMPLATE, completely replace its text and its male player with the text and female player described below. The second supplied image is an official appearance reference ONLY. Do not paste any photo into the result.\n\nVisual style: deep navy #12305A background darkening into depth, bold Japanese editorial type in lime #CCF43B and white, rough hand-drawn ink contours, expressive brush marks in lime and orange #F08A3C. Full-color painted athletic figure with natural skin and chestnut-brown hair, orange basketball, plain white-and-navy basketball uniform. Painterly print illustration, definitely not photographic, no black or white background. Strong legibility at thumbnail size, few elements.\n\nLayout: LEFT 56 percent typography, RIGHT 44 percent a dynamic large illustration of the real female basketball player Norika Konno (今野紀花), who is selected randomly from players mentioned in the supplied article. Follow the second image for her identity: Japanese woman, warm natural skin, light chestnut-brown hair tied behind her head, wispy parted forehead bangs, softly oval face with fuller cheekbones, almond dark eyes, gently arched brows, modest straight nose, soft tapering chin, no facial hair. Preserve a recognizable facial structure and hairstyle; render with serious focused playing expression. Show an imagined poised jump-shot preparation, 3/4 view, face clearly visible, both hands naturally holding the orange basketball above and slightly in front of the forehead, bent elbows and athletic torso, knees partly visible at bottom. Keep both hands, ball and head comfortably inside frame. Anatomically coherent hands, five digits where visible. No other players. This is only an illustrative imagined pose, NOT a reconstruction of any actual game or a specific scoring play. Plain uniform with NO logos, NO sponsor marks, NO national flags, NO letters and NO jersey number.\n\nExact typography, add no other text:\n- Top left SMALL lime rectangular brush label with navy text: 「試合結果」\n- Left main heading, very large lime, one line: 「試合結果」\n- Left main date, very large white, one line: 「2026.09.08」\nThese are the ONLY two large headline lines, with the date as prominent as the heading.\n- Below the large heading in noticeably smaller white type: 「女子日本代表」\n- Near lower left, small but clearly legible white qualifier: 「速報段階の報道に基づく」\n- Bottom left, fully legible white disclosure: 「イラスト（AI生成）｜イメージ」\nDo not print the Japanese quotation brackets around text. Safe margins at least 5 percent. Brush accents behind the player never cross text or face.\n\nContent constraints: Article is a results report containing multiple games and a provisional-statistics qualification. Therefore print NO score, NO winning team, NO player name, NO player statistics, NO playing-time or performance claims, NO tournament advancement claim, NO additional numbers other than the exact article date. Do not carry over any dates, words, player likeness or stats from the style template. Reference photographs are only for visual observation of facial likeness and may not appear in final artwork.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "output_format": "PNG",
+      "output_dimensions": [
+        1672,
+        941
+      ],
+      "article_type": "試合結果",
+      "editorial_decision": "複数試合を掲載し、数値は速報段階という留保があるため、スコアと勝利チーム名を表示せず「試合結果」と原稿の日付を大見出しにした。原稿の予告や大会規定にある未確定・不整合な細部は画像に載せない。",
+      "visual_review": "生成画像を実見。全テキストと日付が正しく、速報段階の注記を保持。公式写真と比べ髪型・顔立ちが対応する手描き表現であること、自然な手と腕、顔・ボール・両手・文字の見切れがないこと、ロゴがないこと、AI生成とイメージの表示を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T19:03:01.023844+00:00",
+  "publication_approved": false
+}
