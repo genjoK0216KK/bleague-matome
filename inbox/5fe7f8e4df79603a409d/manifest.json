@@ -1,0 +1,84 @@
+{
+  "id": "5fe7f8e4df79603a409d",
+  "article_path": "article-analysis-kobe-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-kobe-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "6376bc29ba67c9cd4cabcfb5cbea2792a0def52a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "83e8595351cdeb736511b55aba4403a109fd25893ac228b43285fc4479d12ace",
+  "last_observed_blob_sha": "6376bc29ba67c9cd4cabcfb5cbea2792a0def52a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fe7f8e4df79603a409d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fe7f8e4df79603a409d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T03:17:49.925417+00:00",
+  "creation_event_id": "ee138a09d8bfab50e6cb",
+  "event_blob_sha": "6376bc29ba67c9cd4cabcfb5cbea2792a0def52a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5fe7f8e4df79603a409d/thumbnail.png",
+  "image_sha256": "eefb6ed198ff7ac6736ff2f7d9b758dd830f57306b42fe43ca9aee8140b7e3d5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6376bc29ba67c9cd4cabcfb5cbea2792a0def52a",
+    "text_lines": [
+      "神戸ストークス",
+      "直近5試合",
+      "2Pと攻撃の課題",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fe7f8e4df79603a409d/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-kobe-20261221.html",
+        "use": "本文の根拠。チーム分析。直近5試合、2Pと攻撃の課題を確認。サイトの試合結果タグではなく本文の主題に合わせ、種類の札なし。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fe7f8e4df79603a409d/source.txt",
+        "use": "本文の根拠。見出しの数字5と2P、およびチーム名を照合。単一試合のスコア、順位、個人成績、勝者の表示なし。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。深い紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.storks.jp/team/players/detail/id=22249",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122112/files/user/roster/718/2026-27/51000726_01.jpg",
+        "use": "神戸ストークス公式プロフィール写真をダウンロードしview_imageで実見。容姿だけ参照。記事の数値の根拠には不使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.storks.jp/news/detail/id=22230",
+        "image_url": "https://storks.bl.kuroco-img.app/v=1796287541/files/user/signed_caseyprather.png",
+        "use": "クラブ公式契約発表の写真をダウンロードしview_imageで実見。顔・髪・ひげ・腕を確認。写真自体やロゴは完成画像に貼付していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケーシー・プレイサー",
+        "selection": "ランダム",
+        "selection_pool": "本文に名前がある5人：ヨーリ・チャイルズ、ケーシー・プレイサー、ファーダウス・アイマク、寺園 脩斗、ジェイレン・マクダニエルズ",
+        "selection_method": "Python random.choiceで1人抽選。原稿はチーム全体の分析のため、特定選手を本文の主役として扱わない。",
+        "official_sources": [
+          "https://www.storks.jp/team/players/detail/id=22249",
+          "https://www.storks.jp/news/detail/id=22230"
+        ],
+        "visually_checked_features": "肩までの黒いロックス、中央の分け目、頬骨と輪郭、目鼻、薄い口ひげと短い顎ひげ、自然な褐色の肌、右肩から腕のタトゥー。",
+        "depiction": "無地の白と紺のユニフォームでシュート動作を行う手描きイメージ。特定の実際の試合場面の再現ではない。選手名・背番号・個人成績・出場や活躍の文言なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, ideally 1536x864 or 1920x1080, width above 1000 px.\nArticle subject is TEAM ANALYSIS of Kobe Storks, not an individual player analysis, not a single game result. No category badge.\nExact large Japanese text in three lines in the right 57% of the composition:\n「神戸ストークス」\n「直近5試合」\n「2Pと攻撃の課題」\nThe first and third lines are strongest; all three must be extremely bold, compact and easy to read at thumbnail size, using thick Japanese brush-influenced sans typography. Use white for first line and lime #CCF43B for the central and final lines. No extra headline, no score, no ranking, no percentages.\nSmall but clearly legible bottom-right footer, exact wording:\n「イラスト（AI生成）｜イメージ」\nKeep headline and footer comfortably inside safe margins. Use only this exact text. No player name or individual statistics anywhere.\nVisual subject on the LEFT: ONE recognizable full-color hand-painted illustration of the real basketball player Casey Prather. His official Kobe Storks profile was visually checked: dark brown skin, narrow oval face with high cheekbones and defined jaw, shoulder-length black rope twists/locs with a central part, dark eyes, broad nose, full lips, faint mustache and short pointed chin goatee, muscular shoulders and long arms, black/gray tattoos particularly across his right shoulder and arm. Preserve these distinctive appearance features, not a generic fictional athlete. Natural skin and hair colors.\nAction pose: dynamic rising two-handed jump-shot preparation, ball held just above and forward of his forehead, elbows naturally bent, face visible in three-quarter view, torso slightly twisting, strong upward motion and locs moving. Frame head, ball, both hands, torso and upper thighs; no cut-off fingers or ball. Plausible anatomy, five digits per hand, well-separated arms. No opponent or crowd. A generic conceptual basketball action, not the depiction of an actual game, scoring outcome or famous shot.\nUniform: plain white with navy edging, no letters, no numerals, no team/league/sponsor logos. Orange basketball without logo. Do not paste photographs.\nStyle: match the approved navy/full-color hand-painted sports thumbnail reference previously viewed: confident black ink contour, tactile brush shading, bold silhouette, expressive hand-drawn brush streaks, high graphic impact. Definitely illustration, not photorealistic. Deep navy #12305A background darkening into depth, never black or white overall. Lime #CCF43B and orange #F08A3C brush strokes framing the athlete, not crossing text or face. Very few elements. Generous clean navy text zone. All elements rendered as one polished cohesive composition.\nReference images already reviewed: approved C-navy-fullcolor-20261218.png is style only (do NOT carry over its dates, words, athlete or pose); official Casey Prather profile and signing photo are appearance-only references (do NOT use their photography, logo, names or lettering in the output).\nFactual content must be limited to the exact headline above, drawn from the fixed article. Do not infer this player's performance from the team's analysis. No other captions, no watermark beyond the required AI disclosure.\n\nONE ALLOWED CORRECTION:\nEdit this thumbnail with ONE focused layout correction. The top of the basketball is cut off and the headline's right margin is too tight. Reframe/zoom out the entire composition slightly, approximately 8-10%, and complete the missing top arc of the ball so the entire basketball and both hands are visible with a clear navy margin of at least 4% above. Keep at least 4% padding at the right edge of all text and at the bottom of the AI caption. Extend the same textured deep navy background naturally.\nPreserve everything else: same recognizable illustrated real player Casey Prather, shoulder-length black locs, face, goatee, dark brown skin, arm tattoos, dynamic two-handed shot preparation pose, white/navy unbranded uniform, orange basketball, lime/orange brush marks, hand-painted nonphotographic style, landscape 16:9 and width over 1000px. Keep exactly these three headline lines with no change in spelling: 「神戸ストークス」「直近5試合」「2Pと攻撃の課題」. Keep the exact small footer 「イラスト（AI生成）｜イメージ」. Preserve three headline lines and their readability. No category badge, no extra text, no player name, no scores, no individual statistics, no logos. Do not crop the ball or hands. This is a conceptual illustration, not an actual game scene.",
+    "generator": "OpenAI built-in image_gen; 1 initial generation and 1 layout correction; no API or CLI image generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T03:21:02.177136+00:00",
+  "publication_approved": false
+}
