@@ -1,0 +1,104 @@
+{
+  "id": "176180ae3916a8befe4a",
+  "article_path": "article-games-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "0fbad88d06ed9f357a96b1d1fbf1c34abef2995e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7e187dfc425e7f2ec98b594c4502e5db78394a50392c5d9c1141c81c9883f5aa",
+  "last_observed_blob_sha": "0fbad88d06ed9f357a96b1d1fbf1c34abef2995e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/176180ae3916a8befe4a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/176180ae3916a8befe4a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T10:40:26.302721+00:00",
+  "creation_event_id": "9527d39e3c8e7e0b958f",
+  "event_blob_sha": "0fbad88d06ed9f357a96b1d1fbf1c34abef2995e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/176180ae3916a8befe4a/thumbnail.png",
+  "image_sha256": "0dd079ab9eacb460f40c2cc759a1e48e28480c35c81b5825737015459ef00114",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0fbad88d06ed9f357a96b1d1fbf1c34abef2995e",
+    "text_lines": [
+      "試合結果",
+      "12/21",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/176180ae3916a8befe4a/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261221.html",
+        "use": "本文・日付・記事分類の根拠。原稿の19:31 JST時点で公式記録未確定。スコアと勝者は表示しない。blob SHA一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/176180ae3916a8befe4a/source.txt",
+        "use": "本文の照合。登場する8選手から無作為に1人を選出。今季平均EFFを当日の成績として扱わない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの人物表現のみを参照。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60009?PlayerID=50011",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122102/files/user/roster/2726/2026-27/50011_01.jpg",
+        "use": "公式プロフィール写真をダウンロードしview_imageで目視。容姿のみの根拠。記事内容の根拠や写真素材には使用しない。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://www.bleague.jp/valentine/2026/player/vm/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=1769029569/files/user/_/valentines/2026/img/player/51_vm_01.jpg",
+        "use": "B.LEAGUE公式掲載画像をview_imageで目視し、顔と動いた際の髪の特徴を補助確認。写真素材には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "新本 風河",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する8選手を候補にPython random.SystemRandom().choiceで1回抽選。",
+        "candidate_pool": [
+          "山根 響",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "サム・ティミンズ",
+          "新本 風河",
+          "佐脇 考哉",
+          "落合 知也",
+          "ジャマル・ポップラー"
+        ],
+        "reference_source": "ヴィアティン三重公式プロフィール／B.LEAGUE公式特設ページ",
+        "profile_url": "https://veertien-basketball.jp/team/players/detail/id=60009?PlayerID=50011",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026122102/files/user/roster/2726/2026-27/50011_01.jpg",
+        "appearance_observed": "中央付近で分かれた黒髪、若い顔立ち、ややふっくらした頬から丸みのある顎、細めの目、自然な眉と唇、ひげなし。生成画像でもこれらの特徴を目視で照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持ちパスを準備するイメージ。本人の当日の出場や実際の試合場面を示さない。氏名・背番号・成績・チーム名は画像に表示しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536×864 or larger. Render the entire thumbnail including exact Japanese typography with the built-in image generator.\nArticle basis: the provided fixed article is titled \"12/21 試合結果（公式記録の確定待ち）\". Final official results are still pending. No winner or score is established. Text below is the COMPLETE allowed display text.\n\nStyle reference: the previously viewed approved C-navy-fullcolor-20261218.png thumbnail. Match its deep navy background (#12305A darkening into the distance), lime #CCF43B and white bold Japanese text, tactile ink illustration, energetic lime and orange #F08A3C brush streaks. Use a fresh composition. Full-color hand-drawn athlete with natural skin and hair color, orange basketball, white and navy clothing. Clearly illustrated, never photographic. No white or pure-black background.\n\nPerson: ONE real basketball player, Fuga Aramoto / 新本風河, randomly selected from named players in the source. Use the official roster portrait just viewed as the identity reference (https://veertien-basketball.jp/team/players/detail/id=60009?PlayerID=50011 ; portrait https://bleague.bl.kuroco-img.app/v=2026122102/files/user/roster/2726/2026-27/50011_01.jpg). Preserve his youthful clean-shaven face, softly full cheeks tapering to a rounded jaw, straight dark eyebrows, narrow dark eyes, medium straight nose, full lips and voluminous straight black hair parted near center with curved curtains framing the upper forehead. Compact athletic guard build. Do not copy any part of the photograph; draw the identity as a full-color ink-and-brush illustration. Do not draw the older bearded man from the style reference.\n\nScene and composition: on the RIGHT 43% of the canvas, depict Aramoto in an energetic jump-pass preparation pose, knees bent, torso slightly twisting, both hands holding an orange basketball near his right shoulder, face visible in a three-quarter angle looking left. Keep ball, both hands and face fully inside the canvas, with natural anatomical hands. Body may be framed at the lower thighs. Blank white basketball jersey with navy trim and navy/white shorts; absolutely no logos, lettering, numbers, sponsors, emblems, or team names on clothing or ball. Dynamic lime and orange diagonal brush trails behind the figure. No other people. This is an illustrative imagined basketball motion, NOT a recreation of any real match or confirmed appearance.\n\nTypography and hierarchy: reserve LEFT 54% as clean space. At top left place a SMALL lime brush-edged category tag with navy text \"試合結果\". Under it, create exactly TWO dominant headline lines: first \"12/21\" in huge bold lime condensed numerals, second \"試合結果\" in huge bold white Japanese brush-gothic lettering. These two lines must dominate the thumbnail at small size. Beneath them, a clearly readable smaller white qualifier on ONE line: \"公式記録の確定待ち\". At lower left, legible white disclosure on a single line: \"イラスト（AI生成）｜イメージ\". Give all type generous margins, at least 4% from canvas edges; no overlaps with the player or brush trails and no cropped letters.\nAllowed display text, verbatim:\n試合結果\n12/21\n試合結果\n公式記録の確定待ち\nイラスト（AI生成）｜イメージ\n\nConstraints: no player name anywhere, no player statistics, no jersey number, no score, no winner, no team names, no league logo, no team logo, no photo collage, no new factual claims, no invented tiny text. Do not carry over any dates, names or numbers from the style-reference image. Maintain a restrained clean news-thumbnail layout with only the requested elements.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "revisions": 0,
+      "generated_file": "/Users/genjo/.codex/generated_images/01a29830-39cc-7a93-8f7a-daa303e393fc/exec-146964a8-d810-47b3-88d9-041584e316cd.png",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/176180ae3916a8befe4a/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "qa_evidence": "出力表示およびview_imageで実画像を確認。見出し・日付・確定待ちの留保・AI注記を読取。人物の顔と手、ボール、文字の見切れや重なりを目視確認。架空の成績、選手名、スコア、勝者、ロゴ、スポンサー文字なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T10:42:45.313377+00:00",
+  "publication_approved": false
+}

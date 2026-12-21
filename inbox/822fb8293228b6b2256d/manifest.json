@@ -1,0 +1,89 @@
+{
+  "id": "822fb8293228b6b2256d",
+  "article_path": "article-results-one-next-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "87d64031b456b6672ac6a233c47105b77e675d72",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7e187dfc425e7f2ec98b594c4502e5db78394a50392c5d9c1141c81c9883f5aa",
+  "last_observed_blob_sha": "87d64031b456b6672ac6a233c47105b77e675d72",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/822fb8293228b6b2256d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/822fb8293228b6b2256d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T10:40:26.959568+00:00",
+  "creation_event_id": "98d73436f28f39f537d0",
+  "event_blob_sha": "87d64031b456b6672ac6a233c47105b77e675d72",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/822fb8293228b6b2256d/thumbnail.png",
+  "image_sha256": "24ec7397cfb3647d4685a5e161383127d7029a236d543cf2ab61544c8db09a8b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "87d64031b456b6672ac6a233c47105b77e675d72",
+    "text_lines": [
+      "試合結果",
+      "12/21",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261221.html",
+        "evidence": "記事見出しは「12/21 試合結果（公式記録の確定待ち）」。2026-12-21 19:31 JST時点で公式記録未確定、最終スコア・勝者は記載なし。"
+      },
+      {
+        "path": "source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "日付・試合結果・公式記録の確定待ちを照合。今季平均EFFは当日の結果や出場確定を示さないため画像に転用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。view_imageで実見。記事内容・人物・数字は転用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/46904_03.png",
+        "role": "人物の容姿だけの根拠。B.LEAGUE公式プロフィール写真をダウンロードしview_imageで実見。外部の成績は本文根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "サム・ティミンズ",
+        "selection": "ランダム",
+        "selection_method": "特定の主役に絞れない試合結果の確定待ち記事。固定本文に名前がある8人からPython random.choiceで1人を抽選。",
+        "candidate_pool": [
+          "山根 響",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "サム・ティミンズ",
+          "新本 風河",
+          "佐脇 考哉",
+          "落合 知也",
+          "ジャマル・ポップラー"
+        ],
+        "reference_source": "B.LEAGUE公式選手プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/46904_03.png",
+        "observed_features": "短い濃茶のカール、短く整えた側頭部、広めで角張った輪郭、濃い眉、明るい目、はっきりした鼻、口ひげと短い顎・頬のひげ、明るい肌色、大柄な体格。",
+        "treatment": "公式写真の貼り付けなし。白と紺の無地ユニフォームでパス動作のイラスト。初回画像の髪とひげを公式写真に近づける修正を1回実施。名前・背番号・成績・出場・活躍の記載なし。実際の試合場面の再現ではなく、イメージ表記あり。"
+      }
+    ],
+    "prompt": "[初回生成の実使用プロンプト]\nUse case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, preferably 1536x864 or 1600x900 PNG. This is a new illustration. No photographic pixels or logos.\n\nEditorial facts: The fixed manuscript is titled \"12/21 試合結果（公式記録の確定待ち）\". Its status is as of 2026-12-21 19:31 JST, all official results pending. No final score or winning team is known. The article contains multiple player listings but no main player. Sam Timmins was randomly selected from the eight players named in that manuscript. His appearance in this illustration makes NO assertion about playing, performance, winning, or any actual moment from that date.\n\nVisual reference roles: the previously viewed approved C-navy-fullcolor thumbnail is STYLE ONLY (deep navy background, hand-inked full-color athlete, bold lime and white Japanese type, lime and orange brush strokes); do not copy its person, text, dates or numbers. The previously viewed B.LEAGUE official Sam Timmins portrait is LIKENESS ONLY. Draw Sam Timmins recognizably: very tall, broad athletic build, fair natural skin, short dense curly dark-brown hair with a slightly taller curly top and closely trimmed sides, broad rectangular face, thick dark eyebrows, light eyes, straight prominent nose, dark brown moustache connected to short beard/stubble around chin and jaw. Preserve these observed facial characteristics. Never paste or reproduce the photograph. No fictional athlete and no second person.\n\nComposition: visually striking editorial illustration, athlete occupying the right 44%, shown from head to upper thighs in a dynamic twisting two-handed overhead basketball pass preparation; both hands holding one orange ball beside and slightly above his head toward the upper right, face clearly visible turned three-quarter left. Ball and both hands fully inside frame, realistic anatomy and five fingers per hand with natural occlusion. Simple plain white basketball uniform with navy trim, no text, no number, no crest, no sponsor. Energetic body angle and hand-drawn ink contours; natural full-color skin and hair, dimensional painterly shading, clearly drawn and non-photorealistic. This is an imagined generic basketball motion, NOT a reconstruction of a game.\n\nDesign: deep navy #12305A across the entire background, darker into the distance, lime #CCF43B and orange #F08A3C dry-brush swashes behind the player, few elements, high contrast. Match the approved hand-inked sports aesthetic. Keep the left 56% clear for text; no brush stroke crossing the letterforms. Broad safe margins, no text or head clipping.\n\nRender ONLY the following exact Japanese text, perfectly legible:\n1. Small top-left rectangular lime category label with dark navy text: \"試合結果\"\n2. Very large lime bold date, first headline line: \"12/21\"\n3. Very large white heavy Japanese headline, second headline line: \"試合結果\"\n4. Smaller but conspicuous white qualifier directly below the headlines, ONE unbroken line: \"公式記録の確定待ち\"\n5. Small readable white footer at bottom left: \"イラスト（AI生成）｜イメージ\"\n\nThe date and the two headline lines must dominate at thumbnail size. Exactly two large headline lines, no additional large lines. Qualifier must remain noticeable.\nDo NOT add names (including Sam Timmins), teams, leagues, scores, jersey numbers, statistics, English words, watermark, brand logos, scoreboard, celebratory claims, other captions, or other dates. Do not copy 2027.1.17 or any old example text. Output only the completed thumbnail.\n\n[修正1回の実使用プロンプト]\nEdit image 1, the finished navy basketball thumbnail, using image 2, the official B.LEAGUE portrait of Sam Timmins, strictly as facial likeness reference only.\nMake one targeted correction: match Sam Timmins' actual hair and facial hair from image 2 more closely. Reduce the volume and height of the dark brown curls so they sit close to the head, short curly top and closely trimmed sides as in the official portrait. Replace the thick full dark beard with the portrait's short light beard/stubble and distinctive dark moustache; do not extend the beard silhouette below the natural jaw. Match the broad rectangular facial structure, nose and eyes of the official portrait, while keeping the current focused three-quarter head direction and hand-drawn style. Natural fair skin. Keep the expression appropriate to passing the ball; do not copy the photo's smile or pose.\nPreserve EVERYTHING else in image 1 exactly: landscape dimensions and composition, both hands and orange ball, basketball pass pose, body, white/navy uniform without numbers or logos, full-color hand-drawn ink illustration, deep navy background, lime/orange brushwork, all layout and all lettering. Do not introduce a photo patch or photorealism, any logos or any new characters or symbols.\nExact existing text to preserve: top-left small category \"試合結果\"; giant lime \"12/21\"; giant white \"試合結果\"; white \"公式記録の確定待ち\"; footer \"イラスト（AI生成）｜イメージ\". No names, scores, team names, player stats, jersey numbers or extra text. This is a generic imagined basketball movement, never an assertion of a real match scene. Output only one corrected finished PNG.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初回1枚＋容姿の修正1回。API・CLIは不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T10:45:33.962751+00:00",
+  "publication_approved": false
+}
