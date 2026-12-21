@@ -1,0 +1,95 @@
+{
+  "id": "52ac7d765188c3d3a24e",
+  "article_path": "article-daily-20261222.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261222.html",
+  "source_commit": "",
+  "source_blob_sha": "bac16a46741247e5ee188b3faa0ab434cca48873",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "36064909be1220aff5e99da58b34b22973ef9549ed7bfc1735babc7bb7d9be6f",
+  "last_observed_blob_sha": "bac16a46741247e5ee188b3faa0ab434cca48873",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T23:14:20.750098+00:00",
+  "creation_event_id": "2f9f1094e44bffd413ab",
+  "event_blob_sha": "bac16a46741247e5ee188b3faa0ab434cca48873",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/52ac7d765188c3d3a24e/thumbnail.png",
+  "image_sha256": "dcdfc42b135211e99fc08537680b12ef9af2248c5de9a1c34708a80e5ddeb4d4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "bac16a46741247e5ee188b3faa0ab434cca48873",
+    "text_lines": [
+      "試合前予想",
+      "品川 vs 三重",
+      "12月22日",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261222.html",
+        "used": "試合前予測の記事。しながわシティ（品川）とヴィアティン三重が12月22日に対戦。本文の中心選手としてティミンズとポップラーを選択。過去の最終スコア・勝敗・個人成績は画像に載せない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/source.txt",
+        "used": "固定HTMLと文章版を照合。対戦カードと日付の根拠。"
+      },
+      {
+        "role": "style_reference_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used": "view_imageで目視確認。深い紺背景、白とライムの太い見出し、ライムとオレンジの筆線、自然な肌色の手描き人物。参考画像の文字・人物・日付は転用しない。"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "url": "https://basketball.shinagawa-city.com/team/players/detail/id=60167?PlayerID=46904",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122109/files/user/roster/748/2026-27/46904_01.jpg"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60085?PlayerID=51000676",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122100/files/user/roster/2726/2026-27/51000676_01.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "サム・ティミンズ",
+        "selection": "本文の主役（対戦記事で紹介される品川の中心選手）",
+        "reference_source": "しながわシティ公式プロフィール",
+        "url": "https://basketball.shinagawa-city.com/team/players/detail/id=60167?PlayerID=46904",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/reference-timmins.jpg",
+        "appearance_checked": "公式プロフィール写真をview_imageで目視。短い茶髪・短い側頭部、茶色い眉、明るい目、長めの輪郭、口ひげと短い顎ひげを参照。生成画像でもこれらの特徴を確認。",
+        "depiction": "白と紺の無地ユニフォームでボールを保持するプレー姿。実際の試合場面の再現ではない。"
+      },
+      {
+        "name": "ジャマル・ポップラー",
+        "selection": "本文の主役（対戦記事で紹介される三重の中心選手）",
+        "reference_source": "ヴィアティン三重公式プロフィール",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60085?PlayerID=51000676",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/52ac7d765188c3d3a24e/reference-poplar.jpg",
+        "appearance_checked": "公式プロフィール写真をview_imageで目視。ボリュームのある黒いカーリーヘア、白いヘッドバンド、濃いひげ、褐色の肌、眉・鼻・口元を参照。生成画像でもこれらの特徴を確認。",
+        "depiction": "紺と白の無地ユニフォームと白い無地ヘッドバンドで守るプレー姿。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, preferably 1536x864 or 1920x1080, PNG, at least 1000 pixels wide.\nThis is a PRE-GAME PREVIEW of 品川 versus 三重 on December 22. The only article facts to typeset are the matchup and date below. Do not depict or claim a real recorded moment or an actual outcome.\n\nVisual art direction: deep NAVY #12305A background with darker navy depth, never a black or white background. Bold Japanese heavy slightly slanted sans serif headline, inked edges and dry brush textures. Text LIME #CCF43B and white. A few energetic diagonal brush streaks in LIME and ORANGE #F08A3C behind the athletes. Full color hand-drawn ink-and-brush sports illustration, natural skin colors and hair, orange basketball. Premium legible editorial thumbnail with few elements, not photographic, not 3D, not monochrome.\n\nLayout: left roughly 48 percent reserved for typography with 5 percent outer safe margins. Small lime brushstroke category badge at top left. Beneath it, two very large headline lines. On the right half two REAL athletes in a dynamic one-on-one basketball matchup, heads, facial features and hands clearly visible and within the canvas. Both faces in three-quarter view, avoid back views. White-uniform athlete protecting the orange ball near his upper waist as he pivots; navy-uniform athlete leaning into a defensive stance with one clearly drawn open hand raised and another extended sideways. Bodies may be deliberately framed at mid-thigh along the bottom; do not accidentally clip faces, fingers or ball. Avoid overlapping limbs that make anatomy ambiguous. Keep text separate from players. Natural basketball anatomy, two arms per athlete, anatomically correct hands.\n\nThe two subjects MUST be recognisable illustrated likenesses of these real players, based on their official profile portraits that were visually inspected:\n1. Sam Timmins / サム・ティミンズ of 品川: tall, broad strong build, fair skin, short dense dark-brown hair with a slightly curly/wavy top and close-cut sides; thick straight brown eyebrows, light gray-blue eyes, long rectangular face with strong jaw and straight nose; short brown beard/stubble all around jaw and upper lip with a slightly heavier brown moustache. Natural fair skin. Plain white basketball jersey with navy edging, plain white shorts with navy accents. No writing or numbers anywhere on clothing.\n2. Jamal Poplar / ジャマル・ポップラー of 三重: tall athletic man, dark brown skin; rounded medium-long voluminous black curly afro expanding to the sides and around the ears; broad WHITE cloth headband across forehead with NO mark; full dense black beard with connected moustache, strong dark eyebrows, deep-set brown eyes, broad nose and full lips, visible black decorative neck/arm tattoos without legible letters. Plain navy basketball jersey with white edging over a plain white short-sleeve compression shirt, navy shorts. No writing or numbers on clothing.\nDo not substitute generic or fictional players. Do not reproduce the official photos, their poses, logos or uniforms. Convert only their facial and hair features into original drawn action poses. This is a generic illustrative matchup, not a reconstruction of any game.\n\nEXACT visible Japanese typography, no other text:\nTop-left SMALL category badge: \"試合前予想\"\nMain headline line 1 in very large WHITE text: \"品川 vs 三重\"\nMain headline line 2 in very large LIME text: \"12月22日\"\nBottom-left small but clearly readable WHITE annotation, on a clean navy area: \"イラスト（AI生成）｜イメージ\"\n\nMake the matchup and date the largest information. Only TWO large text lines. No score, no winner, no performance statistics, no player names, no uniform numbers, no venue name, no league name, no extra slogans. No team logos, league logos, sponsors, brand marks, watermarks or photo cutouts. Correct Japanese characters and numbers, high contrast, safe margins.\n\nONE ALLOWED REVISION\nEdit this existing basketball thumbnail. Make exactly ONE final 16:9 PNG image, at least 1000 pixels wide.\nPreserve its navy/lime/white/orange palette, hand-drawn ink-brush style, two real-player likenesses, action poses, and exact wording.\nFix the framing: zoom out the ENTIRE original composition approximately 12 percent and recenter it on an extended seamless DEEP NAVY #12305A canvas. Naturally complete the previously cropped basketball and right-hand fingertips at the far right. Ensure the entire ball, every hand and every fingertip, the tops of both hairstyles, and all text have at least 4 percent clear margin from the image borders. Lower bodies may continue below the bottom edge, but faces, hands and ball must be fully within the image. No clipped ball or fingers. Maintain anatomically natural hands.\nMake the upper-left lime category badge \"試合前予想\" somewhat smaller, about 25 percent of canvas width, as it is a small category label, while keeping the two main text lines extremely prominent.\nExact text:\nsmall badge: 試合前予想\nmain line 1: 品川 vs 三重\nmain line 2: 12月22日\nbottom annotation: イラスト（AI生成）｜イメージ\nDo not add or remove text. No scores, player names, numbers on jerseys, logos, brands or photos. Keep Sam Timmins in plain white/navy uniform and Jamal Poplar in plain navy/white uniform with plain white headband. The illustration is a generic imaginary matchup, not a real game scene.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a29ae2-703e-7bb3-8aba-70a8f63805af/exec-e8589688-a0f7-4eff-97a1-7c86ee61c1a8.png",
+      "revision_reason": "初稿の右端にボール・手の見切れがあったため、一度だけ余白と小さい種類札を修正。修正後は文字・顔・手・ボールが収まっていることを目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T23:17:29.705646+00:00",
+  "publication_approved": false
+}
