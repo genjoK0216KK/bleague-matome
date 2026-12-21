@@ -1,0 +1,100 @@
+{
+  "id": "afa2a5cfc7e994af5247",
+  "article_path": "article-results-one-next-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "cae4876c84f19298b0fdde5b57b31a3a77638af8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "efcda938de0025450e1fafc964353bd18f20ed85e3d09ca9167aa9cfdc14b9f7",
+  "last_observed_blob_sha": "cae4876c84f19298b0fdde5b57b31a3a77638af8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/afa2a5cfc7e994af5247/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/afa2a5cfc7e994af5247/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T13:31:46.970622+00:00",
+  "creation_event_id": "b42d79a09ca7af3f3452",
+  "event_blob_sha": "cae4876c84f19298b0fdde5b57b31a3a77638af8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/afa2a5cfc7e994af5247/thumbnail.png",
+  "image_sha256": "6b471d8d35dcff92f82628bd3fc6fb0db43841bb7b19bbdb0e19c3d4374d0a03",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "cae4876c84f19298b0fdde5b57b31a3a77638af8",
+    "text_lines": [
+      "試合結果",
+      "12/21",
+      "品川 勝利",
+      "96-86",
+      "対 三重",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/afa2a5cfc7e994af5247/source.html",
+        "role": "記事本文の根拠（固定HTML）",
+        "evidence": "daily-results の score-card は1件。sc-state は終了。is-win は品川96、対戦相手は三重86。見出し12/21、試合日2026.12.21。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/afa2a5cfc7e994af5247/source.txt",
+        "role": "記事本文の根拠（固定文章）",
+        "evidence": "B.NEXT終了品川勝利96三重86。B.PREMIER・B.ONEは試合なし。選手は各ポジションの比較表で扱われ、単独人物の分析記事ではない。",
+        "qualifiers": "カードの点・EFF・登録ポジションの注記は画像で扱わない。画像に個人成績・出場・活躍・特定の実際のプレーの主張はない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルの目視参照のみ。記載内容・人物は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐脇 考哉",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する選手13名から等確率で1名を無作為抽出",
+        "selection_candidates": [
+          "東野 恒紀",
+          "高松 勇介",
+          "山根 響",
+          "原田 大和",
+          "アディリ クエルバン",
+          "佐脇 考哉",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "中嶋 正尭",
+          "サム・ティミンズ",
+          "ジェヴォニー・スコット",
+          "ジェイコブ・コナー",
+          "佐藤 凰臥"
+        ],
+        "selection_reason": "記事は1試合の結果と複数選手のポジション別比較で、本文の主役を1名に限定できないため。本文に名前がある選手を優先。",
+        "reference_source": "ヴィアティン三重 公式選手プロフィール",
+        "profile_url": "https://veertien-basketball.jp/team/players/detail/id=60079?PlayerID=40163",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/2726/2026-27/40163_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/afa2a5cfc7e994af5247/reference-sawaki.jpg",
+        "reference_usage": "容姿確認のみ。公式写真を貼り付けず手描きイラストにした。",
+        "observed_features": "短い黒い直毛、短く整ったサイド、斜めに流れる前髪、細めの目、まっすぐな眉、幅のある卵型から角型の輪郭、直線的な鼻、ひげなし、広い肩。生成画像と公式写真を目視比較。",
+        "depiction": "ロゴ・スポンサー・背番号のない白×紺のユニフォームでシュートを準備する一般的な動作。実際の試合場面の再現ではない。選手名・個人成績・出場・活躍は画像に記載していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger PNG.\nCreate a finished original hand-painted editorial illustration with integrated Japanese typography. Use the previously viewed approved thumbnail only for its navy / lime / orange palette, bold type hierarchy and ink-brush finish; do not copy its text, date, person or pose.\n\nBackdrop: deep navy #12305A, softly darker in the distance. A few forceful lime #CCF43B and orange #F08A3C brush strokes diagonally behind the figure, lots of uncluttered negative space behind type.\nColor and medium: natural full-color skin and hair, orange basketball, white basketball uniform with navy trim. Clearly drawn with confident ink outlines, expressive gouache brushwork and hand-painted shading; NOT a photograph or photographic collage.\n\nSubject: exactly one real player, Takaya Sawaki (佐脇 考哉), visually based on the official Veertien Mie portrait inspected in this conversation. His face has short straight black hair with close neat sides, a slightly forward/side swept short fringe, straight dark eyebrows, narrow dark eyes, a broad oval-to-rectangular face, firm jaw, straight medium-width nose, closed medium lips, clean-shaven face with NO beard or mustache; natural light-medium East Asian skin; athletic, broad-shouldered build. Preserve these likeness features. Do not copy the orange sponsored shirt from the official photo. Plain WHITE uniform with NAVY edges and no text, no number, no emblem. The portrait is appearance reference only; do not paste or reproduce any official photograph.\n\nComposition: left 57% carries the typography; right 43% shows Sawaki in a dynamic jump-shot preparation pose, both arms bent, basketball held above and slightly forward of his forehead, legs softly bent, body angled three-quarter view, focused face still visible. Draw coherent shoulders, elbows, wrists and two anatomically correct hands holding the ball, with fingers naturally occluded as appropriate. Keep ball, hands and head safely inside the canvas, at least 5% margin. Prefer full figure including shoes within the right area. No opposing player, hoop, scoreboard or arena details. This is a generic imagined basketball movement, not a recreation of the named game's actual play. No celebration, trophy or claim that this player led the win.\n\nExact visible text, and no other words or numbers:\nSmall brush-edged tag at top-left: 「試合結果」\nSmall date beside or under tag: 「12/21」\nHuge bold Japanese headline line 1, white: 「品川 勝利」\nHuge headline line 2, lime, the largest numerals: 「96-86」\nSmaller opponent line beneath score, white: 「対 三重」\nSmall but clearly legible white footer at bottom-left: 「イラスト（AI生成）」\nNext to or directly below footer: 「イメージ」\n\nThe winner name and score must be the strongest and largest elements; only TWO large headline lines. Use heavy, slightly condensed Japanese sports headline typography. Do not confuse 品川 with other kanji. Spell the score exactly 96-86. All type must be readable and within safe margins, with no player overlap. Footer must be fully inside canvas, sufficiently large to read at full resolution.\n\nFactual constraint: the only article facts to depict are 12/21, a completed single game, Shinagawa 96 versus Mie 86, Shinagawa wins. The player was randomly selected from people named in the article: do NOT show his name, jersey number, stats, performance claims or participation claims in the image. No additional scores, EFF stats, dates, captions, logos, league logos, club logos, sponsors, watermarks or photographic elements. Keep the approved deep navy background; no white or black background.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a298d0-6391-7441-b1b6-05466bb9334b/exec-1d9bf831-1991-429a-92d5-4917ee284889.png",
+      "qa_method": "生成PNGをview_imageで開き、固定原稿、公式人物写真および承認済みスタイル画像と目視照合。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T13:37:34.787653+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "c2a0daae40f343715461",
+  "article_path": "article-games-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "9ab191ef895ab87e98df5ba38bf8d1ca51dab02f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "efcda938de0025450e1fafc964353bd18f20ed85e3d09ca9167aa9cfdc14b9f7",
+  "last_observed_blob_sha": "9ab191ef895ab87e98df5ba38bf8d1ca51dab02f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2a0daae40f343715461/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2a0daae40f343715461/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T13:31:46.401425+00:00",
+  "creation_event_id": "cae1dfb25c01528e7a06",
+  "event_blob_sha": "9ab191ef895ab87e98df5ba38bf8d1ca51dab02f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c2a0daae40f343715461/thumbnail.png",
+  "image_sha256": "29d7bf1b944b6027f05e2e3366a062be57b20923c6f79dbab5d5ccdf1c777ea6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9ab191ef895ab87e98df5ba38bf8d1ca51dab02f",
+    "text_lines": [
+      "試合結果",
+      "12/21",
+      "品川 勝利",
+      "96-86",
+      "vs 三重",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2a0daae40f343715461/source.html",
+        "usage": "本文根拠。試合結果は1試合のみ。game-507947は終了、品川96・三重86、品川に勝利の表示。試合日2026.12.21。指定のblob SHAと一致を確認。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2a0daae40f343715461/source.txt",
+        "usage": "本文根拠。HTMLとのスコア・日付・勝者の一致を確認。EFFやカード点の数字は画像に使わない。資料取得2026-12-21 22:31 JST。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な色の人物イラスト。参照画像の記事情報は転用しない。"
+      },
+      {
+        "type": "official_likeness_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/46904_03.png",
+        "usage": "公式写真をview_imageで確認して容姿のみ参照。外部ページの試合・成績は本文根拠にしない。写真そのものを完成画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "サム・ティミンズ",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある13人からPython random.SystemRandom().choiceで1人を無作為抽出。",
+        "selection_pool": [
+          "東野 恒紀",
+          "高松 勇介",
+          "山根 響",
+          "原田 大和",
+          "アディリ クエルバン",
+          "佐脇 考哉",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "中嶋 正尭",
+          "サム・ティミンズ",
+          "ジェヴォニー・スコット",
+          "ジェイコブ・コナー",
+          "佐藤 凰臥"
+        ],
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=46904",
+        "image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/46904_03.png",
+        "appearance_checked": "短い茶色の巻き髪、短く刈った側頭部、面長の輪郭、眉・目鼻、口ひげと顎の短いひげ、自然な肌色を公式写真と照合。",
+        "depiction": "両手でボールを確保するプレーのイメージ。特定試合の実際の場面を再現したものではない。人物名・背番号・個人成績・出場や活躍の説明は画像内に入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1600 x 900 or larger PNG.\n\nUse the previously viewed approved navy thumbnail ONLY as the style reference: deep navy background (#12305A darkening into depth), lime #CCF43B and white typography, energetic hand-painted lime and orange #F08A3C brush strokes, full-color editorial ink-and-brush athlete illustration. Do not copy any of that sample's text, numbers or person.\n\nArticle facts from the fixed manuscript: 2026.12.21; exactly one completed game, 品川 beat 三重 96-86. This is a completed game result, not a preview. Do not add any player statistics, achievements, claims, or names.\nText to render VERBATIM:\nsmall top-left category badge: 「試合結果」\nsmall date beneath badge: 「12/21」\ntwo extremely large headline lines, left 56 percent:\n「品川 勝利」\n「96-86」\nsmaller supporting line beneath score: 「vs 三重」\nbottom-left readable footer: 「イラスト（AI生成）｜イメージ」\nOnly these seven text items. The winning team name and score dominate the thumbnail. Huge bold condensed Japanese athletic editorial type. Keep large copy to TWO lines. Readable when tiny. Safe inset margins, no clipped characters.\n\nThe real player is Sam Timmins (サム・ティミンズ), randomly selected from the names in the fixed article. His NAME MUST NOT APPEAR in the artwork. Use the official B.LEAGUE portrait just viewed solely for likeness, not as a pasted photographic asset. Specific likeness from that portrait: tall muscular broad-shouldered light-skinned man, short dark brown curly hair with short sides, fairly long rectangular face, strong straight nose, thick brown eyebrows, small light blue-gray eyes, prominent brown moustache with a short lighter brown beard along jaw/chin, slightly protruding ears. Preserve these features in a clearly hand-drawn illustration with visible brushwork and expressive ink outlines, natural skin and hair colors. No photorealism.\n\nComposition: Right 44 percent contains an energetic three-quarter view of this ONE real player rising to secure a basketball rebound overhead with both hands, torso twisting slightly toward the left, face visible and focused, waist-up to upper-thigh framing. Place the entire orange ball, both hands, all fingers, and head safely inside the frame, no overlap with the score. Athletic believable anatomy. Plain white basketball uniform with navy edging, absolutely NO logo, sponsor text, jersey name or number. Dynamic sweeping lime and orange brush marks behind his body, low-detail navy court atmosphere; no other people, no logos, no actual game recreation, no court or arena identifiers. This scene is a conceptual basketball-play illustration, not a depiction of a verified moment from this match.\n\nPolished, clean, punchy illustration thumbnail consistent with the approved reference. No additional text, no watermark except the requested AI label, no league emblems, no team logos, no copied official photos.\n\nONE ALLOWED REVISION\nUse case: precise-object-edit\nEdit the supplied basketball thumbnail. Make only ONE layout correction: scale the entire right-hand illustration of Sam Timmins holding an orange basketball overhead with both hands down to about 83 percent and move it down enough that the COMPLETE BALL and EVERY FINGER have at least 45 pixels of navy space above them, and at least 35 pixels to the right border. The current ball and fingers are cropped at the top. Fix that. The torso may meet the bottom edge, but no hand, finger, face, or ball may be cropped. Keep both arms anatomically natural, with exactly five fingers per hand and a believable grip.\n\nKeep the real player's recognizable short curly dark brown hair, long rectangular face, light eyes, thick brown moustache and short brown beard, light natural skin color, broad shoulders, and focused expression. He must remain a full-color, visibly hand-drawn ink-and-brush illustration of Sam Timmins, not a photo. Keep the plain white and navy uniform without names, numbers, sponsors, or logos. Keep the player prominent on the RIGHT. Do not omit or erase him.\n\nPreserve all existing text EXACTLY, sizes, left-hand placement and colors:\n試合結果\n12/21\n品川 勝利\n96-86\nvs 三重\nイラスト（AI生成）｜イメージ\nKeep navy background, lime and orange brush marks, two large headline lines, 16:9 canvas, resolution at least 1600px wide. No extra text, players or logos. Conceptual basketball illustration, not a specific real match scene.",
+    "generator": "Built-in image_gen.imagegen only; 1 initial generation + 1 revision. Final PNG: 1672 x 941. Initial candidate failed layout because the ball and fingers were clipped; the revised candidate passed visual inspection.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T13:35:23.427573+00:00",
+  "publication_approved": false
+}
