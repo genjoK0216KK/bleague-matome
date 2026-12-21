@@ -1,0 +1,78 @@
+{
+  "id": "a5e404d3fb6ea70cf740",
+  "article_path": "article-daily-20260909.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260909.html",
+  "source_commit": "",
+  "source_blob_sha": "d169cef045c6c6702a9dc9f879133afdb0e37636",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ddd1fc84d0e7a28edbfa9f38c7ed32341ad3afbb9aebb298d5577da9867109e7",
+  "last_observed_blob_sha": "d169cef045c6c6702a9dc9f879133afdb0e37636",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a5e404d3fb6ea70cf740/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a5e404d3fb6ea70cf740/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T18:50:18.311978+00:00",
+  "creation_event_id": "a466738233c3ac83a419",
+  "event_blob_sha": "82d630a4c03364483fd53ef332989017376fd2ad",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a5e404d3fb6ea70cf740/thumbnail.png",
+  "image_sha256": "e1727b1c941fe792da479fb9845deca738277b32b69a3d3435060f29feb1a8db",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d169cef045c6c6702a9dc9f879133afdb0e37636",
+    "text_lines": [
+      "試合結果",
+      "2026.09.09",
+      "ハンガリー 勝利",
+      "63-84",
+      "日本",
+      "ハンガリー",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a5e404d3fb6ea70cf740/source.html",
+        "role": "固定本文の根拠。日本対ハンガリーの1試合の結果。日本63、ハンガリー84、勝者ハンガリー。別のスペイン戦は背景説明であり画像に使わない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a5e404d3fb6ea70cf740/source.txt",
+        "role": "固定本文の照合。2026.09.09。速報段階の留保は出場時間と個人成績についてであり、画像に個人成績は一切載せない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ参照。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの選手。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "田中こころ",
+        "selection": "ランダム",
+        "selection_method": "女子日本代表というチームが主題のため、本文に名前のある町田瑠唯・田中こころ・宮沢夕貴からPython random.choiceで1人を選択。結果は田中こころ。",
+        "source": "https://www.eneos.jp/sunflowers/player/26_cocoro.php",
+        "official_portrait": "https://www.eneos.jp/sunflowers/player/img/26_bg.webp",
+        "reference_checked": "ENEOSサンフラワーズ公式プロフィールの写真を取得してview_imageで目視確認。",
+        "appearance": "短い暗褐色のボブ、薄い前髪、耳際の髪、卵形の輪郭と頬、目鼻を参照。フルカラーの手描きイラストとして生成。",
+        "usage": "容姿確認だけに使用。公式写真の貼付・チーム/リーグ/スポンサーのロゴ使用なし。名前・背番号・個人成績の表示なし。パス姿はイメージであり実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / sports editorial thumbnail.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 2048 x 1152 pixels, PNG. This is a new artwork.\n\nBrand style: use the approved navy/full-color illustrated thumbnail shown earlier as the STYLE reference only. Do not carry over that sample's male player, words, names, dates, statistics or event. Deep navy #12305A background that darkens into the distance, lime #CCF43B and white typography. A few energetic rough brush strokes in lime and orange #F08A3C. Full-color, unmistakably hand-painted ink-and-gouache sports illustration, natural skin and hair colors, orange basketball, plain white jersey and shorts with navy edging. No photorealism. No black or white background. Crisp bold Japanese headline, strong thumbnail legibility, very few elements.\n\nContent from the supplied fixed article only: a single Japan vs Hungary women's game. Japan lost 63-84, Hungary won. Article date 2026.09.09. It is a final match result, not a prediction. Do not incorporate any other score or game. The qualification about provisional figures applies to individual playing time and individual stats; show none of those.\n\nLayout: left 60% editorial typography, right 40% one illustrated real female basketball player. Leave comfortable outer margins at least 4%. Text and figure must not overlap. Keep face, orange ball and both hands entirely within canvas. Two dominant headline rows only.\nExact visible text:\n- Upper-left small lime category tab with navy text: 「試合結果」\n- Modest white date next to the tab: 「2026.09.09」\n- First LARGE headline row, lime: 「ハンガリー 勝利」\n- Second VERY LARGE headline row, white: 「63-84」\n- Immediately underneath the score, small but clear team labels: 「日本」 directly beneath 63 and 「ハンガリー」 directly beneath 84. This mapping is vital.\n- Bottom-left white annotation, legible, with generous margin: 「イラスト（AI生成）」\n- Second small annotation below: 「イメージ」\nRender ONLY these strings, without quotation marks. No player names, no individual statistics, no uniform numbers, no additional text.\n\nPlayer identity: Kokoro Tanaka / 田中こころ, the real Japanese women's basketball player, randomly selected from the named players in the article. The previously viewed ENEOS official portrait is LIKENESS REFERENCE ONLY, not an image to paste or reuse. Preserve her distinctive short straight dark brown bob with a slight reddish-brown tone, ends around ears and nape, thin straight wispy bangs across forehead, side locks tucked back by ears, youthful oval face and softly rounded cheeks, small rounded chin, dark almond-shaped eyes, natural gently curved brows, small rounded nose, natural lips; no facial hair. Athletic slim female build. Match the official portrait's facial proportions in a full-color hand-drawn illustration, with an attentive focused expression rather than its posed smile. Draw a dynamic three-quarter view, turning torso and making a two-handed chest-to-shoulder height pass to the right, knees flexed and jersey moving. Face must remain clearly recognizable. Ball is a held prop. Hands anatomically plausible with coherent five-finger structures, no extra limbs. No additional players. The scene is a generic imagined basketball action, not a recreation of any real play or decisive shot from this match. No victory celebration.\nAbsolutely no team logos, league logos, sponsor text, national flags, branded shoes, jersey lettering/numbers, official-photo fragments, watermarks or signatures. Do not use ENEOS's green/yellow colors from the portrait; preserve only likeness. Background remains navy with lime and orange brush marks, no court or crowd required.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a299fc-968f-7971-a1bb-ec49e68566aa/exec-9287fad3-7df5-476d-8a0e-0b41cf9c0749.png",
+      "qa_method": "生成画像を実際に表示して5項目を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T19:05:38.056005+00:00",
+  "publication_approved": false
+}
