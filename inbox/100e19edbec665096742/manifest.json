@@ -1,0 +1,91 @@
+{
+  "id": "100e19edbec665096742",
+  "article_path": "article-nba-matome-20261221.html",
+  "article_url": "https://basuke-matome.jp/article-nba-matome-20261221.html",
+  "source_commit": "",
+  "source_blob_sha": "8dbc473770b1570678c026895c09aad9ce7e9ab6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "585889ed43f4851ffc21892dd10f0cf874f8328e1123c2e170efed87e56e73e8",
+  "last_observed_blob_sha": "8dbc473770b1570678c026895c09aad9ce7e9ab6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/100e19edbec665096742/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/100e19edbec665096742/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T08:45:44.342112+00:00",
+  "creation_event_id": "a6eefc52afe408584f13",
+  "event_blob_sha": "8dbc473770b1570678c026895c09aad9ce7e9ab6",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/100e19edbec665096742/thumbnail.png",
+  "image_sha256": "1fdceeed61fca8104568b48f36da4464fd8e7840cd59fde4f0af91cedbb8b54e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8dbc473770b1570678c026895c09aad9ce7e9ab6",
+    "text_lines": [
+      "NBAまとめ｜12/21",
+      "八村塁",
+      "ナゲッツへ",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/100e19edbec665096742/source.html",
+        "article_url": "https://basuke-matome.jp/article-nba-matome-20261221.html",
+        "usage": "記事本文の根拠。タイトル・リード・移籍の記述を確認。記事は移籍を主題とする週間ニュースのまとめで、指定4分類に限定できないため種類の札なし。成績・試合スコアは使用していない。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/100e19edbec665096742/source.txt",
+        "usage": "HTMLとともに本文・八村塁が主役であること・12/21の掲載日を確認。外部ページの事実を本文へ追加していない。"
+      },
+      {
+        "type": "style_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの人物。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "usage": "容姿の確認のみ。公式写真の貼付・試合情報や数字の追加には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村塁",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のリードに『いちばん大きな話題は八村塁の移籍です』と明記され、タイトルと複数の節でも中心として扱われている。",
+        "source": "NBA.com公式選手プロフィール",
+        "url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "reference_viewed": true,
+        "observed_features": "短い黒い縮れ毛と刈り込んだ側面、幅のある輪郭と頬骨、目鼻・唇の形、薄い口ひげと顎ひげ、自然な褐色の肌を写真で確認し、生成イラストと比較。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に構えるプレー姿。実際の試合場面の再現ではなくイメージ。写真・ロゴ・スポンサー・背番号は使用なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE completed Japanese basketball editorial thumbnail, a wide 16:9 PNG, ideally 1536×864 and at least 1000 pixels wide. This is a brand NEW illustration, not a photograph and not a reproduction of a game.\nArticle basis (only supplied fixed manuscript): NBA weekly roundup dated 2026.12.21 whose lead explicitly says its biggest topic is Rui Hachimura's move to the Denver Nuggets. This is a news roundup / transfer topic, not a single-game result and not a player-statistics analysis. Do not add any category badge, score, statistics, invented claims or game dates.\nVisual style: match the approved navy/full-color reference shown in this conversation in its bold Japanese type, hand-drawn ink and painted brush textures. Deep navy #12305A background becoming darker in depth; no white or pure black background. Text lime #CCF43B and white. Only two energetic diagonal background brush colors: lime and orange #F08A3C. Minimal elements, powerful clean hierarchy, readable at thumbnail size.\nComposition: left 55% reserved for type, right 45% a large dynamic 3/4 view of the REAL player RUI HACHIMURA / 八村塁, from head to upper thighs, torso angled into an athletic drive, gathering an orange basketball securely in both hands near his waist/chest before rising to shoot. Keep face, head, elbows, both hands and ball clearly inside canvas, with believable human anatomy and five fingers per hand (some naturally hidden by the ball). Strong forward body lean and curved motion strokes, energetic and not a static portrait. Only one player.\nIdentity reference: official NBA headshot inspected from https://www.nba.com/player/1629060/rui-hachimura/profile and https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png, shown above. Recreate Hachimura's facial likeness in hand-painted illustration: short dense black textured high-top hair with close tapered sides, warm medium-brown skin, broad face with strong cheekbones, dark almond eyes, broad nose, full lips, thin moustache and close chin/jaw beard. Natural skin/hair colors. Muscular basketball build. Plain white uniform with navy trim, no number, no logos, no sponsor words, no team insignia. Use the reference only to understand appearance; do not paste or reproduce the official photo.\nTypography: exact Japanese copy only, no extra text. A small unobtrusive white header at top left (not in a badge): \"NBAまとめ｜12/21\". Under it, two very large bold brush/gothic headline lines:\n\"八村塁\"\n\"ナゲッツへ\"\nMake first headline lime and second white, both visually dominant and spaced cleanly. Leave comfortable safe margins of 5% around text. Do not insert a space within the name. Bottom left a clearly legible white disclosure, comfortably above the edge:\n\"イラスト（AI生成）｜イメージ\"\nThe illustration is an imagined general basketball play, not any actual match scene or documented debut moment. No arena branding, crowd faces, opponent, hoop, trophy, calendar graphics or other decorations. No photographic textures. Deliver a finished polished editorial image with large unclipped Japanese typography and full-color hand-drawn player.",
+    "generator": {
+      "name": "image_gen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "inspection": "内蔵生成の完成画像を目視。保存元PNGをview_imageで開き、PNG形式・寸法も確認。文字と日付、原稿の留保、顔の特徴、手の形と見切れ、AI注記を検品。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T08:52:05.268416+00:00",
+  "publication_approved": false
+}
