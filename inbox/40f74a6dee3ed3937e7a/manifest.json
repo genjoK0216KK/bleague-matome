@@ -1,0 +1,88 @@
+{
+  "id": "40f74a6dee3ed3937e7a",
+  "article_path": "article-results-one-next-20261222.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261222.html",
+  "source_commit": "",
+  "source_blob_sha": "c3fdd9147e2837bf19d9a25342e703dcc5548ad0",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0188ef3e08d6f898bc1266d6ebe47d9e9372bb39974d3b846b14a079eea3576d",
+  "last_observed_blob_sha": "c3fdd9147e2837bf19d9a25342e703dcc5548ad0",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40f74a6dee3ed3937e7a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40f74a6dee3ed3937e7a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-21T21:12:09.834218+00:00",
+  "creation_event_id": "4bbae66783c9e1002941",
+  "event_blob_sha": "c3fdd9147e2837bf19d9a25342e703dcc5548ad0",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/40f74a6dee3ed3937e7a/thumbnail.png",
+  "image_sha256": "906cd9ae825e1eb2ee3ab2a950da7fd8c05d7e11d25afcc0777f11338160e31a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c3fdd9147e2837bf19d9a25342e703dcc5548ad0",
+    "text_lines": [
+      "登録選手",
+      "12/22",
+      "今季平均EFF",
+      "ベスト5",
+      "試合前の選出・出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40f74a6dee3ed3937e7a/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261222.html",
+        "use": "固定原稿。本文見出しは「12/22 登録選手の今季平均EFFベスト5」。選手一覧が主題なので種類の札なし。日付と今季平均EFFの選出であり、当日の成績や出場確定を示さない。最終スコア・勝者は未確定なので不使用。HTMLのblob SHAを指定値と照合済み。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40f74a6dee3ed3937e7a/source.txt",
+        "use": "固定原稿の文章。本文根拠はこのTXTとsource.htmlのみ。公式記録は2026-12-22 06:06 JST時点、今季平均資料は2026-12-21 19:06 JST時点。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで実見。深い紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。参照内の名前・数字・見出しは流用しない。"
+      },
+      {
+        "type": "official_likeness_reference",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60009?PlayerID=50011",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122118/files/user/roster/2726/2026-27/50011_01.jpg",
+        "use": "新本風河選手の容姿だけの資料。公式プロフィール掲載写真を取得しview_imageで実見。写真やロゴを完成画像に転載せず、外部の成績を本文根拠に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "新本 風河",
+        "selection": "ランダム",
+        "selection_method": "固定原稿の本文に掲載された8人からPython secrets.choiceで1人を選択。",
+        "candidate_names": [
+          "山根 響",
+          "原田 大和",
+          "ジョーダン・ジャイルズ",
+          "サム・ティミンズ",
+          "新本 風河",
+          "佐脇 考哉",
+          "落合 知也",
+          "ジャマル・ポップラー"
+        ],
+        "reference_source": "ヴィアティン三重 公式プロフィール",
+        "reference_url": "https://veertien-basketball.jp/team/players/detail/id=60009?PlayerID=50011",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122118/files/user/roster/2726/2026-27/50011_01.jpg",
+        "visually_checked_features": "黒髪のセンター分け、丸みのある若い顔立ち、細めの目、丸みのある鼻、ひげなし。生成された手描きイラストでも対応する特徴を目視確認。",
+        "depiction": "白と紺の無地ユニフォームでパスを準備するプレー姿のイメージ。実際の試合場面ではない。画像に選手名・背番号・個人成績・出場や活躍の主張を載せない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger PNG.\nEditorial content is exclusively the supplied fixed manuscript: title \"12/22 登録選手の今季平均EFFベスト5\". This is a list of registered players selected using season-average EFF BEFORE games. The current day's results are still pending. No victory, final score, individual performance or appearance is established.\nVisual style: follow the navy and full-color hand-inked sports illustration reference visible in the conversation, but make an original new layout and do not copy its player or any of its text. Deep navy #12305A background shading to deeper navy at the rear. Text only lime #CCF43B and white. Two energetic dry-brush accent strokes, lime and orange #F08A3C, behind the player. Sparse elements, muscular ink lines, visible brushwork, editorial sports poster, no photography or photorealism.\nComposition: large bold Japanese text fills the left 55 percent, separated from the player. A dynamic three-quarter waist/thigh-up illustration of the REAL basketball player Fuga Aramoto (新本風河) fills the right 45 percent, turning through a crisp two-handed pass preparation with one orange basketball at chest level. Face visible in near frontal three-quarter view. Both hands grip the ball naturally, correct fingers and elbows. No basket, opposing player or spectators needed. Keep face, ball, fingers and all type fully in frame with safe margins. Action is a generic illustrative pose, NOT a recreation of a game.\nIdentity: use the official profile photo just inspected solely for facial identity reference, not as a pasted photo. Fuga Aramoto is the compact athletic Japanese guard seen in that reference: short glossy black center-parted curtain hair with a narrow triangular exposed forehead, smooth youthful oval-to-round face, gently full cheeks, clean-shaven, straight dark eyebrows, narrow dark brown eyes, medium rounded nose, defined moderately full lips, small rounded chin. Natural warm skin and black hair, no beard, no mustache, no invented tattoos. Avoid the long-haired bearded man from the style sample. Plain white basketball jersey with navy edging and navy/white shorts. No uniform numbers, team or league logos, sponsor text, team names or branding.\nTypography EXACTLY as follows, no other text:\nSmall unboxed pretitle at upper left: \"登録選手\"\nThree LARGE headline lines only:\n\"12/22\"\n\"今季平均EFF\"\n\"ベスト5\"\nUse strongest scale on ベスト5 and 今季平均EFF, date still prominent. Heavy condensed readable Japanese brush/gothic typography, lime date and ベスト5, white 今季平均EFF.\nSmall but clearly readable white bottom notes:\n\"試合前の選出・出場確定ではありません\"\n\"イラスト（AI生成）｜イメージ\"\nNo category badge. Do not add 試合結果, 選手分析, 日程・順位 or 試合前予想 labels.\nDo not print the player's name, personal stats, records, score, jersey number, victory or appearance claim. Do not carry over any date, score or text from the style reference. This is an illustrative cover about the article-wide selection, not a claim about the illustrated player's ranking. Hand-drawn full color; navy background must dominate. Produce one thumbnail only.",
+    "generator": "Built-in image_gen.imagegen; 1 generation, 0 revisions; PNG 1672x941; original /Users/genjo/.codex/generated_images/01a29a72-93d8-7f81-93db-a035cf702bf5/exec-b6a4a2a1-d3b3-4d68-8138-2d5d183fad9b.png",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-21T21:14:18.829165+00:00",
+  "publication_approved": false
+}
