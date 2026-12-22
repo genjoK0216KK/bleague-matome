@@ -1,0 +1,104 @@
+{
+  "id": "27bf7f835951e37cdafc",
+  "article_path": "article-games-20261223.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261223.html",
+  "source_commit": "",
+  "source_blob_sha": "e9f0afe80e3051373045d499f19a8740137af107",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b1b3b656c57da01b77379f6f5031809e6486dbfc86ed82fcfdbb9f2c8b79f145",
+  "last_observed_blob_sha": "e9f0afe80e3051373045d499f19a8740137af107",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/27bf7f835951e37cdafc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/27bf7f835951e37cdafc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-22T19:29:20.339300+00:00",
+  "creation_event_id": "5d7227be516946517b7e",
+  "event_blob_sha": "e9f0afe80e3051373045d499f19a8740137af107",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/27bf7f835951e37cdafc/thumbnail.png",
+  "image_sha256": "8575b720e5e894a683011d8261d7d549a6fa2d882ef8f67b9d85e64faf7f8ea4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e9f0afe80e3051373045d499f19a8740137af107",
+    "text_lines": [
+      "日程・順位",
+      "12/23",
+      "試合なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "資料取得 2026-12-23 04:23 JST",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/27bf7f835951e37cdafc/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261223.html",
+        "source_acquired_at": "2026-12-23 04:23 JST"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/27bf7f835951e37cdafc/source.txt"
+      },
+      {
+        "role": "generation_and_qa_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "approved_style_visually_reviewed",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "current_roster_for_random_selection_only",
+        "url": "https://chibajets.jp/team/players/"
+      },
+      {
+        "role": "official_person_reference_only",
+        "url": "https://chibajets.jp/team/players/detail/id=9627?PlayerID=8584"
+      },
+      {
+        "role": "official_portrait_visually_reviewed_only",
+        "url": "https://bleague.bl.kuroco-img.app/v=2025111406/files/user/roster/704/2025-26/8584_01.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "原 修太",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名・チーム名がないため、B.LEAGUEの現役選手から選出。閲覧した千葉ジェッツ公式選手一覧16名を候補にPython random.SystemRandom().randrange(16)で抽選し、index 14の原修太選手を選んだ。",
+        "candidate_pool": [
+          "渡邊 雄太",
+          "富樫 勇樹",
+          "ジョナサン・ウィリアムズ",
+          "田代 直希",
+          "瀬川 琉久",
+          "菅野 ブルース",
+          "ブランドン・ランドルフ",
+          "金近 廉",
+          "深水 虎太郎",
+          "佐藤 巧",
+          "ウィリアムス ニカ",
+          "マット・コステロ",
+          "荒尾 岳",
+          "菅原 佳依",
+          "原 修太",
+          "アイラ・ブラウン"
+        ],
+        "profile_url": "https://chibajets.jp/team/players/detail/id=9627?PlayerID=8584",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2025111406/files/user/roster/704/2025-26/8584_01.jpg",
+        "reference_notes": "公式プロフィール内の2025-26年度写真を容姿資料として目視確認。現役掲載は現行の公式選手一覧で確認。髪の中央分け、濃い眉、目鼻、広い頬と顎、ひげのない顔、厚い肩と腕を参照。写真は貼り付けずイラスト化。",
+        "depiction": "白と紺の無地ユニフォームで、ボールを両手で保持して方向転換するプレーのイメージ。実在試合の再現ではない。画像内に選手名・背番号・成績・出場や活躍の記載なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 pixels or larger. This is a new illustration. Use the approved navy/full-color illustration shown earlier as the visual style reference only. Do not reuse any text, date, player identity or statistic from that style sample.\n\nARTICLE CONTENT, exclusively from the supplied fixed manuscript:\nTitle: 12/23 試合なし\nDate: 2026.12.23\nNo games that day for B.PREMIER・B.ONE・B.NEXT.\nSource acquisition timestamp: 2026-12-23 04:23 JST.\nCategory: 日程・順位.\nNo scores, winner, matchup, individual performance, or player attendance is reported.\n\nDesign: Deep navy #12305A background fading darker into depth; bold oversized Japanese sports typography in lime #CCF43B and white; minimal confident ink texture. Sweeping dry-brush energy strokes in lime and orange #F08A3C, only behind the player and along diagonal edges. Crisp natural full-color hand-painted player, natural skin and hair, orange basketball. Rich navy, NOT solid black or white background. Legible at small thumbnail sizes. All lettering with comfortable safe margins, no decorative logo.\n\nComposition: Text left 55%, one real basketball player on the right 45%. Two big headline lines only: \"12/23\" in huge lime, then \"試合なし\" in huge white. Small top-left lime category badge with navy text \"日程・順位\". Below the big headline a modest white line \"B.PREMIER・B.ONE・B.NEXT\". Two small but comfortably readable footer lines on left:\n\"資料取得 2026-12-23 04:23 JST\"\n\"イラスト（AI生成）｜イメージ\"\nRender these exact strings, no extra text or punctuation changes. No other numbers anywhere, including the uniform.\n\nPerson: Real professional basketball player SHUTA HARA (原修太), randomly selected from the currently listed Chiba Jets roster, is the sole illustrated person. Use the official portrait shown immediately before this request as the likeness reference; portrait source https://bleague.bl.kuroco-img.app/v=2025111406/files/user/roster/704/2025-26/8584_01.jpg. Do not paste the photo or make a photorealistic rendering. He has a broad sturdy face, strong jaw and full cheeks, thick straight dark eyebrows, focused slightly narrow dark eyes, short dark-brown center-parted hair swept up and out with a visible forehead, clean-shaven face, broad shoulders and thick strong athletic arms/neck. Maintain his recognizable features. Avoid the goatee and wavy long hair of the unrelated style-reference player.\n\nPose: Energetic three-quarter view, pivoting as he gathers an orange basketball with both hands near his right hip and turns his face toward the left, preparing a pass. Show head, both arms/hands, torso and upper thighs; retain all hands and ball inside the canvas. Natural human anatomy, clearly separated fingers and correct arm attachment. White unbranded sleeveless basketball jersey and shorts with plain navy trim, absolutely no logos, team lettering, sponsors, badges, numbers or name. This is a conceptual play illustration, not a depiction of any actual game or documented play. No opponent, scoreboard, hoop, crowd or match claim. No name or individual stats in the image.\nFinish: professional illustrated editorial thumbnail, visible ink and brush linework, natural full-color skin; visually sparse, strong hierarchy, no photo collage.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 generation; 0 revisions; opaque PNG; 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-22T19:31:30.905473+00:00",
+  "publication_approved": false
+}
