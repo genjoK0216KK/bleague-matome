@@ -1,0 +1,85 @@
+{
+  "id": "1752af06c98174a4ab60",
+  "article_path": "article-daily-20260903.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260903.html",
+  "source_commit": "",
+  "source_blob_sha": "dce784db2c049db34cd5b37ce95af4415eae9f88",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "050cfa8931ada3f08825474e1f56672844db537354e4feec2b848cae69991e3d",
+  "last_observed_blob_sha": "dce784db2c049db34cd5b37ce95af4415eae9f88",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1752af06c98174a4ab60/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1752af06c98174a4ab60/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-22T16:38:20.939340+00:00",
+  "creation_event_id": "3e99f8a6a50fd1f22a6e",
+  "event_blob_sha": "a56554e21773fcc81d239a45ba802de9cc98b5be",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1752af06c98174a4ab60/thumbnail.png",
+  "image_sha256": "d4359abd988ffac3c5ce718c8cc8fe734034fbb59864002214ba58e8dc9276e7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "dce784db2c049db34cd5b37ce95af4415eae9f88",
+    "text_lines": [
+      "日程・順位",
+      "2026.09.03",
+      "順位",
+      "男子日本代表",
+      "W杯予選 グループF",
+      "現地報道時点の集計",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定原稿）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1752af06c98174a4ab60/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260903.html",
+        "used_for": "記事日付2026.09.03、順位・日程の分類、男子日本代表、W杯予選、グループF、現地報道時点の集計という留保。複数試合を含む順位・日程の記事であり、最終スコアや勝者の組合せは使用しない。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1752af06c98174a4ab60/source.txt",
+        "used_for": "本文内容・留保をHTMLと照合。本文中の選手候補は八村塁、河村勇輝。関連記事の成績は使わない。"
+      },
+      {
+        "role": "容姿のみの参照（記事内容の根拠に使用しない）",
+        "url": "https://www.nba.com/player/1642530/yuki-kawamura",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642530.png"
+      },
+      {
+        "role": "承認済みスタイル",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "深い紺、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。参照画像の文章・人物は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "ランダム",
+        "selection_method": "記事は男子日本代表の順位・日程が中心で個人の主役を絞れないため、固定本文に名前がある八村塁と河村勇輝を候補にPython secrets.choiceで1人を無作為選択。結果は河村勇輝。",
+        "official_source": "NBA公式プロフィール https://www.nba.com/player/1642530/yuki-kawamura",
+        "official_image": "https://cdn.nba.com/headshots/nba/latest/1040x760/1642530.png",
+        "reference_viewed": true,
+        "appearance": "短い黒髪で上部を立ち上げた髪型、若い卵形の輪郭、頬とあごの形、眉・切れ長の目・鼻・口、ひげなしを公式ヘッドショットで確認。生成後のイラストでも照合。",
+        "depiction": "白と紺の無地ユニフォームで、ボールを両手に持ちサイドステップからパスを準備するイメージ。実際の特定試合の再現ではない。画像に氏名・背番号・個人成績・出場や活躍を示す文言は入れない。公式写真の貼り付け、チーム・リーグ・スポンサーロゴなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / style-transfer.\nAdapt the first supplied thumbnail design reference into ONE finished Japanese basketball editorial thumbnail for a different article. Retain only its approved visual language, not its old text or old person. Output a landscape PNG, 1536x864 or 1600x900 (16:9), opaque.\nReference 1 is STYLE ONLY: deep navy ink background, full-color hand-drawn athlete, huge Japanese typography, lime and orange brush streaks. Replace every word, date and the entire athlete from that reference.\nReference 2 is IDENTITY ONLY: official NBA headshot of real player Yuki Kawamura (河村勇輝). Draw this specific person as an ink-and-paint illustration, not a pasted photograph. Match his short black hair with lifted slightly tousled top and shorter sides, youthful oval face with full cheeks and tapered chin, straight brows, narrow dark almond eyes, nose and mouth, clean-shaven face and naturally warm light skin. No beard. Compact athletic guard physique.\n\nLayout: typography on left approximately 58%, athlete on right approximately 42%. Dynamic three-quarter view of Kawamura stepping sideways and twisting his torso while gathering an orange basketball in BOTH hands at waist height on the right side of the composition, preparing a pass. Face visible, gaze toward the left. Keep all fingers anatomically plausible, both hands distinct and ball fully visible. Head and hands inside generous margins. White jersey and white shorts with navy trim, completely blank: no jersey number, text, team name, sponsor, manufacturer logo or badge. Illustrative invented motion, NOT a recreation of any actual game or a claim of his participation or performance. Only this one real athlete. No hoop or opponents required.\nBackground: deep navy #12305A fading darker with depth but visibly navy, with energetic sparse lime #CCF43B and orange #F08A3C ink brush streaks behind the athlete. Natural full color for skin, black hair, orange ball and white/navy uniform. Strong hand-drawn outlines, dry brush shading, graphic editorial sports illustration. Never photographic. Keep simple, impactful, readable as a small article-list thumbnail.\n\nExact text, Japanese characters must be correct:\nSmall upper-left lime brush tag with navy text: 「日程・順位」\nLarge headline line 1, bold lime: 「2026.09.03」\nLargest headline line 2, bold white: 「順位」\nMedium headline line 3, bold white: 「男子日本代表」\nSmaller supporting line under headline: 「W杯予選 グループF」\nSmall readable footer line: 「現地報道時点の集計」\nBottom footer, clear and fully in frame: 「イラスト（AI生成）｜イメージ」\nThe date is the article date. The only large headline lines are the three specified. Keep all text clear of the player and 4% away from edges. Footer must remain readable. Do not copy the reference's date, name, headline, venue, statistics or caveat.\n\nContent constraints: article is a standings/schedule overview, not one isolated match. Do NOT add a match score, win/loss record, player name, player statistics, player achievement, jersey number, ranking number, opponent name, live-results claim, final-results badge, or any words beyond the exact text above. No team/league logos, no official photos embedded. The selected athlete is a random illustrative choice from players named in the fixed article; his name MUST NOT appear in the image. This is an AI illustration and an imagined basketball action, as stated in the footer.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "output_original": "/Users/genjo/.codex/generated_images/01a29ea4-daf3-7ef0-835c-31ba6324ff4d/exec-657cfb97-2b5b-43f4-862d-45949577bf5d.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-22T16:47:38.434001+00:00",
+  "publication_approved": false
+}
