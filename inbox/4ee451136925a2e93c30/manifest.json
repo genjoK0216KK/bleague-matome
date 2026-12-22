@@ -1,0 +1,90 @@
+{
+  "id": "4ee451136925a2e93c30",
+  "article_path": "article-games-20261222.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261222.html",
+  "source_commit": "",
+  "source_blob_sha": "93375b29fa360460298d668c6a860f4429822e87",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0877ba6ca61709b692c1e48bde1c3fd316811d0b902957bebb04f2c67f06a585",
+  "last_observed_blob_sha": "93375b29fa360460298d668c6a860f4429822e87",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ee451136925a2e93c30/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ee451136925a2e93c30/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-22T12:58:56.580094+00:00",
+  "creation_event_id": "c1c306736cb4849d2d39",
+  "event_blob_sha": "93375b29fa360460298d668c6a860f4429822e87",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4ee451136925a2e93c30/thumbnail.png",
+  "image_sha256": "b0ee7ecd12780ff8630a8a2000e9050818374682332d4e44aaa98b19fad84672",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "93375b29fa360460298d668c6a860f4429822e87",
+    "text_lines": [
+      "試合結果",
+      "三重 勝利",
+      "99-84",
+      "12/22　対 品川",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ee451136925a2e93c30/source.html",
+        "role": "記事内容の唯一の根拠（source.txtと併用）",
+        "article_url": "https://basuke-matome.jp/article-games-20261222.html",
+        "evidence": "試合日2026.12.22。score-cardは1試合。状態は終了、品川84、三重99・勝利。勝者側を先に表記して99-84。",
+        "qualifiers": "原稿に確定待ちや速報の留保なし。他リーグは試合なし。EFFやカード点は掲載しない。描いたプレーを実際の試合場面と断定しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ee451136925a2e93c30/source.txt",
+        "role": "固定本文の照合",
+        "evidence": "12/22 試合結果・当日のEFF、品川84・三重勝利99。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ",
+        "evidence": "view_imageで確認。紺背景、ライム・白文字、ライムとオレンジの筆線、フルカラー手描き選手。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイコブ・コナー",
+        "selection": "ランダム",
+        "selection_reason": "試合結果と複数選手の比較記事で単独の主役に絞れないため、固定本文中の重複を除いた12選手名からPython SystemRandom.choiceで1人を選択。",
+        "selection_pool": [
+          "中村 瀬那",
+          "東野 恒紀",
+          "山根 響",
+          "佐脇 考哉",
+          "原田 大和",
+          "アディリ クエルバン",
+          "中嶋 正尭",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "サム・ティミンズ",
+          "ジェイコブ・コナー",
+          "ジェヴォニー・スコット"
+        ],
+        "reference_source": "ヴィアティン三重公式選手プロフィール",
+        "reference_url": "https://veertien-basketball.jp/team/players/detail/id=60086?PlayerID=51000677",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122208/files/user/roster/2726/2026-27/51000677_01.jpg",
+        "additional_reference_url": "https://veertien-basketball.jp/news/detail/id=60077",
+        "verification": "公式プロフィール写真と公式契約告知画像をダウンロードしてview_imageで実見。容姿だけを参照し、記事の内容・数値の根拠には使用していない。",
+        "appearance": "短い濃茶の髪、白いヘッドバンド、淡い青灰色の目、まっすぐな鼻、長めの顔の輪郭、短く整えた濃いひげと口ひげ。",
+        "final_visual_check": "1回の修正後の生成画像を目視。髪とひげを短くし、公式写真に近い顔立ちを確認。写真貼付けなし、写真風なし、ロゴ・スポンサー文字・背番号なし。個人名・個人成績・活躍の記述なし。",
+        "scene": "両手でボールを肩の横に構えたパス動作のイメージ。特定の実際のプレーの再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: ads-marketing\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, 1536x864 or larger. This is an original editorial illustration, not a photograph.\nStyle reference: the approved navy/full-color basketball thumbnail shown earlier (C-navy-fullcolor-20261218.png). Use its rough ink/brush sports-poster treatment and legible bold Japanese typography; do NOT copy its person, numbers, dates, or words.\nArticle evidence: the supplied fixed article covers one finished game on 2026.12.22: Mie won 99 to Shinagawa 84. No other match result. Main title must feature winner and final score.\nComposition: left 55% is uncluttered typography, right 45% is ONE real basketball player, Jacob Conner (ジェイコブ・コナー), selected randomly from players named in the source article. It is a generic play illustration, not a reconstruction of this game. Do not print the player's name, jersey number, personal statistics, or claims about his performance.\nLikeness reference: the official Veertien Mie roster photograph shown earlier, sourced from https://veertien-basketball.jp/team/players/detail/id=60086?PlayerID=51000677 and its official profile image https://bleague.bl.kuroco-img.app/v=2026122208/files/user/roster/2726/2026-27/51000677_01.jpg. Use the visible likeness only: young tall lean athletic adult, fair natural skin, short dark-brown hair with lightly wavy top, plain white headband, thick dark eyebrows, light blue-gray eyes, long straight nose, neatly trimmed full dark beard and mustache outlining jaw and chin, elongated face with strong jaw. Entirely redraw him in painterly full-color hand-drawn ink illustration. Do not paste any photograph.\nPose: dynamic three-quarter view with torso turning toward the left, knees slightly bent and one knee forward, holding an orange basketball in BOTH hands near his right shoulder, poised to make an overhead pass. His face and both hands must be clearly visible, natural hand anatomy and realistic arms. Keep head, ball, hands, elbows fully inside canvas with comfortable margin. Crop thighs naturally at bottom if necessary. Plain white basketball jersey and shorts with navy trim, plain unbranded white headband. No logos, no sponsor text, no symbols, no uniform numbers.\nBackground: deep navy #12305A fading to darker navy in the distance, never pure black or white. Bold sparse hand-painted diagonal lime #CCF43B and orange #F08A3C brush streaks around the player, without crowd, scoreboard, arena advertising, or extra people. Natural skin/hair colors, white/navy clothing, orange ball. Strong hand-drawn angular brush shading, not photographic, not anime, not monochrome.\nExact visible text only:\nTop-left small lime category tag with navy characters: \"試合結果\"\nLarge headline first line in lime: \"三重 勝利\"\nLarge headline second line in white, the score slightly larger than the first line: \"99-84\"\nBelow the two big lines, smaller white subtitle: \"12/22　対 品川\"\nBottom-left clearly legible modest white label: \"イラスト（AI生成）\"\nImmediately below label in white: \"イメージ\"\nOnly TWO large text lines. Make winner and final score dominant and legible at thumbnail size. Use heavy condensed Japanese gothic type with subtle brush edges. Generous safe margins for every glyph. No extra words, no personal name, no additional numbers, no team/league logos, no watermarks. The AI label and image qualifier must remain plainly visible.\n\nONE PERMITTED REVISION:\nUse case: identity-preserve.\nEdit the first supplied image, the finished 16:9 navy basketball thumbnail. Second supplied image is the official roster portrait of the SAME intended real player, Jacob Conner, and is a likeness reference only, never an insert.\nMake ONE narrowly targeted correction: the illustrated player's head/hair/beard must match the official portrait more closely.\nHe has SHORT dark-brown hair sitting close to the head with only slight waviness on top, NOT long tousled locks or sweeping bangs; a neat SHORT trimmed full beard closely hugging jaw/chin, NOT a bushy long beard; a youthful elongated face, softer less furrowed brow, strong straight nose and light blue-gray eyes. Preserve his plain unbranded white headband. Use the second image's actual facial proportions. Keep the expression focused and the face turned in the same direction. Ensure at least 35 pixels of navy margin above the hair by reducing the hair volume, without cutting any part of the head.\nKeep everything else unchanged: hand-drawn full-color ink style, same player's pose and natural hands holding ball, blank white/navy uniform without logos or numbers, navy background, lime/orange brush strokes, composition, score, all typography, dimensions/aspect ratio.\nEvery text must remain EXACTLY as in first image: \"試合結果\", \"三重 勝利\", \"99-84\", \"12/22　対 品川\", \"イラスト（AI生成）\", \"イメージ\". Do not add names or personal statistics. No official photo pasted, no logos, no photographic texture. Output one PNG at same 16:9 dimensions, at least 1536 pixels wide.",
+    "generator": "Built-in image_gen.imagegen. 1 initial generation and 1 targeted likeness revision. Final: exec-7399e252-541c-4628-9b96-cffc45ab04a0.png. No API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-22T13:02:17.624503+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,90 @@
+{
+  "id": "44afb1654b25c5abb048",
+  "article_path": "article-results-one-next-20261222.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261222.html",
+  "source_commit": "",
+  "source_blob_sha": "f027a6a074efa2bb9b19f01c7d41110598fe60d7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0877ba6ca61709b692c1e48bde1c3fd316811d0b902957bebb04f2c67f06a585",
+  "last_observed_blob_sha": "f027a6a074efa2bb9b19f01c7d41110598fe60d7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44afb1654b25c5abb048/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44afb1654b25c5abb048/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-22T12:58:57.095717+00:00",
+  "creation_event_id": "4a2938eff17ad4ffd6bd",
+  "event_blob_sha": "f027a6a074efa2bb9b19f01c7d41110598fe60d7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/44afb1654b25c5abb048/thumbnail.png",
+  "image_sha256": "28fc57c260f1b72c4156fdd6306c5bbe6b98fd2433d761fbbb54905bffa2f117",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f027a6a074efa2bb9b19f01c7d41110598fe60d7",
+    "text_lines": [
+      "試合結果",
+      "三重 勝利",
+      "99-84",
+      "12/22 対 品川",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44afb1654b25c5abb048/source.html",
+        "evidence": "daily-results内のscore-cardは1件のみ。状態は終了。品川84、三重99、三重にis-winと勝利の表記。試合日2026.12.22。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/44afb1654b25c5abb048/source.txt",
+        "evidence": "12/22 試合結果・当日のEFF。三重勝利99、品川84。本文内容の根拠はこの固定TXTと固定HTMLのみ。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描き選手。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://veertien-basketball.jp/team/players/detail/id=60086?PlayerID=51000677",
+        "usage": "選手本人の公式プロフィール写真への参照。記事の成績・結果の根拠には使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイコブ・コナー",
+        "selection": "ランダム",
+        "selection_method": "個人が単独主役の記事ではないため、固定本文に名前のある13選手を重複除去した一覧からPython random.choiceで1人抽選。初回結果を採用。",
+        "candidate_names": [
+          "中村 瀬那",
+          "東野 恒紀",
+          "山根 響",
+          "佐脇 考哉",
+          "原田 大和",
+          "アディリ クエルバン",
+          "中嶋 正尭",
+          "ジョーダン・ジャイルズ",
+          "落合 知也",
+          "サム・ティミンズ",
+          "ジェイコブ・コナー",
+          "ジェヴォニー・スコット",
+          "佐藤 凰臥"
+        ],
+        "official_profile": "https://veertien-basketball.jp/team/players/detail/id=60086?PlayerID=51000677",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026122220/files/user/roster/2726/2026-27/51000677_01.jpg",
+        "appearance_verified": "公式画像を取得しview_imageで実見。短い濃茶の髪、白いヘッドバンド、濃い眉、明るい目、長めの鼻、角のある顎、口ひげにつながる濃茶のひげ、自然な肌色を確認し生成画像と照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを構えるプレーのイメージ。公式写真の貼り込みなし。氏名、背番号、個人成績、出場・活躍の断定なし。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn sports editorial illustration.\nCreate ONE finished Japanese basketball article thumbnail, wide 16:9, preferably 1536x864 or 2048x1152 PNG, width above 1000px.\n\nApproved style is the navy/full-color basketball illustration shown earlier in this conversation: deep navy #12305A background fading darker into depth, lime #CCF43B and white typography, energetic rough ink and brush accents in lime and orange #F08A3C only. Full-color hand-drawn athlete with natural skin and hair colors and orange basketball, white jersey with navy trim. Deliberate strong ink contours and painted texture, clearly an illustration, NEVER photographic or a photo collage. Do not carry over any words, dates, numbers, player or pose from the style example.\n\nArticle facts from frozen manuscript ONLY: 12/22 game completed, 三重 won with 99 points, 品川 scored 84. This is the only game in the article. Use a small top-left lime category tab with navy text 「試合結果」. Make the main headline exactly TWO huge lines at left, approximately left 56% of image:\n「三重 勝利」\n「99-84」\nBoth the winning team and score are the primary hierarchy, score particularly large. Lime winning-team headline and white score, bold condensed Japanese sports lettering, all comfortably inside canvas. Smaller supporting white line beneath: 「12/22　対 品川」.\nAt bottom left, clearly readable white disclosure on TWO small lines:\n「イラスト（AI生成）」\n「イメージ」\nRender only these exact six text lines. No extra captions. Keep all text and fingers fully readable and uncropped; safe margin 5%.\n\nRight side: exactly ONE REAL athlete, Jacob Conner (ジェイコブ・コナー), selected randomly from named players in the manuscript. His face was checked using the official Veertien Mie roster portrait shown earlier: young adult, fair natural skin, tall lean athletic build, short dark-brown slightly curly hair, white fabric headband, thick dark eyebrows, light blue-gray eyes, long straight nose, slightly elongated oval face with angular jaw, neatly trimmed full dark beard joined to mustache, noticeable ears. Preserve those observed likeness features. Headband must be completely plain without any logo. Athlete is in an energetic three-quarter basketball shooting gather: torso twisting slightly, gaze focused diagonally upward to the viewer's left, orange basketball held with both hands near upper chest/right shoulder preparing to rise for a shot; face unobstructed and clearly visible, both arms and all visible fingers anatomically correct, figure framed from upper thighs upward, head and ball have comfortable top/right margins. Use a white sleeveless jersey and white shorts with navy edge trims, NO text, NO jersey number, NO logos, NO sponsors, no tattoos invented. This is an imagined basketball movement, NOT a recreation of a documented play. Do not show a basket, clock, scoreboard, crowd, other athletes, or implied decisive shot.\nDo not print the athlete's name, number, personal stats, appearance claim, or achievement anywhere. Team win headline refers to the article result only.\nSparse energetic diagonal lime/orange brushwork behind the athlete, plenty of clean navy space around text. Editorial, dynamic, crisp and highly legible when reduced to a small article card. No team/league/sponsor marks, no official photograph pixels, no watermark other than the required AI disclosure.",
+    "generator": "built-in image_gen / image_gen__imagegen; 1 generation, 0 revisions; 1672x941 PNG",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-22T13:04:22.184544+00:00",
+  "publication_approved": false
+}
