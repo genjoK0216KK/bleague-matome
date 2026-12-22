@@ -1,0 +1,93 @@
+{
+  "id": "351ad3d34e58f93d562b",
+  "article_path": "article-daily-20261223.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261223.html",
+  "source_commit": "",
+  "source_blob_sha": "3b2f1077e16a503b1dfc0888dd8f6949726a11b5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a1d30dd3a21f676cf29078863c0aa294bb390f0119d6355c5b1336d54035375f",
+  "last_observed_blob_sha": "3b2f1077e16a503b1dfc0888dd8f6949726a11b5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/351ad3d34e58f93d562b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/351ad3d34e58f93d562b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-22T23:15:19.747978+00:00",
+  "creation_event_id": "35adcfd86134b8659de4",
+  "event_blob_sha": "3b2f1077e16a503b1dfc0888dd8f6949726a11b5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/351ad3d34e58f93d562b/thumbnail.png",
+  "image_sha256": "c29110791746878827e5d6ac6ba073b9ef357bfadfa1592101845044729b3d98",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "3b2f1077e16a503b1dfc0888dd8f6949726a11b5",
+    "text_lines": [
+      "試合前予想",
+      "群馬 vs 北海道",
+      "12月25日",
+      "ジョーンズ欠場見込み",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/351ad3d34e58f93d562b/source.html",
+        "role": "固定本文・唯一の本文根拠（source.txtと併用）",
+        "article_url": "https://basuke-matome.jp/article-daily-20261223.html",
+        "article_type": "試合前予想",
+        "evidence": "12月25日にレバンガ北海道と群馬クレインサンダーズが対戦。ジョーンズ選手を欠く見込み。",
+        "qualifiers_preserved": "欠場見込みを明記。復帰時期・勝敗・最終スコア・実際の試合場面を断定していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/351ad3d34e58f93d562b/source.txt",
+        "role": "固定本文の文章版。日付・対戦カード・主役・留保をHTMLと照合"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルールのみ"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。旧記事の選手・文字・数字は流用していない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ・ジョーンズ",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿で唯一実名を挙げて詳しく扱う選手であり、欠場見込みが試合展望の中心。ランダム選出ではない。",
+        "source_title": "群馬クレインサンダーズ公式 選手プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/trey-jones",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375613/files/user/images/roster/players/detail_2027/trey-jones/fv.jpg",
+        "reference_viewed": true,
+        "observed_features": "短く細かくカールした黒髪、卵型の輪郭、太い眉、しっかりした鼻、厚めの唇、口ひげと顎まで続く濃いひげ、自然な褐色の肌、右上腕のタトゥーをイラストへ反映。",
+        "usage": "公式資料は容姿確認のみ。写真の貼り付けなし。白と紺の無地ユニフォーム。人物の名前・成績を写真から転記していない。一般的なピボットからのパス準備のイメージであり、12月25日の出場や実際の試合場面を示さない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1536x864 or 1920x1080, minimum width 1000px. This is a new original hand-drawn illustration with typeset Japanese text, not a photograph.\n\nVisual references already inspected in this conversation:\n- Approved style reference: C-navy-fullcolor-20261218.png. Use only its deep navy background, bold lime-and-white editorial typography, full-color ink/brushed player rendering and sparse lime/orange speed strokes. DO NOT reuse its player, dates or wording.\n- Official Gunma Crane Thunders portrait of Trey Jones (トレイ・ジョーンズ), https://g-crane-thunders.jp/roster/players/detail/trey-jones ; official portrait image https://g-crane-thunders.bl.kuroco-img.app/v=1789375613/files/user/images/roster/players/detail_2027/trey-jones/fv.jpg . Use the viewed photo only to guide the real person's likeness. Never paste, trace or reproduce the official photograph as part of the output.\n\nSubject: precisely one recognizable illustrated TREY JONES, the real Gunma basketball player, not another Jones, not an invented athlete. Medium warm brown natural skin, short tightly curled black hair with an even rounded top and shorter sides, slightly long oval face, strong nose and eyebrows, full lips, dark eyes, dense dark full beard continuing around the chin and jaw, joined moustache. Strong athletic shoulders. His right upper arm has dark tattoo shapes as seen in the portrait, simplify as drawn ink. Make the face clear and recognizable in a three-quarter view. Plain white basketball jersey and shorts with navy trim, no lettering, no numbers, no team/league/manufacturer/sponsor logos anywhere.\nIllustrate a dynamic generic pivot-and-pass preparation: three-quarter athletic stance, torso turning toward the left, orange basketball held near chest/waist with natural hands, face turned to look left, bent knees, shown from head to upper thighs. Ball is a prop held by the player. Keep head, ball and both hands entirely inside frame. Anatomically correct arms, wrists and visible fingers, exactly two arms. This is an editorial imagined basketball pose, NOT a recreation of an actual game and NOT an assertion he plays in the upcoming game. No opponent, no goal, no venue, no scoreboard.\n\nComposition: text dominates the left roughly 60 percent, player occupies right roughly 40 percent. Keep clear separation. Dynamic diagonal lime and orange brush marks behind the player only, not covering any text or face. Sufficient safe margins (5 percent) around every text. Very few elements. No boxes or fine-print clutter. Natural warm skin and orange ball against deep navy #12305A, darker navy in depth; no white background, no black background. White and lime #CCF43B letters; accent ink strokes in lime and #F08A3C orange only. Full-color hand-painted ink illustration with visibly drawn outlines, brush planes and simplified athletic detail, not photorealistic.\n\nExact Japanese text, render it carefully and only these five strings:\n1) Small upper-left category tag: 「試合前予想」, dark navy letters on a small lime brush swatch.\n2) Huge headline line: 「群馬 vs 北海道」 in bold white, condensed heavy Japanese sports typography. \"vs\" may be smaller; both team names must be legible.\n3) Huge headline line: 「12月25日」 in bold lime. Make matchup and date the two largest lines, only TWO large text lines total.\n4) Smaller, clearly readable support line directly below: 「ジョーンズ欠場見込み」 in white. This qualification MUST remain explicit and cannot be changed to definite absence or participation.\n5) Bottom-left readable white attribution: 「イラスト（AI生成）｜イメージ」, fully inside frame.\n\nArticle content basis is ONLY the supplied fixed source.html and source.txt: upcoming December 25 matchup between Gunma and Hokkaido, Jones expected to be absent. Do not invent a result, score, winning team, player performance, recovery date, player appearance, or extra article claims. Do not include other dates, statistics, jersey numbers or text. Do not transfer the reference image's wording. All text must be spelled exactly and cleanly. The image is a match preview, not a game result. Produce one polished final PNG.\n\nSINGLE CORRECTION PROMPT\nEdit this completed thumbnail with ONE localized composition correction. Preserve the 16:9 landscape canvas, all five existing Japanese text strings exactly, their hierarchy, positions and colors, deep navy background, lime/orange brush marks, original hand-drawn full-color style, and Trey Jones's recognizable face, short curled hair and full beard.\n\nChange only the illustrated player and his held basketball: reduce the whole player-and-ball group approximately 12 percent and place it safely within the right side, so his hair has at least 45 pixels of navy clearance above, and the entire orange ball and EVERY visible fingertip of BOTH hands have at least 50 pixels of navy clearance from the right edge. Maintain his energetic pivot-and-pass preparation pose and plain white/navy jersey, no logos, no text or numbers on clothing. Keep the face large enough to read. Make both hands anatomically natural (five digits per hand, some hidden naturally by the ball), no disconnected fingers, no edge clipping. Lower thighs may naturally continue beyond the bottom edge, but head, ball and hands must be entirely visible. Avoid overlap with any letters.\n\nDo not rewrite text. It must continue to read:\n試合前予想\n群馬 vs 北海道\n12月25日\nジョーンズ欠場見込み\nイラスト（AI生成）｜イメージ\n\nThe matchup and date remain the two largest lines. This is a generic imagined playing illustration of Trey Jones, not an assertion he participates in the upcoming game. Retain the absence qualification and AI/image labels exactly. Return one final PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2a009-b2ab-7743-9b84-770b1d0115e0/exec-5af20521-1476-4013-ba68-c8814b9ff848.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成結果と保存PNGから作成した検品用JPEGを実際に目視。保存PNGと生成結果の画像データ一致を確認。修正で頭・手・ボールの余白を確保。検品用JPEGは納品物ではなく、納品PNGの加工・合成はしていない。",
+      "qa_observations": {
+        "text_and_numbers": "種類札、群馬 vs 北海道、12月25日、ジョーンズ欠場見込み、AI表記を実見。原稿にない成績・スコア・背番号なし。",
+        "source_qualifiers": "試合前予想と欠場見込みを維持。イメージを明記。勝敗・出場・復帰を断定していない。",
+        "likeness_or_no_named_person": "公式プロフィール写真と照合し、ジョーンズ選手の短い巻き髪、輪郭、ひげ、目鼻を確認。架空の選手なし。写真風ではない。",
+        "layout": "約16:9。紺背景、白とライム文字、ライムとオレンジの筆線、フルカラー人物。大見出し2行。文字の欠けなし。頭・手・ボールが画内に収まり、手指の見え方を確認。ロゴ・スポンサー文字なし。",
+        "ai_label": "下部のイラスト（AI生成）とイメージが判読できることを実見。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-22T23:18:57.497634+00:00",
+  "publication_approved": false
+}
