@@ -1,0 +1,112 @@
+{
+  "id": "f728bc65dd749a7e6325",
+  "article_path": "article-daily-20260827.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260827.html",
+  "source_commit": "",
+  "source_blob_sha": "da50fc5110345ab2165e00a688f9bd5ae358783f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "13fca7a6d5387a030813786b0ad249b685553253980d2b8decb40ffb63af1acf",
+  "last_observed_blob_sha": "da50fc5110345ab2165e00a688f9bd5ae358783f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f728bc65dd749a7e6325/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f728bc65dd749a7e6325/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T16:28:44.051884+00:00",
+  "creation_event_id": "8ac9d9f70929bbbce9c6",
+  "event_blob_sha": "7e139ce3525f252ffc90622472a357af5e565f2e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f728bc65dd749a7e6325/thumbnail.png",
+  "image_sha256": "0f2ad3e519c94e5fb0ff8d7ad6bc3e9602c9f58a691478102d25499ef2e316e1",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "da50fc5110345ab2165e00a688f9bd5ae358783f",
+    "text_lines": [
+      "W杯予選",
+      "日本代表",
+      "サウジアラビア戦",
+      "日本時間",
+      "8月28日 午前2:00",
+      "テレビ朝日系・ABEMA 生中継",
+      "試合日時・放送予定は変更の場合あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f728bc65dd749a7e6325/source.html",
+        "scope": "記事内容・日付・時刻・放送局・留保・候補選手の根拠"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f728bc65dd749a7e6325/source.txt",
+        "scope": "固定HTMLと照合。本文の根拠はこの2ファイルのみ"
+      },
+      {
+        "type": "article_identifier",
+        "url": "https://basuke-matome.jp/article-daily-20260827.html",
+        "scope": "記事識別用。公開ページは本文根拠として参照していない"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "scope": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "scope": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー人物"
+      },
+      {
+        "type": "official_person_profile",
+        "url": "https://akatsukijapan.japanbasketball.jp/players/paris2024/",
+        "scope": "河村勇輝の容姿確認専用。所属・成績・日程の本文補完には使用していない"
+      },
+      {
+        "type": "official_person_photo",
+        "url": "https://akatsukijapan.japanbasketball.jp/img/players/player-men-kawamura_paris2024.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f728bc65dd749a7e6325/references/kawamura-jba-paris2024.jpg",
+        "scope": "JBA公式プロフィール写真を実見。完成画像への写真転載・貼付はなし"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "ランダム",
+        "selection_method": "本文に列挙された14名からPython secrets.choiceで1名を無作為抽出",
+        "selection_pool": [
+          "富樫勇樹",
+          "渡邊雄太",
+          "ジョシュ・ホーキンソン",
+          "齋藤拓実",
+          "馬場雄大",
+          "佐々木隆成",
+          "八村塁",
+          "吉井裕鷹",
+          "渡邉飛勇",
+          "西田優大",
+          "富永啓生",
+          "河村勇輝",
+          "ジェイコブス晶",
+          "川島悠翔"
+        ],
+        "reference_source": "公益財団法人日本バスケットボール協会（JBA）2024年度男子日本代表 選手紹介",
+        "reference_url": "https://akatsukijapan.japanbasketball.jp/players/paris2024/",
+        "image_url": "https://akatsukijapan.japanbasketball.jp/img/players/player-men-kawamura_paris2024.jpg",
+        "observed_features": "短い黒髪、上と横に流した前髪、短いサイド、すっきりした卵形の輪郭、直線的な眉、細めの目、ひげなし。公式写真と生成イラストの顔を目視確認。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に構えるパス動作のイメージ。実際の試合場面の再現ではない。名前・背番号・成績・出場や活躍を示す文言なし。",
+        "article_treatment": "日本代表の試合・放送案内が主題で、特定選手の分析記事ではない。種類札は付けず主題と日時を表示。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nAsset type: single Japanese basketball news website thumbnail, landscape PNG, 1792 x 1024 or 1920 x 1080, approximately 16:9, width at least 1000px.\nCreate exactly ONE finished illustration with typography.\n\nDesign reference: Match the previously inspected approved navy/full-color hand-painted basketball thumbnail (C-navy-fullcolor-20261218.png): deep navy #12305A shading darker into the background, vivid lime #CCF43B and white lettering, just a few dynamic lime and orange #F08A3C dry-brush streaks, bold Japanese headline lettering, ink outlines and visible hand-painted brushwork. Full natural skin and hair colors, orange basketball, white/navy plain uniform. Do not carry over any of that reference image's words, numbers, date or player identity. No white or black overall background.\n\nSubject: Exactly ONE real identifiable player, Yuki Kawamura (河村勇輝), selected at random from players named in the source manuscript. Base his appearance on the inspected official JBA Paris 2024 portrait: youthful Japanese man, short straight black hair brushed upward and slightly sideways with cropped sides (not long or wavy), compact oval face with a gently tapered jaw, straight strong brows, narrow almond-shaped dark eyes, straight nose, defined ears, entirely clean shaven, naturally warm light skin; lean compact guard physique. Recognizable Kawamura likeness, not a generic or fictional player. Do not show his name anywhere. His photo is a likeness reference only: paint him from scratch, never paste the official photograph or make a photorealistic image. No logos, sponsor marks, national flag, uniform lettering, or jersey numbers.\n\nComposition: Text occupies the left 62%; player occupies the right 38%. Dynamic original passing pose, three-quarter body angled diagonally, knees bent and weight shifting forward, both natural five-fingered hands gathering one orange basketball at chest height, face clearly visible looking toward the left of frame. Keep head, face, hands, ball and all lettering safely inside frame with generous margins. Deliberate lower-leg crop is okay. No other people. Abstract navy background only; no literal arena, scoreboard, opponent or specific match recreation. This is a conceptual basketball illustration, not an actual recorded game moment.\n\nExact visible Japanese text, and no other text:\nSmall plain context line at upper left, NOT inside a category badge: 「W杯予選」\nMain headline exactly three large lines:\n「日本代表」\n「サウジアラビア戦」\n「8月28日 午前2:00」\nPlace the small qualifier 「日本時間」 immediately above or next to the date/time line so that the timezone is unmistakable.\nSupporting line in white: 「テレビ朝日系・ABEMA 生中継」\nBottom small but clear white disclaimer: 「試合日時・放送予定は変更の場合あり」\nBottom clear white AI label: 「イラスト（AI生成）｜イメージ」\n\nTypographic hierarchy: the three main lines dominate and are readable in a small article-list thumbnail; first and third lines lime, second white. Keep them to THREE large lines total. Use extremely bold clean Japanese gothic lettering with slightly energetic brush edges. All small copy is clean and legible. No category badge: this article is a Japan national team broadcast/schedule announcement, not a prediction or result.\n\nContent limits: Do not add scores, wins, rankings, statistics, player names or performance claims. Do not assert this randomly selected player participates in the depicted fixture. Do not use any additional dates or numerals. Reproduce the exact Japanese typography correctly without missing, doubled or garbled characters. All text and all essential anatomy must be unclipped. Opaque navy background.\n\nONE ALLOWED CORRECTION PROMPT\nEdit this generated basketball thumbnail with ONE targeted layout correction. Preserve the existing exact Japanese text, all font sizes, colors, brush style, navy background, and the recognizable clean-shaven short-haired Yuki Kawamura likeness. Preserve all text verbatim including the date/time, Japan-time qualifier, broadcast line, change disclaimer and AI label. Keep the same approximately 16:9 resolution (1672 x 941 or larger).\nThe orange basketball is currently cropped by the right edge and the player's hair is close to the top. Scale the entire player-and-ball illustration down about 12 percent, and place it wholly within the right side with 40px or more clear navy margin above the hair and to the right of the entire ball. Keep the main three-line typography unobstructed. The head, ball and both hands must be fully in frame, with anatomically natural fingers. Retain the chest-pass preparation pose. Lower leg cropping is allowed. Keep the AI label legible at lower right. No logos, no uniform lettering or numbers, no player name, no new text or new people. Change only the illustration's size/placement to correct its fit; do not redesign anything else.",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen); initial generation 1, correction 1; selected corrected PNG 1672x941. No API or CLI fallback, no compositing of official photographs.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T16:35:14.735399+00:00",
+  "publication_approved": false
+}

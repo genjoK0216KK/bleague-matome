@@ -1,0 +1,80 @@
+{
+  "id": "05ed115e9e656e368a26",
+  "article_path": "article-daily-20260828.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260828.html",
+  "source_commit": "",
+  "source_blob_sha": "88c46f088cad51a9973423d7cc398d02dfd01f51",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f193c64e550fa37bfede24a0b0c3b5f7b7626647966cc9b20ab13566f4ccf186",
+  "last_observed_blob_sha": "88c46f088cad51a9973423d7cc398d02dfd01f51",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/05ed115e9e656e368a26/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/05ed115e9e656e368a26/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T16:28:44.906615+00:00",
+  "creation_event_id": "9e0e9b5ccb2ad6dc5982",
+  "event_blob_sha": "26e99522b1f43daa0e74ac93127bd9d9a62d4756",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/05ed115e9e656e368a26/thumbnail.png",
+  "image_sha256": "3cf787005120cf74cdcc87c5f564340818e472a8d0e1542627f5d54a266b202f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "88c46f088cad51a9973423d7cc398d02dfd01f51",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.08.28",
+      "W杯予選 Window4",
+      "速報値・公式記録と差異の可能性",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/05ed115e9e656e368a26/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260828.html",
+        "source_blob_sha_verified": true
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/05ed115e9e656e368a26/source.txt",
+        "article_type": "試合結果",
+        "date": "2026.08.28",
+        "qualifier": "スコア・スタッツは試合後の各メディア報道に基づきます。速報段階の数値であり、公式記録と若干の差異が生じる場合があります。",
+        "thumbnail_treatment": "速報段階の留保があるため、スコアと勝ったチーム名は表示せず、試合結果と原稿の日付を大きく表示。本文の情報はこの固定HTMLとTXTだけを根拠とした。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "visually_reviewed": true,
+        "scope": "色・筆致・文字の雰囲気のみ参照。サンプルの記事内容・人物・数値は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村塁",
+        "selection": "本文の主役",
+        "selection_basis": "記事タイトル、リード、選手の詳細節で最も大きく扱われている選手。",
+        "source": "NBA公式選手プロフィール",
+        "url": "https://www.nba.com/player/1629060/rui-hachimura/profile",
+        "image_url": "https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png",
+        "locally_viewed_reference": "/tmp/basuke-05ed115e-hachimura-official.png",
+        "verified_visually": true,
+        "appearance_notes": "短い黒髪と短く刈った側面、広い頬と輪郭、目鼻・厚みのある唇、薄い口ひげと顎のひげ、自然な褐色の肌を確認。生成画像の顔と照合。",
+        "scope": "容姿のみ参照。外部ページの成績・所属・試合情報は本文根拠に使用しない。公式写真そのものは成果物に貼り付けない。",
+        "depiction": "無地の白・紺のユニフォームでボールを構えるシュート動作の手描きイラスト。特定の実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: one Japanese basketball editorial article thumbnail, PNG, landscape 16:9, 1536x864 or 1600x900, at least 1000 pixels wide.\nCreate exactly ONE finished image. This is a new artwork for a Japanese basketball results article. Follow the previously viewed approved navy/full-color illustration style, without copying any sample text or sample player.\n\nScene/backdrop: Deep navy #12305A darkening into depth. Sparse energetic hand-painted diagonal brush strokes in lime #CCF43B and orange #F08A3C. No white or solid black background. No venue, crowd, scoreboard, hoop or opponent needed.\nSubject: Exactly one real basketball player, Rui Hachimura / 八村塁, drawn in a vigorous basketball shooting motion on the right 43% of the composition. Three-quarter front view with both hands holding one orange ball above his forehead, at the gather just before a jump-shot release, torso rotating slightly and knees flexing. Show from upper thighs upward, both arms and both hands and the entire ball fully inside the frame with margins. This is a general imagined action illustration, not a reconstruction of an actual game or specific shot.\nLikeness: Base the facial features on the NBA official profile headshot already examined at https://cdn.nba.com/headshots/nba/latest/1040x760/1629060.png . Short tightly textured black hair with faded sides and a neat straight hairline, broad face and cheekbones, dark almond-shaped eyes, broad nose, full lips, thin moustache and short neat chin/jaw beard. Natural warm brown skin. Athletic muscular shoulders. Keep his face clearly visible and recognizable; do not copy the other player in the approved style reference. Draw entirely new ink-and-brush illustration, do not paste official photography, do not make it photorealistic.\nClothing: Plain white basketball jersey and shorts with deep navy trim. NO text, NO jersey numbers, NO team or league logos, NO sponsor marks, NO manufacturer logos.\n\nComposition: Strong readable thumbnail design. Left 57% reserved for typography. Huge heavy Japanese sans-serif lettering with lightly rough brushed edges. Wide safe margins, no overlapped text, no clipping of hands, face or ball. Two main headline lines, visible even at small article-list size. Player remains prominent. Bottom-left notes have enough contrast and size to read in the full-size image. Plenty of deep navy negative space around the copy.\nText (verbatim, ONLY these strings):\n- Upper-left small lime brush plaque with navy letters: \"試合結果\"\n- Main headline line 1, very large bold white: \"試合結果\"\n- Main headline line 2, very large bold lime: \"2026.08.28\"\n- Below headline in medium white text: \"W杯予選 Window4\"\n- Small footer line 1, white: \"速報値・公式記録と差異の可能性\"\n- Small footer line 2, white: \"イラスト（AI生成）｜成績をもとにしたイメージ\"\nDo not add any other text. In particular no player name, points, final score, winner name, flags, victory claim, or copied sample dates.\nEditorial constraints: The fixed source article is marked preliminary in its score/statistics note, so the headline must contain only the results category and source date, not any score or winning team. Date is 2026.08.28 exactly. Do not display 106-78, 29, or 9. No photography, logos, signatures or watermarks beyond the required AI label. Hands and fingers must be anatomically plausible, ball round, arms connected naturally. Match the approved style's full-color skin, hand-painted ink outlines and brush shading, bold lime/white typography, navy depth and lime/orange strokes.",
+    "generator": "image_gen (built-in); one generation; no revision; PNG 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T16:37:24.777740+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,89 @@
+{
+  "id": "e4dda32f934e6ffd9755",
+  "article_path": "article-daily-20260830.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260830.html",
+  "source_commit": "",
+  "source_blob_sha": "48587856e9ed79fc9b46d01ba499843dc508147c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4d02ca138f6588f138da74c597b91775ea8844b62e96ee4d5092fed4f1290df3",
+  "last_observed_blob_sha": "48587856e9ed79fc9b46d01ba499843dc508147c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e4dda32f934e6ffd9755/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e4dda32f934e6ffd9755/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T16:28:46.711243+00:00",
+  "creation_event_id": "9a9af2e75832180a9e49",
+  "event_blob_sha": "309ea256d37dead591022e0735be1caa37a57452",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e4dda32f934e6ffd9755/thumbnail.png",
+  "image_sha256": "d7f1f9c675d9c5568471d5caa0ad99044221be2b887ef9957968a4cf6cd52681",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "48587856e9ed79fc9b46d01ba499843dc508147c",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "8月29日",
+      "プレシーズンマッチ",
+      "速報段階の内容です",
+      "公式記録と差異が生じる場合があります",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e4dda32f934e6ffd9755/source.html",
+        "url": "https://basuke-matome.jp/article-daily-20260830.html",
+        "use": "本文・試合日・記事種別・速報留保の根拠。記事のライブページや外部報道は本文の根拠に使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e4dda32f934e6ffd9755/source.txt",
+        "use": "8月29日・プレシーズンマッチ・ナシール・リトルを本文主役として確認。スコア・経過は速報段階との留保に従いスコアと勝利チーム名を掲載しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで目視確認。紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラー手描き。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ナシール・リトル",
+        "selection": "本文の主役",
+        "selection_reason": "見出しと独立した選手紹介節で最も大きく扱われている。",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000517",
+        "image_url": "https://www.bleague.jp/files/user/roster/1638/2026-27/51000517_03.png",
+        "reference_viewed": true,
+        "observed_features": "短い黒いハイトップの縮れ髪と短いサイド、幅のある顔と顎、太い眉、やや細い目、幅のある鼻、厚い唇、細い口ひげと顎ひげ、筋肉質の肩と腕。",
+        "use": "容姿参照のみ。公式写真の貼り付けなし。プレー姿はイメージで、実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nAsset type: Japanese basketball news article thumbnail, a single finished landscape PNG, 1536x864 (16:9), at least 1000 pixels wide.\nPrimary request: Create exactly ONE original hand-painted editorial illustration thumbnail in the approved navy/full-color basketball style. All lettering must be crisp, readable Japanese. This is an imagined basketball illustration, NOT documentation or reconstruction of any actual play.\n\nStyle reference already inspected: C-navy-fullcolor-20261218.png. Match its deep navy background, energetic hand-inked full-color athlete, thick slightly slanted Japanese headline, sparse composition, rough brush accents. Do NOT copy the person, dates, names or statistics from the style reference.\nPerson likeness reference already inspected: the official B.LEAGUE roster portrait of Nassir Little, https://www.bleague.jp/files/user/roster/1638/2026-27/51000517_03.png (profile https://www.bleague.jp/roster_detail/?PlayerID=51000517). Use only for likeness; do not paste any official photograph into the image.\nSubject: ONE real basketball player, Nassir Little (ナシール・リトル), the principal player discussed in the fixed article. Preserve the observed likeness: deep warm brown skin, short upright tightly curled black high-top hair with close faded sides, broad athletic face and jaw, thick eyebrows, slightly narrow almond dark eyes, broad nose, full lips, thin moustache and compact dark goatee below the lower lip and chin, very muscular shoulders and arms with understated dark tattoo texture. Expression focused, not smiling. Natural full-color skin and hair, clearly painted/inked, never photographic.\n\nComposition: strong two-column editorial cover with text occupying left approximately 57% and the athlete on the right. Show a dynamic three-quarter-view jump-shot preparation pose, body lifting and tilting slightly, orange basketball held above forehead with shooting hand beneath and guide hand beside, both hands clearly separated and anatomically coherent. Keep the entire ball, hair, face, arms, fingers and elbows inside the canvas with comfortable margins. Crop only the legs at mid-thigh at bottom if needed. No additional people, no hoop necessary. Face remains visible and recognizable. This is a generic shooting image, not a decisive or winning shot.\nUniform: plain white basketball jersey and shorts with navy trim. NO player number, no lettering, no club badge, no league logo, no manufacturer mark, no sponsors. Orange basketball without branding.\nBackground: deep navy #12305A darkening into distant navy, never a black or white backdrop. Minimal two-color brush strokes, lime #CCF43B and orange #F08A3C, behind the athlete. No visual clutter. Headline lime and white, natural full color athlete.\nTypography and EXACT visible text, and no other text:\n- Small lime category tab at upper left, dark navy lettering: 「試合結果」\n- Large headline line 1 in white: 「試合結果」\n- Large headline line 2, at least as prominent, in lime: 「8月29日」\n- Modest supporting white line below headline: 「プレシーズンマッチ」\n- Clear small white qualification near lower left, two lines:\n「速報段階の内容です」\n「公式記録と差異が生じる場合があります」\n- Clear white footer disclosure at bottom left: 「イラスト（AI生成）｜イメージ」\nUse only two large headline lines. Text and disclosures must fit comfortably, with at least 5% edge margins and no overlap with the player. Japanese punctuation and numerals exactly as supplied. The duplicate small category tag and headline are intentional.\n\nContent constraints: The fixed article explicitly says score/game details are provisional reporting and may differ from official records. Therefore DO NOT print any score, winning team name, opponent name, player name, individual statistics, year, uniform number or extra numbers. The date 8月29日 comes directly from the article's match date. Do not imply a confirmed official result or reproduce the actual play. Preserve the two qualification lines and AI/imagined-image label exactly.\nOutput: one polished image only.",
+      "correction": "Edit this existing basketball thumbnail. Make exactly one targeted layout correction: scale the entire illustrated Nassir Little figure, including BOTH arms, BOTH hands, all hair, and the complete orange basketball, down to about 86% of the current size as one coherent group, anchored at bottom right. This must bring the FULL basketball inside the top edge with a generous visible NAVY gap of at least 55 pixels above its highest point. The ball is currently cropped at top; fix that. The whole hands, fingers, arms, face and hair must be inside the frame too, with no clipping. Keep the anatomically coherent shooting pose and the player's likeness, skin tone, facial features, hair, thin moustache and goatee, plain white/navy uniform. The lower body can remain intentionally cropped at the lower edge. Seamlessly fill any vacated area with the original deep navy painted background and existing lime/orange brush style. Do not add any photo or logo.\nPreserve the original 16:9 landscape composition and resolution over 1000px wide. Preserve ALL text, its placement, line breaks, colors, lettering, size and spelling exactly. The entire left text area must stay unchanged. Keep all visible texts exactly:\n試合結果\n試合結果\n8月29日\nプレシーズンマッチ\n速報段階の内容です\n公式記録と差異が生じる場合があります\nイラスト（AI生成）｜イメージ\nNo new names, no score, no team name, no numbers other than 8月29日, no logos or sponsorship. This is a hand-painted editorial sports illustration, never a photograph, and a generic imagined play, not an actual game reconstruction. Return one finished corrected PNG."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "generation_calls": 2,
+      "correction_count": 1,
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a2a3c7-71f1-7990-a816-e3b0d6362484/exec-0b73a0f2-a4aa-4e47-88ca-5823b1d53c7d.png",
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "修正後の生成画像を実際に目視。全テキストと8月29日、速報留保、公式プロフィールに基づく顔・髪・ひげ、手、ボールと上端の余白、文字との非重複、ロゴ不使用、AI表記を確認。初稿のボール上端の見切れを1回の修正で解消。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T16:45:11.760022+00:00",
+  "publication_approved": false
+}

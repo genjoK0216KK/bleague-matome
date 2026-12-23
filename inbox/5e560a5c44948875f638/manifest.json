@@ -1,0 +1,103 @@
+{
+  "id": "5e560a5c44948875f638",
+  "article_path": "article-daily-20260826.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260826.html",
+  "source_commit": "",
+  "source_blob_sha": "d30b8b86a9ba09978ba56eb1f677a5443520a83b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a533bb82c83843254191a6de0de18d2843991912e6ff97ed64e7c025b1eb59b2",
+  "last_observed_blob_sha": "d30b8b86a9ba09978ba56eb1f677a5443520a83b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e560a5c44948875f638/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e560a5c44948875f638/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T16:28:43.083604+00:00",
+  "creation_event_id": "4c956e317fcf335971de",
+  "event_blob_sha": "0d8dd4ec7e599858f06cc5595b109228d189685b",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5e560a5c44948875f638/thumbnail.png",
+  "image_sha256": "b9998b516e627430b0dbf21de152cc1c9bcbd79c6c3986fed17793b73d03395e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d30b8b86a9ba09978ba56eb1f677a5443520a83b",
+    "text_lines": [
+      "B.LEAGUE 2026-27",
+      "上白石萌音",
+      "「Trophy」",
+      "公式テーマソング決定",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e560a5c44948875f638/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260826.html",
+        "usage": "本文根拠。h1・lead・楽曲情報表の『上白石萌音』『Trophy』『B.LEAGUE 2026-27 SEASON 公式テーマソング』を使用。HTMLのblob SHAを読み取り専用計算で照合し一致。関連記事の選手名は本文の選手名として扱わない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e560a5c44948875f638/source.txt",
+        "usage": "本文根拠。公式テーマソング決定の記事であり指定の4分類には当てはまらないため種類の札なし。本文中に選手名・チーム名がないためB.LEAGUE現役選手候補からランダム選出。発売予定・シーズン使用見込みなどの未確定事項は画像に記載しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺の背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの手描き選手のスタイルのみ参照。元画像の人名・数字・記事内容は持ち越さない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/yuma-fujii",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375606/files/user/images/roster/players/detail_2027/yuma-fujii/fv.jpg",
+        "usage": "群馬クレインサンダーズ公式の藤井祐眞選手プロフィール。現在の所属と容姿の確認に限定し、記事本文や見出しの根拠には使用しない。公式写真をview_imageで閲覧。写真そのものを成果物へ貼り付けない。"
+      },
+      {
+        "type": "official_roster_check",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=8482",
+        "usage": "B.LEAGUE公式で選出選手の2026-27群馬所属を確認。外部の成績等は画像へ転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "藤井祐眞",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿本文に選手名も特定チームも出てこない。本人の優先指示に従い、B.LEAGUE現役選手候補から選出。",
+        "random_method": "Python random.SystemRandom().choice による3候補からの等確率抽選後、選ばれた選手の現役所属を公式資料で確認。",
+        "candidate_pool": [
+          "富樫勇樹",
+          "比江島慎",
+          "藤井祐眞"
+        ],
+        "reference_source": "群馬クレインサンダーズ公式プロフィール",
+        "reference_url": "https://g-crane-thunders.jp/roster/players/detail/yuma-fujii",
+        "reference_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375606/files/user/images/roster/players/detail_2027/yuma-fujii/fv.jpg",
+        "observed_features": "黒に近い短髪、額にかかる丸みのある前髪、太めの眉、暗い瞳、輪郭のはっきりした頬と顎、厚みのある唇、口ひげ・顎ひげなし。",
+        "depiction": "白と紺の無地ユニフォームでレイアップする手描きイラスト。実試合の再現ではない。画像に本人の名前・背番号・成績・出場・活躍の記載なし。",
+        "visual_check": "公式写真と生成画像を実見し、髪型・輪郭・目鼻・口元・ひげの有無を照合。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nAsset type: ONE Japanese basketball article thumbnail, landscape 16:9, target 2048 x 1152 PNG.\nTransform the supplied approved thumbnail design into the following new article illustration. Reference image 1 is ONLY the approved visual style; replace ALL its text and replace its athlete. Reference image 2 is ONLY the official facial/physical appearance reference for the real player Yuma Fujii (藤井祐眞). Do not reproduce or paste any official photo pixels.\n\nArticle message, exact large text in exactly these THREE lines:\n上白石萌音\n「Trophy」\n公式テーマソング決定\n\nSmall plain-text season context above the headline:\nB.LEAGUE 2026-27\n\nMandatory readable bottom-left annotation, exactly:\nイラスト（AI生成）｜イメージ\n\nNo other text anywhere. No category badge. This article announces a theme song, not game results, player analysis, schedule or rankings. The artist name 上白石萌音 is only headline copy; do not depict the singer. Do not print the player's name, number, performance, score, appearance, team or achievements.\n\nDesign: Deep navy #12305A background darkening into the distance, never white or pure black background. Lime #CCF43B and white heavy bold Japanese display typography. On the left about 58% of the canvas, enormous clean readable headline with excellent spacing. Make 「Trophy」 the largest line in lime; 上白石萌音 white, 公式テーマソング決定 white or lime. Keep the headline to exactly three lines, without wrapping the final line. Small B.LEAGUE 2026-27 is plain typography, not a league logo. Large letters must remain readable in small article cards. All text comfortably inset at least 5% from edges. Bottom annotation around 40px at target resolution, clearly visible on navy.\n\nSubject on the right: a full-color hand-drawn ink and brush illustration of the actual real basketball player Yuma Fujii, using reference 2 for his recognizable likeness. He has dense short dark brown-black hair with a rounded textured fringe on the forehead, natural dark eyes and straight defined brows, broad oval face with defined cheeks/jaw, a straight medium nose, full lips, clean-shaven face with NO moustache or beard, natural light-medium skin, athletic compact muscular guard build. Preserve these traits. Do not copy the hairstyle or goatee of the athlete in reference 1.\n\nPose: energetic three-quarter basketball layup motion, body airborne angled upward, one knee lifted, right arm lifting an orange basketball above shoulder/head height, left arm extended naturally for balance, face visible three-quarter front and looking toward the unseen rim. Keep the ball, head, both hands, and shoe tips within the frame. Accurate human anatomy: two arms, two hands, two legs; coherent joints; five fingers per visible hand, natural basketball grip. Jersey and shorts are plain WHITE with NAVY trim, no text, no numbers, no logos, no sponsor marks; plain unbranded basketball shoes. It is an imagined editorial illustration, not a reenactment of any actual game or event.\n\nRender using painterly natural skin and hair colors, orange ball, expressive dark ink outlines, brush hatching and visible painted facets, clearly illustrated and not photorealistic. Behind the athlete, add a few dynamic lime and orange #F08A3C brush strokes inspired by reference 1. Minimal composition with plenty of dark negative space. No trophy object, no microphones, no extra people, no team or league logos, no official photo collage, no watermarks, no invented claims, no transferred dates or statistics from the style reference.",
+    "generator": {
+      "tool": "built-in image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "aspect_ratio": "約16:9",
+      "output": "generated.png",
+      "generated_source": "/Users/genjo/.codex/generated_images/01a2a3bb-d970-7b32-b32f-fcac25b691d6/exec-706198c5-ac78-4e72-a9a5-ba10f1eccbb8.png",
+      "checked_at": "2026-12-23T16:31:37.261Z",
+      "qa_notes": "生成画像を実見。原稿どおりの見出し・年表示、記事の留保を覆す記述がないこと、本人の顔の特徴、自然な両手と四肢、全身とボールの見切れなし、見出し3行、紺背景・白とライム文字・橙とライム筆線、ロゴなし、AI生成とイメージ注記を確認。PNG構造と実寸、固定原稿のSHA一致も確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T16:31:45.079014+00:00",
+  "publication_approved": false
+}

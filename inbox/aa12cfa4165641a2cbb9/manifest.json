@@ -1,0 +1,82 @@
+{
+  "id": "aa12cfa4165641a2cbb9",
+  "article_path": "article-daily-20260829.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260829.html",
+  "source_commit": "",
+  "source_blob_sha": "f80440a3fdefc50391df4c362bb32a55240da8f8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9c7c2f033ef2efec46a0226b109984ccd8a5d5ddc748e46c07c89587cc808e5d",
+  "last_observed_blob_sha": "f80440a3fdefc50391df4c362bb32a55240da8f8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aa12cfa4165641a2cbb9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aa12cfa4165641a2cbb9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T16:28:45.812885+00:00",
+  "creation_event_id": "f1b6b3ab0a8605003bed",
+  "event_blob_sha": "4628523e7ce47bda3e13e5bee91aa07fe207cb6e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/aa12cfa4165641a2cbb9/thumbnail.png",
+  "image_sha256": "94f469b56c3514695960068e28db94063a610f3f1d0dda1ea6392c42b0f5f4a4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f80440a3fdefc50391df4c362bb32a55240da8f8",
+    "text_lines": [
+      "日程・順位",
+      "8月29日",
+      "順位",
+      "W杯予選 グループF",
+      "記事掲載時点の情報",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aa12cfa4165641a2cbb9/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260829.html",
+        "notes": "本文の順位・日程記事。2026.08.29を8月29日と表示。複数試合を含み、スコアは速報値との留保があるためスコア・勝者は表示しない。見出しの2位浮上と本文の2位キープに差があるため順位変動を断定しない。関連記事は根拠に使用しない。"
+      },
+      {
+        "role": "本文の根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/aa12cfa4165641a2cbb9/source.txt"
+      },
+      {
+        "role": "承認済みスタイル",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "容姿のみ参照・公式プロフィール",
+        "url": "https://www.utsunomiyabrex.com/player_lp/atsuya_ogawa_base/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122401/files/user/roster/703/2026-27/51000228_01.jpg"
+      },
+      {
+        "role": "日本代表の実在選手であることの確認のみ",
+        "url": "https://www.joc.or.jp/games/asia/2026/sports/basketball/team/ogawaatsuya.html"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "小川 敦也",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、日本代表選手候補（比江島慎・小川敦也・高島紳司）からPython random.SystemRandom().choiceで抽選。選出後にJOC公式日本代表プロフィールと宇都宮ブレックス公式選手プロフィールで本人を確認。初期候補抽出に用いた検索結果のニュースURLは実ページと一致しなかったため最終根拠から除外。",
+        "references": [
+          "https://www.utsunomiyabrex.com/player_lp/atsuya_ogawa_base/",
+          "https://bleague.bl.kuroco-img.app/v=2026122401/files/user/roster/703/2026-27/51000228_01.jpg",
+          "https://www.joc.or.jp/games/asia/2026/sports/basketball/team/ogawaatsuya.html"
+        ],
+        "observed_appearance": "黒い直毛で眉近くまでの斜めの前髪、やや面長の若い輪郭、細く締まった顎、濃い眉と暗い目、まっすぐな鼻、厚みのある唇、ひげなし。公式ポートレートを実際に閲覧し、生成した手描きイラストと比較。",
+        "depiction": "パスへ移るイメージ。対象記事の試合への出場や活躍を示すものではない。選手名・背番号・個人成績は画像に表示しない。公式写真の貼り付けやロゴなし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly one finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, PNG, opaque. This is an illustrated thumbnail for a standings-and-schedule article dated 2026-08-29 about World Cup qualifiers Group F. The article contains multiple games and provisional score reports; print NO game score, NO winner, NO player statistics, NO player name, and NO jersey number.\n\nVisual direction: approved navy/full-color hand-painted sports illustration style. Deep navy #12305A background becoming darker toward the back, but visibly blue, not black. Lime #CCF43B and white Japanese typography. Only lime and orange #F08A3C energetic brush streaks. Rich natural skin and hair colors, orange basketball, generic plain white jersey and shorts with navy trim. Bold ink contours, expressive painterly brush shading, clearly a handmade illustration and not a photograph or photorealism. Few elements, polished and very legible at small thumbnail size.\n\nSubject: one real basketball player, Atsuya Ogawa (小川敦也), whose official Utsunomiya Brex 2026-27 portrait has been visually checked. He is the randomly selected illustrative subject, not the article's named star. Faithfully draw his distinctive likeness: young Japanese man, tall lean athletic build, straight thick black hair with rounded volume and long uneven side-swept fringe across the forehead nearly touching the brows, short hair around ears, smooth clean-shaven youthful narrow oval face with angular tapered jaw and rounded chin, dark almond-shaped eyes, straight dark eyebrows, straight medium nose, naturally full pink lips and prominent ears, light warm natural skin. No beard, moustache, headband, curls, middle part or long hair. He should look like Atsuya Ogawa rather than a generic invented athlete. Do NOT paste a photo. No team/league/brand/sponsor logos, no badge, no flags, no numbers or lettering on uniform or ball.\n\nComposition: text on the left 57 percent, player on the right 43 percent. Draw Ogawa in an energetic, original forward stride while gathering an orange basketball with both hands at chest/upper-waist level, poised to pass. Torso turning, one knee forward, face clearly visible in a slight three-quarter frontal view looking toward his intended pass. This is a conceptual basketball action illustration, not a reconstruction of any real game, winning shot, actual appearance or result. Hands anatomically natural with five fingers, no extra limbs. Ball, both hands, hair and face fully inside the frame with comfortable margins. Lower legs may be cleanly cropped by the bottom but do not crop hands. No other people, crowd, scoreboard or official arena.\n\nText: render exactly these six text units in Japanese, no other text.\n1. Small top-left category tag on a lime brush swatch: 「日程・順位」 in navy, about 5 percent of image height.\n2. Huge main headline line 1: 「8月29日」 in lime.\n3. Huge main headline line 2: 「順位」 in white.\nThese two lines are the largest elements, thick Japanese condensed sports headline typography, strong but clean brushed edges, fully readable, no overlap with player.\n4. Medium supporting line below the two headline lines: 「W杯予選 グループF」 in white.\n5. Small footer line at lower left: 「記事掲載時点の情報」 in white.\n6. Required readable footer below it: 「イラスト（AI生成）｜イメージ」 in white.\nMaintain 4 percent safe margins for all text. Do not carry over any text, name, date or figures from a previous style sample.\n\nONE ALLOWED CORRECTION\nEdit the supplied basketball thumbnail with exactly one layout correction: reduce the complete player-and-ball illustration uniformly by about 12 percent and move it slightly downward and left within the right-hand area, so the full crown of the hair has at least 45 pixels of navy margin above it and the basketball and fingertips have at least 45 pixels of navy margin to the right. Retain the player's exact identity (Atsuya Ogawa), face, hair, action pose, clothing, natural colors, anatomy and the orange ball. Lower legs may be intentionally cropped at the bottom. Keep the navy background, lime and orange brush marks, composition, hand-drawn illustration style and every Japanese text unit unchanged, exact and readable. Do not redraw or reword the text. The exact existing text is 日程・順位 / 8月29日 / 順位 / W杯予選 グループF / 記事掲載時点の情報 / イラスト（AI生成）｜イメージ . Do not add any other words, logos, team/player names, jersey numbers, scores, people, or objects. One finished PNG landscape 16:9, preserve original resolution of 1672x941 or larger.\n",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen), initial generation and one layout correction; no API/CLI generation. Final PNG: 1672x941.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T16:41:26.448967+00:00",
+  "publication_approved": false
+}
