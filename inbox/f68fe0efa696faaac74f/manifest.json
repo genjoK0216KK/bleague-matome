@@ -1,0 +1,72 @@
+{
+  "id": "f68fe0efa696faaac74f",
+  "article_path": "article-daily-20261223.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261223.html",
+  "source_commit": "",
+  "source_blob_sha": "a6771f44d3a8821ca06e7735b99ac0619cfaae9e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "afff1147dc46d54ae34a48b20396cbbfdcb9a592ff5abeaca2f965ced847b59e",
+  "last_observed_blob_sha": "a6771f44d3a8821ca06e7735b99ac0619cfaae9e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f68fe0efa696faaac74f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f68fe0efa696faaac74f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T10:13:08.669473+00:00",
+  "creation_event_id": "d192f144b511089f6270",
+  "event_blob_sha": "a6771f44d3a8821ca06e7735b99ac0619cfaae9e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f68fe0efa696faaac74f/thumbnail.png",
+  "image_sha256": "270f44c56963c32ef0394684a9ad6e24b3a8990f38215d18404cde781ca498df",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a6771f44d3a8821ca06e7735b99ac0619cfaae9e",
+    "text_lines": [
+      "試合前予想",
+      "北海道 vs 群馬",
+      "12月25日",
+      "ジョーンズ欠場見込み",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f68fe0efa696faaac74f/source.html",
+        "role": "本文の根拠。固定HTMLのタイトル・リード・ジョーンズ離脱の記述。記事の種類は試合前予想。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f68fe0efa696faaac74f/source.txt",
+        "role": "本文の根拠。12月25日の北海道対群馬と、ジョーンズ選手を欠く見込みを照合。12月27日の追記があるが、見出しは主題の12月25日に限定。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。本文情報の根拠には使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで実見した承認済みスタイル参照。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌色の手描き人物。文字・人物・数字は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トレイ・ジョーンズ（Trey Jones）",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿で名前が挙がる選手はジョーンズ選手で、離脱とその影響が記事の中心であるため。",
+        "source": "https://g-crane-thunders.jp/roster/players/detail/trey-jones",
+        "image_source": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375613/files/user/images/roster/players/detail_2027/trey-jones/fv.jpg",
+        "reference_role": "群馬クレインサンダーズ公式プロフィール写真を取得し、view_imageで容姿のみ確認。公式写真を完成画像に貼り付けず、ユニフォームのロゴ・スポンサー文字・背番号を入れない。",
+        "observed_features": "短く密な黒い巻き髪、広めの額、濃い眉、丸みのある鼻先、厚い唇、あごと頬を覆う黒いひげと口ひげ、自然な褐色の肌、筋肉質な肩腕、右腕のタトゥー。",
+        "illustration_qualifier": "プレー姿は概念的なイメージで、実在する試合場面の再現ではない。出場を示唆しないよう『ジョーンズ欠場見込み』『イラスト（AI生成）』『イメージ』を画像内に明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 2048 x 1152 pixels, PNG. This is a fresh composition for the article, not a photo. No alternative variants.\n\nART DIRECTION: Deep navy #12305A background fading to a deeper navy at the edges, not black or white. Big bold Japanese sports headline with tasteful ink texture, lime #CCF43B and white lettering. A few energetic dry-brush diagonal strokes in lime and orange #F08A3C behind the athlete, sparse layout, excellent legibility at thumbnail scale. Natural full-color skin, hair and orange basketball. Painterly hand-drawn ink-and-gouache illustration, visibly drawn brush marks and simplified shading, never photorealistic. White basketball kit with navy trim. No logo, team crest, league symbol, sponsor, brand, jersey number, signature, or watermark anywhere.\n\nREAL PERSON: Depict only one real athlete: Trey Jones / トレイ・ジョーンズ of Gunma Crane Thunders (NOT NBA Tre Jones). His official club portrait has been visually inspected at https://g-crane-thunders.jp/roster/players/detail/trey-jones with official portrait https://g-crane-thunders.bl.kuroco-img.app/v=1789375613/files/user/images/roster/players/detail_2027/trey-jones/fv.jpg . Use these observed likeness traits: warm medium-brown skin, short dense black curls with modest height and neatly tapered temples, broad high forehead, dark eyes under strong slightly curved eyebrows, medium broad nose with rounded tip, full lips, angular oval face, thick full black beard wrapping the chin and jaw, connected moustache, strong athletic shoulders and arms. His right upper arm bears dark illustrative tattoo patterns. Keep him recognizably Jones, do not use a generic or invented athlete. Do not copy or paste a photograph. Do not reproduce any official uniform branding.\n\nCOMPOSITION: Left 59-62 percent is clean typography, right 38-41 percent is a dynamic three-quarter view of Jones gathering an orange basketball in both hands while leaning forward in a driving motion. His face is clearly visible, with a focused expression. Draw natural anatomy, two arms, two correctly formed hands with plausible finger placement on the ball. Keep head, hands and ball inside the frame; an intentional crop below mid-thigh is acceptable. Position the hands and ball on the right so they never cover text. This is a conceptual illustration of the athlete's play style, NOT a depiction of a real past game or an assertion he will play this upcoming game. No opponent, arena, score, injury reenactment, or game-result symbolism.\n\nEXACT VISIBLE JAPANESE TEXT ONLY:\nSmall top-left category badge: 「試合前予想」 on a lime brush rectangle.\nMain headline line 1, very large and white: 「北海道 vs 群馬」\nMain headline line 2, very large and lime: 「12月25日」\nSmaller supporting line below, clearly legible and white: 「ジョーンズ欠場見込み」\nBottom-left footer in crisp legible white: 「イラスト（AI生成）」\nOn the next small footer line: 「イメージ」\nRender the characters exactly, without the quotation marks. The matchup and date must be the dominant typography; the name must not be a large headline. Use only two giant headline lines. Keep 5 percent safety margins around all lettering and sufficient empty space between type, portrait and footer. No extra text or numbers.\n\nEDITORIAL GROUNDING: The frozen source article previews Hokkaido vs Gunma on December 25. It says Jones is expected to be absent. Therefore preserve the conditional wording 「欠場見込み」 and the forecast category 「試合前予想」. There is no final score and no confirmed winner. The illustration is imaginary and is explicitly labeled as AI-generated and an image impression. Do not import facts, dates, scores, names, or typography from any other sample thumbnail.\n\nONE LAYOUT REVISION PROMPT\nEdit this existing thumbnail once to correct layout and safety margins. Preserve the deep navy background, lime/white lettering, lime/orange brush strokes, full-color hand-painted ink-and-gouache style, the real Trey Jones likeness, natural skin and short black curls and full beard, tattooed right arm, blank white/navy basketball kit, two-handed basketball-gather action, and ALL the exact Japanese wording.\n\nLAYOUT CORRECTION ONLY: Move and scale the athlete to fit comfortably in the right-hand area. Reduce his overall scale about 12 percent and shift him down enough that the top of his hair has at least 50 pixels of navy clearance, and inward enough that every finger and the ball have at least 60 pixels of navy clearance from the right border. His lower thighs may continue to the bottom edge. Keep head, hands, ball completely visible. No blank floating cutout edge.\n\nKeep every stroke of 「北海道 vs 群馬」 fully visible, especially the bottom-right of 「馬」 currently obscured by his shoulder. Reflow the headline to fit the left 60 percent if necessary, slightly reducing the first line's width without sacrificing its bold weight; guarantee a visible gap between all typography and the athlete. Keep matchup and date as the two dominant headline lines. Reduce the top-left category badge slightly to stay clearly subordinate. Keep bottom footnotes crisp and wholly inside the frame. No additional text. Two natural hands, five digits each, realistic grasp.\n\nRequired exact visible text, verbatim:\n試合前予想\n北海道 vs 群馬\n12月25日\nジョーンズ欠場見込み\nイラスト（AI生成）\nイメージ\n\nNo names or stats added, no scores or winners, no jersey number or logos, no photorealism. This is a conceptual playing illustration, not a claim that Jones will play or a real match scene. Keep landscape approximately 16:9 and at least 1000 pixels wide. Return exactly one PNG.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、配置修正1回。API/CLI不使用。最終候補 exec-94806d54-566b-49f0-a141-01268c5e7c45.png を無加工で保存。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T10:16:14.171702+00:00",
+  "publication_approved": false
+}
