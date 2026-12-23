@@ -1,0 +1,80 @@
+{
+  "id": "6a2f8c01e991274d4567",
+  "article_path": "article-analysis-akita-20261223.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-akita-20261223.html",
+  "source_commit": "",
+  "source_blob_sha": "0383813229a41c23455c8170316f88ff11a90fce",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d21b0906f94ba43d2dccce97018b73c33489c9a77b79f0999308d0a75dfd00ea",
+  "last_observed_blob_sha": "0383813229a41c23455c8170316f88ff11a90fce",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2f8c01e991274d4567/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2f8c01e991274d4567/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-23T03:14:16.871573+00:00",
+  "creation_event_id": "5cb7da8c02c91175def2",
+  "event_blob_sha": "0383813229a41c23455c8170316f88ff11a90fce",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6a2f8c01e991274d4567/thumbnail.png",
+  "image_sha256": "0e3e5745ed9d51a6cf8e3877e49698af4bc4e0ea9d4fd61ab47b029746202181",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "0383813229a41c23455c8170316f88ff11a90fce",
+    "text_lines": [
+      "秋田の守備",
+      "直近5試合を分析",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2f8c01e991274d4567/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-analysis-akita-20261223.html",
+        "evidence": "チーム分析。秋田の直近5試合と守備の課題が主題。単一試合の勝敗サムネではない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2f8c01e991274d4567/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "直近5試合は12月12日～12月20日。比較は相手の強さや日程差を調整していないため、画像に比較順位や断定的な評価を追加していない。トラビスは対象5試合に不出場と記載。画像は個人名・成績・出場・活躍を述べず、イメージと明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順（本人の今回指定を優先）"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラー選手。"
+      },
+      {
+        "url": "https://northern-happinets.com/team/players/detail/id=22877",
+        "role": "公式プロフィール。容姿の参照のみ。本文の根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026122310/files/user/roster/693/2026-27/33095_01.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6a2f8c01e991274d4567/reference/reid-travis-official.jpg",
+        "role": "公式プロフィール掲載写真。view_imageで容姿を確認。写真は完成画像に貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "リード・トラビス",
+        "selection": "ランダム",
+        "selection_method": "本文に名前が出ている4選手（リード・トラビス、マーク・スミス、ヤニー・ウェッツェル、アンジェロ・チョル）を対象にPython random.SystemRandom().choiceで1名を選出。",
+        "reference": "https://northern-happinets.com/team/players/detail/id=22877",
+        "image_reference": "https://bleague.bl.kuroco-img.app/v=2026122310/files/user/roster/693/2026-27/33095_01.jpg",
+        "appearance_checked": "短い暗褐色の髪、角のある長めの輪郭、太い眉、明るい目、直線的な鼻、口ひげと短いあごひげ、厚い肩。公式写真と生成画を目視比較。",
+        "depiction": "白と紺の無地ユニフォームによる守備姿の手描きイメージ。特定の試合場面・対象5試合への出場を表すものではない。画像に個人名・背番号・個人成績・チームやリーグのロゴはない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, PNG.\nThis is an original team-analysis thumbnail for an article about Akita's defense over its latest five games. Not a single-game result and not an individual player analysis.\n\nDesign reference already inspected: C-navy-fullcolor-20261218.png. Use its bold Japanese sports editorial treatment only: deep navy #12305A darkening toward the distance, enormous lime #CCF43B and white type, expressive hand-drawn ink and visible painterly brushwork, restrained lime and orange #F08A3C diagonal brush slashes. Full-color natural skin and hair. Do not inherit any wording, date, statistics, player, or category badge from that reference.\n\nThe ONE depicted athlete must specifically be real basketball player REID TRAVIS, randomly selected from players named in the supplied article. His official Akita portrait has been inspected: short close-cropped dark brown hair with squared hairline and slightly faded sides, light to medium warm tan skin, long rectangular face with angular jaw, light hazel eyes, thick nearly straight eyebrows, long straight nose, a fine mustache and sparse cheek stubble with a distinct short dark goatee on the chin, substantial muscular shoulders and broad athletic build. Preserve these recognizable facial traits, not the long-haired athlete in the style sample. Render entirely as a hand-painted colored ink illustration, not photographic and not a photo collage. Official portrait is identity guidance only, never paste it into the artwork. Plain white basketball singlet and shorts with navy trim, simple navy arm sleeves allowed; absolutely no jersey numbers, names, sponsors, team/league logos or clothing brands.\n\nComposition: exceptionally legible large headline in the left half with generous clear margins. Athlete in the right half in a dynamic defensive slide, knees bent, torso leaning forward, three-quarter view, focused face prominent and unobstructed, looking toward the left. One arm extends diagonally upward to contest a pass and the other laterally at waist height. Keep the face and both hands fully in frame, correct anatomy and five natural fingers per hand. No opponent, no audience, no ball required, no scoreboard, no identifiable arena. An abstract navy backdrop and two sparse lime/orange motion brushstrokes create movement. It is a conceptual basketball pose, NOT a depiction of any real match, NOT an assertion of participation in the five games; the article explicitly says this athlete did not play in those five games.\n\nEXACT TEXT, no additional words:\nMain headline line 1, largest, lime: 「秋田の守備」\nMain headline line 2, large bold white: 「直近5試合を分析」\nSmall but clearly legible white footer at lower left, on one line: 「イラスト（AI生成）｜イメージ」\nDo not print the Japanese quotation brackets. No category badge. Two main headline lines only. No player name, personal statistics, results, score, winner claim, date or other text. Do not imply blame or credit to the pictured athlete.\nAll typography and the visible hands/face must stay within a 5% safe margin. Make the final thumbnail clean, energetic, minimal and readable at small article-card size.\n\nONE ALLOWED CORRECTION\nEdit the provided thumbnail. This is the ONLY correction pass. Make ONE targeted layout correction: pull the whole composition back / scale the existing athlete and typography down enough to create generous safe margins, so EVERY fingertip of BOTH hands, his entire hair and face, and every text glyph are completely visible and at least 5% of canvas width/height inside the edges. The top hand currently touches the top edge and the lower right hand is clipped by the right edge; restore their complete natural anatomy within frame. Both hands should be clear and anatomically correct. Extend only the surrounding deep navy painted background as necessary. A roughly 12–15% reduction of the layout is appropriate. Preserve the same athlete, recognizable Reid Travis face, expression, defensive pose, white/navy clothing, colors, hand-painted ink style, lime/orange brushstrokes, typography hierarchy and exact wording. Do not add any new subject or information.\nExact main text, two lines: 秋田の守備 / 直近5試合を分析\nExact small footer: イラスト（AI生成）｜イメージ\nNo category badge, player name, jersey number, score or logos. This remains a conceptual illustration, not a real game scene or an assertion of participation.\nLandscape approximately 16:9 PNG, ideally 1920x1080, minimum width 1536.",
+    "generator": "Built-in image_gen.imagegen。初回1回＋指先の見切れを直す修正1回。API・CLI生成は不使用。採用元: /Users/genjo/.codex/generated_images/01a2a0e4-771b-7702-98da-c1378884fcd6/exec-7343b168-04c7-439f-ae3a-6c5bae7a7d70.png",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-23T03:17:46.312530+00:00",
+  "publication_approved": false
+}
