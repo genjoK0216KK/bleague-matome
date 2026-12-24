@@ -1,0 +1,86 @@
+{
+  "id": "5e01d729c28633586ac8",
+  "article_path": "article-daily-20260825.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260825.html",
+  "source_commit": "",
+  "source_blob_sha": "b2dff64431ed7dcc373b7d69387a14511961d558",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "981a9b05ac6aa08c4da8160f9b4d9856b9e933003d6caee162e0d89e51b87fef",
+  "last_observed_blob_sha": "b2dff64431ed7dcc373b7d69387a14511961d558",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e01d729c28633586ac8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e01d729c28633586ac8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:50.526860+00:00",
+  "creation_event_id": "5353642313f05f58fa2f",
+  "event_blob_sha": "7df337a3e0bbb3938091a1533608c2ec5e51b1e7",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5e01d729c28633586ac8/thumbnail.png",
+  "image_sha256": "b44281c0b368b36a6e2f0ae9fc68c1529a72ef31ead42671d4e2e21ac47d84ff",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b2dff64431ed7dcc373b7d69387a14511961d558",
+    "text_lines": [
+      "TIPOFF CEREMONY",
+      "開幕イベント",
+      "全55クラブ",
+      "出演選手発表",
+      "9月1日 開催予定",
+      "予定は変更される場合があります",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e01d729c28633586ac8/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260825.html",
+        "usage": "記事内容の根拠。開幕イベントの出演選手発表、全55クラブ、9月1日の開催予定、変更の可能性。関連記事・広告・PVは不使用。"
+      },
+      {
+        "type": "fixed_manuscript_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e01d729c28633586ac8/source.txt",
+        "usage": "固定HTML本文との照合。本文に登場する富樫勇樹・馬場雄大・ジョシュ・ホーキンソン・富永啓生を選出候補とした。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://chibajets.jp/team/players/detail/id=9633",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122404/files/user/roster/704/2026-27/9055_01.jpg",
+        "usage": "富樫勇樹の容姿だけを参照。公式プロフィール写真を実際に閲覧。外部ページの成績・日程等は記事内容の根拠に使用していない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "実画像を閲覧し、紺背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの手描き人物を参照。参考画像内の日付・名前・数字は不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富樫勇樹",
+        "selection": "ランダム",
+        "selection_method": "本文で特定の1選手が主役になっていない開幕イベント記事のため、本文に名前がある4選手からPython random.SystemRandom().choiceで1人選出。",
+        "candidates": [
+          "富樫勇樹",
+          "馬場雄大",
+          "ジョシュ・ホーキンソン",
+          "富永啓生"
+        ],
+        "reference_source": "千葉ジェッツ公式 選手プロフィール",
+        "reference_url": "https://chibajets.jp/team/players/detail/id=9633",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122404/files/user/roster/704/2026-27/9055_01.jpg",
+        "observed_appearance": "黒髪の中央寄りの分け目と耳付近の毛流れ、細めの目、まっすぐな眉、コンパクトな卵型の輪郭、小さな顎ひげ。自然な肌色を維持したイラスト。",
+        "depiction": "白と紺の無地ユニフォームで両手にボールを持つパス動作のイメージ。本人の名前・背番号・個人成績・出場・活躍の主張は画像内に記載していない。実際の試合や式典の場面の再現ではない。公式写真の貼り付け、ロゴ、スポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball news thumbnail, landscape 16:9, preferably 1536×864 or larger, PNG. This is a NEW illustration, not an edit or photomontage.\n\nArticle subject, based solely on the fixed manuscript: an announcement of players for the upcoming TIPOFF CEREMONY opening event, all 55 clubs represented, scheduled September 1. Not a match result, not a match prediction, not a single-player statistics article. Do not add a category badge at top left.\n\nVisual reference roles: the previously viewed C-navy-fullcolor-20261218.png thumbnail is a STYLE reference only: deep navy background, vivid full-color hand-inked player, lime and orange sweeping brush strokes, bold Japanese lettering. Never copy its date, names, numbers, or other text. The previously viewed Chiba Jets official profile portrait is a LIKENESS reference only for real player Yuki Togashi (富樫勇樹), not a photo to paste. Redraw him entirely as a hand-painted illustration.\n\nComposition: energetic editorial cover, left 58% contains clearly separated large Japanese text, right 42% contains ONE real basketball player, Yuki Togashi, in a dynamic three-quarter chest-pass motion, knees flexed and torso turning toward the left, orange basketball held naturally between both hands at chest height immediately before passing. Show head, face, both hands, ball, shoulders and torso clearly and completely inside the canvas, with generous margins. A deliberate crop at mid-thigh is fine. Anatomically correct arms and hands, five fingers per hand, natural basketball grip. His head and hands must not overlap the text. This is a generic imagined basketball action, not a recreation of any actual game or of the ceremony itself. No arena signage, no trophy, no stage.\n\nLikeness: adult Japanese guard Yuki Togashi. Compact athletic build. Natural warm light-medium skin; dark brown almond-shaped eyes with slightly hooded lids, straight dark brows, compact oval face with gently defined jaw, straight medium nose, neutral focused closed mouth, small short dark goatee tuft centered on the chin and subtle hair below the lower lip, no heavy beard and no conspicuous thick moustache. Black medium-short hair parted close to the center, brushed back from the forehead, loose wavy curtain sections curling around the upper ears, natural volume. Match the official portrait's recognizable facial proportions. Do not substitute a generic fictional player. Use natural full-color skin and hair with expressive ink outlines and visible painterly brushwork, absolutely not photographic or hyperrealistic.\nClothing: plain white basketball singlet and shorts with navy trim, NO jersey number, NO player name, NO team wordmark, NO sponsor text, NO logos. Orange ball with clean dark seams and no branding.\n\nStyle and colors: premium hand-painted sports editorial illustration, ink and brush, strong graphic hierarchy, minimal elements. Deep navy #12305A backdrop darkens into distance but stays visibly blue, not black; headline lime #CCF43B and white. Sparse sweeping lime and orange #F08A3C brush accents behind the player; accents must not impair legibility. Keep player full-color, never monochrome lime. No white background. No team or league logo. No official photos anywhere in the final image.\n\nText: render exactly the following strings in Japanese, correctly and cleanly. Nothing else. Left-align all text, leave 5% safe margins. No name of the pictured player and no claim about his individual appearance, points, performance or results.\nSmall simple kicker near top left, NOT a badge: \"TIPOFF CEREMONY\"\nThe MAIN headline is precisely THREE lines in heavy Japanese gothic/brush lettering:\n\"開幕イベント\"\n\"全55クラブ\"\n\"出演選手発表\"\nThe middle line is the largest and lime; other main lines white. All three must remain readable when reduced to a small article-list thumbnail.\nA smaller supporting line below: \"9月1日 開催予定\"\nSmall but legible qualifier below that: \"予定は変更される場合があります\"\nBottom-left credit, legible and unobstructed: \"イラスト（AI生成）｜イメージ\"\n\nThe drawing is an illustration of a randomly chosen real player, while all displayed headlines describe the event as a whole. Preserve the scheduled/subject-to-change qualification. No scores, no win claims, no individual player name, no individual stats, no additional numbers, no watermarks. Make this a polished, finished single thumbnail.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。新規生成1回、修正0回。PNG 1672×941px。API・CLI生成不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:39:43.106654+00:00",
+  "publication_approved": false
+}
