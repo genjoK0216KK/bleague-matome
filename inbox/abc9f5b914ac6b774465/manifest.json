@@ -1,0 +1,85 @@
+{
+  "id": "abc9f5b914ac6b774465",
+  "article_path": "article-results-one-next-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "d4d7bc2f1a0489227a8ea19b7cf41571249eb52c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4026ca0986fa3219c0acb5bc5863ce7b4f423898ea489e82b2c5bb2f49819828",
+  "last_observed_blob_sha": "d4d7bc2f1a0489227a8ea19b7cf41571249eb52c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abc9f5b914ac6b774465/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abc9f5b914ac6b774465/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T18:54:55.089694+00:00",
+  "creation_event_id": "7cb3dfe78c190c82fba1",
+  "event_blob_sha": "d4d7bc2f1a0489227a8ea19b7cf41571249eb52c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/abc9f5b914ac6b774465/thumbnail.png",
+  "image_sha256": "89185d4dd1f807c83a47dedc4721114bc5dbf7a1d6f96c83996dc2badf74a2be",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d4d7bc2f1a0489227a8ea19b7cf41571249eb52c",
+    "text_lines": [
+      "登録選手",
+      "12/25",
+      "今季平均EFF",
+      "ベスト5",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abc9f5b914ac6b774465/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261225.html",
+        "usage": "本文の根拠。h1と今季平均EFFの選手一覧、対象日、出場確定を示さない留保を使用。全試合の結果は確定待ち。選手一覧の記事として種類の札は付けない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abc9f5b914ac6b774465/source.txt",
+        "usage": "本文の根拠。HTMLと照合。記事内容はこの2ファイルだけを使用。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。深い紺背景、白・ライム文字、ライム・オレンジの筆線、フルカラー手描きのみ参照。元の文字や人物は流用しない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://r-zephyr.com/team/players/detail/id=22115?PlayerID=51000448",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122014/files/user/roster/753/2026-27/51000448_01.jpg",
+        "local_image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abc9f5b914ac6b774465/references/nomizo-current-official-profile.jpg",
+        "usage": "公式プロフィールの写真をview_imageで確認。容姿参照だけに使用し、写真やロゴは成果画像に貼付しない。本文や数値の根拠には使用しない。"
+      },
+      {
+        "type": "official_person_reference_supplement",
+        "url": "https://r-zephyr.com/news/detail/id=21982",
+        "image_url": "https://r-zephyr.bl.kuroco-img.app/v=1780535602/files/user/news/2026-27/signed/202606_news_00_nomizo_2409fio.jpg",
+        "usage": "公式契約発表のプロフィール写真をview_imageで確認。顔の特徴の補助確認。生成入力は現行プロフィール画像を使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "野溝 利一",
+        "selection": "ランダム",
+        "selection_method": "source.htmlのstrong.pnameに含まれる30名を本文順に抽出し、Python random.Random('abc9f5b914ac6b774465').choiceで一様抽選。本文全体の選手一覧が主題で、単独の主役は絞れないため。",
+        "reference_source": "https://r-zephyr.com/team/players/detail/id=22115?PlayerID=51000448",
+        "reference_image": "https://bleague.bl.kuroco-img.app/v=2026122014/files/user/roster/753/2026-27/51000448_01.jpg",
+        "features_checked": "現行公式写真の短く密な黒い巻き毛、短いサイド、太めの眉、切れ長の目、幅のある鼻、厚めの唇、ひげのない若い輪郭、がっしりした体型を確認。",
+        "rendering": "白と紺の無地ユニフォームでジャンプシュートの構えを描いた手描きイラスト。実際の試合場面の再現ではない。氏名・背番号・個人成績・当日の出場や活躍は画像に記載しない。",
+        "visual_qa": "生成画像を目視し、黒い巻き毛、眉・目鼻・唇、ひげなしの顔立ちが参照に沿うこと、両手・指・ボールの形、文字と人物の分離、顔と手とボールの見切れがないことを確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail by completely redesigning the attached approved style image for a different article. Landscape 16:9, target 1920 x 1080 pixels, PNG. Do not make a comparison sheet.\n\nREFERENCE ROLES:\nImage 1 is STYLE ONLY: the approved navy background, full-color ink-and-brush basketball illustration, bold Japanese type and lime/orange energy strokes. Remove ALL original text, dates, badges and the original person.\nImage 2 is IDENTITY ONLY: official portrait of real basketball player 野溝 利一 (Riichi Nomizo). Accurately adapt his face into an original hand-painted action illustration; do not paste the photograph or recreate photographic textures. His short dense tightly curled black hair with short sides, broad youthful oval face and jaw, straight dark eyebrows, almond-shaped dark eyes, broad nose, full lips, clean-shaven face, and compact strong athletic body should remain recognizable. Follow the current tight-curl hairstyle of Image 2.\n\nARTICLE CONTENT AND SAFETY:\nThe fixed article's topic is registered players' season-average EFF best five for December 25. This is a multi-player list; it is NOT a single-player analysis, a final game result or an individual match prediction. No category badge. The player was randomly selected from all players named in the article and is a symbolic illustration only. Do not show his name, jersey number, individual stats, awards, starting status, game appearance or any claim of actual performance. No winning team, score, opponent, scoreboard or actual-game recreation.\n\nLAYOUT:\nDeep navy #12305A background, darker into the distance and corners, never plain black or white. Energetic hand-drawn ink and visible dry brush texture. Lime #CCF43B and white typography only. Two or three expressive diagonal brush streaks in lime and orange #F08A3C, not behind text.\nLeft 55%: bold highly legible Japanese headline with generous edge margins; large text exactly THREE lines:\n「12/25」\n「今季平均EFF」\n「ベスト5」\nMake ベスト5 the strongest and largest line; 12/25 large lime, 今季平均EFF white, ベスト5 lime. Small unboxed white eyebrow text above the headline: 「登録選手」. Do not place any category plaque or badge.\nRight 42%: ONE Riichi Nomizo in an energetic jump-shot preparation motion, three-quarter view, upper thighs to above his raised hands. He holds an orange basketball above his forehead with BOTH hands in a physically correct shooting stance (right shooting hand under ball, left guide hand at side), eyes looking toward an unseen hoop outside the frame. His full head, both hands, ball and elbows must be completely within frame. Face clearly visible below ball, arms not covering face. Compact athletic proportions, youthful face matching official portrait. Plain white basketball uniform with navy edge trim; completely blank chest and shorts. Natural warm skin tones, black hair, orange ball. Rich full-color painterly illustration with confident ink edges, NOT photo-realistic, NOT a generic invented player. Do not reproduce the pose in reference 1.\nAt bottom left, separated from the main title, two small but clearly readable WHITE lines with generous bottom margin:\n「出場確定を示す選出ではありません」\n「イラスト（AI生成）｜イメージ」\n\nEXACT VISIBLE TEXT, no other lettering:\n登録選手\n12/25\n今季平均EFF\nベスト5\n出場確定を示す選出ではありません\nイラスト（AI生成）｜イメージ\n\nNo logos, league marks, team marks, sponsor text, watermarks, jersey numbers, rankings on the player, official photo fragments or additional people. Maintain clear text contrast, exactly spelled Japanese, anatomically plausible hands and fingers, no overlaps between headline and figure.",
+    "generator": "内蔵画像生成 image_gen__imagegen。1回生成、修正0回。1672×941 PNG。API・CLI生成は不使用。保存PNGと元生成PNGのバイト一致を確認し、再表示で目視検品。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T18:58:12.833589+00:00",
+  "publication_approved": false
+}
