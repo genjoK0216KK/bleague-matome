@@ -1,0 +1,95 @@
+{
+  "id": "3f5f0fd77a7cc4a32514",
+  "article_path": "article-daily-20261224.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261224.html",
+  "source_commit": "",
+  "source_blob_sha": "c38a3dfe853c3423fa08f0b3ca3766ac70a41a28",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c3454b1f05f490ac587dc1c4fab3bc3cb57d68da45cb4fc5340d169cb9519ca7",
+  "last_observed_blob_sha": "c38a3dfe853c3423fa08f0b3ca3766ac70a41a28",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3f5f0fd77a7cc4a32514/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3f5f0fd77a7cc4a32514/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T10:15:05.215539+00:00",
+  "creation_event_id": "18315dff66fa8830df42",
+  "event_blob_sha": "c38a3dfe853c3423fa08f0b3ca3766ac70a41a28",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3f5f0fd77a7cc4a32514/thumbnail.png",
+  "image_sha256": "7f337abbbb27f50e23a0244ef838d75fd74dddb10bdf717cba643ad3e1a044eb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c38a3dfe853c3423fa08f0b3ca3766ac70a41a28",
+    "text_lines": [
+      "試合前予想",
+      "宇都宮 vs 神戸",
+      "12月25日",
+      "直近5試合で比較",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3f5f0fd77a7cc4a32514/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261224.html",
+        "usage": "本文の根拠。固定HTMLのblob SHAが指定値と一致。対戦カード、12月25日、直近5試合の比較、試合前予測という分類を確認。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3f5f0fd77a7cc4a32514/source.txt",
+        "usage": "固定文章を照合。実際の試合結果や勝者を断定せず、選手個人の出場や成績を画像に記載しない。"
+      },
+      {
+        "type": "style_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。深い紺、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。見本の文章や人物は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ギャビン・エドワーズ",
+        "selection": "本文の主役",
+        "selection_basis": "対戦記事の双方の注目選手から選択。固定原稿の「鍵を握る選手」で宇都宮の注目選手として扱われる。",
+        "reference_source": "宇都宮ブレックス公式 選手プロフィール",
+        "reference_url": "https://www.utsunomiyabrex.com/player_lp/gavin_edwards/",
+        "image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789349033/files/user/lp/players/image/gavin_edwards/kv_pc.jpg",
+        "visual_reference_checked": true,
+        "observed_features": "非常に短い暗色の髪、広めの輪郭と鼻、明るい目、ほぼひげのない顔、自然な明るい褐色の肌、がっしりした体格。",
+        "usage": "容姿だけを参照して新しいプレー姿のイラストを生成。公式写真の貼付なし。ロゴ・スポンサー・背番号なし。"
+      },
+      {
+        "name": "ケーシー・プレイサー",
+        "selection": "本文の主役",
+        "selection_basis": "対戦記事の双方の注目選手から選択。固定原稿の「鍵を握る選手」と「予測」で神戸の注目選手として扱われる。",
+        "reference_source": "神戸ストークス公式 選手一覧",
+        "reference_url": "https://www.storks.jp/team/players/",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122418/files/user/roster/718/2026-27/51000726_01.jpg",
+        "visual_reference_checked": true,
+        "observed_features": "中央付近で分けた肩までの黒いドレッド、縦長の輪郭、濃い褐色の肌、短い口ひげと顎ひげ、腕のタトゥー。",
+        "usage": "容姿だけを参照して新しい守備姿のイラストを生成。公式写真の貼付なし。ロゴ・スポンサー・背番号なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustrated editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail, wide 16:9 landscape, preferably 1536×864 or 1600×900, at least 1000 pixels wide. Opaque PNG.\nUse the approved navy/full-color hand-painted illustration style visible earlier in this conversation as visual guidance ONLY. Do not reuse that sample's athlete, names, date, stats, venue, or any of its copy.\nBackground: rich deep NAVY #12305A shading into darker NAVY in depth, never a black or white background. Sparse bold dry-brush streaks in LIME #CCF43B and ORANGE #F08A3C. Strong hand-ink contours and angular painted shading. Natural full-color skin and hair. Orange basketball. Crisp high-contrast heavy Japanese display typography.\nThe article is a PRE-GAME PREVIEW of Utsunomiya versus Kobe on December 25. It is not a match result. The headline facts come only from the supplied article. No score, winner declaration, score prediction, performance statistic or claim that either athlete will appear.\nComposition: balanced editorial thumbnail. Left approximately 53 percent is clean typography, right approximately 47 percent is a dynamic illustrated one-on-one basketball matchup. Show two distinct REAL people, not generic invented players, based on the official likeness references already inspected:\n1) Gavin Edwards (ギャビン・エドワーズ), reference: https://www.utsunomiyabrex.com/player_lp/gavin_edwards/ and official portrait https://utsunomiyabrex.bl.kuroco-img.app/v=1789349033/files/user/lp/players/image/gavin_edwards/kv_pc.jpg . Very short dark buzz cut, broad oval/square face, prominent broad straight nose, lighter hazel/greenish eyes, nearly clean-shaven with only faint stubble, light tan skin, tall broad muscular build. Do not make him bald or give him a beard. White basketball jersey and shorts with navy piping, entirely blank, no number.\n2) Casey Prather (ケーシー・プレイサー), reference: https://www.storks.jp/team/players/ and official portrait https://bleague.bl.kuroco-img.app/v=2026122418/files/user/roster/718/2026-27/51000726_01.jpg . Long black center-parted dreadlocks to his shoulders, long angular face, deep brown skin, dark eyes, short mustache and compact chin goatee, muscular athletic build and visible arm tattoo patterns. Navy basketball jersey and shorts with white piping, entirely blank, no number.\nMake Edwards in the right-side foreground, in a low powerful drive, gripping one orange basketball with both hands near waist/chest as he turns his shoulders; Prather slightly behind and to his right in a defensive stance, one arm extending to contest but not touching Edwards or the ball. Both faces should be clearly visible in three-quarter view, distinct, and recognizable from the references. Draw anatomically coherent arms and hands, exactly two arms per person, natural fingers and joints. Crop below mid-thigh intentionally if needed; keep heads, face, ball, and hands inside the frame. This is an imagined illustrative matchup, not a reconstruction of a documented play. No crowd, hoop, arena labels or extra players are needed.\nTEXT EXACTLY, no other text:\n- Small top-left category badge: 「試合前予想」, navy lettering on a lime brush rectangle.\n- Main headline line 1, very large, white, bold: 「宇都宮 vs 神戸」\n- Main headline line 2, equally prominent or larger, lime, bold: 「12月25日」\n- One secondary line beneath, smaller white: 「直近5試合で比較」\n- Readable white footer at lower-left: 「イラスト（AI生成）｜イメージ」\nSet only these two main headline lines; all large text stays within 5 percent safe margins and should read at a small article-list thumbnail size. Give the badge, title and footer enough clear navy space. The date must be December TWENTY-FIFTH; do not use the article publication date or the sample date. Match Japanese glyphs exactly, including full-width parentheses around AI生成. Do not put player names in the artwork.\nNo logos of any kind, no league marks, no team crests, no sponsors, no uniform lettering, no extra digits, no watermarks, no photo fragments or pasted official photography. Fully hand-drawn illustration, not photorealistic. Produce one polished final image, no variants or contact sheet.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "calls": 1,
+      "revision_calls": 0,
+      "original_file": "/Users/genjo/.codex/generated_images/01a2a78c-157a-71a1-a748-7d453c1bdb78/exec-84ce3e17-1ea0-4c1e-9d0e-cf0538e6b62c.png",
+      "scene": "実際の試合場面を再現していない、2選手の1対1のイメージ。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T10:19:23.460678+00:00",
+  "publication_approved": false
+}
