@@ -1,5 +1,8 @@
 {
- "pending": {},
+ "pending": {
+  "506697": "2026-12-25",
+  "506698": "2026-12-25"
+ },
  "published": [
   "2026-10-12",
   "2026-10-17",
@@ -38,16 +41,6 @@
   "2026-12-20"
  ],
  "days": {
-  "2026-12-17": {
-   "state": "no_games",
-   "games_total": 0,
-   "games_ready": 0,
-   "players": null,
-   "holds": [],
-   "excluded": [],
-   "content_as_of": "2026-12-18 19:09 JST",
-   "source": "data/match_articles/article-games-20261217.json"
-  },
   "2026-12-18": {
    "state": "ready",
    "games_total": 5,
@@ -117,6 +110,33 @@
    "excluded": [],
    "content_as_of": "2026-12-24 19:19 JST",
    "source": "data/match_articles/article-games-20261224.json"
+  },
+  "2026-12-25": {
+   "state": "held",
+   "games_total": 2,
+   "games_ready": 0,
+   "players": null,
+   "holds": [
+    {
+     "key": "506697",
+     "home": "北海道",
+     "away": "群馬",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    },
+    {
+     "key": "506698",
+     "home": "宇都宮",
+     "away": "神戸",
+     "status": "scheduled",
+     "record_note": null,
+     "reason": "record_not_fixed"
+    }
+   ],
+   "excluded": [],
+   "content_as_of": "2026-12-25 01:20 JST",
+   "source": "data/match_articles/article-games-20261225.json"
   }
  },
  "definition": {
