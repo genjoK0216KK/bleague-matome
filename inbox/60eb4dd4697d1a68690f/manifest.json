@@ -1,0 +1,85 @@
+{
+  "id": "60eb4dd4697d1a68690f",
+  "article_path": "article-daily-20260821.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260821.html",
+  "source_commit": "",
+  "source_blob_sha": "ccae1eef5ef15b6d9fe7ee61d4e38698005b8e9c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9c0d4df08a023468fd355cfb06403f1ec083b37efc25b0f514737634fdbd265c",
+  "last_observed_blob_sha": "ccae1eef5ef15b6d9fe7ee61d4e38698005b8e9c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/60eb4dd4697d1a68690f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/60eb4dd4697d1a68690f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:47.199864+00:00",
+  "creation_event_id": "8e5939503121ec694e0c",
+  "event_blob_sha": "3d219223cfc4499ba534ed892b47b908e89031f1",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/60eb4dd4697d1a68690f/thumbnail.png",
+  "image_sha256": "5de8e4915ccd2a62f479d205f71619b30c46de0b79732c9835f0a29fa41a5925",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ccae1eef5ef15b6d9fe7ee61d4e38698005b8e9c",
+    "text_lines": [
+      "2025-26シーズン｜リーグ全体",
+      "外傷・障害",
+      "過去最多",
+      "591件",
+      "同一定義での調査開始以降",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/60eb4dd4697d1a68690f/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260821.html",
+        "use": "本文の根拠。外傷・障害591件、2025-26シーズン、リーグ全体の集計、同一定義での調査開始以降最多。HTMLのblob SHAが指定値と一致。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/60eb4dd4697d1a68690f/source.txt",
+        "use": "固定HTMLと照合。本文はリーグ全体の調査報告であり、4種の札に該当しないため札なし。本文に選手名・個別チーム名なし。関連記事の固有名は選出根拠に使わない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "紺地、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの手描き選手。既存画像の文字・人物は継承しない。"
+      },
+      {
+        "type": "official_player_reference_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000600",
+        "use": "選手の在籍・本人確認と公式プロフィール画像の所在のみ。記事の主張や数値の根拠には使っていない。"
+      },
+      {
+        "type": "official_portrait_reference_only",
+        "url": "https://www.bleague.jp/files/user/roster/693/2026-27/51000600_03.png",
+        "use": "容姿の目視参照のみ。写真の貼付、ロゴ・スポンサー文字の使用なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岩屋 頼",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名・個別チーム名がないため、B.LEAGUE現役選手から選出。",
+        "selection_method": "B.LEAGUE公式2026年PG一覧の取得時先頭12人を候補とし、Python SystemRandom().randint(1,12)の結果6番目（岩屋頼）を採用。",
+        "selection_list_url": "https://www.bleague.jp/roster/?c=&club=&e=%E5%85%A8%E9%81%B8%E6%89%8B&o=random&p=PG&pageID=1&tab=1&year=2026",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000600",
+        "official_portrait_url": "https://www.bleague.jp/files/user/roster/693/2026-27/51000600_03.png",
+        "current_membership_verified": "公式プロフィールの2026-27秋田所属を確認。",
+        "appearance_checked": "黒髪の短いセンター寄り分け、額にかかる毛束、若い縦長の卵形輪郭、すっきりした顎、ひげなし、細めの目、眉と鼻筋、耳を公式写真と生成画像で目視比較。",
+        "depiction": "白・紺の無地ユニフォームでボールを両手に保持してパスを準備するイメージ。実際の試合場面の再現ではなく、負傷・個人成績・出場・活躍を示すものではない。画像内に選手名、チーム名、背番号なし。"
+      }
+    ],
+    "prompt": "Use case: style-transfer / ads-marketing.\nAsset: ONE Japanese basketball news thumbnail, landscape 16:9, target 1600 x 900 pixels, PNG, opaque background.\n\nInput image 1 is the editable approved style template, not a source of article facts. Completely replace its text and its athlete for this new article while preserving its navy/full-color hand-painted visual language. Input image 2 is the official B.LEAGUE portrait of the real player Yori Iwaya (岩屋頼), used ONLY as a likeness reference. Do not paste or reproduce the photograph, team uniform, logos, sponsor wording, or jersey number.\n\nArticle facts for the new text: the fixed article reports 591 external injuries/disorders across the entire B.LEAGUE study population in the 2025-26 season, the most since research using the same definition began. This is league-wide data, NOT Iwaya's injury history or performance. Iwaya was selected randomly as the illustration subject. No player name should appear anywhere. No article-category badge, no score, no team name, no individual stats.\n\nDesign: deep navy #12305A, gradually darker toward the back but recognizably navy, not black. High-contrast lime #CCF43B and white lettering. A few energetic lime and orange #F08A3C brush strokes only behind the athlete. Bold Japanese editorial brush/ink typography, minimal elements, confident spacing, all text readable at thumbnail scale, no excessive decoration. Natural full-color skin and dark hair; orange basketball; plain white and navy basketball kit without any text, number, logo, or sponsor.\nLayout: left approximately 57% for typography; right approximately 43% for one real athlete. Use a different pose from the template: Iwaya pivoting forward with flexed knees and torso turned slightly left, holding an orange basketball securely at upper chest level in both hands as he prepares a pass. Three-quarter athletic view from head to mid-thigh, face clearly visible, entire head, ball, both hands and all fingers inside the canvas with generous margins. No injury, pain, medical treatment, tape, limp, contact incident, dramatic fall, or victorious claim. This is an editorial play illustration, not a reconstruction of a real game.\nLikeness: closely follow reference image 2's youthful elongated oval face, tapered clean-shaven chin, straight dark brows, narrow smiling eyes, fairly high straight nose, distinctive ears, short voluminous black hair parted loosely near center with a little exposed forehead and a few falling strands. Lean guard build, light natural warm skin; no beard or moustache. Energetic focused but relaxed expression. Do not carry the older bearded player from image 1 into the result. Clearly hand-painted, visible brush/ink marks, no photographic rendering.\n\nRender ONLY the following exact Japanese text:\nSmall clear header on navy, not a badge: 「2025-26シーズン｜リーグ全体」\nMain headline, exactly THREE stacked lines:\n「外傷・障害」\n「過去最多」\n「591件」\nMake 「591件」 the largest lime text; 「外傷・障害」 white, 「過去最多」 lime or white. Keep the word 件 clearly attached to 591, not a separate number.\nBelow headline, smaller but readable qualifier: 「同一定義での調査開始以降」\nBottom-left footer, white and clearly legible: 「イラスト（AI生成）｜イメージ」\nNo other text. Do not carry over any old date, badge, all-star wording, venue, player name, or statistic from the template.\nSafe area at least 4% on all sides. Keep footer and qualifier free of brush strokes and body overlap. Accurate human anatomy and fingers, crisp legible Japanese. Produce only one finished image.",
+    "generator": "内蔵 image_gen__imagegen。初回生成1回、修正0回。PNG 1672×941。保存PNGのバイト列を直接読み込み再表示して実物を検品。生成データとのサイズ・チェックサム一致、コピー元とのバイト一致を確認。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:26:51.168538+00:00",
+  "publication_approved": false
+}

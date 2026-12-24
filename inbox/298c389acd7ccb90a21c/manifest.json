@@ -1,0 +1,99 @@
+{
+  "id": "298c389acd7ccb90a21c",
+  "article_path": "article-daily-20260823.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260823.html",
+  "source_commit": "",
+  "source_blob_sha": "edce746eba9ccb514ea906ebb14515a990d99417",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f60c65c4ea9302cbaeee399dd99488f716249d9b8f334b08b9696ec6d4befd1e",
+  "last_observed_blob_sha": "edce746eba9ccb514ea906ebb14515a990d99417",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/298c389acd7ccb90a21c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/298c389acd7ccb90a21c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:48.901154+00:00",
+  "creation_event_id": "34b8523c49245f9316f9",
+  "event_blob_sha": "40088ae9f58b0db4975cb8ea4bfde7f97c9efa4b",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/298c389acd7ccb90a21c/thumbnail.png",
+  "image_sha256": "1fce96eb70fea18ab08138cede863b7f0a49657422c537e4ab1acffb9d5a84af",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "edce746eba9ccb514ea906ebb14515a990d99417",
+    "text_lines": [
+      "女子日本代表",
+      "W杯出場",
+      "12名を発表",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/298c389acd7ccb90a21c/source.html",
+        "role": "固定版原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20260823.html",
+        "evidence": "h1とleadで女子日本代表のW杯出場最終ロスター12名の発表を確認。本文の12選手を人物抽選の候補にした。",
+        "qualifiers": "所属は発表時点、山本麻衣の合流は予定、日程は現地時間。画像には所属・合流・日程・取得PVを載せず、予定を実績へ変えていない。本文の開幕日と初戦日の不整合に関わる日付は使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/298c389acd7ccb90a21c/source.txt",
+        "role": "固定版原稿・テキスト照合",
+        "evidence": "女子日本代表、W杯出場12名を発表。HTMLと同じ見出し・ロスター人数を確認。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "宮澤夕貴",
+        "selection": "ランダム",
+        "selection_method": "主題が女子日本代表のロスター発表なので、本文のロスター12名からPython random.choiceで1名を抽選。抽選結果は宮澤夕貴。引き直しなし。",
+        "candidate_names": [
+          "髙田真希",
+          "渡嘉敷来夢",
+          "町田瑠唯",
+          "宮澤夕貴",
+          "林咲希",
+          "馬瓜ステファニー",
+          "山本麻衣",
+          "今野紀花",
+          "東藤なな子",
+          "朝比奈あずさ",
+          "田中こころ",
+          "後藤音羽"
+        ],
+        "source": "富士通レッドウェーブ公式・宮澤夕貴プロフィール",
+        "url": "https://sports.jp.fujitsu.com/redwave/players/52miyazawa",
+        "official_photo_urls": [
+          "https://sports.jp.fujitsu.com/redwave/wp-content/uploads/2026/08/yuki-miyazawa_202608_thumbnail1.jpg",
+          "https://sports.jp.fujitsu.com/redwave/wp-content/uploads/2026/08/yuki-miyazawa_202608_thumbnail2.jpg"
+        ],
+        "appearance_checked": "公式プロフィール写真2枚をview_imageで目視。濃い茶色のまとめ髪とポニーテール、薄く分かれた前髪、やや縦長の卵形の輪郭、目鼻と口元、長身で細身の体格を参照。生成画像でも特徴の反映を目視確認。",
+        "use": "容姿の参考のみ。写真の貼り付けはせず、白・紺の無地ユニフォームの手描きイラストとして再描画。画像に選手名、背番号、個人成績、活躍、出場を示す文字は入れていない。シュート動作は実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustrated sports article thumbnail.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, 1536x864 or larger, opaque PNG.\nReference roles: C-navy-fullcolor-20261218.png is STYLE ONLY: deep navy, lime/white type, energetic ink and full-color hand-painted athlete. Do not copy its man, wording, date, statistics, badge, or layout exactly. The two Fujitsu official profile photographs are LIKENESS REFERENCES ONLY for the real female basketball player 宮澤夕貴 (Yuki Miyazawa); redraw her completely as a hand-painted illustration. Never paste photo pixels or logos.\nComposition: huge crisp Japanese typography in the left 57%, three lines only. One real female athlete Yuki Miyazawa fills the right 43%, three-quarter view, captured in a dynamic jump-shot preparation with the orange basketball above and just ahead of her forehead, both hands naturally on the ball, elbows bent; face remains unobstructed and recognisable. Athletic tall, long-limbed proportions, natural light skin tone; softly elongated oval face, gently tapered rounded chin, dark almond-shaped eyes, natural dark brows, straight nose, natural full lips; dark brown hair tied back in a flowing ponytail with wispy parted fringe, matching the official photographs. Focused game expression. Show head, both arms/hands/ball and body to mid-thigh; ball and fingertips wholly inside canvas with comfortable margins, bottom body crop intentional. This is an imagined basketball pose, not any actual game or scored basket.\nWardrobe: plain white basketball jersey and shorts with deep navy trim, NO numbers, NO names, NO sponsor lettering, NO team/league/manufacturer logo, NO flag or emblem. Orange basketball without branding.\nBackground: richly textured deep navy #12305A, darker toward depth, not black. Few diagonal lime #CCF43B and orange #F08A3C dry-brush strokes behind player creating upward shooting momentum, broad clean negative space under typography. Skin and hair in natural full color, painterly watercolor/gouache fills and confident ink outlines like approved style; clearly hand-drawn, not photographic, not anime, not 3D.\nText, EXACT and only these five strings:\nLarge line 1: 女子日本代表\nLarge line 2: W杯出場\nLarge line 3: 12名を発表\nSmall footer line 1: イラスト（AI生成）\nSmall footer line 2: イメージ\nBold heavy condensed Japanese sports-headline lettering, exceptionally legible even when scaled small. First two headline lines white; third line lime with 12 especially large but the full phrase on one line. Footer white, clean readable font, lower left, safe margins. Three headline lines and two small footer lines, no other text. No category badge because this is a national team roster announcement. No player name, individual achievement, score, match card, date, venue, captions or additional claims.\nKeep all headline/footer text entirely within generous 5% safe margins and visually separate from the athlete. Use a deliberate, finished editorial composition with minimal elements. Correct anatomy: two arms, two hands, natural fingers, coherent basketball shooting posture. No official photo reproduction, no logo, no watermark other than the required AI label.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "corrections": 0,
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/298c389acd7ccb90a21c/generated.png",
+      "original_output": "/Users/genjo/.codex/generated_images/01a2a8e4-3c6b-7802-b69e-121c9adeddd0/exec-69a56b87-c2f3-4d16-8202-7e6ecf736890.png",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "category_decision": "日本代表の選手一覧・発表記事のため4種の札は付けず、主題を大きく表示。",
+      "inspection": "生成画像を実際に見て、5つの文字列、12という人数、原稿の留保を損なう追加情報がないこと、公式写真に基づく容姿、両腕と両手の形、ボールと指の見切れなし、文字と人物の重なりなし、紺背景とライム・白の文字、ライム・オレンジの筆線、ロゴなし、AI生成・イメージ表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:33:45.717733+00:00",
+  "publication_approved": false
+}

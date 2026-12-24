@@ -1,0 +1,113 @@
+{
+  "id": "b7a161e1216d591cc73d",
+  "article_path": "article-daily-20260824.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260824.html",
+  "source_commit": "",
+  "source_blob_sha": "24d2a18b87caccd714ce4f669864586bf459b060",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "773636072abdec32855adae5b5a9606a3e67b3ab75b40c0a2ae3050b9e84e02d",
+  "last_observed_blob_sha": "24d2a18b87caccd714ce4f669864586bf459b060",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7a161e1216d591cc73d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7a161e1216d591cc73d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:49.719595+00:00",
+  "creation_event_id": "a83d973005dad07d41dc",
+  "event_blob_sha": "047cd9bc92b553e13b3499f74582d26ff67e09c8",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b7a161e1216d591cc73d/thumbnail.png",
+  "image_sha256": "d233ef19d5befee518f74110011bcaf0dc5a19a98737abcbabd646e71e55c97f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "24d2a18b87caccd714ce4f669864586bf459b060",
+    "text_lines": [
+      "試合結果",
+      "KOBE RISING -2026-",
+      "試合結果",
+      "8月22日",
+      "8月23日の詳細結果は未確認（原稿時点）",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7a161e1216d591cc73d/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260824.html",
+        "use": "固定原稿。複数試合を扱う試合結果記事。8月22日の2試合と、8月23日の詳細結果未確認という原稿時点の留保を確認。記事内容の根拠はこのHTMLとsource.txtのみ。"
+      },
+      {
+        "type": "article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7a161e1216d591cc73d/source.txt",
+        "use": "固定原稿の本文照合。選手の個人名は記載なし。複数試合のためスコアと勝者名は画像に記載しない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。見本内の人物・日付・成績は流用しない。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.susanoo-m.com/team/players/",
+        "use": "本文に登場するチームの現役選手候補の確認。記事の試合内容・成績の根拠には使用しない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://www.susanoo-m.com/team/players/detail/id=17308?PlayerID=51000458",
+        "image_url": "https://www.susanoo-m.com/files/rcms_conv_webp/files/user/player2627/07sukegawa.jpg_1787778499.webp?v=1787778684",
+        "use": "介川アンソニー翔の容姿のみ参照。公式写真はview_imageで目視確認。画像への写真貼付やロゴ使用はしていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "介川アンソニー翔",
+        "team": "島根スサノオマジック",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文の大会参加4クラブからPython random.choiceで島根スサノオマジックを抽選。公式選手一覧の検索結果で取得した11名の現役候補からrandom.choiceで抽選。",
+        "team_candidates": [
+          "神戸ストークス",
+          "千葉ジェッツ",
+          "島根スサノオマジック",
+          "レバンガ北海道"
+        ],
+        "player_candidates": [
+          "ニック・ケイ",
+          "介川アンソニー翔",
+          "デクスター・デニス",
+          "中村太地",
+          "ジェームズ・マイケル・マカドゥ",
+          "横地聖真",
+          "上田隼輔",
+          "マーク・アルーホリー",
+          "ジョーダン・ヒース",
+          "井上宗一郎",
+          "岡田侑大"
+        ],
+        "reference_url": "https://www.susanoo-m.com/team/players/detail/id=17308?PlayerID=51000458",
+        "reference_image_url": "https://www.susanoo-m.com/files/rcms_conv_webp/files/user/player2627/07sukegawa.jpg_1787778499.webp?v=1787778684",
+        "appearance_observed": "短く密な黒い巻き毛、短く刈り込んだ側頭部、やや縦長の輪郭、太い眉、アーモンド形の目、厚みのある唇、顎先の小さなひげ、自然な褐色の肌。",
+        "depiction": "白と紺の無地ユニフォーム。両手でボールを持ちパスを構えるプレーのイメージ。実際の試合場面や当日の出場・活躍を表すものではない。画像内には氏名・背番号・個人成績を記載していない。",
+        "official_photo_viewed": true
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, 2048×1152 or another 16:9 size at least 1000 pixels wide.\nStyle: the approved navy/full-color hand-painted sports thumbnail already viewed in this conversation is the style reference only. Deep navy #12305A fading darker in depth, natural full-color skin and black hair, white-and-navy plain basketball clothing, orange ball, energetic lime #CCF43B and orange #F08A3C brush strokes. Strong hand-drawn ink outlines, expressive painterly shading and rough dry-brush texture. Clearly an illustration, never photorealistic.\nSubject: depict the REAL professional player Anthony Sho Sukegawa (介川アンソニー翔), as a stylized identifiable illustration. His official Shimane Susanoo Magic portrait was inspected: short dense tightly curled black hair with closely tapered sides and a fairly straight hairline, warm medium-brown skin, elongated oval/rectangular face and defined jaw, straight thick dark eyebrows, almond-shaped dark eyes, moderately broad nose, full lips, a small dark chin goatee and only faint mustache. Lean muscular tall young adult basketball build. Preserve these distinctive face/hair traits; do not substitute a fictional player or the person from the style example.\nComposition: right 45 percent shows this ONE player, in a dynamic torso-twisting two-handed overhead passing preparation pose, facing slightly toward the left. Both hands grip an orange basketball above and beside his right shoulder, face remains fully unobstructed. Crop deliberately at mid thighs near the lower border. Entire head, both hands, all fingers and ball inside frame with generous edge clearance. Plain white sleeveless jersey and shorts with navy trim. No number, no name, no lettering, no crest, no sponsors on clothing. Anatomically correct arms and fingers. The pose is an imagined basketball action, not a reconstruction or claim about an actual game. Do not include other people.\nTypography layout: left 54 percent, very clear clean Japanese typography with energetic heavy condensed headlines. Spacious margins. Top left small lime brush label with navy text exactly \"試合結果\". Beneath it a medium-size white event title exactly \"KOBE RISING -2026-\". Main headline occupies TWO huge lines: line 1 \"試合結果\" in white; line 2 \"8月22日\" in lime. These are the largest elements and must be easily readable in a small article listing. No scores, no winner names, no team names, no player names, no player statistics. The article covers multiple matches.\nBottom-left small but clearly legible white qualifier, exact text: \"8月23日の詳細結果は未確認（原稿時点）\".\nBelow it the exact readable disclosure: \"イラスト（AI生成）｜イメージ\".\nOnly these six text strings should appear in the whole image. Render all Japanese accurately and completely. Keep headlines, notes, face and hands separated without overlap. No cropped text. Do not copy any dates, player name or statistics from the style reference. No league/team logos, no official photographs, no photographic collage, no scoreboard or win celebration. Minimal graphic elements and lively brush accents only. Deliver one polished final thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "generation_attempts": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2a8e6-c66a-7671-9fd1-26ec5196a712/exec-2713a7d7-ef12-433e-be89-750036bd84ab.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b7a161e1216d591cc73d/generated.png",
+      "qa_method": "生成画像の表示と保存元PNGのview_imageによる目視検品。文字と数字、原稿の留保、容姿の特徴、手・ボール・頭の見切れ、配置、AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:36:30.598687+00:00",
+  "publication_approved": false
+}

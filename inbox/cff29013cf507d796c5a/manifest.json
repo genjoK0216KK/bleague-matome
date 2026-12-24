@@ -1,0 +1,121 @@
+{
+  "id": "cff29013cf507d796c5a",
+  "article_path": "article-games-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "50a90cc172a794139205bf084bec12194d151bfc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6bca2039df314129eb5b03ff535ddf278051813d85454b5d10a934949cf8734d",
+  "last_observed_blob_sha": "50a90cc172a794139205bf084bec12194d151bfc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cff29013cf507d796c5a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cff29013cf507d796c5a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:46.405646+00:00",
+  "creation_event_id": "64188efdb5c58e17f2b1",
+  "event_blob_sha": "50a90cc172a794139205bf084bec12194d151bfc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/cff29013cf507d796c5a/thumbnail.png",
+  "image_sha256": "f4a8bbe45556cfc4d17f3464a1dedf7fcb330e837476d9ee9ee7ae2bf64d12c9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "50a90cc172a794139205bf084bec12194d151bfc",
+    "text_lines": [
+      "試合結果",
+      "12/25",
+      "試合結果",
+      "全試合の公式記録確定待ち",
+      "12/25 01:20 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠（固定原稿のみ）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cff29013cf507d796c5a/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261225.html"
+      },
+      {
+        "role": "本文の根拠（固定原稿のみ）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cff29013cf507d796c5a/source.txt"
+      },
+      {
+        "role": "制作・検品ルール",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt"
+      },
+      {
+        "role": "承認済みスタイル参照・目視確認済み",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "選手の現所属確認のみ。記事の数値・結果には使用しない",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=748"
+      },
+      {
+        "role": "選手の公式プロフィール・容姿確認のみ",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=5100000008"
+      },
+      {
+        "role": "公式プロフィール写真・目視確認済み。顔貌参照のみ、成果画像への貼り付けなし",
+        "url": "https://www.bleague.jp/files/user/roster/748/2026-27/5100000008_03.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "東野 恒紀",
+        "team": "しながわシティバスケットボールクラブ（本文表記：品川）",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文掲載8チームからPython secrets.choiceで品川を抽選し、B.LEAGUE公式の現所属13選手から同じ方法で東野恒紀を抽選。",
+        "selection_team_pool": [
+          "北海道",
+          "群馬",
+          "宇都宮",
+          "神戸",
+          "福岡",
+          "鹿児島",
+          "湘南",
+          "品川"
+        ],
+        "selection_player_pool": [
+          "東野 恒紀",
+          "ケーレン ジョエル・アレン",
+          "ジョーダン・ジャイルズ",
+          "山根 響",
+          "景井 武蔵",
+          "サム・ティミンズ",
+          "高橋 龍生",
+          "原田 大和",
+          "関野 日久",
+          "野原 暉央",
+          "アディリ クエルバン",
+          "落合 知也",
+          "下地 秀一郎"
+        ],
+        "reference_source": "B.LEAGUE公式プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=5100000008",
+        "official_photo_url": "https://www.bleague.jp/files/user/roster/748/2026-27/5100000008_03.png",
+        "appearance_observed": "明るい金茶色のレイヤーヘアと長めの前髪、ひげのない若い顔、なだらかな輪郭、自然な明るい肌、暗い瞳を目視し、イラストと照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持ち、走りながらパスへ移るイメージ。実際の試合場面の再現ではない。",
+        "image_name_or_stats": false
+      }
+    ],
+    "prompt": "Create exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 pixels or larger. Use case: ads-marketing / editorial illustration. This is a new image.\n\nApproved visual style reference: the previously viewed navy/full-color basketball thumbnail (C-navy-fullcolor-20261218.png). Follow its deep navy background, massive crisp Japanese typography, colored hand-painted athlete, energetic sparse ink strokes. Do not copy any wording, date, identity, or statistics from that reference.\n\nScene and palette: deep navy #12305A darkening into the distance, no white or black background. A few sweeping lime #CCF43B and orange #F08A3C brush strokes behind the figure. Minimal background, generous quiet space around text. Natural skin and hair colors, orange basketball, plain white and navy uniform. Athletic editorial ink-and-gouache illustration with clearly visible brush facets and drawn contours, never a photograph or photorealism.\n\nSubject: exactly one REAL player, 東野恒紀 / Koki Higashino of Shinagawa City, as shown in the official B.LEAGUE portrait inspected in this conversation. Official appearance reference: https://www.bleague.jp/files/user/roster/748/2026-27/5100000008_03.png . Match his distinctive youthful clean-shaven face, fair natural skin, softly oval jaw, straight slim nose, dark eyes, and light golden-brown/blond shaggy layered hair with long side-swept fringe across the forehead and short wisps at the nape. No beard, no dark slicked-back hair. Lean athletic adult build. The photo is solely a likeness reference: draw him anew in full-color hand-painted style; do not paste or reproduce the photo.\nPlace him on the RIGHT about 44% of the canvas, in an energetic three-quarter running gather into a pass, bent knees, torso twisting slightly toward the left, both hands naturally holding one orange basketball around chest-to-waist height on his right side. Keep his face unobscured, both arms and hands anatomically coherent, and all fingers coherent. Head, elbows and ball entirely inside frame; framing may end below knees. Use an unbranded white jersey and shorts with simple navy edging. NO jersey number, team/league logos, sponsor text, emblems, or names.\n\nThis is only a conceptual action illustration, not a depiction of an actual match event. The randomly chosen player's name, performance, participation, ranking, and statistics must NOT appear anywhere in the artwork.\n\nExact visible text, and no other text:\n1. Upper-left small lime brush rectangle with dark navy bold lettering: 「試合結果」\n2. Left main headline, two large lines ONLY:\n「12/25」 in very large lime condensed bold type\n「試合結果」 in very large white heavy Japanese type\n3. Beneath headline, a smaller but clearly readable white qualifier: 「全試合の公式記録確定待ち」\n4. Under it in small white text: 「12/25 01:20 JST 時点」\n5. Lower-left clearly readable white disclosure: 「イラスト（AI生成）｜イメージ」\n\nAccuracy: the frozen article contains multiple scheduled games, all official final records pending as of the stated time. Do not add scores, winners, team names, player names, EFF values, rankings, TOP3 or best-five claims. The date and 試合結果 headline must dominate. All wording must be exact, Japanese glyphs correct and not clipped. Keep ample 5% margins. No watermarks, extra decorations, holiday props, or extra people. Deliver a polished, coherent thumbnail with excellent readability at small size.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "generated.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:23:37.701059+00:00",
+  "publication_approved": false
+}

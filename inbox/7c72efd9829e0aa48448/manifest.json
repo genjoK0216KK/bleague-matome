@@ -1,0 +1,104 @@
+{
+  "id": "7c72efd9829e0aa48448",
+  "article_path": "article-daily-20260822.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260822.html",
+  "source_commit": "",
+  "source_blob_sha": "e4adc94cdc7bca782ca340290753a092c443ad98",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b9cde09fa60ad447b710d45de191d53a09de3ac9bbe043cdc319d04fa06a69b9",
+  "last_observed_blob_sha": "e4adc94cdc7bca782ca340290753a092c443ad98",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c72efd9829e0aa48448/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c72efd9829e0aa48448/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T16:20:48.075213+00:00",
+  "creation_event_id": "700f632a260d332e43df",
+  "event_blob_sha": "7e77c1f9bf6c96eddcfdb2dcd3db442a1cdacb14",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7c72efd9829e0aa48448/thumbnail.png",
+  "image_sha256": "918fc5f71344bb9bcef2088c189c84ac44591724b24794ee25e2e6c543f87609",
+  "width": 1659,
+  "height": 948,
+  "brief": {
+    "source_blob_sha": "e4adc94cdc7bca782ca340290753a092c443ad98",
+    "text_lines": [
+      "日程・順位",
+      "KOBE RISING -2026-",
+      "8月22日・23日",
+      "日程",
+      "詳細スケジュールは変更の場合あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c72efd9829e0aa48448/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260822.html",
+        "used_facts": [
+          "KOBE RISING -2026-",
+          "8月22日と23日の2日間",
+          "3試合の日程案内",
+          "詳細スケジュールが変更される場合がある"
+        ],
+        "classification": "複数試合の開催日程を中心に案内する記事として「日程・順位」。最終スコア・勝者・特定選手の出場や活躍は記載しない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c72efd9829e0aa48448/source.txt"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "generation_and_qa_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "priority": "人物・記事種別・ready実行禁止は今回の本人指定を優先。"
+      },
+      {
+        "role": "active_player_selection_only",
+        "url": "https://www.storks.jp/team/players/"
+      },
+      {
+        "role": "person_identity_and_appearance_only",
+        "url": "https://www.storks.jp/player_lp/allen_hachimura/"
+      },
+      {
+        "role": "official_portrait_appearance_only",
+        "url": "https://storks.bl.kuroco-img.app/v=1794538672/files/user/_/player_26-27/image/260911kbs_player_lp0750x1000_08.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村阿蓮",
+        "team": "神戸ストークス",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がないため、本文に登場する主催チーム神戸ストークスの公式現役選手一覧13人からPython random.choiceで抽選。",
+        "source": "https://www.storks.jp/player_lp/allen_hachimura/",
+        "official_portrait": "https://storks.bl.kuroco-img.app/v=1794538672/files/user/_/player_26-27/image/260911kbs_player_lp0750x1000_08.jpg",
+        "appearance_checked": "公式写真を実見。短い縮れ毛と茶色の毛先、短く刈った側頭部、太い眉、目鼻、厚めの唇、丸みのある輪郭、自然な肌色、ほぼ無ひげ、左上腕のタトゥーを確認。修正後の画像も実見して比較。",
+        "depiction": "本人のプレー姿を手描き風に描いたイメージ。実際の試合場面・出場・成績を示さず、選手名・背番号・ロゴを画像に入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset: One Japanese basketball editorial thumbnail, finished PNG, 1792 x 1024 pixels or a comparable landscape size at approximately 16:9, width over 1000px. Produce exactly ONE image.\n\nCreate a NEW hand-painted sports illustration with strong, beautiful Japanese typography. Follow this approved style description: deep navy #12305A background darkening into the distance, lime #CCF43B and white type, a few energetic lime and orange #F08A3C brush marks, bold ink contours and hand-painted color planes. The athlete is in full natural color. No photographic rendering. Sparse elements with excellent small-card legibility.\n\nArticle subject: a schedule guide for the preseason event KOBE RISING -2026-, held on August 22 and 23. This thumbnail presents the calendar only, not match results or a player's appearance in the event.\nTEXT, exactly and only as follows:\n1. Small category badge at upper left: 「日程・順位」\n2. Modest event title beneath the badge: 「KOBE RISING -2026-」\n3. Very large date, prominent lime, one line: 「8月22日・23日」\n4. Very large bold white heading below date, one line: 「日程」\n5. Small readable caution at bottom left: 「詳細スケジュールは変更の場合あり」\n6. Small readable disclosure beneath it: 「イラスト（AI生成）｜イメージ」\nDo not render the Japanese quotation marks. The date and 日程 must be the two visually dominant lines. No other large lines. Date must not be split over multiple lines. Keep every character complete and comfortably within a 5 percent safe margin. Headline on left roughly 62%, athlete on right roughly 38%, without overlapping text.\n\nReal athlete subject: Allen Hachimura / 八村阿蓮, chosen at random from Kobe Storks official active roster. Depict THIS real player only, not a fictional player or his brother Rui. His official profile photograph was inspected at https://www.storks.jp/player_lp/allen_hachimura/ and its official portrait https://storks.bl.kuroco-img.app/v=1794538672/files/user/_/player_26-27/image/260911kbs_player_lp0750x1000_08.jpg .\nPreserve observed appearance: young adult, warm medium-brown skin, compact short tightly curled dark hair with warm brown tips on the crown, closely faded sides, thick fairly straight black eyebrows, dark almond eyes, broad rounded nose, full lips, broad rounded jaw/face, almost clean-shaven with only very faint upper lip/chin shadow. Powerful broad athletic shoulders. Visible dark geometric tattoo on his left upper arm if that arm is exposed. No long hair, headband, heavy beard, moustache or generic substitute.\nPose: an energetic rising jump-shot preparation, torso twisting gently toward viewer, face clearly visible, both hands naturally guiding one orange basketball above shoulder level; draw the ball and both hands fully inside frame, fingers anatomically plausible, one distinct thumb and four fingers per hand with natural occlusion. Frame from upper thighs to above raised ball; legs may continue below the canvas. Make a clearly hand-painted illustration. White basketball jersey and shorts with navy trim; entirely unbranded, no names, numbers, badges, team or league or sponsor logos. Athlete identity is conveyed by face and hair, never by written name.\n\nKeep the court abstract, just brush energy and deep navy. No additional people, audience, hoops, trophy, logos, scoreboards, statistics, player names, win/loss claims, or asserted real-game scene. Do not copy or paste any official photograph. Do not borrow text, players, names, statistics or dates from style references. Do not write '本日' or make claims about results or appearance. The picture is only an illustrative concept.\n\n\nSINGLE PERMITTED CORRECTION\nEdit the first image (the finished Japanese basketball thumbnail), using the second image ONLY as an identity reference for real Kobe Storks player 八村阿蓮 / Allen Hachimura. This is the single permitted refinement. Deliver one finished PNG at the same 1659 x 948 resolution or comparable approximately 16:9 resolution over 1000px. \n\nKeep the approved navy/lime/orange palette, overall layout, every Japanese character, the date, event title and disclosures exactly unchanged. The exact visible text must remain:\n日程・順位\nKOBE RISING -2026-\n8月22日・23日\n日程\n詳細スケジュールは変更の場合あり\nイラスト（AI生成）｜イメージ\n\nRefine ONLY the athlete illustration to look recognizably like the man in the second official portrait. Preserve his broad rounded face, full lips, nose, almond eyes, thick straight eyebrows, short dense tightly curled hair with warm brown tips and faded sides; make the face almost clean-shaven as in the official portrait, remove the dark beard/goatee impression from the candidate. Preserve natural skin color and a strong hand-painted ink-and-brush look. Absolutely no photo cutout or photorealism. Do not copy the reference photograph's pose, uniform, text or logos. Do not depict his brother Rui or an invented substitute.\nCorrect the anatomical tattoo placement: his tattoo is on his anatomical LEFT upper arm, not the near/viewer-left right upper arm. Keep the near right upper arm clean. The left upper arm may be mostly hidden by the pose, with only the correct visible part of the tattoo on the far arm if necessary.\nMaintain the athletic jump-shot preparation with the one orange ball and natural gripping hands, all fingers anatomically plausible. Keep the ball fully inside the frame with a little more clearance above it. Continue using a plain white uniform with navy edging, no names, numbers, text, team/league/sponsor logos or badges.\nPreserve the text layout completely. The illustration remains a generic concept, not a depiction of any actual match or a claim about his participation.",
+    "generator": {
+      "tool": "built-in image_gen.imagegen",
+      "mode": "内蔵画像生成のみ",
+      "generation_count": 1,
+      "correction_count": 1,
+      "final_format": "PNG",
+      "width": 1659,
+      "height": 948,
+      "qa_method": "生成画像を実見。保存候補PNGと返却画像のデータ一致、PNG寸法を確認。PNGから表示確認用JPEGへ変換したプレビューでも最終画像を再度実見。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T16:30:59.576654+00:00",
+  "publication_approved": false
+}
