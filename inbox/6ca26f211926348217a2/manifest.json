@@ -1,0 +1,113 @@
+{
+  "id": "6ca26f211926348217a2",
+  "article_path": "article-daily-20261224.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261224.html",
+  "source_commit": "",
+  "source_blob_sha": "8a2c5ec3ad73cc28fddeadaf562a3a3cd3157630",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2cdc93184204de8527b3f0565fc97aa7a4231d3e100ba5dd9d217dbf1a596f91",
+  "last_observed_blob_sha": "8a2c5ec3ad73cc28fddeadaf562a3a3cd3157630",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T03:14:01.575657+00:00",
+  "creation_event_id": "f507ad25aba50d34884f",
+  "event_blob_sha": "8a2c5ec3ad73cc28fddeadaf562a3a3cd3157630",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6ca26f211926348217a2/thumbnail.png",
+  "image_sha256": "177140721df950620da3a74873ed0133d056ae3b67306ff0d64eec5d59db60a4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8a2c5ec3ad73cc28fddeadaf562a3a3cd3157630",
+    "text_lines": [
+      "試合前予想",
+      "宇都宮 vs 神戸",
+      "12月25日",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261224.html",
+        "used_for": "対戦カード・対象日・試合前予測という記事種別・選手候補。本文の唯一の根拠（固定TXTと併用）。保存時に指定blob SHAと一致確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/source.txt",
+        "used_for": "冒頭の12月25日の宇都宮対神戸、および「鍵を握る選手」の記述。日付は更新日の12月24日や別カード日の12月27日と混同せず、対象試合の12月25日を採用。"
+      },
+      {
+        "type": "operating_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "used_for": "配色・イラスト調・公式容姿参照・目視検品。今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "visually_reviewed": true,
+        "used_for": "紺背景、ライムと白の見出し、ライムとオレンジの筆線、自然色の選手。参照画像内の名前・日付・数字は不使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "エルジー・ギル",
+        "english_name": "LG Gill",
+        "selection": "ランダム",
+        "selection_method": "記事は対戦展望で単独の主役を絞れないため、固定本文「鍵を握る選手」に記載された宇都宮の3選手からPython secrets.choiceで1人を選択。",
+        "selection_candidates": [
+          "ギャビン・エドワーズ",
+          "比江島慎",
+          "エルジー・ギル"
+        ],
+        "official_source": "https://www.utsunomiyabrex.com/contract/2026-27_26/",
+        "official_image": "https://utsunomiyabrex.bl.kuroco-img.app/v=1797429009/files/user/images/players/2026-27/welcome/26_Yp2OZpNZ.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/reference/lg-gill-official.jpg",
+        "reference_role": "宇都宮ブレックス公式の選手紹介写真を容姿確認だけに使用。写真・ロゴ・文字を完成画像へ貼り付けていない。",
+        "observed_features": "極短い刈り上げ、額と生え際、細めの口ひげと顎ひげ、卵形の輪郭、目鼻・唇、自然な褐色の肌を確認。",
+        "depiction": "白と紺の無地ユニフォームでボールを持つ手描きイラスト。画像内に選手名・背番号・成績・出場や活躍の断定なし。"
+      },
+      {
+        "name": "ファーダウス・アイマク",
+        "english_name": "Fardaws Aimaq",
+        "selection": "ランダム",
+        "selection_method": "固定本文「鍵を握る選手」に記載された神戸の2選手からPython secrets.choiceで1人を選択。",
+        "selection_candidates": [
+          "ケーシー・プレイサー",
+          "ファーダウス・アイマク"
+        ],
+        "official_source": "https://www.bleague.jp/roster_detail/?PlayerID=51000635",
+        "official_image": "https://www.bleague.jp/files/user/roster/718/2026-27/51000635_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/reference/fardaws-aimaq-official.png",
+        "reference_role": "B.LEAGUE公式プロフィールの選手写真を容姿確認だけに使用。写真・ロゴ・スポンサー文字を完成画像へ貼り付けていない。",
+        "observed_features": "後方へ流した黒髪、太い眉、縦長の輪郭、目鼻、濃い口ひげと顎ひげ、自然な明るい肌色を確認。",
+        "depiction": "紺と白の無地ユニフォームで守る手描きイラスト。画像内に選手名・背番号・成績・出場や活躍の断定なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 pixels or larger. It is a hand-drawn illustration, not a photograph.\n\nArticle information, the only factual content to appear: a pregame preview of 宇都宮 versus 神戸 on 12月25日. Do not imply a result or confirmed player participation. The action scene is an imagined illustration, not a recreation of any actual game moment.\n\nSTYLE: deep navy #12305A background shading to darker navy in depth, never black or white as the background. Large bold condensed Japanese sports typography with subtle hand-painted edges. Lime #CCF43B and white lettering. A few expressive ink and dry-brush diagonal strokes in lime and orange #F08A3C behind the athletes. Full-color editorial ink-and-paint illustration with visible brushwork, natural skin and hair colors, orange basketball, strong well-drawn anatomy. Clear simple hierarchy readable in a small article card, premium energetic sports editorial style.\n\nLAYOUT: generous safe margins on every side. Left half has all typography, with no human or brushstroke obscuring it. Top-left SMALL lime badge with navy text. Below it only TWO very large headline lines: matchup in white, date in lime. Right half has TWO real professional players in a dynamic one-on-one post-up matchup, three-quarter body framing, both faces clearly visible and unobscured, hands and the entire ball within frame. LG Gill in a plain white/navy uniform in the foreground holding an orange basketball firmly with both hands near his hip while pivoting; Fardaws Aimaq in a plain navy/white uniform facing him in a defensive stance, arms clearly separated, one hand raised. This is a symbolic matchup illustration. No goal or crowd needed. Their lower legs may extend naturally beyond the lower frame, but never crop the faces, ball, or hands.\n\nREAL SUBJECT LIKENESS, based on their viewed official photographs:\n1. LG Gill / エルジー・ギル: tall muscular male basketball player, warm medium-brown skin, extremely short close buzzcut with a sharp hairline and high forehead, oval face narrowing to chin, almond dark eyes, broad nose, full lips, neat thin moustache and a short close goatee/chin beard with very light jaw stubble. Short naturally dark hair, not long hair, no headband. Preserve his specific face rather than a generic athlete.\n2. Fardaws Aimaq / ファーダウス・アイマク: tall broad-shouldered male basketball player, light warm olive skin, thick dark eyebrows, dark swept-back hair with some volume on top and short sides, long oval face, prominent straight nose, dark eyes, pronounced dark moustache and distinct goatee on the chin with light jaw stubble. Preserve his specific face rather than a generic athlete.\n\nTEXT, rendered exactly with no other words, digits or marks:\nSmall top-left badge: \"試合前予想\"\nMain headline line 1: \"宇都宮 vs 神戸\"\nMain headline line 2: \"12月25日\"\nSmall but clearly legible white footer at bottom-left: \"イラスト（AI生成）｜イメージ\"\n\nConstraints: headlines are the largest text, two lines only. No athlete names, numbers, scores, stats, jersey numbers, signatures, sponsors, team logos, league logos, trademarks, watermarks, or copied photographic pixels. Clothes must be generic white/navy basketball uniforms with no lettering. No monochrome or lime-colored skin. No photorealism, no 3D, no collage, no dramatic claims, no invented result. Hands anatomically plausible with five fingers when visible, no extra limbs, no merged hands. Finish the full layout within the image.",
+    "generator": {
+      "name": "image_gen",
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_attempts": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "output_width": 1672,
+      "output_height": 941,
+      "output_sha256": "177140721df950620da3a74873ed0133d056ae3b67306ff0d64eec5d59db60a4",
+      "generated_file": "/Users/genjo/.codex/generated_images/01a2a60a-97d1-7273-8f63-12e20afb6765/exec-5fa51b9c-9a35-4d76-b008-26f1c3cd6de8.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6ca26f211926348217a2/generated.png",
+      "inspection": "完成画像を目視。対戦カード、12月25日、試合前予想の札、AI生成とイメージの注記が読める。スコア・勝者・個人成績なし。参照した両選手の髪型・輪郭・ひげ・目鼻の特徴を反映。顔・手・ボール・文字の不適切な見切れや、明らかな手指・腕の破綻なし。紺背景、自然な肌色、ライムとオレンジの筆線を確認。特定の実試合の再現ではない。コピー前後のPNGハッシュ一致を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T03:17:03.495654+00:00",
+  "publication_approved": false
+}
