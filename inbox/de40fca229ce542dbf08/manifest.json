@@ -1,0 +1,89 @@
+{
+  "id": "de40fca229ce542dbf08",
+  "article_path": "article-analysis-ryukyu-20261224.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261224.html",
+  "source_commit": "",
+  "source_blob_sha": "d6e8da39917029449751e7ee3f145e5b7f4df2cc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "001d3d93aee94e9613c514f662edd05c4a0eade23a567bacca2ee5afc99224f0",
+  "last_observed_blob_sha": "d6e8da39917029449751e7ee3f145e5b7f4df2cc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de40fca229ce542dbf08/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de40fca229ce542dbf08/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T03:21:05.078337+00:00",
+  "creation_event_id": "3a6e3fc45fc6af44b64e",
+  "event_blob_sha": "d6e8da39917029449751e7ee3f145e5b7f4df2cc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/de40fca229ce542dbf08/thumbnail.png",
+  "image_sha256": "ec4a7c862e715de5b74088f2fb383a099b9d05e70a8d4c5f3ff82d96b8985019",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d6e8da39917029449751e7ee3f145e5b7f4df2cc",
+    "text_lines": [
+      "直近5試合の合計｜12/11〜12/20",
+      "琉球",
+      "2Pで44点",
+      "上回る",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de40fca229ce542dbf08/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261224.html",
+        "use": "本文の根拠。チーム分析として扱い、種類の札と単一試合のスコアは掲載しない。",
+        "evidence": [
+          "対象は12月11日から20日までの試合です。",
+          "5試合の合計",
+          "2P | 212点 | 168点 | +44点",
+          "2Pの44点差がその分を補って余りました。"
+        ]
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/de40fca229ce542dbf08/source.txt",
+        "use": "固定HTMLと併せて見出し、数値、対象期間を照合。外部ページの成績や日付は本文根拠に使用していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手の表現のみ。元画像の人物・文字・数値は引き継がない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://goldenkings.jp/team/players/detail/id=25880?PlayerID=30513&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122412/files/user/roster/701/2026-27/30513_01.jpg",
+        "use": "大浦颯太選手の容姿の参照のみ。公式写真そのものやロゴは成果物に掲載しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "大浦颯太",
+        "selection": "ランダム",
+        "selection_method": "チームが主役の記事のため、本文に名前が出ている4選手からPython random.SystemRandom().choiceで1名抽選。",
+        "selection_pool": [
+          "ジャック・クーリー",
+          "デイビッド・ヌワバ",
+          "大浦颯太",
+          "キーファー・ラベナ"
+        ],
+        "reference_source": "琉球ゴールデンキングス公式プロフィール",
+        "reference_url": "https://goldenkings.jp/team/players/detail/id=25880?PlayerID=30513&Year=2026",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122412/files/user/roster/701/2026-27/30513_01.jpg",
+        "observed_features": "短い黒髪と短い前髪、ひげのないやや縦長の輪郭、濃い眉、暗い目、目立つ耳を公式写真と生成画像で照合。",
+        "depiction": "白と紺の無地ユニフォームでレイアップするイラスト。特定の実際の試合場面の再現ではない。選手名、背番号、個人成績は画像に入れず、44点は琉球の直近5試合合計の2P得点差として表示。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger. Reference-based new composition.\n\nREFERENCE ROLES:\n- /Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png is STYLE ONLY. Follow its navy background, forceful Japanese typography, full-color hand-painted ink rendering and energetic lime/orange brush strokes. Do not copy its player identity, pose, text, date, category badge or statistics.\n- /tmp/de40fca229ce542dbf08-oura-official.jpg is LIKENESS ONLY: the real player Sota Oura (大浦颯太). Use only observed face, hair and physical features, never paste photographic pixels. Short dense black hair with a softly rounded crown and uneven short fringe, clean-shaven face, slightly long oval jaw, straight dark eyebrows, dark almond-shaped eyes, visible ears, natural light warm skin. Athletic lean build. Do not reproduce the photo's uniform logos, lettering, number or sponsor marks.\n\nCONTENT:\nThis is a TEAM ANALYSIS of Ryukyu over five games, not a single match result or a player analysis. The ONLY statistic displayed is the TEAM'S combined two-point scoring advantage, 44 points across those five games. Oura was chosen randomly from article-mentioned players and is an illustrative player, not the owner of the 44-point statistic. No player name or personal statistics in the picture. No category badge.\n\nART:\nA clearly drawn, full-color ink-and-brush sports illustration of ONE real player, Sota Oura, on the right side. Dynamic rising right-handed layup motion: orange basketball visibly supported by his raised right hand, left arm bent for balance, three-quarter face visible with focused expression, shoulders and torso twisting naturally. Keep face, both hands and entire ball inside the frame. Crop below the thighs naturally at the bottom if needed. White basketball jersey and shorts with simple navy edging, entirely unbranded and unnumbered. This is a generic imagined basketball movement, not a recreation of any actual play or game. No other people. No hoop needed. Natural skin and hair colors, rich painted shadows, expressive ink contours, no photorealism.\nBackground: deep navy #12305A, darker in depth, never black or white. Two restrained diagonal brush streaks behind player in lime #CCF43B and orange #F08A3C. Minimal visual elements, no audience, no scoreboard, no charts, no logos.\n\nLAYOUT AND EXACT JAPANESE TEXT:\nKeep left 55% clean for bold text; player occupies right 45%, with no overlap of text, ball or face. High contrast and readability at small article-card size. Safe margins at least 5%.\nSmall white context line at upper left, NOT inside a badge:\n\"直近5試合の合計｜12/11〜12/20\"\nThen exactly THREE large headline lines, set in ultra-bold slightly italic Japanese display lettering with a subtle brush-ink edge:\n\"琉球\"\n\"2Pで44点\"\n\"上回る\"\nUse white for line 1, lime #CCF43B for line 2, and white for line 3. The team identity and the 44-point advantage must dominate. Show no extra scores or additional numbers.\nSmall readable white footer at bottom-left, fully inside safe area:\n\"イラスト（AI生成）｜イメージ\"\nRender all Japanese characters exactly. No other text, no signatures or watermarks.\n\nQUALITY:\nAccurate recognizable likeness from the official Oura reference, plausible hand anatomy with five fingers where visible, natural joints, unambiguous ball grip. Hand-painted illustration throughout. Maintain the approved visual style without carrying over any content from the style reference.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 generation; 0 corrections; PNG",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T03:24:01.770933+00:00",
+  "publication_approved": false
+}
