@@ -1,0 +1,89 @@
+{
+  "id": "e43a359b4a4e65247295",
+  "article_path": "article-daily-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "d3df55f6e948093611a2136f302d6adc7656f104",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c5e6cf489244a01d8a2575bc1b90cb522f4512881a9ff6ea1dfeff4e97f515d4",
+  "last_observed_blob_sha": "d3df55f6e948093611a2136f302d6adc7656f104",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e43a359b4a4e65247295/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e43a359b4a4e65247295/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-24T23:15:52.360688+00:00",
+  "creation_event_id": "95b7ccd1f9fbc5767e73",
+  "event_blob_sha": "d3df55f6e948093611a2136f302d6adc7656f104",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e43a359b4a4e65247295/thumbnail.png",
+  "image_sha256": "99430aa4e1b18540eb614583f24897420f4085ba7bce7e72d47331de7b320a34",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d3df55f6e948093611a2136f302d6adc7656f104",
+    "text_lines": [
+      "選手分析",
+      "ジェームズ・ベル",
+      "横浜BCでの今季成績",
+      "FG成功率",
+      "36.8%",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "本文の根拠",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e43a359b4a4e65247295/source.txt",
+        "evidence": "記事の主役はジェームズ・ベル。『今季の成績を2人で比べる』のベル（横浜BC）欄にFG成功率36.8%。本文で群馬での初出場日は未発表と明記されているため、群馬での成績や実際の試合場面とは表現していない。"
+      },
+      {
+        "type": "本文の根拠・固定HTML照合",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e43a359b4a4e65247295/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261225.html",
+        "verification": "ファイル内容からblob SHAを計算し、指定SHAとの一致を保存前に確認。gitコマンドは使用していない。本文の根拠はこのHTMLとsource.txtだけ。"
+      },
+      {
+        "type": "承認済みスタイル参照",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、白とライムの文字、ライムとオレンジの筆線、自然な肌・髪のフルカラー手描きイラストを参照。選手・文言・数値は転用していない。"
+      },
+      {
+        "type": "容姿のみの公式参照",
+        "url": "https://b-corsairs.com/news/team_20261006_2/",
+        "image_url": "https://b-corsairs.bl.kuroco-img.app/v=1791257770/files/user/_/common/news/team/2026-27/ph_C32JhwJz_contract_31_bell02.jpg",
+        "use": "公式記事内のプロフィール写真をダウンロードしてview_imageで目視確認。髪型・輪郭・ひげ・目鼻・体格の描写だけに使用。写真の貼り付けやユニフォーム・ロゴの転用はしていない。外部ページは本文の根拠にしていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェームズ・ベル",
+        "selection": "本文の主役",
+        "selection_reason": "タイトル、リード、移籍後の役割の分析で最も大きく扱われているため。ランダム選出ではない。",
+        "official_source": "https://b-corsairs.com/news/team_20261006_2/",
+        "official_image": "https://b-corsairs.bl.kuroco-img.app/v=1791257770/files/user/_/common/news/team/2026-27/ph_C32JhwJz_contract_31_bell02.jpg",
+        "observed_features": "肩まで垂れる黒い編み髪、広めの額、暗い目、幅のある鼻、厚い唇、口ひげと顎から輪郭につながる短いひげ、濃い褐色の肌、厚い肩と腕。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持ち、身体をひねってパスを出すイメージ。特定の試合や出場を再現したものではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, horizontal 16:9, at least 1536 pixels wide (preferred 1536 x 864). A polished full-color HAND-DRAWN INK AND BRUSH illustration with accurately rendered Japanese typography. This is a new thumbnail, not a photograph or collage.\n\nScene and composition: deep navy #12305A background grading to darker navy into the distance, no arena detail. Clear text area on the left about 58% of canvas; one large illustrated real basketball player on the right 42%. The player is James Bell (ジェームズ・ベル), and no other person. Show an energetic three-quarter view, knees bent and torso rotating into a two-handed chest pass, looking toward the open court at left. The orange basketball stays near his chest, firmly held by two anatomically correct hands; ball, both hands, complete head and elbows are within the canvas. Frame roughly from knees upward. No hoop needed. White uniform with navy trim, completely plain, without lettering, logos, sponsor marks, emblems or jersey numbers. Lime #CCF43B and orange #F08A3C sweeping dry-brush accents behind the figure, never crossing text or face.\n\nLikeness requirements from the viewed official Yokohama B-Corsairs profile portrait of James Bell: muscular broad shoulders; natural deep brown skin; black medium-thick long braids/twists hanging to his shoulders, hair pulled back from a broad forehead with a neat hairline, several braids framing both sides; dark almond eyes, medium broad nose, full lips; black moustache and short connected chin/jaw beard with a rounded chin. Athletic adult man. Preserve these individual facial features in the drawn action pose. No short-haired substitute, no invented athlete. Natural skin and hair colors, orange basketball. Visible painterly strokes and expressive ink contours, explicitly non-photorealistic. The portrait is ONLY for identifying physical appearance; do not paste, trace the photograph, replicate its purple uniform, logos, standing pose or photographic background.\n\nTypography: bold highly legible Japanese gothic/brush headline, strong negative space, no more than THREE large headline lines. Text must be exactly the following, no other copy or numerals:\nTop-left small lime brush label with dark navy type: \"選手分析\"\nLarge headline line 1, white: \"ジェームズ・ベル\"\nMedium-size white qualifier immediately above the statistic, clearly readable: \"横浜BCでの今季成績\"\nLarge headline line 2, white: \"FG成功率\"\nLarge headline line 3, huge lime, most prominent number: \"36.8%\"\nBottom-left footer, small but clearly legible white: \"イラスト（AI生成）\"\nBottom-left second footer line, small but clearly legible white: \"成績をもとにしたイメージ\"\n\nEnsure the player name and the single statistic are the dominant contents, visible when reduced in an article list. Keep FG成功率 and 36.8% close together. No additional statistics, dates, team names, slogans or decorative text. Maintain at least 4% safe margins for all lettering and the entire head and hands. Balanced energetic editorial design using few elements; full-color player, dark navy ground, white/lime text and lime/orange brushwork. No white or pure black background. No team or league logos, no official photograph, no watermarks. This pose is an illustrative concept based on season statistics; do not depict a documented game, claim a debut, depict a game winner or imply any actual match outcome. The 36.8% belongs solely to Bell's current-season Yokohama BC FG percentage, not Gunma results.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generations": 1,
+      "corrections": 0,
+      "output": {
+        "format": "PNG",
+        "width": 1672,
+        "height": 941
+      },
+      "generated_source": "/Users/genjo/.codex/generated_images/01a2aa56-ea1e-7461-a2dc-f01bfb243747/exec-7a3bb01b-b95f-46ce-8951-95b3cf30da92.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-24T23:18:22.654364+00:00",
+  "publication_approved": false
+}
