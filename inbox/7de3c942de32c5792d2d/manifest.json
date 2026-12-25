@@ -1,0 +1,87 @@
+{
+  "id": "7de3c942de32c5792d2d",
+  "article_path": "article-results-one-next-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "8e48f55aef09d78db06c736e61678271689fd971",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "57b2793d051c880bf0e0051c32cd4f4cbc64e68866656db62d70c952bcb7dcde",
+  "last_observed_blob_sha": "8e48f55aef09d78db06c736e61678271689fd971",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7de3c942de32c5792d2d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7de3c942de32c5792d2d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T18:58:07.518946+00:00",
+  "creation_event_id": "e4b48711d765c746d0b8",
+  "event_blob_sha": "8e48f55aef09d78db06c736e61678271689fd971",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7de3c942de32c5792d2d/thumbnail.png",
+  "image_sha256": "5dcbea8723a5ea7db5631d4c9bd597383193981d8cb6120ab6d23e94f1b0d523",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8e48f55aef09d78db06c736e61678271689fd971",
+    "text_lines": [
+      "登録選手から選出",
+      "12/26",
+      "今季平均EFF",
+      "ベスト5",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7de3c942de32c5792d2d/source.html",
+        "role": "固定本文の根拠。HTMLのblob SHAを生成前・保存時に照合済み。",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261226.html",
+        "title": "12/26 登録選手の今季平均EFFベスト5"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7de3c942de32c5792d2d/source.txt",
+        "role": "固定本文の文章根拠。見出し・日付・選手候補・留保の確認。",
+        "article_type": "登録選手の一覧。特定選手の分析や確定した1試合の結果ではないため種類の札を付けない。",
+        "qualifiers": "今季平均EFFによる選出で当日実績とは別集計。出場確定を示さない。全試合の公式記録は確定待ち。B.ONEは選手データ確認中。画像には個人成績・スコア・勝者・リーグ間の比較を記載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認した承認済みスタイル。紺背景、フルカラー人物、ライムとオレンジの筆線。参照内の見出し・日付・人物を流用していない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=43437",
+        "role": "B.LEAGUE公式プロフィール。人物の容姿確認のみ。本文・成績の根拠として不使用。"
+      },
+      {
+        "url": "https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png",
+        "role": "上記公式プロフィールのJavaScriptで指定された公式人物写真。ローカルに取得しview_imageで容姿を確認。写真を完成画像に貼り付けず手描きの人物像とした。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ハイデン・コヴァル",
+        "selection": "ランダム",
+        "selection_method": "固定HTML内のpname要素にある20選手からPython random.SystemRandom().choiceで1人選出。",
+        "reason": "複数選手を同列に扱う一覧で、単独の主役を絞れないため。",
+        "reference_source": "B.LEAGUE公式選手プロフィール",
+        "reference_url": "https://www.bleague.jp/roster_detail/?PlayerID=43437",
+        "reference_image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png",
+        "observed_appearance": "短い明るい茶髪、横に流した前髪、明るい肌、縦長で角のある輪郭、まっすぐな鼻、明るい色の目、ひげなし、長い手足の体格。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持つリバウンドのイメージ。実際の試合場面の再現ではない。",
+        "name_or_personal_stats_in_image": false,
+        "official_photo_embedded": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball editorial thumbnail, one finished PNG, landscape 16:9, 1600x900 or larger. Create exactly one image.\nPrimary request: A bold hand-drawn basketball thumbnail about a list of registered players selected by season-average EFF, dated December 26. This is a pregame season-average selection, not confirmed appearances or game results. No article-type badge because this article is a player list.\n\nArt direction: Deep navy #12305A background, darker deep navy toward the far background, never black or white background. Strong energetic brush and ink textures, a small number of elements, natural full-color skin and hair, white and navy basketball uniform, orange basketball. Accent brush strokes only lime #CCF43B and orange #F08A3C. Heavy condensed Japanese headline in white and lime. Extremely legible at small article-card size, clean hierarchy, no busy background.\n\nSubject: Exactly one REAL player: Hayden Koval (ハイデン・コヴァル), chosen at random from the article's named players. His appearance was checked from his B.LEAGUE official profile photograph at https://www.bleague.jp/files/user/roster/2728/2026-27/43437_03.png . Use these observed features faithfully: tall, long-limbed lean athletic build; fair natural skin; short light brown/dark blond hair, gently swept to the side with a little texture on top; long angular oval face, prominent straight narrow nose, light blue eyes, defined chin and jaw, clean-shaven, no beard or moustache. Depict an expressive but recognizable hand-drawn likeness, not a generic athlete. Do not write his name anywhere in the image.\nPose: Dynamic three-quarter basketball action on the right 42 percent of the canvas: Koval is gathering an orange rebound with BOTH HANDS above and to the side of his head, torso twisting toward the left as he descends. Show his face clearly, both arms, both hands, all of the ball and a substantial part of the body. Plausible human anatomy, five fingers per hand with natural occlusion against the ball. This is an illustrative imagined action, not a reproduction of any documented match, winning play, or particular performance. Blank white jersey with navy trim, no text, no number, no team markings. No other players.\n\nComposition: Headline block occupies left 55 percent; player and brushwork on right. Allow clear padding around text and all essential anatomy. A minimal lime and orange diagonal brush burst behind the player conveys movement. No photographic components. Do not reproduce any official photo, logo, sponsor lettering, league mark, watermark, team name, scoreboard, scores, or statistical performance figures. Do not add an article-type badge or any label in the top-left.\n\nText (verbatim, ONLY the following strings):\nSmall plain white introductory line near the top-left: \"登録選手から選出\"\nThree large headline lines, exactly:\n\"12/26\"\n\"今季平均EFF\"\n\"ベスト5\"\nMake \"12/26\" and \"ベスト5\" lime; \"今季平均EFF\" white. Keep all three lines very bold and large.\nBelow the headline, separated with generous space, a smaller but clearly readable white qualification: \"出場確定ではありません\"\nBottom-left footer, readable white: \"イラスト（AI生成）｜イメージ\"\n\nConstraints: Large headline 3 lines maximum. No player name, team name, personal EFF value, results, score, game appearance claim, 'best player today' wording, or league-to-league comparison. The number 5 refers to article selection size, never a jersey number. A fully illustrated ink-and-brush image, natural full colors, navy background. Exactly one final thumbnail.",
+    "generator": "Built-in image_gen.imagegen; 1 image, 0 revisions; opaque PNG, 1672x941; generated output inspected visually before copying to generated.png.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T19:00:29.778057+00:00",
+  "publication_approved": false
+}
