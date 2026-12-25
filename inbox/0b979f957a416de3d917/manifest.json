@@ -1,0 +1,97 @@
+{
+  "id": "0b979f957a416de3d917",
+  "article_path": "article-daily-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "72de6679b9ba1a555e3db748526b1a8814844838",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "85bf66fde74ef10426f0ef8c0c73245d54798ac1079e73577ffcd56a12c8c51a",
+  "last_observed_blob_sha": "72de6679b9ba1a555e3db748526b1a8814844838",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b979f957a416de3d917/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b979f957a416de3d917/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T23:21:04.021613+00:00",
+  "creation_event_id": "d5ef6d26eb7e3e416c83",
+  "event_blob_sha": "72de6679b9ba1a555e3db748526b1a8814844838",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0b979f957a416de3d917/thumbnail.png",
+  "image_sha256": "016f017b80b34e1fc1906d59cfe063019ccd35e9a6399566506e7e579647dfb8",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "72de6679b9ba1a555e3db748526b1a8814844838",
+    "text_lines": [
+      "試合結果",
+      "レバンガ北海道",
+      "83-81",
+      "群馬に逆転勝利",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b979f957a416de3d917/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20261226.html",
+        "source_blob_sha": "72de6679b9ba1a555e3db748526b1a8814844838",
+        "evidence": "1試合の確定した試合結果。レバンガ北海道が12月25日に群馬クレインサンダーズを83-81で破り、前半の劣勢から逆転。富永啓生選手が本文の主役。再戦の予測と各選手の評価は画像に使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b979f957a416de3d917/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "勝者・最終スコア・逆転勝利・主役を固定HTMLと照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。view_imageで確認。人物・文字・日付・成績は転用していない。"
+      },
+      {
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "role": "公式プロフィール。人物の容姿確認だけに使用し、本文の事実・成績の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿で最多31得点と終盤のフリースローによる逆転が大きく扱われているため。",
+        "source": "レバンガ北海道公式プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122607/files/user/roster/702/2026-27/19755_01.jpg",
+        "reference_viewed": true,
+        "appearance": "公式写真をview_imageで確認。短い黒髪の分け目、額に落ちる毛束、頬に厚みのある輪郭、細めの目、直線的な眉、ひげのない顔立ちを参照。生成画像と目視比較。",
+        "depiction": "白と紺の無地ユニフォームで左手のシュート動作をする手描きイラスト。実際の試合場面を再現したものではない。公式写真の貼付、チーム・リーグ・スポンサーのロゴ、背番号は使用していない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing.\nAsset type: one finished Japanese basketball article thumbnail, landscape 16:9, 1536×864 pixels or larger at the same ratio. Generate ONE image only.\n\nCreate an editorial thumbnail matching the approved navy/full-color hand-drawn basketball example already shown in this conversation. That example is STYLE REFERENCE ONLY: carry over its textured ink/brush illustration and restrained graphic energy, never its text, date, player identity, pose or statistics. The official profile photo of Keisei Tominaga already shown is APPEARANCE REFERENCE ONLY, never paste it, reproduce its layout, or reproduce its logos.\n\nBackground: deep navy #12305A shading to darker navy in the distance. Restrained energetic dry-brush accents behind the player in lime #CCF43B and orange #F08A3C. No white/black background. Clearly hand-painted ink and brush artwork with visible irregular outlines and color brush planes, not photographic or photorealistic.\n\nSubject: exactly ONE real basketball player, 富永啓生 / Keisei Tominaga, the principal player in the supplied article. His appearance must closely follow the viewed official Levanga profile: young Japanese man, short straight black hair with a soft off-center part and small loose strands descending over the forehead, relatively broad oval face with full cheeks, straight dark eyebrows, narrow dark eyes, modest straight nose, small closed lips, clean-shaven with no beard or mustache; natural light warm skin. Athletic build. Preserve these specific features, do not substitute the bearded/wavy-haired player in the style reference. Plain white basketball jersey and shorts with navy edging, no writing, no numbers, no club crest, league logo, sponsor or commercial mark.\n\nComposition: bold type on the left 60 percent, the player's energetic three-quarter-view upper body through knees on the right 40 percent. He is rising into a left-handed jump shot with an orange basketball held just above and slightly to the side of his forehead; left hand under the ball, right hand gently supporting its side. His face remains clearly visible. Two anatomically coherent arms and two natural hands, natural fingers; no duplicates. Keep head, ball, elbows and hands entirely within the frame with margins. This is an expressive generic editorial illustration, NOT a reconstruction of the actual match, winning shot, free throw or any specific game moment. No hoop, opponent, audience, arena signage, scoreboard or photographic insert.\n\nTypography: exceptionally clear, thick bold Japanese sports headline, readable in a small article card. Upper left: a small lime brush-edged badge containing navy text「試合結果」. Below it, make the winning team and final score the overwhelmingly dominant two large lines. First line white「レバンガ北海道」, second line very large lime「83-81」. Under those two lines, a smaller supporting white line「群馬に逆転勝利」. The team name must be visually prominent; the support line must be significantly smaller. Do not add player statistics or player names. No dates or extra numerals.\nBottom left, with comfortable edge margin and clear small white type, use these two exact disclosure lines:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\nAll lettering must remain unobscured, spelled exactly, and inside the frame. Do not use quotation marks as part of the artwork.\n\nExact visible text, nothing else:\n試合結果\nレバンガ北海道\n83-81\n群馬に逆転勝利\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nArticle fact basis is ONLY the user-provided fixed source.html and source.txt: a single completed Hokkaido-vs-Gunma game with Hokkaido winning 83-81. Do not transfer details from any references or invent any additional factual claim.",
+      "revision": "Edit this existing thumbnail ONLY to correct its layout. Preserve every Japanese character and number exactly, the navy/lime/orange palette, hand-drawn ink-and-brush style, the specific facial likeness of Keisei Tominaga, white/navy plain uniform, natural hands, and left-handed shooting pose.\n1. The orange basketball is currently clipped against the top edge. Scale the entire player-and-ball artwork down slightly as one coherent unit and position it lower on the right, leaving a clear navy margin of at least 5% of image height ABOVE the ball. All of the ball, fingers, hands, head and elbows must be fully contained within the canvas. Keep the face large enough to recognize. Do not crop the ball or hands. The intentional upper-thigh crop at the bottom may stay.\n2. Make the top-left lime category badge with text「試合結果」smaller: about 22% of the canvas width and 9% of its height, positioned with a 3% top/left margin. It is a SMALL category label, subordinate to the main headline.\nKeep the two large headline lines「レバンガ北海道」「83-81」in their existing positions and sizes, and keep the smaller line「群馬に逆転勝利」and both bottom-left disclosure lines「イラスト（AI生成）」「成績をもとにしたイメージ」unchanged and fully legible. Do not add anything or remove any text. Preserve the 16:9 canvas and at least 1000-pixel width. This remains an editorial illustration, not a reconstruction of the actual game, and contains no logos, sponsor names or jersey numbers."
+    },
+    "generator": {
+      "name": "image_gen",
+      "tool": "image_gen.imagegen",
+      "mode": "built_in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "initial_rejection": "初稿はボール上端の余白不足。人物・ボールの縮小と種類札の縮小を1回だけ修正。",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2af82-0840-72a1-a35d-485c5d8aeecc/exec-29c65f6b-ed4a-4068-9b3d-216e90b6a054.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0b979f957a416de3d917/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "016f017b80b34e1fc1906d59cfe063019ccd35e9a6399566506e7e579647dfb8",
+      "inspection": "修正版の実画像を目視。全テキスト・数値・原稿の留保との整合、公式資料に基づく容姿、手・腕の形、人物とボールの余白、種類札、紺背景・ライムとオレンジの筆線、AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T23:24:06.496574+00:00",
+  "publication_approved": false
+}
