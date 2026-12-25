@@ -1,0 +1,94 @@
+{
+  "id": "332f152b5b4c123763f9",
+  "article_path": "article-stats-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "35dfba43b53da819912bd29fd96cf1f0a73748c5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "674a7122b4811a56efc844f9e73ff3d3f6631390b8bbe97cc1b874c169d48d6e",
+  "last_observed_blob_sha": "35dfba43b53da819912bd29fd96cf1f0a73748c5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/332f152b5b4c123763f9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/332f152b5b4c123763f9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T12:48:27.624412+00:00",
+  "creation_event_id": "34538a2475532eb047d8",
+  "event_blob_sha": "35dfba43b53da819912bd29fd96cf1f0a73748c5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/332f152b5b4c123763f9/thumbnail.png",
+  "image_sha256": "44705a42ad2d71cad038338c37cc5ac3693f74bdd2ba91804381731e45e9b536",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "35dfba43b53da819912bd29fd96cf1f0a73748c5",
+    "text_lines": [
+      "選手分析",
+      "12月25日 貢献度ランキング",
+      "ケリー・",
+      "ブラックシアー・ジュニア",
+      "EFF 37",
+      "成績をもとにしたイメージ",
+      "イラスト（AI生成）"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/332f152b5b4c123763f9/source.html",
+        "role": "固定原稿・本文根拠",
+        "used_for": "記事見出し・導入・貢献度TOP3・ランキング表から、主役の選手名、12月25日、EFF 37を確認。複数試合のスコアや勝者は画像に使用しない。国籍別ランキング未掲載という留保に関わる国籍表示も使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/332f152b5b4c123763f9/source.txt",
+        "role": "固定原稿・本文根拠",
+        "used_for": "HTMLと選手名・日付・EFF 37を照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "used_for": "view_imageで実見。紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラー手描き。作例の人物と記載内容は不使用。"
+      },
+      {
+        "url": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "role": "公式人物プロフィール・容姿参照のみ",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "used_for": "公式ページから画像リンクを確認し、ダウンロードした参照写真をview_imageで実見。公式写真自体は成果物に使用しない。記事本文の事実・数値根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケリー・ブラックシアー・ジュニア",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出しと導入で貢献度1位として中心に扱われ、EFF 37と明記されているため。",
+        "reference_source": "群馬クレインサンダーズ公式・選手プロフィール",
+        "reference_url": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "reference_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "visually_checked": true,
+        "observed_features": "非常に短い黒髪、広い額、濃い眉、暗い目、幅のある鼻、ふっくらした唇、短い口ひげと頬から顎の整ったひげ、濃いブラウンの肌、大柄で肩幅の広い体格。",
+        "depiction": "ボールを両手で構えるピボット動作のフルカラー手描きイラスト。白と紺の無地ユニフォーム。実際の試合場面の再現ではなく、成績をもとにしたイメージ。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: バスケまとめの記事一覧用サムネイル。横長16:9、1536×864ピクセルを目標とするPNGを1枚。\nPrimary request: 固定原稿にある主役「ケリー・ブラックシアー・ジュニア」の貢献度EFF 37を伝える、日本語の力強いスポーツ編集イラスト。選手1人を大きく描き、太い日本語見出しを読みやすく配置する。\nReference guidance: 会話で確認した承認済み作例 C-navy-fullcolor-20261218.png の紺背景・自然な肌色のフルカラー手描き・ライムとオレンジの勢いのある筆線・太字文字のデザインを踏襲する。ただし作例の人物、文字、数字、日付は一切コピーしない。会話で確認した群馬公式プロフィール写真は本人の顔立ちのみの参照。写真自体を貼り付けず、服やロゴやポーズはコピーしない。\nSubject: 実在のバスケットボール選手 Kerry Blackshear Jr.（ケリー・ブラックシアー・ジュニア）。公式写真で確認した特徴を反映する。大柄で肩幅が広い筋肉質の体型、自然な濃いブラウンの肌、非常に短く刈り込んだ黒髪、少し丸みのある縦長の顔と広い額、濃い眉、暗い目、幅のある鼻、ふっくらした唇、頬から顎へ短く整った黒いひげと短い口ひげ。本人らしい顔を丁寧に描き、他の架空の選手へ置き換えない。無地の白いバスケットボールユニフォームに紺の縁取り。文字・背番号・ロゴなし。\nScene: 選手は画面左側40〜43%に配置。左上の小札の下から頭が始まり、膝までが見える。3/4向きのダイナミックなポストプレーのピボット動作。重心を下げ、片膝を曲げ、胴体をひねりながらオレンジのボールを両手で胸よりやや下にしっかり構える。顔は正面寄りで右のスペースへ目を向け、両手とボールはすべて画面内に収める。腕と手と指は人体として自然に。これは成績をもとにした想像上のプレー姿であり、実際の試合の一場面の再現ではない。\nComposition: 左の人物と右の文字を明快に分離。右側55〜57%が見出しの領域。顔・ボール・文字が重ならない。背景は深い紺 #12305A、奥へ向けてさらに暗い紺になる。白背景や黒背景は禁止。ライム #CCF43B とオレンジ #F08A3C の手描きの筆線を斜めに少数置き、勢いを作る。不要な要素を足さない。全テキストは端から十分な余白（約5%）を確保し、文字を見切らない。\nStyle: 明確に手描きと分かる、インクの輪郭と不透明な絵の具の面で描いたフルカラーの編集イラスト。肌・髪は自然な色。写真風、3D、写真切り抜きにしない。日本語文字は極太の角ゴシック、軽い筆の風合いを許すが字形はくっきり。\nText (verbatim):\n左上の小さなライムの札に紺文字で「選手分析」\n右上の小さめの白文字で「12月25日 貢献度ランキング」\n右側メイン見出しは以下の3行のみ。名前を省略しない。行1と行2を合わせた名前が「ケリー・ブラックシアー・ジュニア」と正確になるようにする：\n「ケリー・」\n「ブラックシアー・ジュニア」\n「EFF 37」\n名前の2行は白く非常に太く大きく、2行目が右端からはみ出さないように文字サイズを調整。3行目は「EFF」を白、「37」をライムにし、37を全体で最も大きくする。37以外の成績数値は書かない。\n下部に読みやすい小さな白文字で、次の注記を2行で必ず入れる：\n「成績をもとにしたイメージ」\n「イラスト（AI生成）」\nConstraints: 上記以外の文字や数字は一切追加しない。得点数、勝者名、試合スコア、国籍、背番号は入れない。チーム・リーグ・メーカー・スポンサーのロゴや文字は一切禁止。群馬公式写真そのものの使用は禁止。実際の試合写真や決勝場面の再現に見せない。選手は1人だけ。全体を濃紺×ライム×白の統一デザインにし、オレンジはボールと筆線に使う。完成画像1枚のみ。",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_file": "generated.png",
+      "sha256": "44705a42ad2d71cad038338c37cc5ac3693f74bdd2ba91804381731e45e9b536",
+      "inspection": "生成画像を実見。全表示文字と数字が固定原稿に整合。本人の顔・短髪・ひげの特徴、両手とボールの接触、文字・顔・手の見切れなし、無地ユニフォーム、紺背景と指定色、AI生成表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T12:50:45.192798+00:00",
+  "publication_approved": false
+}
