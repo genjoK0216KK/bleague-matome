@@ -1,0 +1,86 @@
+{
+  "id": "2edd42929c76826a46d4",
+  "article_path": "article-daily-20260816.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260816.html",
+  "source_commit": "",
+  "source_blob_sha": "dc3949410e98773e11a811a9f19f93fdb447cb09",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d74327241178243f9a342457bbd917d8320c4df191220655e02a5aae322823f3",
+  "last_observed_blob_sha": "dc3949410e98773e11a811a9f19f93fdb447cb09",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2edd42929c76826a46d4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2edd42929c76826a46d4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T16:28:09.095963+00:00",
+  "creation_event_id": "9b998c05b2abe501e26b",
+  "event_blob_sha": "35ee05870e2b2201c18908aecf66901e20620bbd",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2edd42929c76826a46d4/thumbnail.png",
+  "image_sha256": "c435a5deabc6b92cf2e514db30284d8e0a5e4791e90557d03084977f863258a4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "dc3949410e98773e11a811a9f19f93fdb447cb09",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2026.08.16",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_content",
+        "files": [
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2edd42929c76826a46d4/source.html",
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2edd42929c76826a46d4/source.txt"
+        ],
+        "article_url": "https://basuke-matome.jp/article-daily-20260816.html",
+        "used_for": "本文の根拠はこの固定HTML/TXTのみ。記事種別は試合結果。2026.08.16は記事に表示された日付。八村塁は見出し・リード・主要節の主役。",
+        "source_qualifiers": "原稿には男子の試合結果に加え、関連節に女子の複数試合、翌日の男子第2戦の予定がある。スコアは報道をもとにまとめたもので、個人スタッツは公式記録の発表・更新を確認する留保がある。",
+        "treatment": "複数試合を含む記事のルールに従い、大見出しは試合結果と原稿の日付。スコア・勝ったチーム名・個人成績を表示しない。イラストは実際の特定場面の再現ではなくプレーのイメージ。"
+      },
+      {
+        "type": "official_appearance_reference_only",
+        "title": "JOC パリ2024 八村 塁 選手プロフィール",
+        "url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/hachimurarui.html",
+        "image_url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/images/hachimurarui.webp",
+        "used_for": "公式プロフィール写真をダウンロードしてview_imageで目視。顔・髪型・肌色のみ参照し、写真自体は成果画像に使用していない。記事の事実・所属・成績の根拠にはしていない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手、太い日本語見出し。参照画像の人物や文言・数字は引き継がない。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "used_for": "今回の依頼文の優先指定と併せて適用。内蔵画像生成のみ使用。生成後に原寸画像をview_imageで確認。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "八村塁",
+        "selection": "本文の主役",
+        "selection_basis": "記事タイトル、リード、冒頭の主要節、本人インタビュー節で最も大きく扱われている。",
+        "source": "JOC公式 パリ2024 選手プロフィール",
+        "url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/hachimurarui.html",
+        "image_url": "https://www.joc.or.jp/games/olympic/paris/sports/basketball/team/images/hachimurarui.webp",
+        "reference_visually_checked": true,
+        "observed_features": "短く密な黒い巻き毛、短い側頭部、褐色の肌、面長の輪郭と幅のある顎、太い眉、切れ長の目、幅のある鼻、厚い唇、薄い口ひげと顎ひげ。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持って踏み込むプレーイメージ。写真風ではないフルカラーの手描き。ロゴ・スポンサー・背番号なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nAsset type: ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536 x 864 pixels or larger, PNG. Create exactly one image.\n\nStyle reference: the approved navy/full-color basketball thumbnail previously viewed (C-navy-fullcolor-20261218.png). Follow its thick Japanese sports typography, confident hand-drawn ink outlines, painted full-color athlete, sparse lime and orange brush strokes, and deep navy background. Do not copy its player or any of its words, dates, statistics.\n\nContent and hierarchy:\nUpper left, small lime brush-edged category badge with dark navy text exactly 「試合結果」.\nBelow it, exactly TWO dominant headline lines, entirely readable, left-aligned:\n「試合結果」\n「2026.08.16」\nMake the first headline white and the date lime #CCF43B. Both should be huge, bold condensed Japanese sports headline type that remains readable at small thumbnail size. Main text uses the left 57 percent of the canvas.\nAt lower left in smaller, clean, readable white type, put exactly these two lines:\n「イラスト（AI生成）」\n「イメージ」\nThese are the only words or numbers allowed anywhere. No team names, player name, score, statistics, jersey numbers, English lettering, or extra headings.\n\nSubject: one REAL player, Rui Hachimura / 八村塁, the main person in the supplied article. His face must be recognizably based on the JOC official Paris 2024 portrait we examined: short dense textured black curls, closely trimmed sides, slightly squared natural hairline, warm medium brown skin, long oval face and strong broad jaw, slightly hooded dark almond-shaped eyes, thick straight eyebrows, broad nose with rounded tip, full lips, sparse thin mustache and short chin stubble. Retain his distinctive face, not a generic or fictional athlete.\nDraw him in a powerful dynamic diagonal basketball drive, holding an orange basketball securely with two anatomically natural hands beside the right side of his torso as he gathers the ball and steps forward. Athletic muscular shoulders and arms, bent knees, three-quarter view, face visible and focused. Keep head, ball and both hands fully inside the frame with clear margins. Body may continue toward lower edge, but no awkward joint cropping. The right 43 percent is the athlete area; do not overlap headline or labels.\nClothing is a plain white sleeveless basketball jersey and white shorts with navy trim, without any logo, badge, sponsor, number or lettering. Natural full-color skin and black hair. Absolutely an ink-and-brush illustration with visible painted texture, not a photograph or photorealistic rendering. Do not paste or reproduce any official photograph.\nBackdrop: deep navy #12305A, darker toward the distance. Use only a few energetic diagonal lime #CCF43B and orange #F08A3C brush streaks behind the athlete. Keep it uncluttered with no arena signage, scoreboard, crowd, court-only imagery, or additional people.\nThis is a generic imagined playing illustration, NOT a reconstruction of any actual possession, decisive shot, game or result. Do not imply a made shot or celebration. The article contains multiple games, so no winner name and no score are to be displayed.\nMaintain generous 5 percent safe margins for text and the entire face, ball and hands. Background must be navy, not white or black. Excellent Japanese glyph accuracy. Deliver the single finished composition.",
+    "generator": "OpenAI built-in image_gen__imagegen; 1 generation; 0 corrections; PNG 1672x941",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T16:35:09.688504+00:00",
+  "publication_approved": false
+}

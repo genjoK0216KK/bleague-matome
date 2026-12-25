@@ -1,0 +1,104 @@
+{
+  "id": "8be60b9d607a8845ac0a",
+  "article_path": "article-daily-20260817.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260817.html",
+  "source_commit": "",
+  "source_blob_sha": "d1caaeb51242727c317e0a1116a8bf49e22afd43",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7a025392a186a0982b4c33da29c56ca106e7e2a73934ff83fa13a7c08bb520d6",
+  "last_observed_blob_sha": "d1caaeb51242727c317e0a1116a8bf49e22afd43",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8be60b9d607a8845ac0a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8be60b9d607a8845ac0a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T16:28:09.912829+00:00",
+  "creation_event_id": "7ff8be42a97491569c68",
+  "event_blob_sha": "52c3a6dc158ebc3c6ec394844fe182a92e978ee0",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8be60b9d607a8845ac0a/thumbnail.png",
+  "image_sha256": "42c1cc19b00a41888a446811ffae33053fc272b7cc9c25b417470e7938126caf",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d1caaeb51242727c317e0a1116a8bf49e22afd43",
+    "text_lines": [
+      "試合結果",
+      "日本代表",
+      "95-66",
+      "河村勇輝 24得点",
+      "8月16日 韓国戦",
+      "スコアは報道ベース",
+      "イラスト（AI生成）｜成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8be60b9d607a8845ac0a/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260817.html",
+        "role": "本文の根拠。記事本体の見出し・リード・当該試合のスコア表・河村勇輝の節・スコアの留保を確認。関連記事は根拠に含めない。",
+        "verified_facts": [
+          "対象試合は8月16日の日本対韓国戦",
+          "最終スコアは日本95、韓国66で日本が勝利",
+          "河村勇輝は24得点"
+        ],
+        "qualifiers": [
+          "スコアは各メディアの報道をもとにまとめたもの",
+          "詳細な個人スタッツは公式記録の発表・更新を確認"
+        ],
+        "source_blob_sha_verified": true
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8be60b9d607a8845ac0a/source.txt",
+        "role": "HTML本文と見出し・スコア・選手名・得点・試合日・留保を照合"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。人物の選択と記事種別の見せ方は今回の依頼を優先"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌と髪の色、白と紺のユニフォーム、手描きの表現のみ参照"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "本文の主役",
+        "selection_basis": "記事見出し、リード、得点解説の主役",
+        "reference_source": "公益財団法人日本オリンピック委員会（JOC）公式アスリートプロフィール",
+        "reference_url": "https://joc.or.jp/athletes/yukikawamura/index.html",
+        "reference_image_url": "https://joc.or.jp/assets/kawamurayuki.webp",
+        "appearance_checked": true,
+        "observed_features": "短い黒髪の分け目と横へ流れる前髪、額の見える髪型、卵形の輪郭、やや細い顎、黒い眉と目、耳の形、ひげのない顔を確認",
+        "image_usage": "容姿の目視参照のみ。写真の貼り付け・合成なし。ロゴやスポンサー文字なし。パス姿は創作したイメージであり、当該試合の実際の場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nAsset type: Japanese basketball editorial article thumbnail. Create exactly ONE finished PNG image, landscape 16:9, target 1536 x 864 or larger.\n\nCreate a bold, polished, hand-inked and brush-painted sports illustration thumbnail with carefully typeset Japanese text. Deep navy background #12305A fading darker into depth, never black or white as the dominant background. Natural full-color skin and hair, orange basketball, plain white uniform with navy trim. Sparse energetic lime #CCF43B and orange #F08A3C brush sweeps behind the athlete, strong negative space under the copy, no extraneous elements.\n\nSubject: the real Japanese basketball player Yuki Kawamura (河村勇輝), NOT an invented player. Appearance was checked against his official JOC athlete portrait https://joc.or.jp/assets/kawamurayuki.webp. Preserve that likeness in a clearly drawn illustration: youthful clean-shaven oval face tapering to a small rounded chin, smooth warm light tan skin, short straight black hair parted slightly off center with curved side-swept bangs, forehead visible, dark straight eyebrows, almond-shaped dark brown eyes, modest straight nose, fairly prominent ears. No beard or moustache. Compact athletic guard build, not a giant bulky forward. The reference photograph is solely for appearance; do not reproduce or paste photographic pixels.\nShow only this one player, on the right 43 percent of the frame, engaged in a dynamic two-handed forward pass in a generic imagined basketball pose: three-quarter torso twisted left, knees flexed, looking towards the pass, orange ball held securely with both hands near chest/waist, head/ball/hands fully within frame. Plain white basketball jersey and shorts, navy edging, no uniform lettering, no number, no logo or sponsor. Intentional lower-thigh crop is acceptable. Render expressive ink contours and painterly full-color shading, explicitly non-photographic.\n\nLayout: left 55 percent reserved for clean high-contrast text. Keep all text fully visible with comfortable margins at least 48 px. Small lime rectangular brush badge at upper left. Two overwhelmingly dominant headline lines below it, with the winning team name and score far larger than all other information. The score must be visually read as 95-66. Use heavy, compressed Japanese sans-serif with subtle hand-brush edge texture, legible at small thumbnail size. Never place brush strokes across letters or face.\nExact visible text ONLY:\nUpper-left small badge: 「試合結果」\nMain line 1, very large white: 「日本代表」\nMain line 2, very large lime, strongest number element: 「95-66」\nSmall supporting line, white, below headline: 「河村勇輝 24得点」\nSmall context line, white: 「8月16日 韓国戦」\nBottom left small readable note: 「スコアは報道ベース」\nBottom left footer, white, fully legible: 「イラスト（AI生成）｜成績をもとにしたイメージ」\n\nSource context: The supplied frozen article reports the single August 16 Japan vs Korea game, final score Japan 95 Korea 66, Kawamura 24 points. It cautions that the score is based on media reporting. This is an illustrative impression based on reported results, not a depiction of a verified actual play. Do not add any other date, statistic, team name, athlete name, victory scene claim, trophy, league mark, national-team crest, national flag, sponsor, venue signage or watermark. Do not borrow the subject or text from the style example. Do not use official photographs in the finished image. Limit major headline text to those two lines.\n\nONE ALLOWED REVISION PROMPT\nEdit this thumbnail only to correct the athlete framing. Preserve every Japanese text character, every number, all text positions and text sizes, the navy/lime/orange palette, brush textures, white-and-navy blank uniform, and Yuki Kawamura's illustrated identity and current passing pose. Do not change or reword any text.\n\nThe first image places the ball and the far-hand fingertips against the right edge and the top of the hair very near the top edge. Slightly reduce/reposition only the illustrated athlete and his ball inside the right-side illustration area so there is a clear navy margin of at least 40 pixels above his hair and to the right of the whole ball and ALL fingertips. Both hands must have natural anatomy, with the near hand clearly gripping the ball and the far hand supporting it; no extra fingers. Keep face, hands and complete ball fully inside the canvas. Keep the bottom of the legs deliberately cropped at the lower frame, not floating in space. Keep the left-side text unobstructed. Keep the same approximately 16:9 canvas and resolution (at least 1000 px wide). Make exactly one revised image.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "api_or_cli_used": false,
+      "generation_count": 1,
+      "revision_count": 1,
+      "revision_summary": "右端のボールと指先、上端の髪に余白を確保",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2ae0e-6a3e-73c1-84c0-b4dce1481f3d/exec-fee78a25-8189-4abf-8311-4e2518c16665.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8be60b9d607a8845ac0a/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "png_sha256": "42c1cc19b00a41888a446811ffae33053fc272b7cc9c25b417470e7938126caf",
+      "visual_inspection": "保存済みgenerated.pngをview_imageで実確認。2行の主要見出し、文字と数字、報道ベースの注記、人物の髪型・輪郭・ひげの有無・目鼻、両手とボール、主要部の余白、イラスト表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T16:38:13.647843+00:00",
+  "publication_approved": false
+}
