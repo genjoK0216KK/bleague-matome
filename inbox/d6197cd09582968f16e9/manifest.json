@@ -1,0 +1,101 @@
+{
+  "id": "d6197cd09582968f16e9",
+  "article_path": "article-games-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "e277e625702f7bf09dee7050a33d9e7d0b1171ce",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "61a6fd599b0be51ff8f1f5fea55d5093a548d09b06488cc90bc1ea2bde6f0459",
+  "last_observed_blob_sha": "e277e625702f7bf09dee7050a33d9e7d0b1171ce",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T10:27:22.371631+00:00",
+  "creation_event_id": "b127dfdd62b65e824717",
+  "event_blob_sha": "e277e625702f7bf09dee7050a33d9e7d0b1171ce",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d6197cd09582968f16e9/thumbnail.png",
+  "image_sha256": "a4db4778fd9c732c7c438d0a119af4980872d4403b41183a2f1552fa93dfd01c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e277e625702f7bf09dee7050a33d9e7d0b1171ce",
+    "text_lines": [
+      "試合結果",
+      "12/25",
+      "試合結果",
+      "公式記録の確定待ち",
+      "19:16 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/source.html",
+        "role": "記事本文・日付・記事種類・公式記録未確定という留保の根拠",
+        "article_url": "https://basuke-matome.jp/article-games-20261225.html"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/source.txt",
+        "role": "本文の照合と抽選対象の選手一覧。複数試合の記事で最終スコアと勝者は確定していない"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー人物のスタイル参照"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.levanga.com/team/players/detail/id=15384?PlayerID=51000102",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122518/files/user/roster/702/2026-27/51000102_01.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/references/dwight-ramos-official.jpg",
+        "role": "容姿確認のみ。本文や成績の根拠には使わず、公式写真は完成画像へ貼り付けていない"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ドワイト・ラモス",
+        "selection": "ランダム",
+        "selection_method": "本文の今季平均表に記載された30選手から等確率で1名を抽選",
+        "selection_pool_count": 30,
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/selection.json",
+        "article_role": "今季平均EFFサブ5表の記載選手。記事全体の単独主役ではない",
+        "official_source": "レバンガ北海道公式 選手プロフィール",
+        "reference_url": "https://www.levanga.com/team/players/detail/id=15384?PlayerID=51000102",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122518/files/user/roster/702/2026-27/51000102_01.jpg",
+        "observed_appearance": "センター分けの黒い髪、耳と襟足側に長さがある髪形、やや縦長の輪郭、濃い眉、切れ長の暗色の目、通った鼻筋、ひげの目立たない顔、自然な肌色、左腕のタトゥー",
+        "illustration": "白と紺の無地ユニフォームでシュート動作のイメージ。実際の当該試合の場面や出場を再現・断定しない",
+        "on_image_restrictions_checked": "選手名・選手成績・活躍や出場の断定・チーム名・ロゴ・スポンサー・背番号なし。イラスト（AI生成）とイメージ表記あり",
+        "likeness_review": "公式写真と完成画像の髪型・輪郭・眉目・鼻・肌色・左腕の特徴を目視照合"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing / hand-drawn editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail, wide 16:9, 1536x864 or larger. Built-in image generation only. This is a NEW illustration, not a photo or photo collage.\n\nReference images visible in this conversation:\n1. The approved navy thumbnail is STYLE REFERENCE ONLY: deep navy ground, huge bold readable Japanese typography, lime and orange brush streaks, full-color hand-painted athlete. Do not reuse its text, date, player, face, or dribbling pose.\n2. The official profile portrait is IDENTITY REFERENCE ONLY for the real basketball player DWIGHT RAMOS (ドワイト・ラモス). Preserve his specific likeness: youthful elongated oval face, straight defined nose, almond dark eyes and thick dark eyebrows, clean-shaven, warm natural light-medium skin, dark center-parted curtain hair falling toward the temples and ears with slightly longer nape. Tall lean athletic proportions. His LEFT arm bears dark tattoos, his RIGHT arm is bare. Do not paste or copy photograph pixels; translate him into a clearly hand-drawn ink-and-painted illustration. No fictional substitute athlete.\n\nLayout: keep a clean left text zone around 53% width. On the right depict Ramos alone in an energetic jump-shot gathering/rising motion, torso turning slightly toward viewer, ball held above his forehead with two anatomically believable hands, both arms naturally bent, face clearly visible below the ball. Keep head, ball, elbows and hands fully in frame with ample margin; lower thighs may crop naturally at bottom edge. White and navy plain basketball jersey and shorts, completely blank with no numbers, names, team marks, league marks, sponsors or brands. Orange basketball with normal dark seams. This is an illustrative imagined basketball gesture, not any actual game moment; no scoreboard, winner celebration, opponent or recognizable venue.\nStyle: expressive but precise full-color hand-drawn sports editorial illustration, visible ink contours, controlled brush shading, natural skin and hair colors. Strong character likeness rather than generic anime. Not photorealistic, not a photographic treatment, not 3D. Deep navy background #12305A fading darker toward depth, remaining visibly navy; a few sweeping LIME #CCF43B and ORANGE #F08A3C brush marks behind the player. Sparse, energetic, premium editorial composition. Text in lime and white.\n\nRender only this exact Japanese copy, with no invented words:\n- Top-left small lime category tag with navy type: \"試合結果\"\n- Main headline, exactly TWO huge lines, heavy bold slightly condensed Japanese typography:\n\"12/25\"\n\"試合結果\"\nDate in lime, Japanese main headline in white. These are the dominant readable elements, legible at small card size.\n- Below headline, clear medium-size bold white status on ONE line: \"公式記録の確定待ち\"\n- Smaller supporting text: \"19:16 JST時点\"\n- Bottom-left footer, clearly readable with generous padding: \"イラスト（AI生成）｜イメージ\"\n\nThe source is a multi-game December 25 results article whose official records are unconfirmed. The status qualifier must be prominent and unambiguous. Do NOT print any final score, winner, team name, player's name, performance figure or claim of appearance. No number on jersey. The only digits on the image are 12/25 and 19:16. Use the exact label イラスト（AI生成） with the AI letters intact.\nKeep all copy clear of the athlete, brush streaks and edges; minimum 5% safe margins. Avoid extra fingers, fused fingers, extra limbs, cropped head or ball. No logos and no photographic assets in the finished image.\n\nONE ALLOWED REVISION\nEdit the supplied generated basketball thumbnail. Make ONE targeted composition correction: the basketball is clipped by the top edge. Scale the athlete AND basketball together down slightly (about 8%) and move the full group downward as needed so the ball's top is at least 50 pixels below the top edge. Both hands, the whole ball, head and both elbows must fit completely inside the frame. Keep the same 1672x941 wide canvas, natural basketball shooting anatomy, recognizable illustrated Dwight Ramos face, hairstyle and LEFT-arm tattoos. The lower body may still crop naturally at the bottom. Preserve ALL other content and exact layout of every piece of typography, navy ground, lime/orange strokes and painted illustration style. Do not add any new elements.\nExact existing text to preserve verbatim:\ntop-left tag: 試合結果\nlarge first line: 12/25\nlarge second line: 試合結果\nstatus: 公式記録の確定待ち\ntime: 19:16 JST時点\nfooter: イラスト（AI生成）｜イメージ\nNo names, scores, logos, jersey numbers, photo elements or extra text. Final artwork must still look like a full-color hand-drawn illustration of real Dwight Ramos, not a photograph. This is an imagined basketball gesture, no assertion of actual game appearance. Preserve identity, all copy and style; fix only framing of the player and ball.",
+    "generator": {
+      "name": "built-in image_gen.imagegen",
+      "mode": "内蔵画像生成のみ",
+      "generation_count": 1,
+      "revision_count": 1,
+      "revision_reason": "初回のボール上端の見切れを修正。人物とボールを縮小して余白を確保",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2acbf-b274-7541-9ee9-164830c577c9/exec-4dc09eef-6061-4fc5-b60e-b9ad22ab2fe6.png",
+      "final_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d6197cd09582968f16e9/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "qa_method": "生成画像を目視確認。文字・数字・未確定の留保・公式資料に照合した顔の特徴・手の形・余白・見切れ・AI注記を確認し、修正後に5項目合格と判定"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T10:33:35.868236+00:00",
+  "publication_approved": false
+}

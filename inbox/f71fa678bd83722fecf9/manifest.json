@@ -1,0 +1,82 @@
+{
+  "id": "f71fa678bd83722fecf9",
+  "article_path": "article-results-one-next-20261225.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261225.html",
+  "source_commit": "",
+  "source_blob_sha": "8af5f98ce0d7833ae0472a631b9811dee28c2379",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "61a6fd599b0be51ff8f1f5fea55d5093a548d09b06488cc90bc1ea2bde6f0459",
+  "last_observed_blob_sha": "8af5f98ce0d7833ae0472a631b9811dee28c2379",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f71fa678bd83722fecf9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f71fa678bd83722fecf9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-25T10:27:22.910182+00:00",
+  "creation_event_id": "9a06fda578969808f2b9",
+  "event_blob_sha": "8af5f98ce0d7833ae0472a631b9811dee28c2379",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f71fa678bd83722fecf9/thumbnail.png",
+  "image_sha256": "65f8dc1242198c767ed629f3cfd754aa911a35c26afb6dee861cff954c5a35d9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8af5f98ce0d7833ae0472a631b9811dee28c2379",
+    "text_lines": [
+      "試合結果",
+      "12/25",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f71fa678bd83722fecf9/source.html",
+        "role": "固定版本文。見出し・対象日・複数試合の公式記録確定待ち・ランダム選択の候補者名の根拠。Git blob形式のSHA-1を計算し依頼値との一致を確認。gitコマンド未使用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f71fa678bd83722fecf9/source.txt",
+        "role": "固定版本文の文章照合。2026-12-25 19:16 JST時点、各試合は公式記録未確定。当日実績と今季平均を区別し、画像には得点・勝者・選手の成績を記載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ。view_imageで目視。参考画像の選手・文字・数字は継承しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "山根 響",
+        "selection": "ランダム",
+        "selection_method": "本文に主役を絞れる扱いがないため、source.html の pname 全30名から Python random.Random('f71fa678bd83722fecf9').choice で1名選出。",
+        "reference_page": "https://www.bleague.jp/roster_detail/?PlayerID=43471",
+        "official_profile_image": "https://www.bleague.jp/files/user/roster/748/2026-27/43471_03.png",
+        "supplemental_official_page": "https://www.shinagawa-city.com/basketball/10762",
+        "supplemental_official_image": "https://www.shinagawa-city.com/basketball/wp-content/uploads/sites/2/2026/07/%E5%B1%B1%E6%A0%B9%E9%9F%BF.jpg",
+        "reference_scope": "容姿確認のみ。外部資料の試合結果・成績・日程は本文根拠に用いていない。",
+        "observed_appearance": "黒いセンター分けの髪、卵型の顔、細めの目、自然な鼻と口、ひげなし、自然な肌色。公式プロフィール画像と最終イラストを実際に見て確認。",
+        "depiction": "白と紺の無地ユニフォーム、ボールを両手で持って切り込むイメージ。写真貼付なし。選手名・背番号・所属名・成績・出場や活躍の断定なし。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing\nAsset type: One Japanese basketball editorial thumbnail for バスケまとめ. Create exactly ONE finished illustration image, landscape 16:9, preferably 1536×864 or 1792×1024, at least 1000 px wide.\nArticle subject: Fixed manuscript is titled 「12/25 試合結果（公式記録の確定待ち）」. It covers multiple games, all with official records pending. Therefore there is NO final score, winner, team name, player name, jersey number, statistic or performance claim anywhere in this image.\nScene/backdrop: Rich deep navy #12305A, fading to darker navy depth, never pure black or white background. A few energetic diagonal hand-painted brush streaks in lime #CCF43B and orange #F08A3C. Very few elements.\nStyle/medium: Full-color hand-drawn sports editorial illustration, bold ink contours, visible brushwork, expressive natural skin and hair colors. Match the inspected approved reference C-navy-fullcolor-20261218.png in color, brush energy and bold Japanese typography, but do not copy its person, date or words. Absolutely not photorealistic; no pasted photos.\nSubject: Exactly one REAL player: Hibiki Yamane (山根 響), selected randomly from players named in the manuscript. Use the inspected B.LEAGUE 2026-27 official profile portrait as the appearance reference: young adult Japanese man, straight black curtain hair with a clear middle part, ends above ears, broad forehead exposed centrally, slim oval face narrowing softly to rounded chin, straight dark eyebrows, narrow almond dark eyes, medium straight nose, small relaxed lips, clean-shaven, fair warm skin, slim athletic guard build. Portrait page: https://www.bleague.jp/roster_detail/?PlayerID=43471 and official photo https://www.bleague.jp/files/user/roster/748/2026-27/43471_03.png . Render this person in a fresh illustrative pose, not a generic invented player and not the man in the style example. Natural hair, skin and orange ball. Plain white basketball jersey and shorts with navy trim, no markings, no letters, no numbers, no logos or sponsor art. No tattoos or facial hair added.\nComposition/framing: Giant clear text on the left 54%, player on the right 46%. Athletic drive into space, torso angled in a dynamic three-quarter view, both hands naturally holding one orange basketball low beside his waist as he gathers it, body leaning forward, face looking toward the upper left. Keep the face, both hands and entire ball fully inside frame. Waist and upper thighs visible; intentional lower-body crop is fine. Exactly two arms, two anatomically plausible hands with correct fingers; no extra people or balls. This is an imagined basketball illustration, not a depiction of a documented real play. Leave ample separation between text and face/ball.\nExact visible text ONLY:\nUpper-left small lime brush badge, navy bold characters: 「試合結果」\nHuge first headline line in lime: 「12/25」\nHuge second headline line in white: 「試合結果」\nBelow headline, medium white readable qualifier: 「公式記録の確定待ち」\nSmall bottom-left white footnote: 「イラスト（AI生成）｜イメージ」\nTypography: bold heavy Japanese sans-serif with slightly inked edges. The two headline lines must dominate and remain legible at small thumbnail size. Qualifier must stay clear, not tiny. Clean intact exact glyphs, no overlap, no clipped letters. Use at least 5% safe margins for all text. No other text, no watermark.\nConstraints: No team or league logo; no official photo embedded; no real venue, opponents, hoop, game clock, confetti or victory pose. No player name or player statistics. No score. Keep all five specified text strings exactly, especially the pending-record qualifier and the AI illustration label.\n\nONE CORRECTION PROMPT:\nEdit the FIRST supplied image, the generated basketball thumbnail. The SECOND supplied image is the official B.LEAGUE profile portrait of Hibiki Yamane (山根 響), strictly an identity reference, not content to paste.\nMake one targeted correction: give the illustrated player's complete head and hair clear breathing room inside the canvas. Scale and reposition the existing illustrated player as needed, preserving the dynamic two-hand ball-gathering action, with the entire top of the hair at least 4% below the top edge, both hands and ball also fully in frame. Preserve his likeness to the official portrait: straight black center-parted curtain hair, slim oval face and soft chin, narrow almond eyes, straight modest eyebrows, natural nose and small mouth, completely clean shaven with no stubble. Use the second reference to refine those facial details if needed. Maintain hand-drawn ink and brush rendering in natural full colors, not photorealism. Do not import the photo, its black-and-pink uniform, logos, text, or number.\nEverything else must stay unchanged: same 16:9 dimensions; deep navy background; lime and orange brush marks; plain white/navy uniform; exactly one player and one orange ball; no logos, names, numbers, statistics or scores.\nKeep ALL existing Japanese typography and exact wording, spacing and hierarchy:\nsmall upper-left badge 「試合結果」\nlarge lime date 「12/25」\nlarge white headline 「試合結果」\nmedium white qualifier 「公式記録の確定待ち」\nsmall white footer 「イラスト（AI生成）｜イメージ」\nDo not add any other text. Do not crop, obscure, or change the wording. This is a conceptual illustration of a randomly selected real player, not a recreation of a real game moment.",
+    "generator": {
+      "name": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 2,
+      "correction_count": 1,
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a2acc3-64d2-7df2-ac77-0a519a72e4bb/exec-8627b5ef-391f-41ee-a2fd-a9137d359802.png",
+      "correction_reason": "初回候補の頭頂部が少し見切れたため、人物を縮小して上端に余白を確保。公式プロフィール画像を容姿参照として指定。",
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a2acc3-64d2-7df2-ac77-0a519a72e4bb/exec-4ee90e07-79c6-4469-8a9e-b67034225f89.png",
+      "saved_image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f71fa678bd83722fecf9/generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "inspection": "生成結果を目視。全テキスト・日付・確定待ちの留保・公式写真に基づく顔と髪・頭/手/ボール/文字の見切れ・指の形・ロゴ不使用・AI表記を確認。主見出しは2行。脚は意図的な画角内のトリミング。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-25T10:37:04.230248+00:00",
+  "publication_approved": false
+}
