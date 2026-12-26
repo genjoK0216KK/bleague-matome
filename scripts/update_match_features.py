@@ -93,7 +93,7 @@ def run(root, client, year, now, il_capture=None):
         yesterday_summary = day_articles.collect(client,year,(now-timedelta(days=1)).date().isoformat())
         day_articles.daily_lineups.collect(client,root,yesterday_summary)
         preview = next_preview.collect(client, root, year, now)
-        errors.extend(preview['errors']); errors.extend(preview.get('player_errors',[]))
+        errors.extend(preview['errors']); errors.extend(preview.get('player_errors',[])); errors.extend(next_preview.average_errors(preview))
         # Dated results remain distinct from the next-fixture preview.
         for target_date in sorted({now.date().isoformat(), (now-timedelta(days=1)).date().isoformat()}):
             summary = day_articles.collect(client, year, target_date)
@@ -112,7 +112,7 @@ def main():
     parser.add_argument('--capture-dir')
     parser.add_argument('--il-capture', help='update_injury.py が同じ回に保存したIL原文（あればILを再取得しない）')
     args = parser.parse_args()
-    result = run(args.root, official.Client(args.capture_dir, max_requests=160, time_budget=480), args.season_year,
+    result = run(args.root, official.Client(args.capture_dir, max_requests=300, time_budget=600), args.season_year,
                  datetime.now(data.JST), il_capture=args.il_capture)
     # Calendar has its own bounded budget after existing results/EFF are secure.
     calendar_client = official.Client(args.capture_dir, max_requests=100, time_budget=300)

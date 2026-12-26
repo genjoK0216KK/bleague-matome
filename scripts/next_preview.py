@@ -36,6 +36,9 @@ def collect(client, root, year, now):
         state['player_errors']=[official.LEAGUES[k][3]+': '+v['error'] for k,v in state['lineups'].items() if v.get('error')]
     return state
 
+def average_errors(state):
+    return [official.LEAGUES[k][3]+': '+v['averages_error'] for k,v in (state or {}).get('lineups',{}).items() if v.get('averages_error')]
+
 def valid_until(state):
     limits=[datetime.fromisoformat(g['starts_at']) for g in state.get('games',[]) if g.get('starts_at')]
     for stamp in [state.get('retrieved_at')]+[v.get('retrieved_at') for v in state.get('lineups',{}).values()]:
@@ -78,7 +81,7 @@ def render(state, now):
         body+='<p>最高の手札の予想は、次の開催日の全試合の登録選手（公式IL登録中・平均未確認を除く）から、PG・SG・SF・PF・Cの枠に1人ずつ、今季平均EFFで計算したカードの点の合計がいちばん高くなる5人です。カードの種類・ポジションは B.LEAGUE CARD 公式データ（'+articles.esc(hand['cards_retrieved_at'][:10])+' 取得）です。</p>'
         if hand.get('uncarded'):body+='<p>今季のカードがまだ無い選手は対象外：'+articles.esc('、'.join(hand['uncarded']))+'</p>'
     for league,result in state.get('lineups',{}).items():
-        if result.get('retrieved_at'):body+='<p>'+official.LEAGUES[league][3]+' 選手資料取得：'+datetime.fromisoformat(result['retrieved_at']).astimezone(data.JST).strftime('%Y-%m-%d %H:%M JST')+'</p>'
+        if result.get('retrieved_at'):body+='<p>'+official.LEAGUES[league][3]+' 選手資料取得：'+datetime.fromisoformat(result['retrieved_at']).astimezone(data.JST).strftime('%Y-%m-%d %H:%M JST')+('／今季平均の取得：'+datetime.fromisoformat(result['averages_at']).astimezone(data.JST).strftime('%Y-%m-%d %H:%M JST') if result.get('averages_at') else '／今季平均は前に取得した値' if result.get('averages_error') else '')+'</p>'
         for team in result.get('teams',[]):
             for _,p in team:
                 if p and p.get('il_removed_date'):body+='<p>'+articles.esc(p['name'])+'：'+articles.link(p['il_source'],'IL抹消 '+p['il_removed_date'])+'・現在登録を確認、出場未確認</p>'
