@@ -1,0 +1,73 @@
+{
+  "id": "b8d2575064f109e11ded",
+  "article_path": "article-daily-20260807.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260807.html",
+  "source_commit": "",
+  "source_blob_sha": "9cd01066ee997cd9c45cf7fa632e1954b3e0de82",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8feaa5b219f0ded6dafcdbfdc309425aaf97a8016cd07392423e61f7ff73330a",
+  "last_observed_blob_sha": "9cd01066ee997cd9c45cf7fa632e1954b3e0de82",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b8d2575064f109e11ded/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b8d2575064f109e11ded/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T15:03:50.870286+00:00",
+  "creation_event_id": "1280ba9b243c6fa9a507",
+  "event_blob_sha": "d29f57c3f8bc3d333a2ca0929611207d7eaa8779",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b8d2575064f109e11ded/thumbnail.png",
+  "image_sha256": "cbf296393c6999d36dab64c94efccc417b330a49c104d29b0d5f4a4eb92d109f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9cd01066ee997cd9c45cf7fa632e1954b3e0de82",
+    "text_lines": [
+      "B.LEAGUE UNITED",
+      "豪州遠征",
+      "若手精鋭がNBL強豪に挑む",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b8d2575064f109e11ded/source.html",
+        "role": "本文の根拠。遠征・チーム紹介の記事として主題を表示し、種類の札なし。最終スコアの記載なし。12名選出・2名不参加の留保があるため人数は画像に表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b8d2575064f109e11ded/source.txt",
+        "role": "固定文章との照合。記事タイトル、導入、参加選手一覧、個別節「注目の若手 — 中村拓人キャプテンとは」を確認。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "中村拓人",
+        "selection": "本文の主役",
+        "selection_basis": "本文の個別節「注目の若手 — 中村拓人キャプテンとは」で最も大きく扱われる選手。ランダム選出ではない。",
+        "source": "群馬クレインサンダーズ公式・中村拓人 選手プロフィール",
+        "profile_url": "https://g-crane-thunders.jp/roster/players/detail/id=18349?PlayerID=5100000023&Year=25",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122700/files/user/roster/713/2026-27/5100000023_01.jpg",
+        "reference_usage": "公式プロフィールからリンクされた写真を表示して容姿のみ確認。短くウェーブのある黒髪、刈り込んだ側頭部、太い眉、目鼻、卵型で顎の輪郭がしっかりした顔、ひげなしを手描きイラストへ反映。公式写真そのものは成果画像に使用しない。",
+        "scene": "白と紺の無地ユニフォームでボールを両手に持ち、身体をひねってパスを準備するイメージ。特定の実際の試合・プレーの再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, target 1920x1080 pixels, opaque PNG. Editorial hand-drawn illustration with bold Japanese typography and a navy background.\n\nArticle factual basis: the supplied fixed article is about the young B.LEAGUE UNITED team's Australia tour, not a single game result and not an individual statistics article. It particularly profiles captain Takuto Nakamura (中村拓人). The player depicted must be the real Takuto Nakamura, with appearance described below. This is an illustrative concept of basketball play, never a documentary recreation of an actual game.\n\nVisual style: deep navy #12305A background darkening into the distance; full-color ink and painted-brush illustration, visible angular brush shading and confident hand-drawn outlines, natural skin and hair colors. Use lime #CCF43B and white typography. Only lime and orange #F08A3C brush strokes as vivid abstract motion accents. No white or black background. Keep elements few and bold, clean strong hierarchy readable as a small article card.\n\nLayout: left roughly 56 percent holds clean negative space and text; right roughly 44 percent shows Nakamura in an energetic three-quarter basketball stance, torso pivoting and knees bent, holding an orange basketball in both hands at upper-waist/chest level ready to pass. Head and both hands fully visible and inside the frame; clear realistic hand anatomy and natural grip, no extra fingers or limbs. Visible head down to upper legs, intentional lower-thigh crop only. Face must be large enough to recognize. Do not imitate the dribbling pose from the approved style example. Use sweeping diagonal lime and orange brush marks behind his shoulders and hips, with restrained paint texture, not a detailed arena. No other person.\n\nIdentity reference, checked against official Gunma Crane Thunders player profile photo of Takuto Nakamura: young adult Japanese male, natural light-to-medium warm skin, short thick black subtly wavy hair with softly textured top, close tapered sides and visible ears; slightly off-center loose hair part, no long hanging hair. Thick straight dark eyebrows, dark almond-shaped eyes, straight medium-width nose, closed neutral lips, oval face with a firm mildly squared jaw and rounded chin. Completely clean-shaven, no moustache or beard. Strong athletic shoulders, lean muscular guard build. Preserve these recognizable facial traits in hand-drawn form. The official portrait is an appearance reference only: do not paste it, do not recreate the photo, do not use any photographic area. Give him a plain white basketball uniform with navy edging, absolutely no lettering, sponsor marks, badges, logos, or jersey number.\n\nText must be accurate, verbatim, sharp and fully readable. Use only the following text, with no additions:\n1. Upper left headline line in bold white condensed sans serif, large but smaller than the next line: \"B.LEAGUE UNITED\"\n2. Main oversized lime Japanese headline on a single line: \"豪州遠征\"\n3. Supporting headline below in white bold Japanese, one line smaller than the main headline: \"若手精鋭がNBL強豪に挑む\"\n4. Bottom-left small yet clearly readable white disclosure on one line: \"イラスト（AI生成）｜イメージ\"\n\nKeep all text within a safe margin of at least 5 percent, do not let player or brush marks obscure it. Main text limited to the three lines specified above. No category label, no date, no score, no statistics, no player name printed anywhere. B.LEAGUE UNITED is ordinary text, not a rendered league logo. Never imply a win or a particular documented play. No team or league logos, no official photos, no photorealism, no watermark besides the required disclosure.",
+    "generator": {
+      "name": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "cbf296393c6999d36dab64c94efccc417b330a49c104d29b0d5f4a4eb92d109f",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T15:19:52.313624+00:00",
+  "publication_approved": false
+}
