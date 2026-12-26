@@ -1,0 +1,86 @@
+{
+  "id": "ecbe16684e257676f775",
+  "article_path": "article-results-one-next-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "a55c5ed423d775035a9ba87d92ec819b374f8a5e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5ec33dd09209f15c1feb71ed53f99a58d17ba333e7468838a55d7569e05c6d70",
+  "last_observed_blob_sha": "a55c5ed423d775035a9ba87d92ec819b374f8a5e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ecbe16684e257676f775/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ecbe16684e257676f775/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T16:30:31.526295+00:00",
+  "creation_event_id": "f777e8aed0d7d2019cf2",
+  "event_blob_sha": "a55c5ed423d775035a9ba87d92ec819b374f8a5e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ecbe16684e257676f775/thumbnail.png",
+  "image_sha256": "0ba02491077f83c837855ac490aa8153eddea78d015539ac16bdc754564f45ea",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a55c5ed423d775035a9ba87d92ec819b374f8a5e",
+    "text_lines": [
+      "登録選手・リーグ別",
+      "12/27",
+      "今季平均EFF",
+      "ベスト5",
+      "出場確定を示す選出ではありません",
+      "当日の成績ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ecbe16684e257676f775/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+        "use": "本文の根拠。見出しは12/27 登録選手の今季平均EFFベスト5。選手一覧として4種類の札は付けない。試合結果と当日EFFは全試合の公式記録確定待ち。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ecbe16684e257676f775/source.txt",
+        "use": "本文の根拠。対象日2026-12-27、リーグ別の今季平均EFF、出場確定を示す選出ではない、対象試合の実績ランキングとは別集計という留保を確認。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌と髪のフルカラー手描きイラストのみを参照。参照画像の文章・選手は継承しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物選定・種類札・ready実行禁止は今回の明示指示を優先。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "use": "容姿の確認にのみ使用。外部ページの成績や情報を見出しの根拠に用いない。公式写真・ロゴを完成画像に貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ケリー・ブラックシアー・ジュニア",
+        "selection": "ランダム",
+        "selection_method": "本文掲載の30選手を候補にPython random.SystemRandom().choiceで1名抽選。複数選手の一覧で本文の主役を1名に絞れないため。",
+        "official_source": "群馬クレインサンダーズ公式プロフィール",
+        "official_url": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "official_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ecbe16684e257676f775/person-reference.jpg",
+        "appearance_checked": "公式写真を実見。極短の黒髪、広い額と太めの眉、目鼻、厚めの唇、顎と輪郭に沿った短いひげ、濃い褐色の肌、幅広い肩と体格をイラストで確認。",
+        "depiction": "白と紺の無地ユニフォームで、オレンジのボールを両手で保持し体をひねるプレー姿。特定試合の再現ではないイメージ。",
+        "text_restrictions_checked": "選手名、所属、背番号、個人成績、出場や活躍の断定は画像内にない。ベスト5は記事全体の一覧の主題。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn sports editorial illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, as a PNG.\n\nThe two images previously inspected in this conversation are references only: (1) the approved navy full-color sports thumbnail is the STYLE reference; (2) the official portrait of Kerry Blackshear Jr is the FACE/BUILD reference. Create a new composition. Do not reproduce the reference thumbnail's old text or its Japanese player. Do not paste any photo into the output.\n\nArticle theme: an overview/list of registered players' current season average EFF best five, separately for each league, for December 27. This is NOT the day's final results or an individual player's performance claim. There is no single main player in the source. The pictured real player, Kerry Blackshear Jr, was randomly chosen from names in that source. Do not write his name, team, jersey number, personal statistic, participation, or achievement anywhere. No category badge: this is a player-list article rather than one of the four badge categories.\n\nSubject: ONE recognizable hand-drawn full-color illustration of the real Kerry Blackshear Jr, matching the inspected official face reference: dark brown skin, extremely short close-cropped black hair, broad forehead, strong eyebrows, dark eyes, broad nose, full lips, short neatly trimmed beard around chin and jaw with a light mustache, large powerful shoulders and long muscular arms. Clearly painted/inked illustration, not photorealistic. Natural skin and hair colors. Plain white basketball jersey and shorts with navy trim, no logos, no lettering, no number. Show a dynamic athletic pivot with bent knees, torso twisting, gripping an orange basketball firmly in both hands near his waist/hip, looking alertly across the frame. Both hands anatomically correct and legible. Three-quarter body on the right side, face and hands and ball entirely within the canvas. This is an illustrative imagined pose, not a recreation of a particular game.\n\nDesign: deep NAVY background #12305A, darkening into depth but distinctly navy, never a black or white background. Match the approved hand-drawn ink and brush energy, restrained elements. Several bold diagonal dry-brush strokes in LIME #CCF43B and ORANGE #F08A3C behind the player only. Left roughly 56 percent remains clear for thick bold Japanese typography. All text lime or white. No logos, sponsors, real game venue, scoreboard, extra people or decorative numbers.\nLarge headline: exactly THREE lines, with great thumbnail-scale readability, generous margins and no overlap with the player:\nLine 1: \"12/27\" (lime, large)\nLine 2: \"今季平均EFF\" (white, large)\nLine 3: \"ベスト5\" (lime, largest, but not oversized so the headline stays together)\nA small unboxed white kicker above the headline: \"登録選手・リーグ別\"\nBelow the headline, two smaller but clearly readable white lines:\n\"出場確定を示す選出ではありません\"\n\"当日の成績ではありません\"\nAt the bottom, clearly legible and inset from all edges:\n\"イラスト（AI生成）｜イメージ\"\n\nRender all the Japanese text exactly as quoted, without quotation marks. No additional text. Prioritize clean hierarchy, accurate Japanese glyphs, the player's observed likeness, correctly formed hands, vivid painted natural skin, and a strong editorial basketball illustration.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。生成物を無加工でgenerated.pngにコピー。PNG 1672×941。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T16:33:03.664454+00:00",
+  "publication_approved": false
+}
