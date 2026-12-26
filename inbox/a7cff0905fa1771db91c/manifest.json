@@ -1,0 +1,98 @@
+{
+  "id": "a7cff0905fa1771db91c",
+  "article_path": "article-games-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "e1a7cc809eb26fb2e544487a40ea29b6d707fbf9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4fad12c11d88ad8cc7ab3bab98d28c6a4038c3b93ad1a1f3c0224f3b9a5f0365",
+  "last_observed_blob_sha": "e1a7cc809eb26fb2e544487a40ea29b6d707fbf9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T15:03:48.344076+00:00",
+  "creation_event_id": "365ed5d26cec86e1036a",
+  "event_blob_sha": "e1a7cc809eb26fb2e544487a40ea29b6d707fbf9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a7cff0905fa1771db91c/thumbnail.png",
+  "image_sha256": "fb8945138c33a9d80409ba849b2b5961eba8acd2c6002862be41fd95109996f9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e1a7cc809eb26fb2e544487a40ea29b6d707fbf9",
+    "text_lines": [
+      "日程・順位",
+      "12/27",
+      "試合予定",
+      "公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/source.html",
+        "role": "固定版本文の根拠",
+        "verified_blob_sha": "e1a7cc809eb26fb2e544487a40ea29b6d707fbf9",
+        "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+        "facts_used": [
+          "記事区分は順位・日程",
+          "試合日 2026.12.27",
+          "本文見出しは試合予定",
+          "掲載試合はすべて試合前",
+          "全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "qualifiers": "原稿の取得時点は2026-12-27 00:02〜00:03 JST。得点・勝者・当日EFF・ベスト5は確定扱いにしていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/source.txt",
+        "role": "固定版文章の照合",
+        "facts_used": [
+          "12/27",
+          "試合予定",
+          "公式記録確定待ち"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。記事内容の根拠には不使用。",
+        "visually_reviewed": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイコブ・ポラコヴィッチ",
+        "team": "岩手ビッグブルズ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名なし。本文に登場する48チームからsecrets.choiceで岩手を抽選し、公式選手一覧の13選手からsecrets.randbelowで抽選。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/selection.json",
+        "roster_source": "https://www.bigbulls.jp/team/players/",
+        "profile_source": "https://www.bigbulls.jp/team/players/detail/id=22708?PlayerID=50008",
+        "official_photo_source": "https://bleague.bl.kuroco-img.app/v=2026122700/files/user/roster/709/2026-27/50008_01.jpg",
+        "official_photo_visually_reviewed": true,
+        "current_roster_verified": "公式選手一覧および2026-27シーズンの公式プロフィールで確認。",
+        "appearance_reference": "明るい肌、短いくせのあるライトブラウンの髪、青灰色の目、縦長でしっかりした顎の輪郭、まっすぐな鼻、薄い口ひげ、幅広い肩。画像を公式写真と視覚照合。",
+        "depiction": "選手1名がボールを両手でつかむリバウンドのイメージ。特定試合の再現ではなく、当日の出場・活躍は主張しない。氏名・背番号・成績は画像へ記載しない。公式写真の貼付け、チーム・リーグ・スポンサーのロゴは使用していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, ideally 1536x864 pixels (at least 1000 px wide), opaque PNG.\n\nReference roles: The previously viewed approved navy thumbnail is a STYLE REFERENCE ONLY: match the full-color hand-painted player, bold Japanese lettering, deep navy background, lime and orange brush energy. Do not copy its person, date, wording or pose. The most recently viewed official portrait (red jersey) is the IDENTITY REFERENCE ONLY for Jacob Polakovich, ジェイコブ・ポラコヴィッチ. Draw that real person's recognizable face and build from scratch as an ink/paint illustration; do not paste or reproduce the photo itself.\n\nBackground: rich deep navy #12305A, darker blue towards the distant corners, visibly navy rather than black. A few energetic rough brush sweeps in lime #CCF43B and orange #F08A3C. Minimal elements, no court diagram needed.\nPerson: one real basketball player, Jacob Polakovich. Fair skin, tall broad-shouldered muscular center build, youthful long rectangular face with a firm jaw and rounded square chin, blue-grey eyes, straight nose, thin light eyebrows, short tousled wavy/curly light-brown hair fuller on top, almost clean-shaven with faint light moustache. Preserve these likeness features from his official photo. Natural skin and hair colors. Generic clean white basketball uniform with navy trim, no writing, no numbers, no team/sponsor/league logos.\nAction/composition: right-hand 44% of the design shows a dramatic three-quarter-view rebound action: torso turning, elbows raised, both hands naturally grasping a single orange basketball above his forehead towards upper right, gaze focused at the ball. Keep entire ball, both hands with anatomically credible five fingers each, head, and elbows inside generous canvas margins. Upper thighs may run naturally to bottom edge. Make the recognizable face clearly visible beneath the ball. This is a generic imagined basketball motion and must NOT purport to depict any actual match, winning shot, or performance.\nTypography: left half holds an exceptionally legible compact typographic hierarchy that reads in a small article grid. Small rectangular lime brush tag in upper left with navy characters. Two main lines only, huge condensed bold slightly slanted hand-ink sporting letters. Lime for date, white for main subject. Do not let person, fingers or brush strokes obstruct any text. Leave 5% safe margins.\nRender ONLY these exact Japanese text elements:\n- Small upper-left category tag: \"日程・順位\"\n- Main line 1, huge lime: \"12/27\"\n- Main line 2, huge white: \"試合予定\"\n- Below headline, smaller white but clearly readable qualification: \"公式記録確定待ち\"\n- Bottom left, small clearly readable white disclosure in one line: \"イラスト（AI生成）｜イメージ\"\nNo additional visible text. No player name, team name, player numbers, stats, scores, winners, league names, watermark, year from the reference or invented claims. The only factual content comes from the fixed article: December 27 schedule, all matches pregame, official results pending. Illustration is not evidence of this player's participation or performance.\nMedium: expressive hand-drawn editorial sports illustration with visible ink outlines and angular painted shading, natural full color, never photographic or photorealistic. Premium clean hierarchy, ample navy negative space, not overloaded.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generations": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2b2e1-32d7-7d31-99b5-6e25cceb9e78/exec-1e35a4fa-5190-43dc-89a9-1275be292dcc.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a7cff0905fa1771db91c/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "qa_method": "生成PNGを実際に視認し、全テキスト・原稿留保・公式写真と顔の特徴・手と指・見切れ・配色・AI注記を確認。保存時に固定HTMLのblob SHAとPNG寸法、コピー内容一致を検証。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T15:06:35.018300+00:00",
+  "publication_approved": false
+}

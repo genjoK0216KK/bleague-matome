@@ -1,0 +1,76 @@
+{
+  "id": "6392c3b9ae38e1ddfaf4",
+  "article_path": "article-daily-20260809.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260809.html",
+  "source_commit": "",
+  "source_blob_sha": "75b09c2938378e6a99ebe808edabba9ddc4a3a73",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a8fa3d50307d18a1579769cd987721e0b8212ff169baae9e9a49b9e5e718dee0",
+  "last_observed_blob_sha": "75b09c2938378e6a99ebe808edabba9ddc4a3a73",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6392c3b9ae38e1ddfaf4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6392c3b9ae38e1ddfaf4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T15:03:51.831854+00:00",
+  "creation_event_id": "f07afe3e5879af80080b",
+  "event_blob_sha": "30f679e286f1922e791580e1c38eb75bee3c83ac",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6392c3b9ae38e1ddfaf4/thumbnail.png",
+  "image_sha256": "8aeb22cc939f1599404ca3ad6911b786e518fab80c5ce2c4a33cde116c73953f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "75b09c2938378e6a99ebe808edabba9ddc4a3a73",
+    "text_lines": [
+      "B.LEAGUE UNITED",
+      "豪州遠征",
+      "第2戦へ",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6392c3b9ae38e1ddfaf4/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260809.html",
+        "note": "本文の根拠。固定HTMLのGit blob SHAをgitコマンドを使わず計算し、指定値との一致を確認。第1戦の結果、第2戦の予定、参加選手、育成プログラムの意義を併載する遠征記事のため、迷う場合の指定に従い種類の札なし。主題と第2戦への移行のみを見出しにし、スコア・勝者名・個人成績は表示していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6392c3b9ae38e1ddfaf4/source.txt",
+        "note": "固定本文を全文確認。中村拓人の独立したコメント節と参加選手一覧を確認。記事内容はsource.htmlとsource.txtのみを根拠とした。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。紺背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラー手描きイラストを参照。旧見出し・日付・人物を引き継いでいない。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/takuto-nakamura",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375620/files/user/images/roster/players/detail_2027/takuto-nakamura/fv.jpg",
+        "note": "群馬クレインサンダーズ公式プロフィール写真。容姿のみを参照し、記事内容の補完には使用していない。写真・ロゴ・スポンサー文字は完成画像に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "中村拓人",
+        "selection": "本文の主役",
+        "selection_basis": "キャプテンのコメントとして独立した節で最も大きく扱われている実在選手。",
+        "source": "群馬クレインサンダーズ公式プロフィール",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/takuto-nakamura",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375620/files/user/images/roster/players/detail_2027/takuto-nakamura/fv.jpg",
+        "visual_check": "公式写真をview_imageで確認。短い黒髪、太い眉、輪郭、目鼻、ひげのない顔を参照。生成画像を実見し特徴の反映を確認。白と紺の無地ユニフォームでパスを構えるイメージ。実試合の特定場面の再現や個人成績の主張ではない。"
+      }
+    ],
+    "prompt": "Use case: style-transfer.\nAsset: one Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 or higher resolution, PNG.\nTransform reference image 1 (approved thumbnail design template) into a new article-specific version. Preserve its deep navy background, full-color hand-drawn ink illustration, bold readable typography, and lime/orange brush accents. Replace ALL old wording, dates and player imagery. Reference image 2 is an OFFICIAL APPEARANCE REFERENCE ONLY for the real basketball player Takuto Nakamura (中村拓人). Do not paste or trace the photograph into the output, and do not reproduce its logos or uniform lettering.\n\nComposition: spacious text on the left 56%, athletic action illustration on the right 44%. Different pose from the design template: Nakamura is pivoting with bent knees and twisting his upper body, holding an orange basketball securely in both hands at chest level, poised to send a sharp two-hand pass toward the upper left. His face is visible in a near-front three-quarter angle, focused gaze looking left. Show from head through upper thighs with intentional bottom crop, and keep the full head, both hands, arms, and entire ball within the frame. Believable fingers and joint anatomy, no extra limbs. The illustration is an imagined basketball action, not a depiction of a specific real game, shot, or accomplishment. Only one real person; no imaginary additional players.\n\nIdentity: use the facial features of Nakamura in reference 2, a young adult Japanese man, short upright textured black hair with short sides, thick straight eyebrows, dark eyes, fairly broad/angular oval face, strong jaw, straight nose, full lips, clean-shaven. Natural warm skin tones, athletic build. Do not copy the wavy medium hair or goatee of the player in reference 1. Dress him in a plain white basketball uniform with navy trim, no lettering, no numbers, no logos, no sponsor marks, no league symbols. Orange basketball without branding.\n\nStyle: unmistakably full-color hand-drawn sports editorial illustration with visible ink edges, expressive brush shading and paper texture, not photographic or 3D. Dark deep navy #12305A background shaded darker into depth, never a black or white background. Two sparse diagonal brush streaks behind the player in lime #CCF43B and orange #F08A3C. Skin, hair and ball retain natural colors. Bold Japanese headline readable in a small article list. Keep all letters and annotations safely inset.\n\nText must be exactly the following, with NO additional text:\nMain headline, EXACTLY THREE LINES, left aligned:\n\"B.LEAGUE UNITED\" (white, bold simple typography, single line, smaller than the next two lines; not an official logo)\n\"豪州遠征\" (largest, bright lime #CCF43B)\n\"第2戦へ\" (equally large, white)\nBottom-left small but clearly legible white annotation, single line:\n\"イラスト（AI生成）｜イメージ\"\n\nNo article type badge. No score, no winner, no date, no player name, no statistics, no participation or performance claim. Article is a mixed Australian-tour roundup containing the first-game recap and the second-game preview; only the general tour theme and move toward game 2 are displayed. No retained text from reference 1. Clean uncluttered polished result, one image only.",
+    "generator": "内蔵 image_gen.imagegen / 1回生成 / 修正0回",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T15:17:05.673899+00:00",
+  "publication_approved": false
+}

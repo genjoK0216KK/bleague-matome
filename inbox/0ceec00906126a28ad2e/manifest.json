@@ -1,0 +1,89 @@
+{
+  "id": "0ceec00906126a28ad2e",
+  "article_path": "article-daily-20260804.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20260804.html",
+  "source_commit": "",
+  "source_blob_sha": "c5e6973d1fb458b653644f7f22a05392951ea2a8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1da20a8ac87a461744705c0ffb2d6f048b2d28f0f8e53e82129e53ae71dc96b8",
+  "last_observed_blob_sha": "c5e6973d1fb458b653644f7f22a05392951ea2a8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ceec00906126a28ad2e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ceec00906126a28ad2e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T15:03:49.195518+00:00",
+  "creation_event_id": "96e47a90869038353a11",
+  "event_blob_sha": "429cab3201233fef7de6113620ad3f8dee017022",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0ceec00906126a28ad2e/thumbnail.png",
+  "image_sha256": "efdd1808d72e4ae0a220c997f02da89f7c94b116fe1ce6e766c5a28e9c8c5ad6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c5e6973d1fb458b653644f7f22a05392951ea2a8",
+    "text_lines": [
+      "B.LEAGUE UNITED",
+      "精鋭10人",
+      "豪州遠征",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ceec00906126a28ad2e/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20260804.html",
+        "note": "固定版本文。見出しと本文の最終参加メンバー10人・豪州遠征のみを画像の内容根拠に使用。ライブ記事は参照していない。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ceec00906126a28ad2e/source.txt",
+        "note": "固定版文章をHTML本文と照合。チーム育成プロジェクトが主題のため種類の札は付けない。試合結果・個人成績・将来目標の達成は表示しない。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描きイラスト。既存の人物・文字・日付は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "西部秀馬",
+        "selection": "ランダム",
+        "selection_pool": [
+          "中村拓人",
+          "岡田大河",
+          "新井楽人",
+          "湧川颯斗",
+          "若野瑛太",
+          "西部秀馬",
+          "田中流嘉州",
+          "伊久江ロイ英輝",
+          "渡邉伶音",
+          "長谷川比源"
+        ],
+        "selection_method": "本文に記載された最終参加メンバー10人からPython random.choiceで1人抽選。辞退した2人は抽選対象外。",
+        "reference_source": "京都ハンナリーズ公式 選手プロフィール",
+        "reference_url": "https://hannaryz.jp/team/players/detail/id=21954?PlayerID=51000585",
+        "official_portrait_url": "https://bleague.bl.kuroco-img.app/v=2026122617/files/user/roster/699/2026-27/51000585_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0ceec00906126a28ad2e/references/nishibe-official.jpg",
+        "appearance_checked": "公式プロフィール写真をview_imageで確認。黒いくせ毛の前髪、縦長の輪郭と顎、濃い眉、切れ長の目、鼻と口、ひげなしの特徴を参照し、生成画像と目視照合。",
+        "depiction": "実在選手のシュート準備姿を手描きイラストとして描写。実際の試合場面を再現するものではない。画像には選手名、背番号、個人成績、特定試合への出場や活躍を記載しない。公式写真自体やチーム・リーグのロゴは使用しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nEdit and redesign the supplied approved navy sports thumbnail into ONE finished Japanese basketball editorial thumbnail for a different article. Keep the approved ink-and-brush visual treatment and navy/full-color palette, while replacing ALL text and the entire player/composition.\nOutput: one landscape PNG, 1536x864 or 1600x900 pixels, approximately 16:9, no border.\n\nInput image 1: approved visual style template ONLY. Preserve deep navy #12305A darkening into depth, lime #CCF43B and white typography, lime and orange #F08A3C brush streaks, vigorous hand-drawn ink contours and full-color painted athlete. Do NOT copy its text, date, labels, face, pose or layout.\nInput image 2: official portrait of the real basketball player Shuma Nishibe / 西部秀馬, used ONLY to guide his facial likeness. Transform him into a hand-drawn sports illustration; never paste the photograph or reproduce a photographic texture. He has thick black loosely curly/tousled short hair with a full fringe, a long oval face with gently squared jaw, straight dark brows, narrow dark eyes, straight nose, small closed lips, no beard or moustache, and natural light warm skin. Preserve those identifiable features and his youthful adult athletic build. His identity is not printed anywhere.\n\nComposition: Nishibe on the LEFT 42% of the picture in a dynamic jump-shot preparation, torso twisting slightly toward the right, both arms raised holding an orange basketball just above and in front of his forehead. Three-quarter view so his face is clearly visible, focused eyes looking toward an off-canvas basket. Use natural joints, two arms, two hands with anatomically correct fingers holding the single ball. Keep head, ball, elbows and hands fully inside frame with margins; framing may end at mid-thigh at the bottom. White basketball uniform with navy trim only, entirely blank with NO logos, NO sponsor marks, NO team name, NO jersey number. Sparse sweeping lime and orange brush accents behind him; no other people, no arena signage, no scoreboards.\nRIGHT 55%: generous clean navy negative space for the headline. Excellent readability as a small article-list thumbnail. Thick bold Japanese editorial lettering with subtle rough ink edges. Exactly THREE main headline lines, aligned left, with these exact words and no other headline text:\nLine 1, white, smaller but bold and prominent: \"B.LEAGUE UNITED\"\nLine 2, lime, very large: \"精鋭10人\"\nLine 3, white, very large: \"豪州遠征\"\nLine 2 and 3 are the largest visual text. Treat \"B.LEAGUE UNITED\" as ordinary text, not a league logo. Do not add any category badge, dates, statistics, names, scores, numerals beyond the 10 in the requested headline, or extra text.\n\nAt the lower right, on a quiet navy area with enough bottom margin, render this exact clear white footer, readable and not tiny:\n\"イラスト（AI生成）｜イメージ\"\n\nContext for correctness: the supplied frozen article describes a B.LEAGUE UNITED development tour with a final roster of ten. This is a thematic project article, not a single game result or individual performance article. Nishibe was randomly selected from the named final roster as a real illustrative subject. Do not imply a documented actual game moment, a winning shot, or his individual statistics or participation in a particular game. The only factual headline claims allowed are the exact three lines specified above. This is an illustrative imagined basketball action explicitly labeled as such.\nFinish: confident, energetic, few elements, natural full-color skin and hair, unmistakably hand-painted illustration, not photorealistic, not grayscale. No logos anywhere. No watermark. Render Japanese text accurately.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。1回生成、修正0回。PNG 1672×941px。生成画像を目視検品後にコピー保存。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T15:09:14.758776+00:00",
+  "publication_approved": false
+}
