@@ -1,0 +1,92 @@
+{
+  "id": "c412cad6e2d12ec2404c",
+  "article_path": "article-daily-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "6db0e94d2e2fcfff3ad9baacde07b37cb79207f4",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7d6d75db2b19e03b906ef2cb5e71fdb6a6926cc602b688a55dbd1c14aed67de3",
+  "last_observed_blob_sha": "6db0e94d2e2fcfff3ad9baacde07b37cb79207f4",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T23:25:12.379862+00:00",
+  "creation_event_id": "f1394a542859c7aa2a26",
+  "event_blob_sha": "6db0e94d2e2fcfff3ad9baacde07b37cb79207f4",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c412cad6e2d12ec2404c/thumbnail.png",
+  "image_sha256": "8bd0b2ffbf07e3c8dbde16b97c6b452fbfc400e2b7cf2e58f93a684ca296cb65",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6db0e94d2e2fcfff3ad9baacde07b37cb79207f4",
+    "text_lines": [
+      "試合結果",
+      "12月26日",
+      "川崎",
+      "75-74",
+      "対 千葉J",
+      "結果検証・再戦予測",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/source.html",
+        "role": "固定原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20261227.html",
+        "evidence": "試合結果の分類。12月26日に千葉ジェッツが川崎ブレイブサンダースに74-75で敗戦。画像では勝者の川崎を先に置くため75-74と表示。確定結果はこの1試合のみ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/source.txt",
+        "role": "固定原稿・本文照合",
+        "evidence": "12月27日の再戦は予測。予測結果、ランドルフ選手の未確認の出場、個人成績を画像に断定表示していない。試合日は12月26日と表示し、記事公開日の12月27日と区別。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。本文の根拠には使用せず。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "モハメド-アリ・アブドゥル-ラフマン",
+        "selection": "ランダム",
+        "selection_method": "記事はチームの試合結果・検証・再戦予測が主題。本文に名前が出る勝利チーム川崎の2選手（モハメド-アリ・アブドゥル-ラフマン／アレックス・カーク）を候補にPython random.choiceで抽選。",
+        "official_profile": "https://kawasaki-bravethunders.com/team/players/detail/id=25688?PlayerID=51000710",
+        "official_roster": "https://kawasaki-bravethunders.com/team/players/",
+        "official_image": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1791163279/files/user/_/team/players/2026-2027/55.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/references/abdur-rahkman-official.jpg",
+        "reference_use": "公式写真は容姿確認と修正時の参照のみ。完成画像に写真を貼り付けていない。本文事実の追加には使用していない。",
+        "observed_features": "短く刈った黒髪、短いサイド、高い額、縦長の輪郭、濃い眉、暗い目、整えた口ひげ、尖り気味のあごひげ、頬はひげが少ない。",
+        "depiction": "白・紺の無地ユニフォームでボールを両手で持ち、体をひねったパス動作の手描きイラスト。実際の試合場面の再現ではない。選手名・背番号・個人成績・個人の活躍は画像に記載しない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, PNG. This is a new original hand-painted illustration, not a photograph.\nArticle facts for this image only: on December 26, Kawasaki defeated Chiba J 75-74. The article also examines this result and previews the December 27 rematch. The large score is the finalized December 26 score, always Kawasaki first; do not show predictions as results.\n\nArt direction: follow the approved visual style shown in this conversation: deep navy #12305A background fading darker into the distance, huge lime #CCF43B and white Japanese sports typography, only a few bold energetic brush strokes in lime and orange #F08A3C. A full-color hand-drawn basketball player with natural skin and hair colors, strong ink outlines, angular painterly shading and visible brush texture. No white or solid-black background. Clean high contrast at small article-card size.\n\nComposition: 52 percent text at left, 48 percent action illustration at right. Keep at least 55px safe margins on all text, the face, both hands, and ball. Upper left a SMALL lime brush-stroke badge reading exactly 「試合結果」. To its right, the small white match date 「12月26日」. The two main headline lines are exactly:\n川崎\n75-74\nSet 川崎 in enormous bold white Japanese lettering; 75-74 in enormous condensed lime numerals, both dominant and readable in tiny thumbnails. Below the score, smaller white 「対 千葉J」. Below that, smaller white 「結果検証・再戦予測」. At bottom left, clearly readable white footer exactly 「イラスト（AI生成）｜イメージ」. The large title is only two lines. No other text.\n\nSubject: portray the real basketball player Muhammad-Ali Abdur-Rahkman (モハメド-アリ・アブドゥル-ラフマン), using the official Kawasaki profile photo inspected in this conversation as the facial identity guide. He was randomly selected from players mentioned in the article, so do NOT write his name, jersey number, individual statistics, participation or achievements anywhere. Likeness features observed from the official photo: close-cropped black textured hair with very short faded sides, high forehead, medium-brown natural skin, long oval face tapering to a defined chin, dark slightly hooded eyes, strong nearly straight eyebrows, moderately broad nose, slim neat moustache, distinct black pointed chin goatee with sparse beard along the jaw and largely clean cheeks. Lean athletic adult basketball build. Do not use the Japanese player from the style example.\nShow him on the right in a dynamic three-quarter mid-play two-handed chest pass pose, twisting the torso and shifting weight forward, focused eyes looking left; orange basketball between naturally formed hands in front of the lower chest; one knee bent, thighs may continue below the frame. Keep face, both hands and entire basketball visible. The face should resemble the official photo, rendered completely as a hand-painted illustration. White and navy generic sleeveless basketball uniform with blank fabric and no lettering or number. Lime and orange paint streaks behind him suggest motion without obscuring face or text.\nThe action is a conceptual basketball illustration, NOT a recreation of an actual moment in the December 26 game. No decisive shot, no celebration claiming personal achievement, no arena scoreboard. Do not paste or trace the official photo. No photo-realism. No team logos, league logos, sponsors, sportswear trademarks, watermarks, signature, extra players, invented text, additional numbers, or small unreadable filler. Anatomically coherent arms, wrists and hands with natural fingers.",
+      "revision": "Edit the FIRST image only, keeping it a finished 16:9 Japanese editorial basketball thumbnail. The SECOND image is the official identity reference for Muhammad-Ali Abdur-Rahkman, only to guide the illustrated person's appearance; never paste any of that photo into the output.\n\nMake one targeted correction to the player rendering: match his actual closely buzzed short black hair and very short faded sides in reference 2, removing the overly tall curly hair from image 1. Keep his real facial likeness: high forehead, elongated oval face, dark eyes, neat thin moustache and pointed chin goatee with largely clean cheeks. Retain natural brown skin, the fully hand-painted ink/brush medium and white/navy completely unbranded uniform. Scale the illustrated player and held basketball down slightly within the right half and move them inward enough so there is clear navy breathing room above the entire head and to the right of every finger (around 40 pixels at this canvas size). Keep the same twisting two-hand chest-pass action, anatomically natural hands and ball. No arm/hand/ball cropping. Thighs may continue through the bottom edge.\n\nPreserve EVERYTHING ELSE: the navy #12305A background, lime #CCF43B and orange #F08A3C brush marks, left-column composition, font style and hierarchy, and all text exactly. Text must remain exactly:\n試合結果\n12月26日\n川崎\n75-74\n対 千葉J\n結果検証・再戦予測\nイラスト（AI生成）｜イメージ\n\n川崎 and 75-74 remain the two dominant headline lines. Do not add any other text, numbers, player names, logo, jersey number, sponsor, watermark or photorealism. The scene is an imagined illustration, not an actual game-moment recreation. Keep about 16:9 landscape resolution at least 1536 pixels wide. Output one image only."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "revision_calls": 1,
+      "final_original": "/Users/genjo/.codex/generated_images/01a2b4ac-2e46-7372-bcf9-b92209930e83/exec-f1e8a946-d4cb-41cd-a3cb-eee5368d381d.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c412cad6e2d12ec2404c/generated.png",
+      "format": "PNG",
+      "width": 1671,
+      "height": 941,
+      "inspection": "修正後の画像をview_imageで実見。文字・数値・原稿の留保・公式写真との容姿照合・顔と手とボールの見切れ・手の形・配色・AI表記を確認。初稿の髪型と人物の余白を1回だけ修正。固定HTMLのblob SHAを標準ライブラリで再計算して指定値との一致を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T23:28:19.394358+00:00",
+  "publication_approved": false
+}
