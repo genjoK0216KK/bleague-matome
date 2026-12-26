@@ -1,0 +1,94 @@
+{
+  "id": "a437dacd1a054d2b5b7d",
+  "article_path": "article-daily-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "dbb7bb2c93bf102698ca1799305ef5f5e48ca25d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c224d3fbaba723ba3aeadeb19763200e304758f16ba54f8b1cb48f0f3b8e4431",
+  "last_observed_blob_sha": "dbb7bb2c93bf102698ca1799305ef5f5e48ca25d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a437dacd1a054d2b5b7d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a437dacd1a054d2b5b7d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T03:19:41.014847+00:00",
+  "creation_event_id": "e1e48dcce38ca6f77cf1",
+  "event_blob_sha": "dbb7bb2c93bf102698ca1799305ef5f5e48ca25d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a437dacd1a054d2b5b7d/thumbnail.png",
+  "image_sha256": "26aea565b0c0128bf1f3b78f98a539eff64a1f396333d14fcc555c117aa721a4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "dbb7bb2c93bf102698ca1799305ef5f5e48ca25d",
+    "text_lines": [
+      "試合結果",
+      "レバンガ北海道",
+      "83-81",
+      "群馬に逆転勝利",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a437dacd1a054d2b5b7d/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261226.html",
+        "use": "記事内容の根拠。単一試合の確定結果として北海道83-群馬81と北海道の逆転勝利を確認。再戦の予測部分は画像へ使用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a437dacd1a054d2b5b7d/source.txt",
+        "use": "見出し・最終スコア・勝者・主役選手をHTMLと照合。本文の根拠は固定HTMLとTXTのみ。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。参照画像の文字・人物は転用していない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122607/files/user/roster/702/2026-27/19755_01.jpg",
+        "use": "公式プロフィール画像を取得しview_imageで容姿を確認。画像への写真貼り付けはしていない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.levanga.com/roster/players/detail/id=19131",
+        "image_url": "https://www.levanga.com/files/user/player_lp/image/tominaga/kv_pc.jpg",
+        "use": "公式肖像をview_imageで確認し輪郭・目鼻・髪を参照。公式Q&Aの左利きを動作の参考に使用。記事の数値・見出しの根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "source": "レバンガ北海道公式選手プロフィールおよび公式選手紹介",
+        "urls": [
+          "https://www.levanga.com/team/players/detail/id=19131",
+          "https://www.levanga.com/roster/players/detail/id=19131"
+        ],
+        "appearance_observed": "短い黒髪と前髪の分け目、丸みのある輪郭と頬、細めの目、直線的な眉、小ぶりな鼻、ひげのない顔。自然な肌色の手描きイラストとして確認。",
+        "scene": "左手でシュートへ入るプレーのイメージ。実際の決勝フリースローや特定場面の再現ではない。白と紺の無地ユニフォーム、背番号・ロゴ・スポンサー表記なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE polished Japanese basketball editorial thumbnail, landscape 16:9, preferably 1920x1080 or 1536x864 PNG, at least 1000 pixels wide. It is for the supplied fixed article about レバンガ北海道 defeating 群馬 83-81. These article facts are the only factual copy basis.\n\nApproved style: follow the navy/full-color hand-drawn basketball thumbnail reference already viewed in this conversation (C-navy-fullcolor-20261218.png), but create a fresh composition and completely new correct text. Deep navy #12305A backdrop darkening into the distance, never pure black or white background. Lime #CCF43B and white headline typography. Two energetic rough dry-brush strokes in lime and orange #F08A3C behind the athlete, restrained amount of ink texture and very few elements. Editorial ink-and-brush drawing with natural full-color skin and hair and an orange basketball. No photographic look.\n\nLayout: left approximately 58% for type, right approximately 42% for one real player, Keisei Tominaga / 富永啓生. Strong small-thumbnail legibility. Very bold Japanese display typography. Wide safe margins. Upper-left small lime brush badge: 「試合結果」. Main headline in ONLY TWO large lines:\n「レバンガ北海道」\n「83-81」\nWinner name must be large, and the score is the largest element in bright lime. The winner name is white. Below these, a subordinate smaller white line reads 「群馬に逆転勝利」. Bottom-left readable white annotation in two small lines:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\nThese are the ONLY words and numbers in the image; do not print the quotation marks. Do not add a date, jersey number, player name, stats, watermark, English, or unrelated typography. Do not carry over any date or copy from the style reference. All Japanese characters and ASCII hyphen in 83-81 must be correct.\n\nSubject: recognizable hand-painted illustration of real Japanese basketball player Keisei Tominaga, based on the official profile and official portrait actually viewed in this conversation. Appearance: young adult Japanese man, short straight black hair loosely parted off center with small strands falling over the upper forehead, short neat sides, broad rounded-oval face, full cheeks, gently rounded jaw and chin, dark narrow almond eyes with straight dark eyebrows, relatively small straight nose, natural lightly pursed lips, clean-shaven with no mustache or beard. Solid athletic build, natural warm light skin tone. Preserve these features instead of using a generic invented player or the man in the style reference.\nPose: an energetic LEFT-HANDED shooting gather, three-quarter view, knees flexed, torso rising diagonally, eyes looking toward an implied basket beyond the image. Ball is lifted near and above the left side of his forehead, his LEFT palm underneath/behind the ball to shoot, right hand lightly supporting its side. Face stays clearly visible. Show head, both arms, both hands, basketball, torso and upper thighs; the lower thighs may extend past the bottom edge. Ball, head and all fingers must stay inside the canvas with generous margin. Anatomically coherent arms, wrists and fingers. Plain white uniform with navy edging and folds, NO logos, sponsor marks, team lettering, number or emblems. Only one player. No other people, official photography, pasted portraits, team logos, league logos, arena advertisements, court markings or game clock.\n\nThis is a conceptual illustration, NOT a reconstruction of an actual photographed play or a specific decisive shot. The image must not imply this jump-shot pose depicts the actual winning free throws. No words asserting a reproduced real scene. A clean readable finished composition with unobscured text and the exact AI annotation.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "generated.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T03:22:01.337432+00:00",
+  "publication_approved": false
+}
