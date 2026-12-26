@@ -1,0 +1,87 @@
+{
+  "id": "ba03a9b2c76b3b7e1c9f",
+  "article_path": "article-analysis-altiri-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-altiri-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "7153ca7953aaed51485fd326a8e85c8140cd02e9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9a9985fd425c40fb7f9095e0c2b172cad3d59ee98bffcad604e27655102f14a8",
+  "last_observed_blob_sha": "7153ca7953aaed51485fd326a8e85c8140cd02e9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba03a9b2c76b3b7e1c9f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba03a9b2c76b3b7e1c9f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T03:31:10.796964+00:00",
+  "creation_event_id": "839055121e0d36cfe45d",
+  "event_blob_sha": "7153ca7953aaed51485fd326a8e85c8140cd02e9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ba03a9b2c76b3b7e1c9f/thumbnail.png",
+  "image_sha256": "d1fdfc046a546637a5f96c596400aec0bb8cce73e187d64ea7c93309c6fe1de5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7153ca7953aaed51485fd326a8e85c8140cd02e9",
+    "text_lines": [
+      "アルティーリ千葉",
+      "チームの直近5試合",
+      "平均失点94.0点",
+      "実際の試合場面ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba03a9b2c76b3b7e1c9f/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-altiri-20261226.html",
+        "usage": "本文の根拠。オンライン記事本文は参照していない。HTMLのblob SHAを指定値と照合した。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba03a9b2c76b3b7e1c9f/source.txt",
+        "usage": "本文の根拠。直近5試合のチーム分析として作成。単一試合の結果・選手分析ではないため種類の札なし。",
+        "evidence": [
+          "アルティーリ千葉は直近5試合を0勝5敗で終え、9連敗中です。平均失点94.0点はB.PREMIER全26チームで最も多く、守備の数字が大きく落ち込んでいます。",
+          "対象は12月11日の仙台戦から、12月20日の滋賀戦までの5試合です。",
+          "D.J・ニュービル選手は右膝の前十字靱帯断裂などでインジュアリーリストに登録されています。この5試合は出場していません。"
+        ],
+        "qualifiers_preserved": "平均失点94.0点の対象を画像上で「チームの直近5試合」と明記。個人の成績・出場・活躍・復帰を示す文字なし。試合再現ではない旨とイメージ表記あり。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで実見。紺背景・ライムと白の太字・ライムとオレンジの筆線・フルカラー手描き。参照内の日付・人物・見出しは流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "D.J・ニュービル",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する6人全員からPython secrets.choiceによる1回の無作為抽選。",
+        "selection_pool": [
+          "安藤誓哉",
+          "デレク・パードン",
+          "カイ・ソット",
+          "木田貴明",
+          "D.J・ニュービル",
+          "コルビー・ジョーンズ"
+        ],
+        "source": "アルティーリ千葉公式プロフィール",
+        "url": "https://altiri.jp/club/roster-coaches/2_dj-newbill",
+        "official_photo_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/2_dj-newbill.jpg",
+        "reference_use": "公式写真をダウンロードしてview_imageで容姿を実見。写真は完成PNGに貼り込まず、顔・髪・ひげ・輪郭・腕の特徴の確認にのみ使用。",
+        "appearance_observed": "短く刈った黒髪、広い額、顎に厚みのある輪郭、口ひげとつながる黒いあごひげ、横長の目、幅のある鼻、厚めの唇、筋肉質の肩と刺青のある腕。",
+        "likeness_review": "生成画像で短髪、髪際、顔の輪郭、目鼻、口ひげとあごひげ、肩と腕の特徴を照合した。フルカラーのインク・ブラシ画として表現。",
+        "context_limit": "本文では対象5試合に不出場。実際の試合場面ではなく、抽象背景のディフェンス姿のイメージ。選手名・背番号・個人成績・活躍や出場の主張を画像に入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly one finished Japanese basketball editorial thumbnail, landscape 16:9, 1536×864 or larger, PNG.\n\nThis is a TEAM ANALYSIS article about アルティーリ千葉. Do not put a category badge anywhere. The sole factual basis for the headline is the supplied fixed article: Altiri Chiba conceded an average of 94.0 points across its most recent five games. This is a team statistic, NOT a player's statistic.\n\nVisual style: approved hand-drawn full-color sports illustration; deep navy background #12305A, darkening toward the depth; rich ink contours, painterly brush shading, energetic but uncluttered. Lime #CCF43B and white typography. A few diagonal dry-brush strokes in lime and orange #F08A3C. Natural brown skin, black hair, white-and-navy blank basketball kit. No black or white background, no photography or photorealism.\n\nComposition: dynamic player on the LEFT 42%, large perfectly legible Japanese typography on the RIGHT 56%. Different from a conventional player-right layout. The player is in a low lateral defensive slide, torso leaning into the movement, knees bent, shoulders turning, one arm reaching sideways and one bent forward; fully readable head, both hands, upper body and upper legs. No ball necessary. Keep all fingers anatomically plausible and hands away from lettering. Ensure ample margins around text and face. Abstract brushwork only behind him; no actual arena, opponent, scoreboard or exact match reconstruction.\n\nSubject: real basketball player D.J. Newbill (D.J・ニュービル), NOT a fictional person. His official Altiri profile portrait was visually inspected at https://altiri.jp/club/roster-coaches/2_dj-newbill and https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/2_dj-newbill.jpg . Draw his actual likeness in a new full-color ink illustration: dark brown skin, strong athletic broad-shouldered build, very short close-cropped black hair with crisp hairline, broad oval face, pronounced wide jaw, neat full black beard thick along jaw and chin, connected moustache, dark almond-shaped eyes beneath fairly straight brows, broad nose, full lips; tattooed muscular arms drawn as subdued ink patterns without readable lettering. Keep the face clear in three-quarter view and visibly like his official portrait. No long hair, no generic anime face. Clothing is a plain white basketball jersey and shorts with navy edging, without ANY logos, names, numbers or sponsor lettering.\n\nThe player was randomly selected among people named in the article, and the article says he DID NOT play these five games. This illustration must not suggest he played them, caused these statistics or is currently playing. Do NOT write his name, personal statistics, return-to-play claims or achievement claims. This is a symbolic basketball pose, not a documentary scene.\n\nText: render only the following exact text, no additional invented copy, no badge, no date, no score.\nMain typography on right:\nLine 1: 「アルティーリ千葉」 large bold white Japanese.\nLine 2: 「チームの直近5試合」 medium-size bold white, placed directly above the metric to qualify it.\nLine 3: 「平均失点94.0点」 dominant lime type; make 94.0 the largest element, but retain 平均失点 and 点 clearly on this same line.\nThree headline lines maximum. Strong Japanese gothic lettering with slightly rough ink edges; high contrast and easy to read at thumbnail size. Do not drop or change the decimal point. Do not separate the metric from the qualifier.\nBottom-right small, legible white annotation: 「イラスト（AI生成）｜イメージ」\nImmediately above that annotation, small white note: 「実際の試合場面ではありません」\n\nNo team logos, league logos, official photo fragments, watermarks, signatures, jersey numbers, manufacturer marks, extra people, flags or medals. No copying any names or dates from a style reference. The image must read as a polished illustrated team-analysis thumbnail.",
+    "generator": "image_gen.imagegen（内蔵画像生成）。生成1回、修正0回。PNG 1672×941px。公式写真やロゴの貼付なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T03:34:31.017075+00:00",
+  "publication_approved": false
+}
