@@ -1,0 +1,66 @@
+{
+  "id": "5a9f5f6f2685cee2943b",
+  "article_path": "article-daily-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "c286abe48c37c382ced4738a3c71ed204defaa33",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ca7541456eadc7aecae33901e78ab82760e04d4767fd6f524bb4b893d3d3f3e3",
+  "last_observed_blob_sha": "c286abe48c37c382ced4738a3c71ed204defaa33",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5a9f5f6f2685cee2943b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5a9f5f6f2685cee2943b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T10:31:47.053045+00:00",
+  "creation_event_id": "1ba25b2497bf5b5a6bb3",
+  "event_blob_sha": "c286abe48c37c382ced4738a3c71ed204defaa33",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5a9f5f6f2685cee2943b/thumbnail.png",
+  "image_sha256": "db6ba22734dc924895713b50edc9698c485abd0a86ab03426c2134fd7f11bb32",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c286abe48c37c382ced4738a3c71ed204defaa33",
+    "text_lines": [
+      "試合結果",
+      "2026.12.26",
+      "試合結果",
+      "成績をもとにしたイメージ",
+      "イラスト（AI生成）"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5a9f5f6f2685cee2943b/source.html",
+        "role": "固定HTML。本文の根拠。保存前に指定blob SHAとの一致を確認。",
+        "evidence": "記事区分は試合結果、記事日付は2026.12.26。主題の北海道対群馬に加え、横浜BC対仙台とA千葉対A東京の結果も含む。複数試合ルールによりスコアと勝者名は掲載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5a9f5f6f2685cee2943b/source.txt",
+        "role": "固定文章。見出し・選手選定・留保の照合。",
+        "evidence": "富永啓生選手の活躍と再戦での守り方が中心的に扱われる。27日の再戦の予測と深澤選手の出場未確認は確定事実として描かない。2026.12.26は記事日付であり、富永選手の試合日を示す表示ではない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_reason": "主題の試合で両チーム最多得点の選手として詳述され、再戦の注目点にも挙げられているため。ランダム選定ではない。",
+        "source": "レバンガ北海道公式 選手プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122610/files/user/roster/702/2026-27/19755_01.jpg",
+        "inspected_local_reference": "/tmp/basuke-5a9f5f6f-tominaga-official.jpg",
+        "observed_features": "黒い短髪で中央寄りに分けた前髪、短いサイド、丸みのある輪郭と頬、細めの目、自然な眉・鼻・口、髭のない顔。",
+        "usage": "公式写真を実際に閲覧し容姿のみ参照。初回画像の顔の輪郭と髭表現を修正1回で是正。最終画像は手描きイラスト、白と紺の無地ユニフォーム。写真の貼り付け・チームロゴ・リーグロゴ・スポンサー文字・背番号は使用していない。特定の実際の試合場面を再現しない。"
+      }
+    ],
+    "prompt": "【初回生成プロンプト】\nUse case: ads-marketing\nAsset type: 日本語バスケットボール記事の横長サムネイル、1枚のみ。1536×864px、約16:9のPNG。\nPrimary request: 「試合結果」の記事一覧で小さく表示しても判別できる、承認済みの紺背景・フルカラー手描きスポーツイラスト。\n\nReference roles: この会話で確認した承認済み画像 C-navy-fullcolor-20261218.png は色・太い日本語文字・インクとブラシの質感だけの参照。その画像の人物、文字、日付、成績をコピーしない。公式プロフィール写真は富永啓生選手の容姿確認のみ。写真自体や公式ユニフォームのロゴ・文字・番号は最終画像へ貼り付けない。\n\nScene/backdrop: 深い紺 #12305A、奥へ暗くなる紺の背景。画面右後方にライム #CCF43B とオレンジ #F08A3C の大胆な斜めの筆の線。背景は紺、黒地・白地にしない。少数の要素で整理。\nSubject: 実在の選手である富永啓生（Keisei Tominaga）を一人だけ、公式写真に似せた自然なフルカラーの手描きイラストで描く。黒い短髪、分け目があり額の左右へ落ちる短い前髪、短いサイド、自然な太さの眉、やや細い目、丸みのある卵形の輪郭とふっくらした頬、まっすぐな鼻、自然な口元、髭のない清潔な顔、自然な肌色、しっかりした肩。参照の別選手の長めの髪やあご髭を移さない。\nPose: 画面右側に膝上程度の躍動的な3/4ビュー。走り込みから身体をひねってボールをキャッチし、次のシュートに構えるバスケットボール動作。両手でオレンジのバスケットボールを胸の横に自然に保持し、顔を隠さない。集中した視線と身体の動き。手指・腕・関節は解剖学的に自然。白と紺のみの無地のユニフォーム、番号も文字もロゴもなし。\nStyle/medium: 鮮やかな手描きのスポーツ・エディトリアルイラスト。太いインク線と筆致、肌と髪は自然な色、ボールはオレンジ。写真風ではない。承認済み参照と同程度の写実的な顔の特徴を保ったイラスト。\nComposition/framing: 左約56%を明快な大きい文字、右約44%を選手に。顔・ボール・手を画面に完全に収める。文字との重なりなし。全テキストは余白を取って画面内に収める。小さな左上のライム色の種類札、その下の主見出しは2行。下端に読みやすい注記。勢いと見やすさの両立。\n\nText (verbatim; render only these 5 text lines):\n左上の小さな種類札: 「試合結果」\n大見出し1行目（最も大きい、ライム）: 「2026.12.26」\n大見出し2行目（同じく大きい、白）: 「試合結果」\n左下の小さな白い注記1行目: 「成績をもとにしたイメージ」\n左下の小さな白い注記2行目: 「イラスト（AI生成）」\n文字は強い太字の日本語ゴシックで正確に。主見出しは2行だけ。\n\nEditorial constraints: 原稿は12月25日の北海道対群馬に加えて12月26日の別の2試合の結果と、12月27日の予測も含むため、「試合結果」と記事日付「2026.12.26」だけを大きく表示する。これは記事日付であり、描いた選手がその日に試合したという意味にしない。スコア、勝者名、チーム名、選手名、成績数字、出場情報、未来の予測、未確認選手の出場は画像に表示しない。確定した実際の試合の特定瞬間を再現しない、会場や対戦相手やスコアボードを描かない。架空の別選手を追加しない。チームロゴ、リーグロゴ、スポンサーロゴ、写真の貼り付けは禁止。余計な文字、透かし、数字は一切不要。\n\n【修正プロンプト：1回】\nUse case: identity-preserve.\n画像1が修正対象のサムネイル。画像2が実在する富永啓生選手の公式プロフィール写真で、本人の顔と髪の形だけの参照。\n修正は顔・髪の似顔だけ。画像1の人物を画像2の富永啓生本人の特徴を忠実に保った手描きイラストへ修正する。写真の貼り付けや写真風は不可。\n\n公式写真に合わせるポイント:\n- 顔はより丸みのある幅広い卵形、ふっくらした頬、なだらかな短い顎。尖った細い顎、彫りの深い別人風を避ける。\n- 顎髭、口髭、無精髭、黒い髭の点描を完全に無くす。顎と口の周りはすっきりした自然な肌色にする。\n- 目は公式写真と同じ自然に細めの形、眉も写真の形、鼻と口のサイズ・位置を写真に合わせる。眉を過度に太く険しくしない。\n- 黒髪は公式写真と同じ短いセンター寄りの分け目。左右の前髪が下り、サイドは短い。髪を立ち上げすぎず写真に忠実に。\n- 頭は画像1と同じ向き、プレー中の集中した自然な表情。ポーズは維持。\nMaintain all invariants: 画像1の横長16:9、紺の背景、ライムとオレンジの筆線、フルカラー手描き、白と紺の無地ユニフォーム、腕・自然な手・オレンジのボール、動作、配置、文字の位置・色・サイズを変更しない。参照写真のユニフォームのロゴ・番号・文字は一切追加しない。\n文字は画像1のまま正確に維持:\n小札「試合結果」\n大見出し「2026.12.26」「試合結果」\n注記「成績をもとにしたイメージ」「イラスト（AI生成）」\nスコア、勝者名、選手名、成績、他の文字や数字、写真、ロゴを追加しない。完成品1枚だけ。",
+    "generator": "内蔵画像生成ツール image_gen.imagegen。初回生成1回、顔と髪の修正1回。最終PNGは1672×941px（約16:9）。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T10:34:46.768756+00:00",
+  "publication_approved": false
+}
