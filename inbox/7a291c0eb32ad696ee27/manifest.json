@@ -1,0 +1,80 @@
+{
+  "id": "7a291c0eb32ad696ee27",
+  "article_path": "article-stats-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "7bcf348d812914dc4a8b3196ab3a2b1dbc8dbfbc",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ee880e2938b2c1ae82895bef79172e45f37711c5d00aaa76d361c9b7acb039fc",
+  "last_observed_blob_sha": "7bcf348d812914dc4a8b3196ab3a2b1dbc8dbfbc",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a291c0eb32ad696ee27/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a291c0eb32ad696ee27/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-26T12:03:50.624740+00:00",
+  "creation_event_id": "b0665496608448758b71",
+  "event_blob_sha": "7bcf348d812914dc4a8b3196ab3a2b1dbc8dbfbc",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7a291c0eb32ad696ee27/thumbnail.png",
+  "image_sha256": "49e5c3ab8c19412abb7e609fa8c15828792afd7df8da62290ebc04df740caa68",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7bcf348d812914dc4a8b3196ab3a2b1dbc8dbfbc",
+    "text_lines": [
+      "12月26日",
+      "貢献度ランキング",
+      "デジョン・ジャロウ",
+      "EFF 40",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a291c0eb32ad696ee27/source.html",
+        "role": "本文の根拠。見出し・導入・貢献度TOP3・TOP10で、12月26日、デジョン・ジャロウ、EFF 40を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a291c0eb32ad696ee27/source.txt",
+        "role": "固定版文章との照合。複数選手のランキング一覧として記事の主題を表示し、種類の札は付けない。国籍別ランキング未掲載の留保を守り、国籍の情報は画像に追加していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認した承認済みスタイル参照。文字・人物・数字は転用しない。"
+      },
+      {
+        "url": "https://www.sunrockers.jp/team/players/detail/id=23513",
+        "role": "デジョン・ジャロウの容姿確認専用の公式プロフィール。本文や成績の根拠としては使用しない。"
+      },
+      {
+        "url": "https://sunrockers.bl.kuroco-img.app/v=1797488199/files/user/26-27_SEASON/player/%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B3%E3%82%AF%E3%82%99_77_Dejon-Jarreau.png",
+        "role": "公式プロフィールに掲載された写真をダウンロードしview_imageで目視確認。完成画像へ写真を貼り付けず、容姿の参照だけに使用。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デジョン・ジャロウ",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿の見出しと導入で貢献度1位の選手として最も大きく扱われている。",
+        "reference_source": "東京サンロッカーズ公式選手プロフィール",
+        "reference_url": "https://www.sunrockers.jp/team/players/detail/id=23513",
+        "image_url": "https://sunrockers.bl.kuroco-img.app/v=1797488199/files/user/26-27_SEASON/player/%E3%83%88%E3%83%AA%E3%83%9F%E3%83%B3%E3%82%AF%E3%82%99_77_Dejon-Jarreau.png",
+        "appearance_checked": "黒い幅広のヘッドバンド、後ろへまとめた黒い編み髪、やや縦長の輪郭、はっきりした眉と目、幅のある鼻、厚めの唇、密度の高い黒いフルビアードと口ひげ、自然なブラウンの肌を公式写真と生成画像で目視確認。",
+        "depiction": "本人の容姿を参考にしたフルカラー手描きイラスト1人。白・紺の無地ユニフォームで、ボールを両手で持つパス前の姿勢。実際の12月26日の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: 「バスケまとめ」記事サムネイル1枚。横長16:9、1600×900pxを目標、PNG、端まで描画。\n\n内容：12月26日の貢献度ランキングを伝える、太い日本語文字と実在のバスケットボール選手デジョン・ジャロウ（DeJon Jarreau）1人のフルカラー手描きスポーツイラスト。原稿はタイトルと導入で彼を主役とし、EFFは40。これは複数選手のランキング一覧記事なので種類の札やカテゴリーのバッジは付けない。実際の試合場面を再現するものではなく、抽象的なプレーのイメージ。\n\nStyle/medium: 承認済みの紺背景×フルカラー選手のスポーツサムネスタイル。太いインクの輪郭、手描きのブラシ陰影、筆のかすれ、勢いがあるが要素は少なく。写真風・3D・漫画の幼い顔にしない。選手の肌と髪は自然色、ユニフォームは白に紺の縁取り。公式写真を貼り込まない。\nPalette: 背景は深い紺 #12305A、奥でさらに暗い紺へのグラデーション。白地や黒地にしない。文字はライム #CCF43B と白。背後にライムとオレンジ #F08A3C の大きな斜めの筆線を各1本程度。バスケットボールは自然なオレンジ。\n\nSubject likeness: 主役は実在のデジョン・ジャロウ。東京サンロッカーズ公式プロフィール写真を確認した容姿に基づく。長身で引き締まった長い腕の体格、自然な深いブラウンの肌。頭を囲む幅広い無地の黒いヘッドバンド。黒い細い編み髪を頭に沿わせて後方へまとめ、首の後ろに短く垂れる。顔はやや縦長、はっきりした眉とアーモンド形の濃い目、幅のある鼻、厚めの唇。頬から顎を覆う密度の高い黒いフルビアード、顎下は少し長く角を丸めた形、口ひげもある。公式写真から得たこの顔の特徴を保つ。他の選手の顔や架空の人物に置き換えない。ユニフォームは無地の白と紺、番号なし、チーム名なし、メーカーもスポンサーもロゴも一切なし。\n\nComposition: 左約58%は文字専用の明瞭な余白。右側に選手を大きく、頭から太腿までのダイナミックな3/4ビュー。重心を低く膝を曲げ、体をひねって味方へパスを出そうとするイメージ。両手でオレンジのボールを右下寄りの胸〜腰の高さに持ち、視線は左方向。顔・両手・ボールは全体を見せ、文字の上に重ねない。手指と腕は自然で正しい解剖学、手は2つだけ。人物は1人だけで他の選手や群衆を入れない。ゴールやスコアボードは不要。全ての文字は縁から十分な安全余白を取る。\n\nText (verbatim): 以下だけを正確な日本語で配置。大きな文字は3行だけ、太い角ゴシックのスポーツ見出し。\n上端の小さな白文字、枠なし：「12月26日」\n大見出し1行目、白：「貢献度ランキング」\n大見出し2行目、白、選手名を一行に：「デジョン・ジャロウ」\n大見出し3行目、ライム、巨大で最も視認性が高い：「EFF 40」\n左下の読みやすい小さな白文字2行：\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n記号、長音、小さいョ、中点、括弧までそのまま正確に。見出しや名前を省略しない。EFFと40は同じ行で40を特に大きく。\n\nConstraints: 本文にない数値や成績、勝者、試合スコア、国籍、順位の数字を追加しない。勝利の演出や特定の決勝プレーと断定する描写はしない。種類札なし。追加の英字・数字・透かし・チームロゴ・リーグロゴ・スポンサー・公式写真は禁止。1枚の完成画像のみ。",
+    "generator": "内蔵 image_gen（image_gen.imagegen）。初回生成1枚、修正0回。出力PNG 1672×941px。生成画像を目視検品後、変更せずgenerated.pngへコピー。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-26T12:06:19.367716+00:00",
+  "publication_approved": false
+}
