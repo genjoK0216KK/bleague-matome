@@ -40,6 +40,11 @@ def semantic(summary):
                             key=lambda g: g['game_id'])}
 
 
+# A game in progress takes 3 official reads (page, latest id, record), about 2.3 seconds each, so a
+# 24-game day needs up to 75 reads / 180 seconds. Sized for a 34-game day (105 reads). Together with
+# refresh_next_preview (600 seconds) this must stay inside the timeout of results.yml (20 minutes).
+MAX_REQUESTS = 150
+TIME_BUDGET = 420
 LOOKBACK_DAYS = 3  # past JST dates re-checked each run; older dates are never retried
 # run_date reasons that come from a successful official read (already_final / deferred do not read).
 READ_REASONS = ('unchanged', 'rankings_still_pending')
@@ -244,7 +249,7 @@ def main():
     parser.add_argument('--season-year', required=True, type=int)
     parser.add_argument('--root', default=str(ROOT))
     args = parser.parse_args()
-    client = official.Client(max_requests=70, time_budget=180)
+    client = official.Client(max_requests=MAX_REQUESTS, time_budget=TIME_BUDGET)
     try:
         try:
             report = run(args.root, client, args.season_year, datetime.now(data.JST))
