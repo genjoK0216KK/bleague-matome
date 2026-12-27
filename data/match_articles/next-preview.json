@@ -144,20 +144,17 @@
   ],
   "schedule_complete": {
     "BP": true,
-    "B1": false,
-    "BN": false
+    "B1": true,
+    "BN": true
   },
-  "errors": [
-    "B.ONE: Next-game schedule could not be verified",
-    "B.NEXT: Next-game schedule could not be verified"
-  ],
-  "retrieved_at": "2026-12-27T19:20:17.274961+09:00",
+  "errors": [],
+  "retrieved_at": "2026-12-27T20:23:51.958972+09:00",
   "search_days": 35,
   "offline": false,
   "other_dates": {
     "BP": "2026-12-30",
-    "B1": null,
-    "BN": null
+    "B1": "2027-01-19",
+    "BN": "2027-01-22"
   },
   "lineups": {
     "BP": {
@@ -181,7 +178,7 @@
               "metric": "EFF",
               "aggregation": "average",
               "average": "29.5",
-              "games": 26,
+              "games": 27,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 1
@@ -204,8 +201,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "26.8",
-              "games": 26,
+              "average": "27.0",
+              "games": 27,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 2
@@ -228,8 +225,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "26.3",
-              "games": 25,
+              "average": "26.2",
+              "games": 26,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 2
@@ -252,8 +249,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "29.4",
-              "games": 25,
+              "average": "29.2",
+              "games": 26,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 1
@@ -275,8 +272,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "26.6",
-              "games": 24,
+              "average": "26.4",
+              "games": 25,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 2
@@ -301,8 +298,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "20.2",
-              "games": 25,
+              "average": "20.6",
+              "games": 26,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 2
@@ -325,8 +322,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "23.4",
-              "games": 20,
+              "average": "24.2",
+              "games": 21,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 3
@@ -349,8 +346,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "22.1",
-              "games": 22,
+              "average": "22.6",
+              "games": 23,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 4
@@ -373,8 +370,8 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "25.9",
-              "games": 24,
+              "average": "25.8",
+              "games": 25,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
               "rank": 3
@@ -396,11 +393,11 @@
               "availability": "unknown",
               "metric": "EFF",
               "aggregation": "average",
-              "average": "26.2",
-              "games": 25,
+              "average": "25.7",
+              "games": 26,
               "stats_source": "https://www.bleague.jp/stats/?year=2026&tab=1&target=player-b1&value=EFFPG&o=desc&e=2&dt=avg",
               "coverage_complete": true,
-              "rank": 3
+              "rank": 4
             }
           ]
         ]
@@ -416,67 +413,61 @@
           "player_id": "18475",
           "name": "岡田 侑大",
           "team": "島根",
-          "average": "20.2"
+          "average": "20.6"
         },
         {
           "player_id": "14301",
           "name": "齋藤 拓実",
           "team": "名古屋D",
-          "average": "16.9"
+          "average": "16.8"
         },
         {
           "player_id": "20037",
           "name": "佐々木 隆成",
           "team": "三遠",
-          "average": "14.2"
+          "average": "13.9"
         },
         {
           "player_id": "30513",
           "name": "大浦 颯太",
           "team": "琉球",
-          "average": "13.0"
+          "average": "13.1"
         },
         {
           "player_id": "8655",
           "name": "岸本 隆一",
           "team": "京都",
-          "average": "11.3"
+          "average": "11.2"
         },
         {
           "player_id": "5100000028",
           "name": "野本 大智",
           "team": "滋賀",
-          "average": "10.0"
-        },
-        {
-          "player_id": "51000236",
-          "name": "湧川 颯斗",
-          "team": "三遠",
           "average": "9.7"
         },
         {
           "player_id": "20034",
           "name": "木下 誠",
           "team": "大阪",
-          "average": "9.2"
+          "average": "9.3"
+        },
+        {
+          "player_id": "51000236",
+          "name": "湧川 颯斗",
+          "team": "三遠",
+          "average": "9.0"
         },
         {
           "player_id": "30469",
           "name": "久保田 義章",
           "team": "三河",
-          "average": "8.7"
+          "average": "8.6"
         },
         {
           "player_id": "5100000062",
           "name": "キーファー・ラベナ",
           "team": "琉球",
-          "average": "8.5"
-        },
-        {
-          "player_id": "51000119",
-          "name": "加藤 嵩都",
-          "team": "名古屋D",
-          "average": "7.6"
+          "average": "8.3"
         },
         {
           "player_id": "51000382",
@@ -485,22 +476,16 @@
           "average": "7.5"
         },
         {
-          "player_id": "10832",
-          "name": "澁田 怜音",
-          "team": "京都",
-          "average": "6.2"
+          "player_id": "51000119",
+          "name": "加藤 嵩都",
+          "team": "名古屋D",
+          "average": "7.2"
         },
         {
-          "player_id": "51000344",
-          "name": "永野 威旺",
-          "team": "長崎",
-          "average": "6.0"
-        },
-        {
-          "player_id": "10848",
-          "name": "中山 拓哉",
-          "team": "秋田",
-          "average": "5.9"
+          "player_id": "5100000032",
+          "name": "駒沢 颯",
+          "team": "滋賀",
+          "average": "5.8"
         },
         {
           "player_id": "19957",
@@ -509,10 +494,22 @@
           "average": "5.7"
         },
         {
-          "player_id": "5100000032",
-          "name": "駒沢 颯",
-          "team": "滋賀",
+          "player_id": "10848",
+          "name": "中山 拓哉",
+          "team": "秋田",
           "average": "5.6"
+        },
+        {
+          "player_id": "51000344",
+          "name": "永野 威旺",
+          "team": "長崎",
+          "average": "5.6"
+        },
+        {
+          "player_id": "15752",
+          "name": "岡田 雄三",
+          "team": "富山",
+          "average": "5.5"
         },
         {
           "player_id": "51000234",
@@ -521,22 +518,22 @@
           "average": "5.5"
         },
         {
+          "player_id": "10832",
+          "name": "澁田 怜音",
+          "team": "京都",
+          "average": "5.4"
+        },
+        {
           "player_id": "5100000027",
           "name": "坂本 聖芽",
           "team": "大阪",
           "average": "5.3"
         },
         {
-          "player_id": "15752",
-          "name": "岡田 雄三",
-          "team": "富山",
-          "average": "5.1"
-        },
-        {
-          "player_id": "20023",
-          "name": "松山 駿",
-          "team": "川崎",
-          "average": "5.1"
+          "player_id": "51000502",
+          "name": "須藤 タイレル拓",
+          "team": "滋賀",
+          "average": "5.3"
         },
         {
           "player_id": "51000188",
@@ -545,21 +542,27 @@
           "average": "5.1"
         },
         {
-          "player_id": "51000502",
-          "name": "須藤 タイレル拓",
-          "team": "滋賀",
-          "average": "5.1"
+          "player_id": "20023",
+          "name": "松山 駿",
+          "team": "川崎",
+          "average": "4.9"
         },
         {
           "player_id": "5100000017",
           "name": "土家 大輝",
           "team": "信州",
-          "average": "4.9"
+          "average": "4.7"
         },
         {
           "player_id": "5100000022",
           "name": "米須 玲音",
           "team": "川崎",
+          "average": "4.5"
+        },
+        {
+          "player_id": "51000446",
+          "name": "市場 脩斗",
+          "team": "北海道",
           "average": "4.4"
         },
         {
@@ -569,22 +572,10 @@
           "average": "4.3"
         },
         {
-          "player_id": "51000446",
-          "name": "市場 脩斗",
-          "team": "北海道",
-          "average": "4.2"
-        },
-        {
           "player_id": "18399",
           "name": "長野 誠史",
           "team": "三河",
           "average": "3.7"
-        },
-        {
-          "player_id": "30398",
-          "name": "牧 隼利",
-          "team": "大阪",
-          "average": "3.3"
         },
         {
           "player_id": "10821",
@@ -599,10 +590,16 @@
           "average": "3.1"
         },
         {
+          "player_id": "30398",
+          "name": "牧 隼利",
+          "team": "大阪",
+          "average": "3.0"
+        },
+        {
           "player_id": "8654",
           "name": "津山 尚大",
           "team": "川崎",
-          "average": "3.1"
+          "average": "3.0"
         },
         {
           "player_id": "30399",
@@ -614,25 +611,19 @@
           "player_id": "51000435",
           "name": "田中 晴瑛",
           "team": "富山",
-          "average": "2.3"
+          "average": "2.1"
+        },
+        {
+          "player_id": "51000600",
+          "name": "岩屋 頼",
+          "team": "秋田",
+          "average": "2.1"
         },
         {
           "player_id": "18429",
           "name": "大崎 裕太",
           "team": "北海道",
-          "average": "2.0"
-        },
-        {
-          "player_id": "8756",
-          "name": "小野寺 祥太",
-          "team": "琉球",
-          "average": "2.0"
-        },
-        {
-          "player_id": "9329",
-          "name": "渡辺 竜之佑",
-          "team": "京都",
-          "average": "2.0"
+          "average": "1.9"
         },
         {
           "player_id": "51000252",
@@ -641,40 +632,34 @@
           "average": "1.9"
         },
         {
-          "player_id": "51000600",
-          "name": "岩屋 頼",
-          "team": "秋田",
+          "player_id": "8756",
+          "name": "小野寺 祥太",
+          "team": "琉球",
+          "average": "1.9"
+        },
+        {
+          "player_id": "9329",
+          "name": "渡辺 竜之佑",
+          "team": "京都",
           "average": "1.9"
         },
         {
           "player_id": "10852",
           "name": "水野 幹太",
           "team": "京都",
-          "average": "1.6"
+          "average": "1.5"
         },
         {
           "player_id": "8503",
           "name": "宇都 直輝",
           "team": "富山",
-          "average": "1.6"
+          "average": "1.5"
         },
         {
           "player_id": "51000350",
           "name": "菊地 広人",
           "team": "北海道",
-          "average": "1.4"
-        },
-        {
-          "player_id": "51000454",
-          "name": "根本 大",
-          "team": "三遠",
-          "average": "1.4"
-        },
-        {
-          "player_id": "8484",
-          "name": "篠山 竜青",
-          "team": "川崎",
-          "average": "1.4"
+          "average": "1.3"
         },
         {
           "player_id": "22401",
@@ -687,6 +672,18 @@
           "name": "栗原 翼",
           "team": "秋田",
           "average": "1.1"
+        },
+        {
+          "player_id": "8484",
+          "name": "篠山 竜青",
+          "team": "川崎",
+          "average": "1.1"
+        },
+        {
+          "player_id": "51000454",
+          "name": "根本 大",
+          "team": "三遠",
+          "average": "1.0"
         },
         {
           "player_id": "10297",
@@ -707,16 +704,16 @@
           "average": "0.7"
         },
         {
-          "player_id": "51000552",
-          "name": "児玉 ジュニア",
-          "team": "三遠",
-          "average": "0.4"
-        },
-        {
           "player_id": "51000603",
           "name": "新井 翔太",
           "team": "島根",
           "average": "0.4"
+        },
+        {
+          "player_id": "51000552",
+          "name": "児玉 ジュニア",
+          "team": "三遠",
+          "average": "0.2"
         },
         {
           "player_id": "8532",
@@ -728,7 +725,7 @@
           "player_id": "30459",
           "name": "平良 彰吾",
           "team": "三河",
-          "average": "-0.4"
+          "average": "-0.5"
         },
         {
           "player_id": "51000605",
@@ -740,73 +737,73 @@
           "player_id": "51000682",
           "name": "ブライアン・アンゴラ",
           "team": "富山",
-          "average": "26.8"
+          "average": "27.0"
         },
         {
           "player_id": "51000416",
           "name": "デイビッド・ヌワバ",
           "team": "琉球",
-          "average": "23.4"
+          "average": "24.2"
         },
         {
           "player_id": "19755",
           "name": "富永 啓生",
           "team": "北海道",
-          "average": "22.7"
+          "average": "23.3"
         },
         {
           "player_id": "51000658",
           "name": "キーボン・ハリス",
           "team": "信州",
-          "average": "21.7"
+          "average": "21.6"
         },
         {
           "player_id": "51000666",
           "name": "デクスター・デニス",
           "team": "島根",
-          "average": "17.9"
-        },
-        {
-          "player_id": "12577",
-          "name": "馬場 雄大",
-          "team": "長崎",
-          "average": "16.7"
-        },
-        {
-          "player_id": "51000670",
-          "name": "リーヴァイ・ランドルフ",
-          "team": "長崎",
-          "average": "16.6"
+          "average": "18.1"
         },
         {
           "player_id": "51000625",
           "name": "ジェイムズ・パルマージュニア",
           "team": "大阪",
-          "average": "16.4"
+          "average": "17.7"
+        },
+        {
+          "player_id": "12577",
+          "name": "馬場 雄大",
+          "team": "長崎",
+          "average": "17.1"
+        },
+        {
+          "player_id": "51000670",
+          "name": "リーヴァイ・ランドルフ",
+          "team": "長崎",
+          "average": "16.5"
         },
         {
           "player_id": "30403",
           "name": "西田 優大",
           "team": "三河",
-          "average": "13.3"
+          "average": "12.9"
         },
         {
           "player_id": "51000710",
           "name": "モハメド-アリ・アブドゥル-ラフマン",
           "team": "川崎",
-          "average": "11.5"
+          "average": "11.9"
         },
         {
           "player_id": "51000102",
           "name": "ドワイト・ラモス",
           "team": "北海道",
-          "average": "11.0"
+          "average": "10.7"
         },
         {
           "player_id": "32980",
           "name": "サーディ・ラベナ",
           "team": "富山",
-          "average": "8.7"
+          "average": "8.2"
         },
         {
           "player_id": "14302",
@@ -824,7 +821,7 @@
           "player_id": "8468",
           "name": "田口 成浩",
           "team": "秋田",
-          "average": "5.7"
+          "average": "5.4"
         },
         {
           "player_id": "5100000012",
@@ -833,22 +830,28 @@
           "average": "5.1"
         },
         {
-          "player_id": "51000116",
-          "name": "脇 真大",
-          "team": "琉球",
-          "average": "4.8"
-        },
-        {
           "player_id": "8516",
           "name": "中東 泰斗",
           "team": "名古屋D",
           "average": "4.8"
         },
         {
+          "player_id": "51000116",
+          "name": "脇 真大",
+          "team": "琉球",
+          "average": "4.7"
+        },
+        {
           "player_id": "8500",
           "name": "古川 孝敏",
           "team": "信州",
           "average": "4.4"
+        },
+        {
+          "player_id": "30465",
+          "name": "赤穂 雷太",
+          "team": "秋田",
+          "average": "4.3"
         },
         {
           "player_id": "5100000011",
@@ -863,45 +866,45 @@
           "average": "4.3"
         },
         {
-          "player_id": "20024",
-          "name": "前田 悟",
-          "team": "京都",
-          "average": "4.2"
-        },
-        {
-          "player_id": "30465",
-          "name": "赤穂 雷太",
-          "team": "秋田",
-          "average": "4.1"
-        },
-        {
           "player_id": "51000180",
           "name": "トロイ・マーフィージュニア",
           "team": "秋田",
           "average": "4.1"
         },
         {
+          "player_id": "20024",
+          "name": "前田 悟",
+          "team": "京都",
+          "average": "4.0"
+        },
+        {
           "player_id": "8494",
           "name": "須田 侑太郎",
           "team": "三河",
-          "average": "4.1"
+          "average": "3.8"
         },
         {
           "player_id": "51000731",
           "name": "リヴァース 怜央",
           "team": "三遠",
-          "average": "3.5"
+          "average": "3.6"
         },
         {
           "player_id": "32982",
           "name": "角野 亮伍",
           "team": "三河",
-          "average": "2.2"
+          "average": "2.3"
         },
         {
           "player_id": "51000113",
           "name": "飯尾 文哉",
           "team": "島根",
+          "average": "2.0"
+        },
+        {
+          "player_id": "51000441",
+          "name": "山内 ジャヘル琉人",
+          "team": "川崎",
           "average": "2.0"
         },
         {
@@ -914,13 +917,13 @@
           "player_id": "8727",
           "name": "川嶋 勇人",
           "team": "京都",
-          "average": "2.0"
+          "average": "1.7"
         },
         {
-          "player_id": "51000441",
-          "name": "山内 ジャヘル琉人",
-          "team": "川崎",
-          "average": "1.9"
+          "player_id": "51000108",
+          "name": "星野 京介",
+          "team": "信州",
+          "average": "1.6"
         },
         {
           "player_id": "30434",
@@ -935,33 +938,27 @@
           "average": "1.4"
         },
         {
-          "player_id": "51000108",
-          "name": "星野 京介",
-          "team": "信州",
-          "average": "1.3"
-        },
-        {
-          "player_id": "51000112",
-          "name": "二上 耀",
-          "team": "三遠",
-          "average": "1.0"
-        },
-        {
           "player_id": "51000464",
           "name": "泉 登翔",
           "team": "富山",
           "average": "1.0"
         },
         {
-          "player_id": "51000227",
-          "name": "松崎 裕樹",
-          "team": "北海道",
-          "average": "0.8"
-        },
-        {
           "player_id": "51000136",
           "name": "野﨑 由之",
           "team": "富山",
+          "average": "0.8"
+        },
+        {
+          "player_id": "51000112",
+          "name": "二上 耀",
+          "team": "三遠",
+          "average": "0.7"
+        },
+        {
+          "player_id": "51000227",
+          "name": "松崎 裕樹",
+          "team": "北海道",
           "average": "0.7"
         },
         {
@@ -974,7 +971,7 @@
           "player_id": "51000470",
           "name": "西田 陽成",
           "team": "滋賀",
-          "average": "0.4"
+          "average": "0.5"
         },
         {
           "player_id": "10893",
@@ -983,15 +980,15 @@
           "average": "0.3"
         },
         {
-          "player_id": "47407",
-          "name": "矢作 拓真",
-          "team": "三河",
+          "player_id": "15818",
+          "name": "葛原 大智",
+          "team": "富山",
           "average": "0.3"
         },
         {
-          "player_id": "51000361",
-          "name": "元田 大陽",
-          "team": "秋田",
+          "player_id": "47407",
+          "name": "矢作 拓真",
+          "team": "三河",
           "average": "0.3"
         },
         {
@@ -1007,12 +1004,6 @@
           "average": "0.3"
         },
         {
-          "player_id": "15818",
-          "name": "葛原 大智",
-          "team": "富山",
-          "average": "0.2"
-        },
-        {
           "player_id": "51000305",
           "name": "若野 瑛太",
           "team": "名古屋D",
@@ -1022,6 +1013,12 @@
           "player_id": "10850",
           "name": "関野 剛平",
           "team": "北海道",
+          "average": "0.1"
+        },
+        {
+          "player_id": "51000361",
+          "name": "元田 大陽",
+          "team": "秋田",
           "average": "0.1"
         },
         {
@@ -1052,31 +1049,31 @@
           "player_id": "51000269",
           "name": "アンジェロ・カロイアロ",
           "team": "京都",
-          "average": "26.3"
+          "average": "26.2"
         },
         {
           "player_id": "51000655",
           "name": "ジェイク・ヴァン・タバーゲン",
           "team": "三遠",
-          "average": "22.1"
+          "average": "22.6"
         },
         {
           "player_id": "51000612",
           "name": "ゼイビア・スニード",
           "team": "滋賀",
-          "average": "20.3"
+          "average": "20.2"
         },
         {
           "player_id": "51000268",
           "name": "アーロン・ヘンリー",
           "team": "名古屋D",
-          "average": "19.6"
+          "average": "19.7"
         },
         {
           "player_id": "51000638",
           "name": "デメトレ・リバース",
           "team": "京都",
-          "average": "11.7"
+          "average": "12.0"
         },
         {
           "player_id": "32984",
@@ -1088,43 +1085,37 @@
           "player_id": "8608",
           "name": "トーマス・ケネディ",
           "team": "三河",
-          "average": "5.9"
-        },
-        {
-          "player_id": "30521",
-          "name": "ラシード ファラーズ",
-          "team": "富山",
-          "average": "4.8"
+          "average": "5.8"
         },
         {
           "player_id": "51000730",
           "name": "チェ ジュンヨン",
           "team": "長崎",
-          "average": "4.8"
+          "average": "5.0"
+        },
+        {
+          "player_id": "30521",
+          "name": "ラシード ファラーズ",
+          "team": "富山",
+          "average": "4.6"
         },
         {
           "player_id": "9405",
           "name": "森川 正明",
           "team": "長崎",
-          "average": "4.0"
+          "average": "4.1"
         },
         {
           "player_id": "5100000014",
           "name": "佐土原 遼",
           "team": "琉球",
-          "average": "3.4"
+          "average": "3.6"
         },
         {
           "player_id": "26926",
           "name": "ホール 百音 アレックス",
           "team": "京都",
-          "average": "2.3"
-        },
-        {
-          "player_id": "5100000021",
-          "name": "星川 堅信",
-          "team": "長崎",
-          "average": "2.3"
+          "average": "2.4"
         },
         {
           "player_id": "5100000030",
@@ -1133,10 +1124,10 @@
           "average": "2.3"
         },
         {
-          "player_id": "51000239",
-          "name": "東海林 奨",
-          "team": "信州",
-          "average": "2.3"
+          "player_id": "5100000021",
+          "name": "星川 堅信",
+          "team": "長崎",
+          "average": "2.1"
         },
         {
           "player_id": "51000137",
@@ -1145,10 +1136,16 @@
           "average": "2.0"
         },
         {
+          "player_id": "51000239",
+          "name": "東海林 奨",
+          "team": "信州",
+          "average": "1.8"
+        },
+        {
           "player_id": "51000662",
           "name": "マーク・アルーホリー",
           "team": "島根",
-          "average": "2.0"
+          "average": "1.8"
         },
         {
           "player_id": "51000118",
@@ -1160,19 +1157,19 @@
           "player_id": "51000499",
           "name": "ジェイク幸輝・ホルツ",
           "team": "名古屋D",
-          "average": "1.2"
+          "average": "1.1"
         },
         {
           "player_id": "32983",
           "name": "駒水 大雅 ジャック",
           "team": "滋賀",
-          "average": "0.8"
+          "average": "1.0"
         },
         {
           "player_id": "51000343",
           "name": "江原 信太朗",
           "team": "滋賀",
-          "average": "0.4"
+          "average": "0.6"
         },
         {
           "player_id": "51000498",
@@ -1181,39 +1178,39 @@
           "average": "0.2"
         },
         {
+          "player_id": "8492",
+          "name": "長谷川 技",
+          "team": "川崎",
+          "average": "0.2"
+        },
+        {
+          "player_id": "51000590",
+          "name": "田中 流嘉州",
+          "team": "長崎",
+          "average": "0.1"
+        },
+        {
           "player_id": "5100000025",
           "name": "兪 龍海",
           "team": "三遠",
           "average": "0.0"
         },
         {
-          "player_id": "51000590",
-          "name": "田中 流嘉州",
-          "team": "長崎",
+          "player_id": "51000132",
+          "name": "横地 聖真",
+          "team": "島根",
           "average": "0.0"
         },
         {
           "player_id": "51000202",
           "name": "内藤 耀悠",
           "team": "北海道",
-          "average": "-0.1"
-        },
-        {
-          "player_id": "8492",
-          "name": "長谷川 技",
-          "team": "川崎",
-          "average": "-0.3"
+          "average": "-0.2"
         },
         {
           "player_id": "8738",
           "name": "張本 天傑",
           "team": "名古屋D",
-          "average": "-0.6"
-        },
-        {
-          "player_id": "51000132",
-          "name": "横地 聖真",
-          "team": "島根",
           "average": "-0.7"
         },
         {
@@ -1232,61 +1229,61 @@
           "player_id": "5100000088",
           "name": "ニック・ケイ",
           "team": "島根",
-          "average": "29.4"
+          "average": "29.2"
         },
         {
           "player_id": "51000312",
           "name": "ザック・オーガスト",
           "team": "滋賀",
-          "average": "25.9"
+          "average": "25.8"
         },
         {
           "player_id": "5100000046",
           "name": "スコット・エサトン",
           "team": "名古屋D",
-          "average": "23.3"
-        },
-        {
-          "player_id": "51000294",
-          "name": "ヴォーディミル・ゲルン",
-          "team": "大阪",
-          "average": "21.8"
+          "average": "23.4"
         },
         {
           "player_id": "51000528",
           "name": "マイク・ダウム",
           "team": "信州",
-          "average": "21.2"
+          "average": "21.3"
         },
         {
-          "player_id": "9040",
-          "name": "ダバンテ・ガードナー",
-          "team": "三河",
-          "average": "21.0"
+          "player_id": "51000294",
+          "name": "ヴォーディミル・ゲルン",
+          "team": "大阪",
+          "average": "21.2"
         },
         {
           "player_id": "51000304",
           "name": "ジャレル・ブラントリー",
           "team": "長崎",
-          "average": "20.7"
+          "average": "20.9"
+        },
+        {
+          "player_id": "9040",
+          "name": "ダバンテ・ガードナー",
+          "team": "三河",
+          "average": "20.9"
         },
         {
           "player_id": "51000318",
           "name": "ダラル・ウィリス ジュニア",
           "team": "富山",
-          "average": "20.6"
+          "average": "20.4"
         },
         {
           "player_id": "51000521",
           "name": "ヤニー・ウェッツェル",
           "team": "秋田",
-          "average": "20.5"
+          "average": "20.1"
         },
         {
           "player_id": "51000296",
           "name": "ジョン・ハーラー",
           "team": "北海道",
-          "average": "20.3"
+          "average": "20.0"
         },
         {
           "player_id": "51000627",
@@ -1304,7 +1301,7 @@
           "player_id": "51000101",
           "name": "ライアン・クリーナー",
           "team": "滋賀",
-          "average": "19.3"
+          "average": "19.0"
         },
         {
           "player_id": "51000637",
@@ -1313,52 +1310,52 @@
           "average": "18.5"
         },
         {
-          "player_id": "26886",
-          "name": "マット・ボンズ",
-          "team": "川崎",
-          "average": "18.0"
-        },
-        {
           "player_id": "51000406",
           "name": "ゲイリー・クラーク",
           "team": "北海道",
-          "average": "17.8"
+          "average": "17.6"
+        },
+        {
+          "player_id": "26886",
+          "name": "マット・ボンズ",
+          "team": "川崎",
+          "average": "17.4"
         },
         {
           "player_id": "51000396",
           "name": "ライアン・ルーサー",
           "team": "名古屋D",
-          "average": "17.1"
-        },
-        {
-          "player_id": "51000653",
-          "name": "ヴィット・ブラウン",
-          "team": "三遠",
-          "average": "16.6"
+          "average": "17.3"
         },
         {
           "player_id": "51000297",
           "name": "アーロン・ホワイト",
           "team": "三河",
-          "average": "16.0"
+          "average": "16.6"
+        },
+        {
+          "player_id": "51000653",
+          "name": "ヴィット・ブラウン",
+          "team": "三遠",
+          "average": "16.4"
         },
         {
           "player_id": "51000681",
           "name": "アミール・シムズ",
           "team": "富山",
-          "average": "16.0"
+          "average": "16.3"
         },
         {
           "player_id": "51000659",
           "name": "マーカス・リー",
           "team": "信州",
-          "average": "14.7"
+          "average": "14.8"
         },
         {
           "player_id": "26874",
           "name": "ジョーダン・ヒース",
           "team": "島根",
-          "average": "13.2"
+          "average": "12.8"
         },
         {
           "player_id": "9063",
@@ -1370,43 +1367,43 @@
           "player_id": "20017",
           "name": "ケビン・ジョーンズ",
           "team": "琉球",
-          "average": "11.5"
+          "average": "10.9"
         },
         {
           "player_id": "12642",
           "name": "アンジェロ・チョル",
           "team": "秋田",
-          "average": "10.2"
+          "average": "9.4"
         },
         {
           "player_id": "51000671",
           "name": "ジャオ バイチン",
           "team": "秋田",
-          "average": "7.7"
+          "average": "7.5"
         },
         {
           "player_id": "51000639",
           "name": "マイケル・フィリップス",
           "team": "京都",
-          "average": "6.0"
-        },
-        {
-          "player_id": "51000620",
-          "name": "ソン ギョチャン",
-          "team": "大阪",
-          "average": "5.6"
+          "average": "5.7"
         },
         {
           "player_id": "9033",
           "name": "竹内 譲次",
           "team": "大阪",
-          "average": "5.4"
+          "average": "5.1"
+        },
+        {
+          "player_id": "51000620",
+          "name": "ソン ギョチャン",
+          "team": "大阪",
+          "average": "5.0"
         },
         {
           "player_id": "36414",
           "name": "ワース・スミス",
           "team": "三遠",
-          "average": "4.4"
+          "average": "4.7"
         },
         {
           "player_id": "15815",
@@ -1418,7 +1415,7 @@
           "player_id": "5100000087",
           "name": "トビン マーカス海舟",
           "team": "信州",
-          "average": "3.0"
+          "average": "3.2"
         },
         {
           "player_id": "51000349",
@@ -1436,7 +1433,7 @@
           "player_id": "9283",
           "name": "小阪 彰久",
           "team": "三河",
-          "average": "0.2"
+          "average": "0.3"
         },
         {
           "player_id": "8486",
@@ -1445,68 +1442,68 @@
           "average": "0.1"
         },
         {
+          "player_id": "8469",
+          "name": "菅澤 紀行",
+          "team": "三遠",
+          "average": "-0.3"
+        },
+        {
           "player_id": "10258",
           "name": "土屋 アリスター時生",
           "team": "長崎",
           "average": "-0.5"
         },
         {
-          "player_id": "8469",
-          "name": "菅澤 紀行",
-          "team": "三遠",
-          "average": "-0.5"
-        },
-        {
           "player_id": "26914",
           "name": "ジャック・クーリー",
           "team": "琉球",
-          "average": "26.6"
+          "average": "26.4"
         },
         {
           "player_id": "26922",
           "name": "チャールズ・ジャクソン",
           "team": "京都",
-          "average": "26.2"
+          "average": "25.7"
         },
         {
           "player_id": "12582",
           "name": "アレックス・カーク",
           "team": "川崎",
-          "average": "20.4"
+          "average": "20.5"
         },
         {
           "player_id": "26912",
           "name": "ショーン・オマラ",
           "team": "三河",
-          "average": "20.0"
-        },
-        {
-          "player_id": "43452",
-          "name": "ダモンテ・ドッド",
-          "team": "大阪",
-          "average": "5.2"
+          "average": "20.3"
         },
         {
           "player_id": "51000576",
           "name": "クエンティン・ミロラ・ブラウン",
           "team": "名古屋D",
-          "average": "5.0"
+          "average": "4.9"
         },
         {
-          "player_id": "5100000015",
-          "name": "川真田 紘也",
-          "team": "琉球",
-          "average": "2.1"
+          "player_id": "43452",
+          "name": "ダモンテ・ドッド",
+          "team": "大阪",
+          "average": "4.5"
         },
         {
           "player_id": "9369",
           "name": "河田 チリジ",
           "team": "信州",
-          "average": "2.1"
+          "average": "2.4"
+        },
+        {
+          "player_id": "5100000015",
+          "name": "川真田 紘也",
+          "team": "琉球",
+          "average": "1.9"
         }
       ],
       "retrieved_at": "2026-12-27T08:13:09.234988+00:00",
-      "averages_at": "2026-12-27T10:26:52.242060+00:00",
+      "averages_at": "2026-12-27T11:26:13.606107+00:00",
       "averages_error": null,
       "sources": [
         "https://www.bleague.jp/club_detail/?TeamID=2488",
