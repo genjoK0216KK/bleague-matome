@@ -1,0 +1,102 @@
+{
+  "id": "a212c2a09d4562b3afd9",
+  "article_path": "article-daily-20261228.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+  "source_commit": "",
+  "source_blob_sha": "98b80ff79801d101a3a892951f870056e7325337",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e16e3df3d1f32e9a3e7d456997a13589d4e3391076d7193c7a875f387412c5fa",
+  "last_observed_blob_sha": "98b80ff79801d101a3a892951f870056e7325337",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T23:23:48.313831+00:00",
+  "creation_event_id": "54eaacc0bbf5214eac97",
+  "event_blob_sha": "98b80ff79801d101a3a892951f870056e7325337",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/a212c2a09d4562b3afd9/thumbnail.png",
+  "image_sha256": "e2c7c3d10ff4b06636004a1b9f0d50a3020d01bf7af1f97efd5aeca9214acd79",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "98b80ff79801d101a3a892951f870056e7325337",
+    "text_lines": [
+      "試合結果",
+      "12月27日｜北海道戦",
+      "群馬 勝利",
+      "107-95",
+      "富永啓生42得点も敗戦",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+        "usage": "本文・勝敗・最終スコア・試合日・人物・得点の根拠。関連リンク先は本文根拠に使用せず。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/source.txt",
+        "usage": "1試合の結果。12月27日に群馬が北海道に107-95で勝利。本文の主役は富永啓生で42得点も敗戦。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "背景・配色・描画スタイルのみ。人物・文字・数字は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_reason": "見出し・リード・個人記録の節・予測検証で最も大きく扱われる選手。ランダムではない。",
+        "references": [
+          {
+            "publisher": "レバンガ北海道公式",
+            "url": "https://www.levanga.com/team/players/detail/id=19131",
+            "image_url": "https://bleague.bl.kuroco-img.app/v=2026122716/files/user/roster/702/2026-27/19755_01.jpg",
+            "local_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/references/tominaga-official-profile.jpg",
+            "usage": "公式プロフィール写真を実見し、髪型・輪郭・目鼻・ひげの状態を確認。容姿参照のみ。"
+          },
+          {
+            "publisher": "レバンガ北海道公式",
+            "url": "https://www.levanga.com/roster/players/detail/id=19131",
+            "image_url": "https://www.levanga.com/files/user/player_lp/image/tominaga/kv_sp.jpg",
+            "local_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/references/tominaga-official-kv.jpg",
+            "usage": "公式人物ビジュアルを実見。顔と体格の補助参照。公式Q&Aの利き手「左」も確認。本文の成績の根拠には使わない。"
+          }
+        ],
+        "appearance_notes": "短い黒髪で前髪に分け目、頬に丸みのある幅広の輪郭、細めの目、まっすぐな眉、短く丸い顎。肌と髪は自然な色。フルカラーの手描き表現。",
+        "depiction": "左利きのシュートを示すイメージ。特定の実際のプレーの再現ではない。公式写真の貼り付け、チームやリーグのロゴ、背番号は使用しない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: Japanese basketball article thumbnail, one finished PNG, landscape 16:9, 1536x864 or larger.\nPrimary request: Create one polished hand-drawn editorial thumbnail for the fixed article about Gunma defeating Hokkaido 107-95 on December 27. Use the approved navy-and-full-color visual style already viewed in this conversation. It must be readable as a small article card.\n\nScene/backdrop: Deep navy #12305A fading to darker navy in the distance, restrained ink grain and only a few energetic diagonal brush strokes in lime #CCF43B and orange #F08A3C. No white or black background.\nSubject: Exactly one real player, Keisei Tominaga (富永啓生), who is the main player discussed in the article. Use the official Levanga profile portraits viewed in this conversation to guide his likeness only; completely redraw him as an illustration, never paste any photo. His current portrait has short black parted hair with soft fallen front locks, a broad rounded face and full cheeks, slightly narrow almond eyes, straight brows, broad gentle nose, a short rounded chin, and no full beard or moustache. Natural warm light skin, natural dark hair, sturdy athletic build. Do not substitute the older bearded player shown in the style example.\nPose: Energetic left-handed shooting motion, three-quarter view, clearly recognizable face looking toward an imaginary basket outside the frame. His own left hand supports the underside/back of an orange basketball above the left side of his forehead; his right hand guides its side. Bent elbows and subtly twisting torso communicate the rising shot. Both hands must have anatomically correct fingers and wrists. Keep the entire ball, head and hands inside the frame with breathing room. A deliberate crop at the thighs is fine. Plain white basketball jersey and shorts with navy trim, without names, numbers, logos or sponsor marks.\nComposition/framing: Original composition, not a copy of a real game moment. Player on the right approximately 42 percent of canvas, headline block on the left approximately 58 percent, ample clear navy space behind text. The figure must not overlap text. Avoid portrait-panel borders, scoreboards, crowd, hoop, extra players or any photographic elements.\n\nTypography: Extra-bold clean Japanese Gothic headline with subtle hand-ink edge. The winning team and score are by far the largest elements, spanning only TWO main headline lines. High contrast lime and white, no shadow that reduces readability. Keep all copy comfortably inset from the edge, readable and correctly spelled. No unrequested text.\n\nText (verbatim) and hierarchy:\nSmall top-left lime brush label with navy lettering: \"試合結果\"\nSmall white context line below the label: \"12月27日｜北海道戦\"\nMain headline line 1, huge bold lime: \"群馬 勝利\"\nMain headline line 2, huge bold white, score digits largest: \"107-95\"\nOne clearly smaller supporting line below the score, white: \"富永啓生42得点も敗戦\"\nBottom-left readable small white disclosure, two lines:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\n\nConstraints: This is a conceptual illustration, not a recreation of a documented moment. Only the literal text above may appear. The main result is Gunma 107, Hokkaido 95; Tominaga is on the losing side, so keep the supporting line's も敗戦 intact. Do not turn this into an individual-player statistics headline. No extra figures, logos, team insignias, brand marks, league marks, jersey lettering or jersey numbers. No watermark beyond the requested AI disclosure. Natural full-color painted skin and fabric with decisive ink/brush contours, not photorealistic, not monochrome, not a fictional athlete. Do not inherit dates, names, numbers or text from the style reference.\n\nONE PERMITTED REVISION\nUse case: precise-object-edit\nEdit the supplied thumbnail. Make exactly one targeted correction: the basketball at the top right is cropped by the upper canvas edge. Scale the entire player together with BOTH arms, hands, ball and clothing down slightly (about 8 percent) as one coherent figure and shift that figure downward enough to leave a clean navy margin of at least 40 pixels ABOVE the complete basketball and all fingers. Keep the ball completely round and fully in frame. Keep the player anchored on the right; a deliberate crop at the lower thighs is allowed. Do not crop the head, hands or ball.\nPreserve everything else: exact 16:9 landscape dimensions, all Japanese text, typography, text placement and relative sizes, navy background, lime and orange brushwork, natural full-color hand-drawn style, the real Keisei Tominaga's facial likeness and hairstyle, left-handed shooting pose, anatomy, plain white/navy uniform with no logos or numbers. No new content. In particular preserve the exact result 107-95, winning team 群馬, losing-player qualifier も敗戦 and both AI/image disclaimer lines.\nText remains exactly:\n試合結果\n12月27日｜北海道戦\n群馬 勝利\n107-95\n富永啓生42得点も敗戦\nイラスト（AI生成）\n成績をもとにしたイメージ\nNo photo elements, no team/league logos, no extra person, no new words or numbers.",
+    "generator": {
+      "name": "image_gen",
+      "mode": "built-in",
+      "attempts": 2,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2b9d1-41a0-73b0-8d06-65f4db0b74b5/exec-634beb81-63b9-4947-9e82-25a33872f554.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/a212c2a09d4562b3afd9/generated.png",
+      "review": {
+        "initial": "文字・勝敗・人物・注記は確認済み。ボール上端の見切れでレイアウト不合格。1回のみ修正。",
+        "final": "修正後の生成画像を実見。ボール・両手・頭部は枠内。人物は大腿部で意図的なクロップ。手指・腕のつながりに目立った破綻なし。公式画像と顔立ち・短い黒髪・輪郭を比較。写真・ロゴ・背番号なし。",
+        "text_and_numbers": "試合結果／12月27日｜北海道戦／群馬 勝利／107-95／富永啓生42得点も敗戦を画像で読取り、固定原稿と照合。主見出しは2行、群馬とスコアが最大。",
+        "source_qualifiers": "12月27日の1試合の確定結果のみを主表示。前日・次戦・順位の数字を混ぜていない。富永選手の42得点と敗戦をセットで明記。実際の特定プレーの再現とは表示していない。",
+        "likeness_or_no_named_person": "本文の主役・富永啓生の公式プロフィールと照合。短い黒髪、前髪の分け目、丸みのある頬・顎、細めの目、眉・鼻の特徴を確認。架空選手ではなく本人を描写したイラスト。",
+        "layout": "紺背景、ライムと白の文字、ライム・オレンジの筆線、フルカラーの選手。最終版は頭・手・ボールの見切れ、文字の隠れなし。",
+        "ai_label": "左下に「イラスト（AI生成）」「成績をもとにしたイメージ」を画像上で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T23:27:07.896305+00:00",
+  "publication_approved": false
+}
