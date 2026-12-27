@@ -1,0 +1,109 @@
+{
+  "id": "0cd04816262f432661fb",
+  "article_path": "article-games-20261228.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261228.html",
+  "source_commit": "",
+  "source_blob_sha": "4fdb4f4e31c7c66126daaaea0ad4da0ce5e287e6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "752f0df4478f08b77b1874c3b972b59c5c20910ae3b7a3d78d289e5acef471c1",
+  "last_observed_blob_sha": "4fdb4f4e31c7c66126daaaea0ad4da0ce5e287e6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0cd04816262f432661fb/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0cd04816262f432661fb/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T18:17:44.794860+00:00",
+  "creation_event_id": "3acc2de7af17c24780db",
+  "event_blob_sha": "4fdb4f4e31c7c66126daaaea0ad4da0ce5e287e6",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0cd04816262f432661fb/thumbnail.png",
+  "image_sha256": "d0edbbbdac8f716c37fdf76b141b92d534a98e3b912c919bd5bb86b0c036d450",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4fdb4f4e31c7c66126daaaea0ad4da0ce5e287e6",
+    "text_lines": [
+      "日程・順位",
+      "12/28",
+      "リーグ戦なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "2026-12-28 03:06 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261228.html",
+        "note": "固定HTML。日付、リーグ戦なし、対象3リーグ、資料取得時点を確認。記事URLのライブ本文は使用していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "source.txt",
+        "note": "固定文章。HTMLと見出し・日付・対象リーグ・資料取得時点の一致を確認。"
+      },
+      {
+        "role": "style_and_quality_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで実見。紺背景、ライムと白の見出し、自然色の選手、ライムとオレンジの筆線を参照。参照画像の本文情報は持ち越していない。"
+      },
+      {
+        "role": "player_selection_only",
+        "url": "https://www.bleague.jp/roster/?c=&club=&e=%E5%9C%A8%E7%B1%8D%E4%B8%AD&o=random&p=&pageID=1&tab=1&year=2026",
+        "note": "B.LEAGUE公式の2026年在籍中の選手一覧。取得した40人から抽選。"
+      },
+      {
+        "role": "player_identity_active_status_and_appearance_only",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000521"
+      },
+      {
+        "role": "official_portrait_visual_reference_only",
+        "url": "https://www.bleague.jp/files/user/roster/693/2026-27/51000521_03.png",
+        "note": "公式プロフィールHTMLのkvPlayer3Srcから参照先を確認して取得し、view_imageで実見。写真・ロゴ・スポンサー表記は成果物に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ヤニー・ウェッツェル",
+        "name_en": "Yanni Wetzell",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名・チーム名の記載がないため、指定の選択順に従いB.LEAGUEの現役選手を選択。",
+        "selection_method": "公式2026年在籍中一覧の表示40人を対象にPython random.SystemRandom().randrange(40)で抽選。0始まりインデックス37（38人目）。再抽選なし。",
+        "official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=51000521",
+        "official_portrait": "https://www.bleague.jp/files/user/roster/693/2026-27/51000521_03.png",
+        "active_status_verified": "公式プロフィールに2026-27 秋田所属と記載。",
+        "observed_appearance": "短い濃茶色の髪、上部は少し波打つ横分け、短いサイド、明るい肌、縦長で角のある輪郭、直線的な鼻、明るい目、ひげなし。長身で肩幅のある体格。",
+        "portrayal": "白と紺の無地ユニフォームで両手にボールを構え、パスへ移るプレー姿の手描きイラスト。実際の試合場面の再現ではない。",
+        "name_or_stats_in_image": false,
+        "photo_embedded": false,
+        "illustration_only": true
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: Japanese basketball editorial thumbnail, a single finished PNG, landscape 16:9, 1536x864 or larger. Create exactly one image.\nPrimary request: Produce an original hand-painted basketball illustration thumbnail for the fixed article whose headline is “12/28 リーグ戦なし”. It is a schedule/no-league-games article, not a game result, prediction, or player performance article.\n\nStyle reference: Match the approved navy/full-color style image previously viewed: deep navy #12305A fading into darker navy; bold readable Japanese condensed/heavy brush typography; natural full-color illustrated skin and hair; white and navy generic uniform; orange ball; a few sweeping lime #CCF43B and orange #F08A3C ink brush strokes. The background stays navy. Crisp editorial ink drawing with visible painterly brush texture, not photographic and not 3D. Use the reference's visual treatment only, never copy its old text, date, subject, player, venue, or claims.\n\nSubject: One real basketball player: Yanni Wetzell / ヤニー・ウェッツェル, selected randomly, depicted as a drawn likeness based on the official B.LEAGUE 2026-27 portrait that was visually checked. Preserve his specific appearance: very tall athletic broad-shouldered build, fair natural warm skin, elongated oval/angular face, prominent straight nose, strong chin and jaw, clean-shaven face, short dark brown hair with short sides and a slightly wavy swept-up side-parted top, light blue-gray eyes, brown eyebrows, slightly prominent ears. The official reference has a pink sponsor-covered uniform: DO NOT copy that uniform or any photography. Instead hand-draw him in a plain white basketball singlet and shorts with navy trim, entirely blank with no letters, numbers, logos or sponsors.\nAction: on the right 42 percent, dynamic three-quarter turning basketball stance, knees bent, torso twisting into a two-handed chest pass, orange basketball held securely by both hands in front of his chest/right side. Keep the face clearly visible in a three-quarter front angle. Both hands anatomically coherent with natural fingers on opposite sides of ball. One player only. This is an imagined generic basketball pose, not a real match, particular highlight, event appearance or performance. No arena crowd, scoreboard, opponent, hoop or team insignia.\n\nComposition: Text area on left about 57 percent, player on right with visual breathing room and no overlap over text. Wide 16:9. Safe margins about 5 percent. Show head, ball and hands fully, with intentional lower-thigh crop allowed. The two main headline lines are the dominant element and read instantly at small thumbnail size. Layer a few lime and orange diagonal brush strokes behind the figure. Minimal elements and no clutter.\nExact Japanese text only:\nTop-left small category badge on a lime brush tab, navy text: “日程・順位”\nHuge headline line 1, lime: “12/28”\nHuge headline line 2, white: “リーグ戦なし”\nSmaller supporting line, white: “B.PREMIER・B.ONE・B.NEXT”\nSmall but legible footer line, white: “2026-12-28 03:06 JST時点”\nSmall but clearly legible bottom label, white: “イラスト（AI生成）｜イメージ”\nEnsure exact text spelling and punctuation. There must be exactly two large headline lines; other text is secondary.\nConstraints: Do not include the player's name or any player statistics, uniform number, performance claims, scores, winner/team name, official league logo, team logo, sponsor wording or photo. No implication that this player played on 12/28. Only the six specified text lines may appear. The date, no-league-game statement, scope and snapshot time come exclusively from the provided fixed article; external official material is used only to establish the real player's identity, active status and appearance.\n\nSINGLE REVISION\nUse case: precise-object-edit\nEdit the FIRST input image (the navy Japanese basketball thumbnail). The SECOND input image is the official B.LEAGUE photo of real player Yanni Wetzell, for likeness reference only; never paste the photograph or use its uniform logos.\nMake ONE targeted layout correction: fit the entire illustrated basketball player, ball and all fingers more comfortably inside the right side by scaling the illustrated figure and his held ball down approximately 10 percent, keeping his lower-thigh crop at the bottom. Leave at least 70 pixels of navy breathing room between the rightmost fingertip/ball and the right edge, and at least 40 pixels above his hair. Keep all of the headline text unobstructed.\nPreserve all six text lines EXACTLY as in the first image, in the same left-side positions, sizes and colors: 日程・順位 ; 12/28 ; リーグ戦なし ; B.PREMIER・B.ONE・B.NEXT ; 2026-12-28 03:06 JST時点 ; イラスト（AI生成）｜イメージ .\nKeep the same real-player identity and natural colors, short side-parted wavy dark brown hair, clean-shaven angular face, fair skin and light eyes. Maintain the two-hand passing pose, orange basketball, blank white/navy uniform, navy background, lime and orange brush treatment and hand-painted illustration style.\nNo new text. No player name, stats, uniform numbers, team/league logos, sponsors, photos or real-match claims. Exactly one final PNG, keep the same approximately 16:9 canvas size.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generation_count": 1,
+      "revision_count": 1,
+      "revision_reason": "右端の手とボールの余白を広げる。",
+      "final_original_path": "/Users/genjo/.codex/generated_images/01a2b8b9-0d02-7751-ac58-d778a6d7bdde/exec-a7df2f8a-1975-45a9-ac0b-d02df9c7260c.png",
+      "output": "generated.png",
+      "dimensions": {
+        "width": 1672,
+        "height": 941
+      },
+      "qa_evidence": "最終生成画像を表示して確認し、保存PNGからsipsで作った検品専用JPEGもview_imageで実見。見出し、日付、対象3リーグ、取得時点、本人の特徴、手指、余白、無地の衣装、AI表示を確認。元PNGは加工せずコピーする。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T18:21:52.491990+00:00",
+  "publication_approved": false
+}
