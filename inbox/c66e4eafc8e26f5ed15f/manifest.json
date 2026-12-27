@@ -1,0 +1,94 @@
+{
+  "id": "c66e4eafc8e26f5ed15f",
+  "article_path": "article-analysis-shinshu-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-shinshu-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "227f8b129c6bcd0da4dc311becaa0fb4a708ca18",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "bdb538ea85434fb2cbf3b4221db5cdb8957e3df5bff769119b9d366ed4c33f22",
+  "last_observed_blob_sha": "227f8b129c6bcd0da4dc311becaa0fb4a708ca18",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c66e4eafc8e26f5ed15f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c66e4eafc8e26f5ed15f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T03:37:33.319590+00:00",
+  "creation_event_id": "027a50f6e00204a208d2",
+  "event_blob_sha": "227f8b129c6bcd0da4dc311becaa0fb4a708ca18",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c66e4eafc8e26f5ed15f/thumbnail.png",
+  "image_sha256": "9e2671fde4f82cbae43acafcbf4ebef9d10b8d1c5bc5fad3f1db29f6a68b9154",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "227f8b129c6bcd0da4dc311becaa0fb4a708ca18",
+    "text_lines": [
+      "信州 直近5試合",
+      "相手の3P成功率",
+      "39.1%",
+      "相手の強さ・日程は未調整",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c66e4eafc8e26f5ed15f/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-analysis-shinshu-20261227.html",
+        "facts_used": [
+          "信州の直近5試合",
+          "相手の3P成功率39.1%",
+          "相手の強さや日程の違いは調整していない"
+        ],
+        "classification": "チーム分析。サイト上の試合結果カテゴリにかかわらず本文の主題に従い種類の札を付けない。単一試合のスコア・勝者は表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c66e4eafc8e26f5ed15f/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "verification": "HTMLと文字・数字・留保を照合。外部資料の成績は使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの作風のみを参照。view_imageで確認。参照画像の文字・選手・成績は転用しない。"
+      },
+      {
+        "url": "https://www.b-warriors.net/team/players/detail/id=20418?PlayerID=51000658",
+        "role": "公式選手プロフィール。人物の容姿確認のみ。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026122616/files/user/roster/716/2026-27/51000658_01.jpg",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c66e4eafc8e26f5ed15f/references/kevon-harris-official.jpg",
+        "role": "公式プロフィール写真をview_imageで確認。写真・ロゴは完成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キーボン・ハリス",
+        "selection": "ランダム",
+        "selection_reason": "チーム全体が主題の記事のため、本文に実名で登場する4選手からPython secrets.choiceで1人を無作為選択。",
+        "selection_pool": [
+          "マイク・ダウム",
+          "キーボン・ハリス",
+          "土家大輝",
+          "古川孝敏"
+        ],
+        "official_profile": "https://www.b-warriors.net/team/players/detail/id=20418?PlayerID=51000658",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2026122616/files/user/roster/716/2026-27/51000658_01.jpg",
+        "observed_appearance": "濃い茶色の肌、後ろに束ねた黒いロックス、太い眉、深い目元、広い鼻、厚い唇、口ひげと顎まで密な黒ひげ、がっしりした肩と腕。",
+        "portrayal": "白と紺の無地ユニフォームでボールを肩付近に保持し、体をひねるプレーのイメージ。特定の実戦場面の再現ではない。名前・背番号・個人成績を画像に掲載しない。",
+        "visual_check": "最終PNGをview_imageで実見し、公式写真の髪型・輪郭・ひげ・目鼻の特徴が反映された手描きイラストであることを確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset: ONE finished Japanese basketball editorial thumbnail, wide 16:9 landscape, 1536 x 864 pixels or larger equivalent. Generate one PNG.\nCreate an original full-color hand-inked sports illustration in the approved reference style visible in this conversation: deep navy #12305A background shading darker into the distance, enormous lime #CCF43B and white Japanese typography, exactly two accent brush colors lime and orange #F08A3C. Painterly ink, confident rough brush texture, sparse high-impact layout. Never white or black background.\nThe actual article is a TEAM ANALYSIS of Shinshu's last five games, not a single-match result or individual-player analysis. NO category badge, no match score, no winner, no date, no player name, no jersey number.\nSubject: exactly one REAL athlete, Kevon Harris (キーボン・ハリス), using the official profile portrait already viewed only for likeness. Preserve his dark brown natural skin, broad angular face and firm jaw, deep-set dark eyes with strong brows, broad nose, full lips, thick full black beard and moustache, black medium-length locs tied back with some hanging behind the neck, muscular athletic shoulders and arms. Keep the face recognizable and clear. Do not copy the official photo itself or any logos. Do not reproduce the Japanese man in the approved style reference.\nAction and composition: text occupies left 56%, athlete on right 44%, dynamic three-quarter-view basketball pivot while securing an orange basketball in both hands close to his right shoulder, elbows naturally bent, torso twisting and one bent knee visible. Face turns toward the left with concentrated expression. Make anatomy and fingers convincing. Plain white uniform with navy trim and loose shorts, natural-colored skin and hair, subtle arm tattoos from the portrait but no invented letters. Head, hands and ball entirely inside the canvas. Lower leg may extend beyond bottom edge. Lime and orange diagonal brush strokes behind the athlete create motion. This is a generic imagined playing pose, NOT a reconstruction of any game, and does not claim that this player caused the team statistic.\nTypography: left-aligned, bold Japanese brush/gothic sports lettering, extremely readable in a small article card, generous margins, three main headline rows ONLY.\nRender these exact strings without additions:\nMain row 1, big white: 「信州 直近5試合」\nMain row 2, big white: 「相手の3P成功率」\nMain row 3, largest lime: 「39.1%」\nSmall lower-left footnote, readable white: 「相手の強さ・日程は未調整」\nBottom-left label, readable white: 「イラスト（AI生成）｜イメージ」\nThe 39.1% is the OPPONENTS' three-point percentage over Shinshu's last five games, NOT Harris's shooting percentage, NOT a season average. Keep rows 1, 2, 3 visually grouped. No additional stats, claims, quotations or rank.\nAvoid: photorealism, photo collage, official photos embedded, official team/league/sponsor logos, watermark, extra players, fictional faces, ball-only composition, text intersecting player, cut-off text, malformed hands, extra fingers.\n\n--- One permitted correction / actual edit prompt ---\nEdit this finished thumbnail only to repair edge safety and hand cropping. Keep the same 16:9 canvas, the SAME text verbatim, same real Kevon Harris likeness, same full-color ink illustration, same navy/lime/orange palette, same white and navy unbranded uniform, same pose and subject. The rightmost hand is clipped by the canvas. Make the entire existing composition about 90% of its current scale, centered with a navy background extension around all sides, then reconstruct any previously clipped hand naturally so BOTH hands and ALL visible fingertips plus the entire ball and head sit comfortably at least 50 pixels inside the image. Keep five anatomically correct fingers per hand (some naturally occluded by the ball); no duplicated fingers or limbs. Preserve the large readable three-line headline and make sure the end of 「相手の3P成功率」 does not overlap the athlete. Text stays EXACTLY: 「信州 直近5試合」 / 「相手の3P成功率」 / 「39.1%」 / 「相手の強さ・日程は未調整」 / 「イラスト（AI生成）｜イメージ」. No new words, badge, names, stats, logos, or numbers. This is the sole revision. Produce one high-resolution PNG.",
+    "generator": "OpenAI built-in image_gen.imagegen. Initial generation 1 + correction 1. Final PNG 1671x941. Final original: /Users/genjo/.codex/generated_images/01a2b593-35f1-7740-9920-22afb5539e63/exec-fa7442c2-5350-4699-8ca2-a889b8715461.png. Initial right-hand edge cropping corrected; final saved image visually inspected. No API/CLI generation, no ready, no git, no publication.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T03:40:40.630849+00:00",
+  "publication_approved": false
+}
