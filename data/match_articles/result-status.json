@@ -36,9 +36,16 @@
    "content_as_of": "2026-12-27 12:24 JST"
   },
   "2026-12-27": {
-   "state": "ok",
+   "state": "fetch_failed",
+   "failing_since": "2026-12-27 14:20 JST",
    "last_checked_at": "2026-12-27 13:20 JST",
-   "content_as_of": "2026-12-27 13:20 JST"
+   "content_as_of": "2026-12-27 13:20 JST",
+   "error": {
+    "category": "budget",
+    "type": "BudgetExhausted",
+    "http_status": null,
+    "url": "https://www.bleague.jp/game_detail/?ScheduleKey=507952"
+   }
   }
  }
 }
