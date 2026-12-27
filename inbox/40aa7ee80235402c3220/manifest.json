@@ -1,0 +1,102 @@
+{
+  "id": "40aa7ee80235402c3220",
+  "article_path": "article-results-one-next-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "745a197508ab8c18b7ceae6c1420294092d769d2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "efea1cfd29aad0e860123233ef413764c57392857dd40d25a2f2e48d540b1392",
+  "last_observed_blob_sha": "745a197508ab8c18b7ceae6c1420294092d769d2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40aa7ee80235402c3220/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40aa7ee80235402c3220/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T09:09:40.216524+00:00",
+  "creation_event_id": "a4287f92fc01a765d6b9",
+  "event_blob_sha": "745a197508ab8c18b7ceae6c1420294092d769d2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/40aa7ee80235402c3220/thumbnail.png",
+  "image_sha256": "3b12524ebdca335bcce5ca4b34fdb3d81f4c8d673ac21d5cd6542d6653f0b430",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "745a197508ab8c18b7ceae6c1420294092d769d2",
+    "text_lines": [
+      "試合結果",
+      "12/27",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40aa7ee80235402c3220/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+        "title": "12/27 試合結果・当日のEFF",
+        "evidence": "h1の12/27、分類タグの試合結果、試合日2026.12.27。複数試合を掲載しているため、スコア・勝者名は採用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/40aa7ee80235402c3220/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "evidence": "固定HTMLと同じ日付・記事種別・複数試合・ジョシュ・スコットの掲載を確認。本文の数字や結論には外部情報を使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの画風・配色のみの参照",
+        "evidence": "view_imageで確認。参考画像の日付・名前・成績・見出しは転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョシュ・スコット",
+        "selection": "ランダム",
+        "selection_method": "本文に単独の主役がいない複数試合の記事。source.htmlの表内strong要素に掲載された選手名36人を重複除去し、Python random.SystemRandom().choiceで1人を抽選。",
+        "article_evidence": "固定原稿のB.ONE PF/Cの表に掲載。",
+        "references": [
+          {
+            "title": "トライフープ岡山 公式選手プロフィール",
+            "url": "https://tryhoop.com/team/players/detail/id=47407?PlayerID=12631&Year=2025",
+            "role": "容姿確認の正本"
+          },
+          {
+            "title": "同公式プロフィールの人物画像",
+            "url": "https://tryhoop.com/files/rcms_conv_webp/files/user/josh_scott_hp_main.png_1789350698.webp?v=1789352071",
+            "role": "画像を取得しview_imageで実見。顔・髪・肌・体格だけを参照。完成画像に写真を貼り付けていない。"
+          },
+          {
+            "title": "B.LEAGUE公式 選手プロフィール",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=12631",
+            "role": "選手本人の照合。成績は画像に使用しない。"
+          }
+        ],
+        "observed_features": "短い黒い巻き毛、短く整えた側頭部、濃い眉、奥まった目、長く角張った輪郭、はっきりした鼻、ひげの薄い口元、褐色の肌、長い腕と筋肉質の体格。",
+        "illustration": "本人の特徴を参照した手描きのリバウンド動作のイメージ。実際の試合場面の再現ではない。名前・成績・出場・活躍を文字で示さない。",
+        "visual_check": "修正後の保存PNGをview_imageで確認。髪型・眉・鼻・輪郭・ひげの薄い顔立ちを公式画像と照合。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: ads-marketing.\nAsset type: One Japanese basketball article thumbnail, landscape 16:9, 1536x864 PNG, opaque.\n\nPrimary request: Create one polished hand-drawn sports editorial illustration for the fixed article titled \"12/27 試合結果・当日のEFF\". This is a roundup of multiple games, so use only the date and the words 試合結果 as the two large headline lines. No score, no winning team, no player statistics, no player name.\n\nArt direction: Match the approved navy/full-color hand-inked sports thumbnail aesthetic visible in the conversation. Deep navy #12305A background fading to darker navy, never a black or white background. Lime #CCF43B and white lettering; sparse dynamic diagonal dry-brush accents in lime and orange #F08A3C. Natural full-color skin and black hair, orange basketball, white uniform with navy trim. Strong ink contours, visible brush texture, editorial illustrated shading, clearly hand-drawn rather than photographic. Minimal elements, readable at small article-card sizes.\n\nSubject: One REAL basketball player, Josh Scott (ジョシュ・スコット), randomly selected from the fixed article. His appearance is based on the official Tryhoop Okayama profile photograph inspected for this task: tall muscular long-limbed male; medium tan-brown skin; close-cropped dense curly black hair with shorter sides; strong dark eyebrows; deep-set dark eyes; long angular face with pronounced cheekbones, firm square chin, straight prominent nose, subtle stubble and no full beard. Preserve these recognizable facial features in an expressive hand-painted likeness; do not substitute an invented generic player. Face visible in a three-quarter view.\n\nComposition: Keep about the left 55% spacious for the headline. On the right, depict Josh in a dynamic, athletic two-handed rebound-catching pose, both hands holding a single orange basketball above and slightly to the right of his head, elbows bent naturally, torso twisting and knees flexed, framed to mid-thigh. Face unobscured, both hands and the ball fully inside the canvas; natural five-finger hand anatomy and plausible joints. White jersey and shorts with navy trim, no branding or text or numbers. The pose is an imagined basketball action illustration, NOT a reproduction of any actual game moment. No other person. No hoop or scoreboard needed. The lime/orange brush diagonals emphasize the motion behind his body without crossing the text.\n\nText (verbatim, and these are the ONLY words/numbers in the image):\n- small upper-left category tag on a lime brush rectangle with navy letters: \"試合結果\"\n- very large headline line 1 in lime: \"12/27\"\n- very large headline line 2 in white: \"試合結果\"\n- small but clearly legible bottom-left annotation on two lines in white: \"イラスト（AI生成）\" and \"イメージ\".\nHeavy condensed Japanese gothic/brush lettering; large headline has exactly TWO lines. All characters accurate, all labels entirely within generous safe margins, no clipping, no overlaps. Keep the bottom annotations clear of the player.\n\nConstraints: No team logos, league logos, sponsors, uniform words or jersey numbers. Do not use or paste the official photo; draw a new original illustration. No photorealism, no player name, no game score, no claim of winning/scoring/participation, no EFF number, no extra caption, no watermark, no text carried from the style reference. Produce exactly one thumbnail.\n\nONE ALLOWED CORRECTION:\nEdit the first image only. Use case: identity-preserve. It is the existing illustrated thumbnail. The second image is an official profile photo of the REAL basketball player Josh Scott, for FACIAL LIKENESS REFERENCE ONLY; do NOT paste the photo or copy its pose, clothing, logos, or text.\n\nMake a single focused correction: redraw ONLY the illustrated player's face and hair to more closely match Josh Scott's facial features in the second image. Match the close-cropped, low-height tightly curled black hair, angular long face, broad strong brow, deep-set eyes, prominent straight broad nose, firm jaw and lips. The official photograph has a mostly clean-shaven face with only very faint stubble: remove the conspicuous goatee and dark chin beard in the current illustration. Keep natural medium-brown skin. Keep the illustrated face turned in the existing three-quarter direction and keep his determined expression. Maintain the hand-inked full-color brush illustration style; no photorealism.\n\nPreserve everything else exactly: the 16:9 navy #12305A background, lime/orange dry-brush strokes, white/navy unbranded uniform, two hands gripping the orange basketball, anatomical pose, body scale, composition and all text.\nExact text must remain:\nsmall upper-left tag \"試合結果\"\ntwo very large headline lines \"12/27\" and \"試合結果\"\nbottom-left \"イラスト（AI生成）\" and \"イメージ\".\nNo extra text, no player name, no stats, no score, no team name, no jersey number, no logo or sponsor. Do not change the meaning or imply an actual game event. Output exactly one corrected PNG thumbnail, at least 1000 pixels wide.",
+    "generator": {
+      "name": "内蔵 image_gen",
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "final_source": "/Users/genjo/.codex/generated_images/01a2b6c5-c423-7993-a764-f9a796caf5d1/exec-1144bc39-ef78-4918-ac6c-bc1c01656929.png",
+      "qa_observations": {
+        "text_and_numbers": "保存PNGで12/27、試合結果、種類札、注記を目視確認。原稿にないスコア・名前・成績はない。",
+        "source_qualifiers": "複数試合の記事として日付と試合結果だけを大書。特定の勝者・試合の再現・ランダム選手の活躍の断定はない。イメージ表記を確認。",
+        "likeness_or_no_named_person": "公式写真と修正後の選手イラストを実見して顔・髪の特徴を照合。実在のジョシュ・スコット1人。初稿の強いひげを1回の修正で除いた。",
+        "layout": "深い紺背景、ライムと白の文字、ライムとオレンジの筆線、自然色の人物。大見出し2行、左上に種類札。主要文字・顔・ボール・手は見切れず、両手の持ち方も確認。チーム・リーグロゴ、スポンサー、公式写真の貼付はない。",
+        "ai_label": "保存PNGの左下にイラスト（AI生成）とイメージが判読できる。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T09:16:11.239447+00:00",
+  "publication_approved": false
+}

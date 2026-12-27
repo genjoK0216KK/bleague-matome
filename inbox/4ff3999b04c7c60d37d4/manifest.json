@@ -1,0 +1,94 @@
+{
+  "id": "4ff3999b04c7c60d37d4",
+  "article_path": "article-stats-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "5336d3b132d6c4d3a48b82f8af1242021203f336",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "362c131f3d5b855402057df565d1523edb04cf24fba266ddc25f514ea3b4216d",
+  "last_observed_blob_sha": "5336d3b132d6c4d3a48b82f8af1242021203f336",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ff3999b04c7c60d37d4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ff3999b04c7c60d37d4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T09:09:40.754620+00:00",
+  "creation_event_id": "929c021e2274642d1939",
+  "event_blob_sha": "5336d3b132d6c4d3a48b82f8af1242021203f336",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4ff3999b04c7c60d37d4/thumbnail.png",
+  "image_sha256": "7fd088d61637f8763d7fb18ed0bcd68d726f660058cf885a65b87ec9ced2cc0d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5336d3b132d6c4d3a48b82f8af1242021203f336",
+    "text_lines": [
+      "12月27日",
+      "貢献度ランキング",
+      "コフィ・コーバーン",
+      "EFF 46",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ff3999b04c7c60d37d4/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261227.html",
+        "use": "本文の根拠。見出し、導入、貢献度ランキング先頭行にコフィ・コーバーンとEFF 46、12月27日の記載を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4ff3999b04c7c60d37d4/source.txt",
+        "use": "固定HTMLと同じ主題・氏名・日付・EFFを確認。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "use": "配色・公式容姿参照・イラスト表現・検品手順。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。深い紺、ライムと白の見出し、ライムとオレンジの筆線、自然色の人物。作例の氏名・数値は転用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122715/files/user/roster/721/2026-27/51000216_01.jpg",
+        "use": "公式プロフィール写真をview_imageで目視し、容姿だけを参照。外部ページの成績等は画像本文に使用せず、公式写真・ロゴは成果画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コフィ・コーバーン",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿の見出しと導入で最大の扱いとなる貢献度ランキング首位の選手。",
+        "reference_source": "広島ドラゴンフライズ公式プロフィール",
+        "reference_url": "https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122715/files/user/roster/721/2026-27/51000216_01.jpg",
+        "reference_image_visually_checked": true,
+        "observed_features": "短い黒い縮れ毛、広い輪郭と額、幅のある鼻、厚い唇、口元と顎の短いひげ、厚い肩と大きな体格、自然な褐色の肌。",
+        "depiction": "白と紺の無地ユニフォームで両手でボールを確保する、成績をもとにしたプレーのイメージ。特定試合の場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nAsset type: Japanese basketball news article thumbnail, one finished PNG, landscape 16:9, 1536×864 or larger.\n\nCreate ONE original thumbnail for バスケまとめ. Use the previously shown approved thumbnail ONLY as the style reference: deep navy background #12305A darkening into the distance, lime #CCF43B and white lettering, hand-painted ink contours and dry-brush strokes in lime and orange #F08A3C, naturally colored full-color athlete, strong restrained composition. Do not copy any person, date, statistic, wording, or pose from the style example.\n\nArticle facts (the only editorial source): fixed article dated 12月27日, titled \"12月27日の貢献度ランキング 1位はコフィ・コーバーン（広島）の46\". It is a daily ranking of multiple players. Kofi Cockburn is the headline and lead subject; his EFF is 46. It is NOT a single-game result story. Make the editorial subject 貢献度ランキング clear. No category badge because this is a player ranking/list outside the four unambiguous badge categories.\n\nSubject: ONLY ONE real athlete, コフィ・コーバーン (Kofi Cockburn), as a full-color hand-drawn action illustration. Use the official portrait already shown for FACE/IDENTITY reference only. Match very short tightly curled black hair with slightly higher top, broad dark-brown face, high forehead, broad nose, full lips, subtle short moustache and short goatee/chin beard, heavy muscular broad shoulders and powerful center physique. Visible natural brown skin, do not tint face green. Do not paste or reproduce the photo. Clearly illustrated, not photographic, not a generic invented player.\nWear plain white basketball jersey with navy piping, plain white/navy shorts; absolutely NO jersey number, lettering, sponsor marks, team or league logos.\nPose: right side of the frame, waist-to-upper-thigh action framing, upper torso twisting toward the viewer while securing an orange basketball with two hands at upper chest level after an imaginary rebound. Hands naturally cupping opposite sides of the ball, clear anatomically plausible fingers and wrists. Face visible above ball, energetic focused expression. Keep entire head, ball and both hands within frame with margin. It is a conceptual play illustration, no depiction of a specific real game, no opponent, no scoreboard, no hoop needed. Dynamic diagonal lime and orange brush marks behind him, sparse details.\n\nTypography and layout: left 57% clear text block, right 43% athlete. Bold weighty Japanese sports typography with a slightly rough ink edge. Strong hierarchy legible at thumbnail size, no overlaps between text and face/hands. Generous 4% safe margins. Dark navy background everywhere, never white/black panels.\nExact text, no additional text:\nsmall date at upper left: \"12月27日\"\nlarge heading line 1, white: \"貢献度ランキング\"\nlarge heading line 2, white: \"コフィ・コーバーン\"\nlarge heading line 3, lime: \"EFF 46\"\nMake 46 the largest numeral and keep EFF visibly attached so it cannot be mistaken for points. At most these THREE large headline lines. No extra numbers (no rank numeral, points, rebounds, score, jersey number), no team or winner name, no badge.\nBottom left, small but clearly readable white plain Japanese text on navy, two lines:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\n\nAvoid: photorealism, official photos in output, copied photo backgrounds, logos, sponsor texts, signatures, watermarks, fabricated match details, invented statistics, extra players, malformed fingers, cut-off ball/head/hands, very small unreadable annotation, clutter. Output exactly one polished finished image.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "output": "generated.png",
+      "article_treatment": "複数選手の貢献度ランキング（選手一覧）として主題を表示。指定の四分類に明確に当てはめず、種類の札を省略。主役の氏名と主な数値EFF 46を表示し、試合スコア・勝者名は表示しない。",
+      "qa_observation": "生成画像を実際に目視。氏名・日付・EFF 46が原稿と一致。本文の国籍別未掲載の留保に反する国籍情報や国籍別順位なし。実試合再現と誤認させる場面説明なし。公式容姿参照とイラストの特徴を照合。顔・両手・ボール・全テキストは収まり、手の形に明らかな破綻なし。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然色の選手、AI生成とイメージの注記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T09:18:39.556468+00:00",
+  "publication_approved": false
+}

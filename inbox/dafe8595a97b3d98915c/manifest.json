@@ -1,0 +1,80 @@
+{
+  "id": "dafe8595a97b3d98915c",
+  "article_path": "article-games-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "72d65294251cb070156cb3f312e97b2204621a85",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "efea1cfd29aad0e860123233ef413764c57392857dd40d25a2f2e48d540b1392",
+  "last_observed_blob_sha": "72d65294251cb070156cb3f312e97b2204621a85",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dafe8595a97b3d98915c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dafe8595a97b3d98915c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T09:09:39.654908+00:00",
+  "creation_event_id": "697bba98e3827a4c43c9",
+  "event_blob_sha": "72d65294251cb070156cb3f312e97b2204621a85",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/dafe8595a97b3d98915c/thumbnail.png",
+  "image_sha256": "ec181b2338461ac1cbab40f5b177d2e92764e5bdcbf1991e94989e895b0c5a7d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "72d65294251cb070156cb3f312e97b2204621a85",
+    "text_lines": [
+      "試合結果",
+      "12/27",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dafe8595a97b3d98915c/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+        "evidence": "見出しは「12/27 試合結果・当日のEFF」、試合日2026.12.27。複数試合の記事のため個別スコアと勝者名は表示しない。"
+      },
+      {
+        "role": "本文根拠（固定文章）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/dafe8595a97b3d98915c/source.txt",
+        "evidence": "日付・試合結果の区分・選手名を照合。個人成績、EFF値、順位、カード点は画像に表示していない。"
+      },
+      {
+        "role": "承認済みスタイル参照（本文根拠には使用しない）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "中嶋 正尭",
+        "selection": "ランダム",
+        "selection_method": "複数試合を扱い単独の主役を特定できないため、固定HTMLの選手表に掲載された36名を重複除去し、random.Random('dafe8595a97b3d98915c').choice(candidates)で1名選択。",
+        "source": "ヴィアティン三重 公式プロフィール",
+        "source_url": "https://veertien-basketball.jp/team/players/detail/id=60010?PlayerID=16023",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122221/files/user/roster/2726/2026-27/16023_01.jpg",
+        "reference_checked": true,
+        "visible_features": "短い黒髪と前髪、丸みのある輪郭、細めの目、丸い鼻先、厚みのある唇、ひげなし、肩幅のある体格を公式画像で確認し、生成画像と比較。",
+        "depiction": "白と紺の無地ユニフォームでシュート準備動作をするイラスト。実際の試合場面の再現ではない。氏名、背番号、成績、所属、活躍の記述を画像に入れていない。公式写真は容姿の参照のみで、画像には貼り付けていない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: one Japanese basketball article thumbnail, horizontal 16:9, 1600×900 pixels or larger, PNG, opaque.\nCreate ONE finished thumbnail. The two images previously shown in this conversation are references only: the approved navy/full-color basketball illustration is the STYLE reference; the official portrait of Masataka Nakajima / 中嶋 正尭 is the IDENTITY reference. Draw a new image. Do not paste or reproduce either reference image.\n\nEditorial content: this article summarizes MANY completed games on December 27. Its headline is 「12/27 試合結果・当日のEFF」. This is NOT a single-game result and NOT a player-analysis story. Use no scores, winner names, team names, player names, personal statistics or jersey numbers anywhere. The athlete was randomly selected from the article, not designated its star. The action is a general imagined illustration, not a depiction of an actual play.\n\nSubject: exactly ONE real player, Masataka Nakajima (中嶋 正尭), matching his official portrait just viewed: young Japanese adult man, dense short straight black hair with a rounded silhouette and slightly uneven short fringe across the forehead, sides close to the head, straight low dark eyebrows, narrow dark eyes, a broad softly rounded face with a gently tapered chin, rounded nose tip, fuller closed lips, clean-shaven, natural light warm skin. Solid athletic shoulders and build. Preserve his visible facial characteristics without aging him or adding a beard. He wears a plain white basketball singlet and shorts with navy edge trim; absolutely no emblems, sponsor lettering, names or numbers. Orange basketball only as a prop in his hands.\n\nComposition: left 55% is clean bold typography, right 45% is the dynamic full-color hand-painted player in a three-quarter shooting preparation pose. He is extending upward, holding the ball near and just above the right side of his forehead with both hands naturally positioned, face clearly visible below/to the left of the ball, bent elbows and a slight torso twist creating movement. Frame head through upper thighs, intentionally cropping the lower legs only. Keep entire head, ball, both hands, and elbows safely inside the canvas. Correct anatomy, two arms, two hands with natural fingers and plausible ball grip. Face should remain large enough to recognize. No opponents, audience, hoops, scoreboard or court needed. Sparse lime and orange diagonal ink-brush strokes behind the figure provide energy without crossing the headline.\n\nStyle: approved hand-drawn sports editorial look; clear ink contours, visible painterly brush texture, simplified crisp color planes, natural skin and black hair, full-color player. Illustration, never photographic or photorealistic. Deep navy background #12305A, darkening into the distance. Headline colors only lime #CCF43B and white. Dynamic brush accents lime #CCF43B and orange #F08A3C only. No white or pure-black background.\n\nText, EXACTLY and only the following:\nSmall upper-left category label on a lime brush swatch with navy lettering: 「試合結果」\nHuge left headline, TWO lines:\n「12/27」\n「試合結果」\nUse lime for the date and white for the second line. Very bold clean Japanese gothic sports headline, slightly energetic, excellent readability when reduced. These two lines dominate the composition. Keep all glyphs fully visible with generous margins, no text overlap.\nSmall but clearly legible white footer at lower left: 「イラスト（AI生成）｜イメージ」\nNo other text. Do NOT copy any date, names, statistics, notes or headlines from the style-reference thumbnail.\n\nQuality constraints: professional simple balanced thumbnail, strong navy/lime hierarchy, full-color illustrated face with reference likeness, anatomically coherent hands, safe margins, no logos, no official photo content, no watermark other than the required AI label.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "original_output": "/Users/genjo/.codex/generated_images/01a2b6c3-477e-7810-9f55-c127f85aae27/exec-8d433814-9e14-45e1-8e80-cd0de534e1b7.png",
+      "qa_method": "生成PNGをview_imageで実際に表示し、文字・数字・本文の留保、公式容姿参照との比較、両手とボールの接触、見切れ・レイアウト、AI表記を目視検品。sipsで形式と画素数を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T09:12:23.767930+00:00",
+  "publication_approved": false
+}
