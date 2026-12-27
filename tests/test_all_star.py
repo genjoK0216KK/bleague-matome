@@ -50,7 +50,7 @@ class AllStar(unittest.TestCase):
     now = datetime(2027, 1, 5, 12, 0, tzinfo=official.JST)
 
     def test_names(self):
-        for name in (ALL_STAR, 'B.LEAGUE ALL STAR GAME 2027', 'Bリーグ オールスターゲーム'):
+        for name in (ALL_STAR, 'インフロニア B.LEAGUE U18 ALL-STAR GAME 2027', 'B.LEAGUE ALL STAR GAME 2027', 'Bリーグ オールスターゲーム'):
             self.assertTrue(official.is_all_star(name), name)
         for name in (LEAGUE, LEAGUE + ' ALL-STAR応援企画', LEAGUE + ' オールスター投票', 'SMALL STAR CUP', 'ALL STARTERS CUP', ''):
             self.assertFalse(official.is_all_star(name), name)
@@ -59,6 +59,11 @@ class AllStar(unittest.TestCase):
         client = Client({15: [('1', ALL_STAR), ('2', LEAGUE + ' ALL-STAR応援企画')]})
         games, complete, _, errors = official.fetch_day(client, 2026, 'B1', '2027-01-15')
         self.assertEqual(([g['game_id'] for g in games], complete, errors), (['2'], True, []))
+
+    def test_other_failure_on_an_all_star_day_is_not_hidden(self):
+        client = Client({15: [('1', ALL_STAR), ('2', '第102回天皇杯')]})
+        _, complete, _, errors = official.fetch_day(client, 2026, 'B1', '2027-01-15')
+        self.assertEqual((complete, len(errors)), (False, 1))
 
     def test_pages_say_no_league_games_instead_of_no_games(self):
         done = {k: True for k in official.LEAGUES}
