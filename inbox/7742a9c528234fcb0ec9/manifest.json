@@ -1,0 +1,71 @@
+{
+  "id": "7742a9c528234fcb0ec9",
+  "article_path": "article-results-one-next-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "7e42250bdb82d6c2fae3691534a728e9ab863e72",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f83e1259dc5b30cada00804cad29f79d06d8cb8747e19f4bb3897979f90166d4",
+  "last_observed_blob_sha": "7e42250bdb82d6c2fae3691534a728e9ab863e72",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7742a9c528234fcb0ec9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7742a9c528234fcb0ec9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T04:27:30.127671+00:00",
+  "creation_event_id": "2c9e9a3faae49e3154af",
+  "event_blob_sha": "7e42250bdb82d6c2fae3691534a728e9ab863e72",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7742a9c528234fcb0ec9/thumbnail.png",
+  "image_sha256": "18de333e3849c9134f719ad88cf35c184b5cc0eabb62842dad49cc4aed9fb3b6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7e42250bdb82d6c2fae3691534a728e9ab863e72",
+    "text_lines": [
+      "試合結果",
+      "12/27",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7742a9c528234fcb0ec9/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261227.html",
+        "used_for": "記事の種類、日付、複数試合、公式記録の確定待ち、本文掲載選手。記事URL自体は取得せず固定HTMLのみを内容根拠とした。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7742a9c528234fcb0ec9/source.txt",
+        "used_for": "「12/27 試合結果（公式記録の確定待ち）」と本文の留保を確認。最終スコア・勝者は記載しない。今季平均の値を当日の実績として扱わない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "深い紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。文字と人物は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョーダン・フェイゾン",
+        "selection": "ランダム",
+        "selection_method": "固定原稿の本文に名前のある重複除外済み30選手からrandom.SystemRandom().choiceで1名抽選。特定の主役を絞れない複数試合記事。",
+        "official_profile_url": "https://tubc.tokyo/team/players/detail/id=60151",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026122713/files/user/roster/2725/2026-27/12648_01.jpg",
+        "reference_use": "公式プロフィール写真を実見し、非常に短い黒髪、やや縦長の輪郭、幅のある鼻、目と眉、黒いフルビアードと口ひげ、自然な褐色の肌、たくましい体格を確認。容姿参照のみで写真やロゴは完成画像に使用しない。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で確保するプレーのイメージ。実際の当該試合の場面、出場、活躍を示さない。名前・背番号・成績・チーム名なし。",
+        "official_reference_visually_inspected": true
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: バスケまとめの記事一覧用サムネイル。完成画像1枚のみ、PNG、横長16:9、1536×864以上を希望。\n\n入力参照:\n画像1は承認済みのデザイン・色・画材感の参照。紺の背景、ライムと白の太い文字、自然な肌色の手描き選手、ライムとオレンジの筆線のみを引き継ぐ。画像1の人物・文言・日付・数字は一切引き継がない。\n画像2は実在のジョーダン・フェイゾン選手の公式プロフィール写真で、容姿確認専用。顔立ちを参照して新しい手描きイラストを描き、写真そのものやその制服を貼り付けない。\n\n内容: 12/27の複数試合の結果をまとめた、公式記録の確定待ちの記事。最終スコアも勝者も確定していない。絵は選手の出場や当日の活躍を伝えるものではない。選手は本文掲載者からランダムに選ばれた。\n\n構図: 左約53%に見やすく強い文字、右約47%にジョーダン・フェイゾン選手1人。プレー姿は、リバウンドを両手で高くつかみ、肩をひねってボールを確保する瞬間の一般的なイメージ。顔が左前方へよく見える角度、力強い腕と動き、上半身から太もも付近まで。ボールは顔の横より上で保持し、顔・両手・ボールを画面内に収める。指・手首・肘は自然に。試合を再現した写真や、特定の試合の実際の場面に見せない。相手選手・観客・得点板は不要。\n本人の容姿: 公式写真にある非常に短く刈った黒髪、やや縦長の頭部、幅のある鼻、落ち着いた目と眉、頬から顎を覆う黒い濃い短めのフルビアードと口ひげ、自然な褐色の肌、たくましい肩と腕を反映。別人・架空の選手にしない。\n衣装: 白地に紺のトリムの無地バスケットボールユニフォーム。胸やパンツに文字、数字、名前、スポンサー、メーカー記号、チームロゴ、リーグロゴは入れない。ボールは自然なオレンジで無地。\n\n画風と色: はっきり手描きと分かるインクとブラシのスポーツイラスト。自然な肌と髪のフルカラー、陰影は大胆な筆致。背景は深い紺 #12305A を基調に奥ほど暗い紺。背景全体を白や黒にしない。ライム #CCF43B とオレンジ #F08A3C の勢いある筆線を少数だけ配置。情報量を抑え、参照1の太く力強い日本語タイポグラフィーと上質なスポーツ編集デザインに揃える。実写・写真風・3Dは禁止。\n\n画像内の文字は次の内容だけを正確に配置:\n1. 左上の小さいライムの札: 「試合結果」（紺文字）\n2. 左側の最も大きな見出し1行目: 「12/27」（ライム）\n3. 左側の最も大きな見出し2行目: 「試合結果」（白）\n4. 見出し直下、十分に読める中サイズの1行: 「公式記録の確定待ち」（白）\n5. 左下の余白に読み取れる注記: 「イラスト（AI生成）｜イメージ」（白）\n\n大見出しは2行。日付と試合結果が小さな一覧表示でも瞬時に読める大きさ。確定待ちの留保を省略しない。すべての文字と札を縁から十分離し、文字を選手で隠さない。上記以外の文字・数字・名前・チーム名・勝者・スコア・成績・出場や活躍の断定を入れない。公式写真やロゴは一切完成画像に使用しない。",
+    "generator": "内蔵 image_gen.imagegen（imagegenスキル、PNG 1672×941、初回生成1回、修正0回）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T04:32:20.616531+00:00",
+  "publication_approved": false
+}

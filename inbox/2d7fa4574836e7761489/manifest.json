@@ -1,0 +1,73 @@
+{
+  "id": "2d7fa4574836e7761489",
+  "article_path": "article-games-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "63d9dc09c616a7d640b34873798d56cad42bb274",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f83e1259dc5b30cada00804cad29f79d06d8cb8747e19f4bb3897979f90166d4",
+  "last_observed_blob_sha": "63d9dc09c616a7d640b34873798d56cad42bb274",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2d7fa4574836e7761489/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2d7fa4574836e7761489/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T04:27:29.569070+00:00",
+  "creation_event_id": "a9bb038aa4683311f170",
+  "event_blob_sha": "63d9dc09c616a7d640b34873798d56cad42bb274",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/2d7fa4574836e7761489/thumbnail.png",
+  "image_sha256": "4bf3b17d23ff9dec77833e025f388ee030e02582f3863e383d90e99ed6c772de",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "63d9dc09c616a7d640b34873798d56cad42bb274",
+    "text_lines": [
+      "試合結果",
+      "12/27",
+      "試合結果",
+      "公式記録の確定待ち",
+      "13:20 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2d7fa4574836e7761489/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+        "note": "固定HTMLを読んで本文・日付・留保を確認。HTMLのblob SHAは指定値と一致。公開記事ページの本文は参照していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/2d7fa4574836e7761489/source.txt",
+        "note": "複数試合を扱う試合結果記事。2026-12-27 13:20 JST時点で全試合の公式記録確定待ち。スコア・勝者・当日実績を画像へ記載しない。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "目視確認。深い紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。参照画像の名前・数字・日付は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コフィ・コーバーン",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に登場する全30選手からPython secrets.choiceで1人を抽選。結果はselection.jsonに保存。",
+        "source": "広島ドラゴンフライズ公式選手プロフィール",
+        "url": "https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026122713/files/user/roster/721/2026-27/51000216_01.jpg",
+        "additional_official_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000216",
+        "reference_scope": "容姿の確認のみ。公式写真を実際に目視し、短い黒い巻き毛、幅のある輪郭・鼻、厚い唇、口ひげと短い顎ひげ、太い首・肩を確認。公式写真やロゴを画像に貼り付けていない。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で保持するリバウンド動作のイメージ。特定試合の再現ではない。選手名・背番号・成績・出場・活躍の記述なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nCreate ONE finished Japanese basketball article thumbnail, horizontal 16:9, 1536x864 or larger, opaque PNG. Editorial hand-painted sports illustration with typography, not a photograph.\nReference images already viewed in conversation: the approved navy/full-color thumbnail is a STYLE REFERENCE ONLY (ignore its athlete identity and ALL its text). The official Kofi Cockburn portrait is an APPEARANCE REFERENCE ONLY; never paste the photograph, copy jersey logos, or reproduce the portrait pose.\nArticle content: fixed manuscript is dated 2026-12-27 and contains multiple games, all final official records still pending at 13:20 JST. No winner or final score has been established in this manuscript. The selected real basketball player is Kofi Cockburn (コフィ・コーバーン), chosen randomly from 30 equally treated names in the manuscript. His identity guides the illustration but his name and performance must NOT appear in the image.\nLayout: upper-left small lime brush-stroke category tag with navy text \"試合結果\". Left approximately 56% holds two very large headline lines: first \"12/27\" in lime, second \"試合結果\" in white. Extremely bold, slightly slanted Japanese typography with subtle hand-ink roughness, legible at small thumbnail sizes. Below in clear medium white lettering \"公式記録の確定待ち\". Beneath in small white lettering \"13:20 JST時点\". Bottom-left clearly legible footer \"イラスト（AI生成）｜イメージ\". Maintain generous safe margins. Keep all headline text, qualifier, and footer completely visible and unobstructed.\nSubject on the right: one real adult male player, Kofi Cockburn, as a lively hand-drawn illustration in a generic rebounding basketball motion, rising and twisting slightly with one orange basketball gripped securely in both hands above his right shoulder. Three-quarter face fully visible, arms and both hands completely inside canvas, lower body may be naturally framed at upper thigh. Broad powerful build with very thick shoulders and neck. Match the official portrait's dark brown skin, short tightly curled black hair with shorter sides, broad slightly elongated face, dark eyes under a strong brow, broad nose, full lips, subtle short mustache and short trimmed chin beard. Preserve his facial likeness. Natural skin and hair colors, painterly warm and cool planes with bold black ink contours. Plain WHITE jersey and shorts with deep NAVY edging, absolutely NO writing, NO number, NO badges, NO sponsors, NO team or league logos. Anatomically correct hands and fingers with natural contact with the ball. Clearly an illustrative imagined basketball action, not a reconstruction of any specific match or achievement.\nBackground: deep navy #12305A grading darker into distance, visibly navy rather than black; sparse energetic diagonal brush strokes only in lime #CCF43B and orange #F08A3C behind the athlete, dynamic full-color naturalistic hand-painted ink illustration, limited uncluttered elements, matching the approved style. No white or black background. No court needed. No extra people, scoreboards, hoops, logos or decorative text.\nOnly visible text, exactly:\n試合結果\n12/27\n試合結果\n公式記録の確定待ち\n13:20 JST時点\nイラスト（AI生成）｜イメージ\nDo not include the player's name, any team name, any score, jersey number, statistics, claim of playing today, winner claim, or any other words.",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen); initial generation only; 1 image; 0 revisions; no API/CLI generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T04:29:53.881090+00:00",
+  "publication_approved": false
+}
