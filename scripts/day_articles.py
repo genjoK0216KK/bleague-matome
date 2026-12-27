@@ -111,7 +111,7 @@ def render(summary, preview_root, preview_names, updated):
     finished=any(data.is_verified_final(g) for g in summary['games'])
     # 開始済みで公式記録がまだ無い試合（status=unconfirmed）がある日は、試合前の見出しにしない（10/23）。
     started=not finished and any(g.get('status')=='unconfirmed' for g in summary['games'])
-    title=date[5:].replace('-','/')+(' 試合結果・当日のEFF' if finished else ' 試合結果（公式記録の確定待ち）' if started else ' 登録選手の今季平均EFFベスト5' if summary['games'] else ' 試合なし' if all(summary.get('schedule_complete',{}).get(k) for k in official.LEAGUES) else ' 日程未確認')
+    title=date[5:].replace('-','/')+(' 試合結果・当日のEFF' if finished else ' 試合結果（公式記録の確定待ち）' if started else ' 登録選手の今季平均EFFベスト5' if summary['games'] else ' リーグ戦なし' if all(summary.get('schedule_complete',{}).get(k) for k in official.LEAGUES) else ' 日程未確認')
     if finished: summary=dict(summary,lineups={})
     body='<nav class="article-jumps" aria-label="記事内の移動"><a href="#daily-results">試合</a>'
     if summary.get('game_day_rankings',{}).get('leagues'):body+='<a href="#game-eff">当日TOP3</a>'
@@ -144,7 +144,7 @@ def render(summary, preview_root, preview_names, updated):
                 state=result_status.game_state(g,checked,data.is_verified_final)
             body+=score_card(g,data.is_verified_final(g),state)
         body+='</div>'
-    if empty:body+='<p class="empty-games">この日試合なし：'+articles.esc('・'.join(empty))+'</p>'
+    if empty:body+='<p class="empty-games">この日リーグ戦なし：'+articles.esc('・'.join(empty))+'</p>'
     body+='</section>'+game_eff_html(summary)+fantasy_hand.html(summary.get('fantasy_hand'))+lineup_html(summary)
     body+='<details class="match-notes"><summary>出典・選出ルール・注記</summary>'
     if summary.get('game_day_rankings',{}).get('leagues'):
@@ -165,7 +165,7 @@ def render(summary, preview_root, preview_names, updated):
         body+='<p>リーグ間は比較しません。公式IL登録中・平均未確認の選手は除外します。出場確定を示す選出ではありません。</p>'
     if summary.get('lineups'):
         body+='<p>今季平均の表では、公式の1試合当たり平均EFFを使用します。通算合計からの再計算はしません。所属・ILも資料取得時点の情報です。</p>'
-    if empty:body+='<p>この日試合なし：'+articles.esc('・'.join(empty))+'</p>'
+    if empty:body+='<p>この日リーグ戦なし：'+articles.esc('・'.join(empty))+'</p>'
     for league,result in summary.get('lineups',{}).items():
         sources.extend(result.get('sources',[]))
         if result.get('retrieved_at'):

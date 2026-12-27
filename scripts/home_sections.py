@@ -203,7 +203,7 @@ def today_block(root, now, rows):
     if row is None:
         body += '<p class="today-lead">今日の日程を確認中です。</p>'
     elif not row['games']:
-        body += '<p class="today-lead">今日は B.LEAGUE の試合はありません。</p>'
+        body += '<p class="today-lead">今日は B.LEAGUE のリーグ戦はありません。</p>'
     else:
         counts = '・'.join(official_data.LEAGUES[k][3] + ' ' + str(n) + '試合'
                            for k in official_data.LEAGUES

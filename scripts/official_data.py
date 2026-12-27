@@ -42,7 +42,9 @@ class AllStarGame(DataError):
 
 
 def is_all_star(convention):
-    return bool(re.search(r'ALL[- ]?STAR|オールスター', convention, re.I))
+    """A league game stays a league game even if its name mentions the event (sponsor or promotion)."""
+    return 'リーグ戦' not in convention and bool(
+        re.search(r'(?<![A-Z])ALL[- ]?STARS?(?![A-Z])|オールスター', convention, re.I))
 
 
 class FetchError(DataError):

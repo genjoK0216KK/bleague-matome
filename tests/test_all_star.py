@@ -2,6 +2,7 @@ import json
 import unittest
 from datetime import datetime
 
+from scripts import browse_ui, day_articles, home_sections
 from scripts import official_data as official
 
 ALL_STAR = 'SPORTS DEPO B.LEAGUE ALL-STAR ASIA CROSS TOURNAMENT 2027'
@@ -51,7 +52,22 @@ class AllStar(unittest.TestCase):
     def test_names(self):
         for name in (ALL_STAR, 'B.LEAGUE ALL STAR GAME 2027', 'Bリーグ オールスターゲーム'):
             self.assertTrue(official.is_all_star(name), name)
-        self.assertFalse(official.is_all_star(LEAGUE))
+        for name in (LEAGUE, LEAGUE + ' ALL-STAR応援企画', LEAGUE + ' オールスター投票', 'SMALL STAR CUP', 'ALL STARTERS CUP', ''):
+            self.assertFalse(official.is_all_star(name), name)
+
+    def test_league_game_on_an_all_star_day_is_kept(self):
+        client = Client({15: [('1', ALL_STAR), ('2', LEAGUE + ' ALL-STAR応援企画')]})
+        games, complete, _, errors = official.fetch_day(client, 2026, 'B1', '2027-01-15')
+        self.assertEqual(([g['game_id'] for g in games], complete, errors), (['2'], True, []))
+
+    def test_pages_say_no_league_games_instead_of_no_games(self):
+        done = {k: True for k in official.LEAGUES}
+        summary = {'date': '2027-01-15', 'games': [], 'schedule_complete': done, 'sources': [], 'errors': []}
+        title, body = day_articles.render(summary, '.', [], '2027-01-15 12:00 JST'), browse_ui.day_body(summary)
+        home = home_sections.today_block('.', self.now.replace(day=15), [summary])
+        for text in (str(title), body, home):
+            self.assertIn('リーグ戦', text)
+            self.assertNotRegex(text, '(?<!リーグ戦)試合なし|試合はありません')
 
     def test_day_with_only_all_star_games_is_a_complete_day_without_games(self):
         client = Client({15: [('1', ALL_STAR), ('2', ALL_STAR)]})

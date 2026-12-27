@@ -68,12 +68,12 @@ def day_body(row, limit=None, now=None):
     for league, settings in official_data.LEAGUES.items():
         games = [g for g in row['games'] if g['competition']==league]
         if limit and not games:
-            empty.append(settings[3]+('：試合なし' if row.get('schedule_complete',{}).get(league) else '：日程未確認'))
+            empty.append(settings[3]+('：リーグ戦なし' if row.get('schedule_complete',{}).get(league) else '：日程未確認'))
             continue
         body += '<h3 class="league-heading">'+escape(settings[3])+(' <small>全'+str(len(games))+'試合</small>' if limit and len(games)>limit else '')+'</h3>'
         body += ''.join(match_row(g,row['date'],now,failed) for g in games[:limit])
         if not games:
-            body += '<p class="empty-games">'+('試合なし' if row.get('schedule_complete',{}).get(league) else '日程未確認')+'</p>'
+            body += '<p class="empty-games">'+('リーグ戦なし' if row.get('schedule_complete',{}).get(league) else '日程未確認')+'</p>'
     if empty:
         body += '<p class="empty-games">'+' ／ '.join(empty)+'</p>'
     return body

@@ -151,7 +151,7 @@ def render_results(summary, *, season, updated, schedule_sources):
         body += '<h2>' + official.LEAGUES[league][3] + '</h2>'
         rows = [g for g in summary['games'] if g['competition'] == league]
         if not rows:
-            body += '<p>' + ('この日の試合はありません。' if summary['schedule_complete'].get(league) else '日程を確認できていません。') + '</p>'
+            body += '<p>' + ('この日のリーグ戦はありません。' if summary['schedule_complete'].get(league) else '日程を確認できていません。') + '</p>'
             continue
         body += '<div class="tablewrap"><table><tr><th>対戦</th><th>スコア</th><th>記録状態</th></tr>'
         for g in rows:
