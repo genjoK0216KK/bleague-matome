@@ -36,6 +36,15 @@ class DataError(ValueError):
     pass
 
 
+class AllStarGame(DataError):
+    """The page names an All-Star event. The official calendar lists these under every league tab;
+    they are not league games, so a day's league schedule is complete without them."""
+
+
+def is_all_star(convention):
+    return bool(re.search(r'ALL[- ]?STAR|オールスター', convention, re.I))
+
+
 class FetchError(DataError):
     """An official page could not be read (HTTP error, network error or stopped run).
 
@@ -224,6 +233,8 @@ def parse_game(page, key, year, schedule_status=None):
     if str(g.get('ScheduleKey')) != str(key) or integer(g.get('Year')) != year:
         raise DataError('Game identity/season mismatch')
     convention = g.get('ConventionNameJ', '')
+    if is_all_star(convention or ''):
+        raise AllStarGame('All-Star game: ' + convention)
     league = next((k for k, v in LEAGUES.items() if v[3].replace('B.', 'B.LEAGUE ') in convention
                    or v[3] in convention), None)
     if not league:
@@ -497,6 +508,8 @@ def fetch_day(client, year, league, date):
             if (actual_date or datetime.fromisoformat(g['starts_at']).astimezone(JST).date().isoformat()) != date:
                 raise DataError('Schedule fallback returned a different actual game date')
             games.append(g)
+        except AllStarGame:
+            continue
         except (ValueError, requests.RequestException) as exc:
             note(game_url, exc)
             errors.append(str(exc))
@@ -626,6 +639,8 @@ def parse_future_game(page, key, year, schedule_status=None):
     if convention_node is None or day_node is None:
         raise DataError('Future-game date/competition missing')
     convention = convention_node.get_text(' ', strip=True)
+    if is_all_star(convention):
+        raise AllStarGame('All-Star game: ' + convention)
     season = f'{year}-{str(year+1)[-2:]}'
     league = next((k for k, v in LEAGUES.items() if v[3].replace('B.', 'B.LEAGUE ') in convention or v[3] in convention), None)
     if not league or season not in convention or 'リーグ戦' not in convention:
