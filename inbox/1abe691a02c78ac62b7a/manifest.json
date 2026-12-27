@@ -1,0 +1,108 @@
+{
+  "id": "1abe691a02c78ac62b7a",
+  "article_path": "article-games-20261227.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+  "source_commit": "",
+  "source_blob_sha": "7013287c5451d189edba8ba1cdb96eee24a54081",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4f2c45bcbc990f0da090cca10b194062ab846ca794454020a2a49433eaf9aa32",
+  "last_observed_blob_sha": "7013287c5451d189edba8ba1cdb96eee24a54081",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1abe691a02c78ac62b7a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1abe691a02c78ac62b7a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T08:16:33.779781+00:00",
+  "creation_event_id": "6a4ad838311f1fcd4ef0",
+  "event_blob_sha": "7013287c5451d189edba8ba1cdb96eee24a54081",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1abe691a02c78ac62b7a/thumbnail.png",
+  "image_sha256": "957cf4ffc5c1482247817d2a496d37773022bc2862a5b22f5db478fd09ef028d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7013287c5451d189edba8ba1cdb96eee24a54081",
+    "text_lines": [
+      "試合結果",
+      "12/27",
+      "試合結果",
+      "17:07時点",
+      "一部の公式記録は未確定",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1abe691a02c78ac62b7a/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261227.html",
+        "role": "本文根拠。複数試合の結果記事。12/27、17:07 JST時点、開始・公式記録未確定を含む。単一試合のスコアや勝者名は表示しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1abe691a02c78ac62b7a/source.txt",
+        "role": "本文根拠の照合。選手の候補は本文に実名が出る11人。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認した承認済みスタイル。紺背景・ライムと白の見出し・ライムとオレンジの筆線・自然な肌と髪のフルカラーイラスト。"
+      },
+      {
+        "type": "official_appearance_only",
+        "url": "https://patsfive.com/team/players/detail/id=60709?PlayerID=51000177",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122318/files/user/roster/2487/2026-27/51000177_01.jpg",
+        "role": "榎田拓真の容姿確認に限定。外部ページの成績や記事内容はサムネの根拠に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "榎田 拓真",
+        "selection": "ランダム",
+        "selection_method": "本文に名前が出る選手からランダムに1人（重複を除いた11人からPython SystemRandom.choiceで抽選）",
+        "candidate_names": [
+          "板橋 真平",
+          "下田平 翔",
+          "新本 風河",
+          "吉本 大心",
+          "榎田 拓真",
+          "ケレンベアガー マシュウ翔",
+          "中嶋 正尭",
+          "ジャマル・ポップラー",
+          "ベルナルド・ダ・シルバ",
+          "チャナティップ・ジャクラワン",
+          "マイク・エドワーズ"
+        ],
+        "official_profile_url": "https://patsfive.com/team/players/detail/id=60709?PlayerID=51000177",
+        "official_league_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=51000177",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026122318/files/user/roster/2487/2026-27/51000177_01.jpg",
+        "reference_viewed": true,
+        "appearance_observed": "短い黒髪と短い前髪、短く整えた側頭部、細めの目、直線的な眉、縦長の輪郭と顎、ひげなし。公式写真と生成イラストを目視照合。",
+        "depiction": "ジャンプシュート準備のイメージ。実際の試合場面の再現ではない。白と紺の無地のユニフォーム。選手名・背番号・成績・所属ロゴの表示なし。公式写真の貼付なし。"
+      }
+    ],
+    "prompt": "Use case: editorial-illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or another true 16:9 size at least 1000 pixels wide, opaque PNG.\nUse the approved navy full-color basketball thumbnail already shown in this conversation ONLY as visual style reference: deep navy #12305A fading darker into the background, lime #CCF43B and white headline, hand-painted ink contours, lime and orange #F08A3C brush slashes, natural full-color skin and hair, white/navy uniform. Do not carry over any reference text, date, person, hair, beard, or statistics.\n\nThe real subject is TAKUMA ENOKIDA / 榎田拓真, and ONLY this one real athlete appears. Use his official profile portrait already shown in the conversation as the facial likeness reference ONLY. Preserve his short straight black cropped hair with short irregular fringe and close sides, dark narrow eyes, straight eyebrows, clean-shaven face, long oval face with defined angular jaw and chin, natural light-medium warm skin, strong athletic shoulders. Do not copy the photograph itself or any logos. Do not depict the different longer-haired bearded player from the style reference.\nShow Enokida on the RIGHT in a dynamic jump-shot preparation pose, visible from head to upper thighs, torso turning three-quarter toward the left. Both elbows are bent; right shooting hand under an orange basketball above and slightly in front of his forehead, left guide hand on its side. His face remains clearly visible. Every hand and the entire basketball and head fit within the canvas with comfortable margins. Realistic coherent anatomy and finger joints, no extra limbs. White basketball jersey with navy trim and matching white/navy shorts, completely blank with NO numbers, NO letters, NO team or sponsor logos. This is an imagined basketball illustration, not a reconstruction of any particular game or successful shot. Full-color hand-painted editorial illustration, energetic ink and brush texture; never photorealistic.\n\nLayout: striking sparse composition readable as a tiny article card. Keep the LEFT 55 percent clear for bold Japanese typography and the RIGHT 45 percent for the athlete. Use a small lime brush label at upper left. Two very large headline lines beneath it. Keep all text unoccluded, accurately spelled and safely inside edges. Brush accents behind the figure in lime and orange only, navy background throughout, no white or black background.\nRender ONLY the following exact text:\nSmall upper-left category label: 「試合結果」\nLargest first headline line in lime: 「12/27」\nLargest second headline line in white: 「試合結果」\nSmaller white source qualifier below the headlines, line 1: 「17:07時点」\nSmaller white source qualifier line 2: 「一部の公式記録は未確定」\nSmall but clearly legible white footer at lower left: 「イラスト（AI生成）｜イメージ」\nJapanese quotation marks above are delimiters and must NOT be printed.\nThe first two headline lines must dominate the layout, with a bold slightly slanted Japanese sports-editorial look. The qualifiers and footer are much smaller. Do not add any other text. No player name, no team name, no score, no stats, no league name, no jersey number, no watermark, no badge logos. The chosen athlete was randomly selected from names in a multiple-game article; do not imply a personal result or achievement.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "957cf4ffc5c1482247817d2a496d37773022bc2862a5b22f5db478fd09ef028d",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1abe691a02c78ac62b7a/generated.png",
+      "qa_method": "生成ファイルをview_imageで実際に開き、原稿・公式容姿写真・承認済みスタイルと照合。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T08:19:01.708715+00:00",
+  "publication_approved": false
+}
