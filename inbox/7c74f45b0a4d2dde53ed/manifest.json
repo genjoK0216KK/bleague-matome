@@ -1,0 +1,91 @@
+{
+  "id": "7c74f45b0a4d2dde53ed",
+  "article_path": "article-preview-507923.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507923.html",
+  "source_commit": "",
+  "source_blob_sha": "750c5388c736dd3363f08ecad93a37560e58faa6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "ed66d5982623bf611a77ee476a3ec15403975a0f65d4bec09822e0e85e2e177e",
+  "last_observed_blob_sha": "750c5388c736dd3363f08ecad93a37560e58faa6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c74f45b0a4d2dde53ed/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c74f45b0a4d2dde53ed/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T16:00:22.145875+00:00",
+  "creation_event_id": "5ed371a8b4c7cadda9ff",
+  "event_blob_sha": "6bd56518b8777d9633565e3ff1d46de7788d940b",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7c74f45b0a4d2dde53ed/thumbnail.png",
+  "image_sha256": "1306762a98fc026dcc327e0776ef237f5a07b39744a140d651cead0d260e5b5c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "750c5388c736dd3363f08ecad93a37560e58faa6",
+    "text_lines": [
+      "試合前予想",
+      "湘南 vs 山口",
+      "2026.10.22",
+      "19:05 JST予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c74f45b0a4d2dde53ed/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507923.html",
+        "used": "固定HTMLの見出し・リード・出場状況・注記。2026年10月22日19:05 JST予定の湘南 vs 山口の試合前プレビュー。現在登録は当日の出場確定を意味しない。外部サイトの試合情報・成績は画像へ転用していない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c74f45b0a4d2dde53ed/source.txt",
+        "used": "固定文章とHTMLを照合。対戦カード・日付・開始予定時刻・出場未確認を確認。"
+      },
+      {
+        "role": "style_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "used": "最新の本人指定を優先。紺背景、フルカラーの実在選手、ライムとオレンジの筆線。"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used": "view_imageで実見。色・描画表現だけを参照。人物・名前・日付・成績は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "伊藤 良太",
+        "team_in_source": "湘南",
+        "selection": "ランダム",
+        "selection_method": "本文の湘南の比較対象選手8人からPython random.SystemRandom().choiceで1人を無作為抽出。",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/en/roster_detail/?PlayerID=9234",
+        "image_url": "https://www.bleague.jp/files/user/roster/2728/2026-27/9234_03.png",
+        "observed": "公式顔写真を取得しview_imageで実見。短い黒髪、短く整えたサイド、横へ流したトップ、ひげなし、細めの目、卵形から角張った輪郭を参照。",
+        "depiction": "白地と紺の無地ユニフォームでドライブするイメージ。名前・背番号・成績は画像に入れない。公式写真の貼付なし。"
+      },
+      {
+        "name": "マイク・エドワーズ",
+        "team_in_source": "山口",
+        "selection": "ランダム",
+        "selection_method": "本文の山口の比較対象選手5人からPython random.SystemRandom().choiceで1人を無作為抽出。ランキング対象外のIL登録選手は候補に含めていない。",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000649",
+        "image_url": "https://www.bleague.jp/files/user/roster/2487/2026-27/51000649_03.png",
+        "observed": "公式顔写真を取得しview_imageで実見。耳付近までの短い編み髪、口ひげとつながる濃いあごひげ、長めの輪郭、太い眉、長身の体格を参照。",
+        "depiction": "紺地と白の無地ユニフォームで守備するイメージ。名前・背番号・成績は画像に入れない。公式写真の貼付なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 pixels or larger, fully opaque PNG. This is a new artwork, not a reproduction of a photograph.\nReference images already viewed in this conversation: the approved C-navy-fullcolor-20261218 illustration is STYLE ONLY; the official B.LEAGUE portrait of Ryota Ito in red is IDENTITY ONLY; the official B.LEAGUE portrait of Mike Edwards in orange is IDENTITY ONLY. Never copy any text, dates, player, photograph, logos, sponsors or jerseys from those references.\n\nStyle: polished hand-drawn full-color sports editorial illustration, expressive dark ink outlines and visible dry-brush painterly shading. Deep navy #12305A background fading darker into the distance. Broad energetic diagonal brush accents in lime #CCF43B and orange #F08A3C only. Natural full-color skin and hair, orange basketball, plain white and navy uniforms. Strong clean editorial typography in lime and white, easy to read in a small article grid. No photorealism, no photographic collage, no white or black background.\n\nSubject: EXACTLY two REAL basketball players, both selected randomly from the frozen article and both recognizable from their official portrait references, not generic fictional athletes.\n1. Ryota Ito / 伊藤良太: Japanese man, compact athletic point guard physique, natural light warm skin, short straight black hair with close tapered sides and a lightly side-swept top; clean shaven, oval-to-angular face, slim almond-shaped dark eyes, slim straight nose, distinct cheeks, medium lips. Preserve the facial identity seen in his red-jersey official portrait but draw him in a plain white uniform with navy edging, no markings.\n2. Mike Edwards / マイク・エドワーズ: much taller broad-shouldered athletic center, warm light-to-medium brown skin, dark short separated braided/twisted locks hanging at the sides near the ears, clear square hairline, full dark curly beard and connected mustache, long oval face, strong nose, deep-set brown eyes, thick eyebrows. Preserve the identity from his orange-jersey official portrait but draw him in a plain navy uniform with white edging, no markings.\nScene: dynamic imagined one-on-one basketball action, not a factual match moment. In the right 48% of the canvas, Ito in the foreground lowers his hips and leans into a drive, with one natural hand controlling a single orange basketball near waist level, the other arm relaxed and bent. Edwards behind and to the right faces him in a defensive stance, with one open hand extended in his own space and other arm naturally bent. Faces visible in three-quarter view, separate readable silhouettes, anatomically sound arms and hands. Show heads through knees; no awkward head, hand, or ball cropping. Do not copy the single dribbler composition from the style example; create a clear two-player matchup. No hoop, audience, scoreboard, medals, celebratory gestures or claims about a particular play. No additional people.\n\nComposition: generous safe margins 5%. Text is in the left 52%, completely separated from faces and hands. Compact rectangular lime category tag at upper left. Exactly TWO main large headline lines beneath, approximately equal prominence. The date is large, card headline is very bold and readable. One supporting time line, then a small qualifier. Bottom-left disclosure in clean white lettering. Keep all text accurate and fully visible.\n\nRender ONLY these exact text strings with this hierarchy:\nSmall top-left category tag: 「試合前予想」\nHuge headline line 1, lime: 「湘南 vs 山口」\nHuge headline line 2, white: 「2026.10.22」\nMedium supporting line, white: 「19:05 JST予定」\nSmall qualifier, white: 「出場未確認」\nSmall clearly readable bottom disclosure, white: 「イラスト（AI生成）｜イメージ」\n\nArticle grounding: frozen manuscript is a scheduled preview for Shonan versus Yamaguchi on October 22, 2026 at 19:05 JST. Entry and participation are unconfirmed. All displayed article facts come only from the frozen manuscript, no current stats. The players are illustrative random selections, therefore no player names, jersey numbers, individual statistics, performance claims, or appearance promises may appear anywhere in the image. No score, winner, result, invented venue, additional date, extra caption, branding, team logos, league logos, sponsorship marks, signatures or watermark. This is an illustration clearly labeled as AI generated and an imagined scene.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。新規生成1回、修正0回。PNG 1672x941。生成画像を実見後、内容を変更せずgenerated.pngへコピー。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T16:08:23.635956+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,92 @@
+{
+  "id": "c2299bd0c456dd305567",
+  "article_path": "article-stats-20261018.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261018.html",
+  "source_commit": "",
+  "source_blob_sha": "aa0458c9acee2d33654c82e14dac61a6ba295347",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b6862608fa3e007f6f2421171dc87dc7c83625f04fecb5cf8decbc331812e58b",
+  "last_observed_blob_sha": "aa0458c9acee2d33654c82e14dac61a6ba295347",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2299bd0c456dd305567/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2299bd0c456dd305567/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T16:00:23.137887+00:00",
+  "creation_event_id": "9b35108d90fca1d7caca",
+  "event_blob_sha": "d631b6c56459dcb9bb31dc845db79bda61106c8c",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c2299bd0c456dd305567/thumbnail.png",
+  "image_sha256": "62beeb5ac5c630c087a04643f07f099d9486f202d6a34cdb723ae3cdcce649ca",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aa0458c9acee2d33654c82e14dac61a6ba295347",
+    "text_lines": [
+      "10月18日",
+      "貢献度ランキング",
+      "アンジェロ・カロイアロ",
+      "EFF 46",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2299bd0c456dd305567/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261018.html",
+        "use": "記事内容の根拠。見出し・冒頭・ランキング表で10月18日、アンジェロ・カロイアロ、貢献度EFF 46を確認。複数選手のランキング一覧のため種類の札は付けない。試合スコアや勝者は掲載しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c2299bd0c456dd305567/source.txt",
+        "use": "固定HTMLとともに本文の根拠として確認。国籍別ランキング未掲載の留保に関わる国籍表現は採用せず、単日ランキングの数値だけを使用。外部ページの成績は使用しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。深紺背景、白・ライム文字、ライムとオレンジの筆線、自然なフルカラーの手描き人物。参考画像の人物・数値・文字は転用しない。"
+      },
+      {
+        "type": "official_person_appearance",
+        "url": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122517/files/user/roster/699/2026-27/51000269_01.jpg",
+        "use": "京都ハンナリーズ公式プロフィール写真を取得してview_imageで容姿のみ確認。写真・ロゴは完成画像へ貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンジェロ・カロイアロ",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿の見出しと冒頭で、貢献度ランキング1位の選手として最も大きく扱われているため。",
+        "source": "京都ハンナリーズ公式プロフィール",
+        "url": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122517/files/user/roster/699/2026-27/51000269_01.jpg",
+        "appearance_checked": "短い濃茶の巻き髪、短く整った側頭部、やや面長で角張った輪郭、太めの眉、目鼻、口ひげと顎の短いひげ、自然な肌色を写真と生成画像で目視確認。",
+        "scene": "シュート準備のプレー姿を描いたイメージ。特定の試合場面の再現ではない。無地の白・紺ユニフォーム。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. This is a new hand-drawn editorial illustration, not a photo, not a template collage.\nStyle reference: the approved navy full-color basketball thumbnail already viewed in this conversation. Match its deep navy atmosphere, thick Japanese display lettering, hand-painted ink contours and expressive lime/orange brush accents. Do not inherit its person, date, wording, badge or statistics.\n\nArticle: October 18 contribution (EFF) ranking. The title and lead feature Angelo Caloiaro and EFF 46. The article is a ranking/list of multiple players, so DO NOT add a category badge. This is not a match-result thumbnail; no score, winner label or versus matchup.\nSubject: exactly ONE real player, Angelo Caloiaro (アンジェロ・カロイアロ), recognizable illustrated likeness based on the official portrait just viewed. He has short dense curly dark-brown hair, close cropped sides, a slightly long angular oval face, straight prominent nose, dark eyebrows, focused deep-set eyes, a short dark mustache and close stubble outlining the jaw and chin, lightly tanned natural skin, long athletic neck and strong tall basketball build. Preserve these specific facial features. Do not resemble the Japanese player in the style reference.\nPose: energetic three-quarter basketball jump-shot preparation, his torso leaning slightly and both arms raised holding ONE orange basketball just above and to the left of his forehead; face visible and unobstructed; plausible elbows, hands and fingers. Crop the lower body intentionally around the upper thighs but keep entire head, ball and hands within the canvas. This is an imagined illustrative pose, not a recreation of a particular moment.\nWardrobe: generic white sleeveless jersey and shorts with navy trim, entirely plain. No jersey number, no brand text, no team/league/sponsor logos. Natural full-color skin and hair, orange ball, white/navy clothing. No official photograph pixels.\n\nComposition: athlete occupies left 42 percent, clear typography on right 55 percent with comfortable margins. Leave 4 percent safe margins around all text. Dynamic lime and orange paint swipes behind the athlete, subtle ink texture; minimal objects and no crowd, hoop, charts or decorative numeric elements. Deep navy background #12305A darkening into depth, never white or solid black. White #FFFFFF and lime #CCF43B typography; orange #F08A3C brush accents.\nText must be exact Japanese, in these roles:\nSmall date near top of text area: \"10月18日\"\nThree LARGE main headline lines, no extra line breaks:\n\"貢献度ランキング\"\n\"アンジェロ・カロイアロ\"\n\"EFF 46\"\nMake the first line bold and prominent; full name clearly legible in one line; EFF 46 huge lime with EFF clearly attached to 46. These are the only main lines. Restrict performance statistics to 46.\nAt the lower right, small but fully readable WHITE disclosure, two lines:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\nDo not print any other text. Correct katakana カロイアロ (not カリオアロ). No invented performance, nationality, superlatives, live score, actual game claim, category badge or watermark. Make the final image legible at thumbnail size, with a polished hand-painted sports editorial feel.\n\n--- One permitted revision ---\nEdit the supplied basketball thumbnail. Make ONLY framing and spacing corrections; preserve the existing illustration style, exact person identity, facial features, pose, colors, all Japanese wording, EFF 46 and disclosures.\nCurrent defects: basketball is clipped at top, player's leftmost elbow touches/crosses left edge, and Japanese headlines nearly touch the right edge.\nFix by shrinking and moving the athlete group a little inward so the WHOLE basketball and BOTH elbows, hands and head are within the canvas with at least a 4% margin. Lower torso may remain intentionally cropped. Keep the same left-player/right-text composition.\nScale the entire text group down slightly and move inward so EVERY text element has at least a 4% right margin and comfortable top/bottom margins. Keep the headline/name/EFF as exactly THREE main lines. The date is smaller. Keep the number large and legible.\nExact unchanged text: small \"10月18日\"; large \"貢献度ランキング\"; large \"アンジェロ・カロイアロ\"; large lime \"EFF 46\"; small white \"イラスト（AI生成）\"; small white \"成績をもとにしたイメージ\".\nKeep deep navy #12305A backdrop, natural skin/hair, plain white/navy uniform, orange basketball, lime/orange brush strokes. No badge, no logos, no new text or numbers, no extra figures, no photograph. Landscape 16:9, at least 1536x864. Output a single finished PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初稿のボール上端と左ひじの見切れ、右端の文字余白を修正。",
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2b842-9fc5-7773-b387-20990133a710/exec-75a97bf9-2627-40bf-86dd-fcf140c0df32.png",
+      "qa_method": "生成画像を実際に目視し、文字・数値、原稿の留保、公式容姿の特徴、見切れ・手の形、AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T16:11:30.440249+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,97 @@
+{
+  "id": "8550a91c94e481ccf896",
+  "article_path": "article-preview-507242.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507242.html",
+  "source_commit": "",
+  "source_blob_sha": "4ac0156b70a6f8ee2836e7afb0aeca2c7bcaab22",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d2a1a2d1543e00fdd3b8a3c08907df5ab00a80c4bab9ae56edd5ccf6c519b115",
+  "last_observed_blob_sha": "4ac0156b70a6f8ee2836e7afb0aeca2c7bcaab22",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8550a91c94e481ccf896/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8550a91c94e481ccf896/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T16:00:21.317607+00:00",
+  "creation_event_id": "27dfeded6f5e4beece62",
+  "event_blob_sha": "6796b8c441ce148fb4d7435994bf947ed2df67e7",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8550a91c94e481ccf896/thumbnail.png",
+  "image_sha256": "d1d99e35a10cff3093f975d3624585e68c1c187964c6fbb251b94ee6170eed54",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4ac0156b70a6f8ee2836e7afb0aeca2c7bcaab22",
+    "text_lines": [
+      "日程・順位",
+      "2026.10.14",
+      "選手順位",
+      "鹿児島 vs 青森",
+      "今季平均EFF",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8550a91c94e481ccf896/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507242.html",
+        "use": "本文の根拠。日程・順位、2026年10月14日、鹿児島 vs 青森、今季平均EFF、出場未確認を確認。指定のblob SHAと実ファイルを照合済み。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8550a91c94e481ccf896/source.txt",
+        "use": "固定HTMLと合わせて本文・日付・留保・掲載選手を確認。本文の根拠はこの2ファイルのみ。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物選定および記事種別の見せ方は今回の明示指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。元画像の内容は継承しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "會田 圭佑",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある重複を除く15選手からPython random.SystemRandom().choiceで1人選定。",
+        "selection_pool": [
+          "會田 圭佑",
+          "藤本 巧太",
+          "佐藤 星来",
+          "アンソニー・ゲインズ・ジュニア",
+          "多田 武史",
+          "岡部 雅大",
+          "ジョーダン・グリン",
+          "飴谷 由毅",
+          "ユ ミンス",
+          "ケビン・ラーセン",
+          "ジェイミン・ブレイクフィールド",
+          "イージェイ・モンゴメリー",
+          "アレックス・コトフ",
+          "市川 真人",
+          "浅井 修伍"
+        ],
+        "source": "青森ワッツ公式 選手プロフィール",
+        "url": "https://aomori-wats.jp/team/players/detail/id=7587?PlayerID=10824",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122711/files/user/roster/708/2026-27/10824_01.jpg",
+        "supplementary_official_url": "https://www.bleague.jp/roster_detail/?PlayerID=10824",
+        "checked": "公式ページからリンクされるプロフィール写真を取得してview_imageで容姿を確認。短い黒髪、トップの流れ、卵型の輪郭、眉・目・鼻・口、体格を生成イラストと照合。",
+        "use": "容姿の参照のみ。公式写真自体は成果物に貼り付けず、ロゴ・スポンサー・背番号を除いた手描きのプレーイメージ。画像内に選手名・個人成績・出場または活躍の断定を記載しない。実際の試合場面の再現ではない。外部ページの成績は本文の根拠に使わない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustration-story\nAsset type: バスケまとめの記事サムネイル、1枚のみ。横1600×900px、約16:9のPNG。\n編集対象は参照1の承認済みサムネイル。今回の記事に合わせ、全ての文字と人物とポーズを置き換え、配色・手描きの質感・太い見出しの視認性を保って再構成する。参照1にある元の年日付、選手、人数、会場、文章は一切残さない。\n参照2は青森ワッツ公式プロフィールの実在選手「會田圭佑」の容姿資料。写真そのものを貼り付けたり、トレース風の写真加工にしたりせず、別の動作のフルカラー手描きイラストとして描き直す。名前や背番号は画像に書かない。\n\n背景：深い紺 #12305A、奥はさらに暗い紺。黒や白の背景にしない。ライム #CCF43B とオレンジ #F08A3C の勢いのある筆線を人物の背後に控えめに入れる。文字の後ろは余白を保ち、少ない要素でシャープに。\n人物：実在の會田圭佑を1人、画面右側に大きく。短い黒髪、トップはやや長くふわっと持ち上がって自然に横へ流れ、サイドは短い。面長寄りの卵型で下顎はすっきり、まっすぐな濃い眉、やや細い目、まっすぐな鼻、口を軽く結んだ表情、ひげなし。肌は自然な薄いベージュ、引き締まったガード選手の体。参照2の本人の顔立ちを保つ。\n動作：一歩踏み込みながら、胸から腰の間にあるオレンジのボールを両手で支え、画面左方向へパスしようと身体をひねるプレー姿。顔は左を見つつ目鼻がわかる軽い3/4向き。解剖学的に自然な左右各1本の腕と手、自然な指。全ての手指とボールと頭を画面内に収め、顔や文字にボールを重ねない。膝上までの躍動的な構図。試合再現ではなく一般的なプレーイメージ。\n服装：白地に紺の縁取りの無地のバスケユニフォーム。チームロゴ、リーグロゴ、スポンサーロゴ、ブランド記号、選手名、背番号は一切描かない。肌・髪・ボール・服はフルカラー。太いインク線と描き込まれたブラシ陰影、明確なイラスト表現。写真風は禁止。\n\nレイアウトと文字（以下のみ正確に描く）：\n左上に小さなライムの筆帯の札、紺文字で「日程・順位」。\n左側のメインは次の3行。1行目と2行目を最も大きく、3行目はそれより小さく。人物と重ねない。\n1行目「2026.10.14」ライム、極太の読みやすい数字。\n2行目「選手順位」白、極太の日本語。\n3行目「鹿児島 vs 青森」白、太字。勝者強調はせず両チーム同じ大きさ。\nその下に小さめの補足「今季平均EFF」。\n左下に小さく読みやすい注記「出場未確認」。\n最下部に必ず明瞭な白文字で「イラスト（AI生成）｜イメージ」。\n大きな文字はこの3行だけ。十分な余白と安全マージンを確保し、日本語の文字欠けや切れを出さない。\n選手名、個人の成績、順位の数字、勝敗、スコア、出場確定、活躍の断定、余計な文章や透かしは加えない。\n記事本文の主題は10月14日の鹿児島対青森について今季平均EFFによる登録選手の順位を比較するもの。人物は本文に名前がある選手からランダム選定したイメージであり、その試合で出場・活躍した証拠を示す絵ではない。",
+    "generator": "image_gen.imagegen（内蔵画像生成、1枚、修正0回）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T16:05:46.151938+00:00",
+  "publication_approved": false
+}

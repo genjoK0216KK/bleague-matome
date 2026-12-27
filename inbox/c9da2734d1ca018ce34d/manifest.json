@@ -1,0 +1,97 @@
+{
+  "id": "c9da2734d1ca018ce34d",
+  "article_path": "article-stats-20261019.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261019.html",
+  "source_commit": "",
+  "source_blob_sha": "af9179779586d975056798fbbe887d09885d2aaa",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2873122d9604ca9e4c4c5bea2a2470198b3724bcca123392fa90c3c629d19315",
+  "last_observed_blob_sha": "af9179779586d975056798fbbe887d09885d2aaa",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c9da2734d1ca018ce34d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c9da2734d1ca018ce34d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T16:00:23.979776+00:00",
+  "creation_event_id": "aa3c0fc9a724035f7dda",
+  "event_blob_sha": "f2290091e2723216c9058f124085f46ba8de4211",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c9da2734d1ca018ce34d/thumbnail.png",
+  "image_sha256": "5edc832d42dbe0ca727174aa0bc3218d50374e5cfa59d416a38a930d24f96fe3",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "af9179779586d975056798fbbe887d09885d2aaa",
+    "text_lines": [
+      "10月19日",
+      "貢献度ランキング",
+      "D.J・ニュービル",
+      "EFF 43",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c9da2734d1ca018ce34d/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261019.html",
+        "used_for": "本文の事実・日付・選手名・EFF 43。生成前と保存時に指定blob SHAとの一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c9da2734d1ca018ce34d/source.txt",
+        "used_for": "見出し・冒頭・貢献度ランキングの照合。記事内容の根拠は固定HTML/TXTのみ。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "used_for": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "紺背景、白とライムの文字、ライムとオレンジの筆線、フルカラーの手描き選手。画像を実見。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://altiri.jp/club/roster-coaches/2_dj-newbill",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/2_dj-newbill.jpg",
+        "used_for": "容姿のみ。公式プロフィール画像をダウンロードして実見。記事の成績・日付の根拠には使用せず、写真を成果物に貼付しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "D.J・ニュービル",
+        "selection": "本文の主役",
+        "selection_evidence": "固定原稿の見出しと冒頭で、貢献度ランキング首位・EFF 43の選手として扱われている。ランダム選出ではない。",
+        "official_source": "https://altiri.jp/club/roster-coaches/2_dj-newbill",
+        "official_image": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/2_dj-newbill.jpg",
+        "visually_inspected": true,
+        "likeness_features": "短い黒髪、口ひげとつながる整えた黒いひげ、鼻・目・顎の輪郭、がっしりした肩と腕、腕のタトゥーを確認し、手描きイラストに反映。",
+        "depiction": "白と紺の無地ユニフォーム。ボールを両手で構えるプレーのイメージ。特定の実試合や得点場面の再現ではない。",
+        "classification": "複数選手の貢献度ランキングが記事の主題。選手一覧に準じ、種類の札は付けない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: One Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger. Create one finished raster image only.\nPrimary request: Create a vivid hand-painted full-color illustration thumbnail for a daily player contribution ranking. Use the already viewed navy/lime/orange approved thumbnail ONLY as a style reference, never copy its face, dates, words or statistics. Use the already viewed official Altiri Chiba D.J. Newbill portrait ONLY as an identity reference, never paste the photo or copy logos.\nSubject: Exactly ONE real player, D.J. Newbill (D.J・ニュービル), the player specifically featured in the supplied article title and introduction. Clearly recognizable likeness: very close-cropped black hair, subtle squared hairline, full neatly edged black beard joined to moustache, broad nose, almond-shaped dark eyes, broad strong jaw, rounded ears, strong athletic shoulders and arms, natural deep-brown skin, visible tattoo shading on upper arms. Render him entirely as a hand-drawn sports illustration in natural full color. No fictional player.\nComposition: Dynamic three-quarter basketball action on the RIGHT 43 percent: Newbill turning his torso into a two-handed chest-level pass while stepping forward, looking left, with an orange basketball held by his two anatomically correct hands. Keep face, hair, ball and both hands fully in frame. This is a symbolic imagined basketball action, not a reconstruction of any actual match. White sleeveless jersey with navy piping and white/navy shorts, entirely blank with no number, lettering, sponsor or logo. Do not reproduce the portrait's pose or monochrome style.\nBackground: Deep navy #12305A with darker navy depth, hand-ink texture, restrained energetic diagonal brush strokes in lime #CCF43B and orange #F08A3C behind the player. No black or white background. Minimal elements.\nTypography: Extremely bold Japanese sports display lettering, lime and white, legible at thumbnail size. Spacious LEFT text zone, no overlap with player. Exactly THREE large lines, each on one line:\nLine 1 in white: \"貢献度ランキング\"\nLine 2 in white: \"D.J・ニュービル\"\nLine 3 in lime, by far the largest statistic: \"EFF 43\"\nA small unboxed date above the main lines: \"10月19日\"\nBottom-left in smaller but clearly readable white letters, two lines:\n\"イラスト（AI生成）\"\n\"成績をもとにしたイメージ\"\nKeep all Japanese characters, punctuation and numerals verbatim. Leave a generous safe margin around all text. No category badge; this is a multi-player leaderboard article rather than a single-match result. Only one performance statistic, 43. Do not add a rank number, team name, score, date year, headline, player jersey number or any extra words.\nStyle/medium: Full-color hand-drawn editorial sports art, confident ink outlines, angular brush shading, lively cloth folds, tactile brush edges, strong readable hierarchy like the approved reference. Not photorealistic, not a photo collage. Accurate human anatomy and natural five-finger hands, no extra limbs. Face clearly visible.\nConstraints: One completed thumbnail, no mockup or border, no team or league logos, no sponsor lettering, no watermark besides the required AI disclosure. Never imply an exact scoring play or actual game scene. Do not reuse any text or player from the style example.\n\nONE CORRECTIVE EDIT\nUse case: precise-object-edit\nEdit the provided generated basketball thumbnail. One localized composition correction only: fix the basketball and the player's hands at the right edge. Bring the entire orange basketball and both naturally posed hands fully inside the frame with at least 50 pixels of safe margin from the right edge. Slightly reposition the player's forearms inward if necessary. Both hands anatomically correct, with natural finger lengths and no extra fingers; the off-side hand can be naturally behind the ball but must not disappear beyond the edge. The ball must be plain orange with ordinary dark basketball seams ONLY. Remove the small dark D-shaped logo-like mark on its top, and leave NO letters, logos or branding anywhere on the ball or uniform.\nPreserve everything else: same 16:9 dimensions at least 1000 px wide, deep navy background, lime and orange brush strokes, hand-painted illustration style, the recognizable D.J. Newbill face, close-cropped hair, full black beard, natural deep-brown skin, tattoos, white jersey with navy trim, and existing text layout. Preserve all Japanese text exactly:\n10月19日\n貢献度ランキング\nD.J・ニュービル\nEFF 43\nイラスト（AI生成）\n成績をもとにしたイメージ\nDo not add, remove, rewrite or misspell any text. Keep three large headline lines, no badge, no extra numbers, no team names. Maintain the illustration disclosure and the imagined-action nature. Keep head fully in frame. No photos, no actual game claim, no official logos.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "correction": "ボール全体と手を右端から内側へ収め、ボール上のロゴ風模様を除去。",
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a2b845-7a38-7c82-81fd-6e47a9fc3673/exec-9649e95c-2aad-4fdc-b84c-ee6820088e09.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c9da2734d1ca018ce34d/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "最終画像を実見。6行の文字・EFF 43・日付、原稿の留保との整合、本人の顔の特徴、手指・頭・ボール・文字の見切れ、紺とライムの構成、AI表記を確認。国籍の分類や勝敗スコアの追加なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T16:14:48.073623+00:00",
+  "publication_approved": false
+}

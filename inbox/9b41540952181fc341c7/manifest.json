@@ -1,0 +1,110 @@
+{
+  "id": "9b41540952181fc341c7",
+  "article_path": "article-preview-507241.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507241.html",
+  "source_commit": "",
+  "source_blob_sha": "1402118b21199ab41e657b08351acdd7019ad568",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "20a2410257bded0b484958444da7528e26b4fd673d912c229532d8d5c0a1ab2b",
+  "last_observed_blob_sha": "1402118b21199ab41e657b08351acdd7019ad568",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9b41540952181fc341c7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9b41540952181fc341c7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T16:00:20.463529+00:00",
+  "creation_event_id": "3fa97850786a58b91f7f",
+  "event_blob_sha": "ed9e7afdd7c277a6db65329b1bf4428c28c28c0d",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/9b41540952181fc341c7/thumbnail.png",
+  "image_sha256": "f9d4ae37b3795ed42cb3043eeb4716ddb433106fb74275654341993aeca73d14",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1402118b21199ab41e657b08351acdd7019ad568",
+    "text_lines": [
+      "福岡 vs 横浜EX",
+      "次戦の選手",
+      "2026.10.14",
+      "19:05 JST予定",
+      "今季平均EFFで比較",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9b41540952181fc341c7/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507241.html",
+        "use": "固定版本文。対戦カード、次戦の選手比較、2026年10月14日19:05 JST予定、今季平均EFF、出場未確認の根拠。ライブ記事は取得していない。",
+        "source_blob_sha_verified": true
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9b41540952181fc341c7/source.txt",
+        "use": "固定版文章をHTMLと併読。本文情報はこの2ファイルのみ。",
+        "qualifiers": [
+          "資料取得：2026-10-14 17:31〜17:35 JST",
+          "現在の登録は当日のエントリー・出場確定を意味しない",
+          "全掲載選手の出場状況は出場未確認"
+        ],
+        "article_presentation": "次戦の複数選手一覧・比較として記事の主題を大きく表示。種類が紛らわしいため種類の札は付けない。最終スコア・勝者・個人成績は画像に表示しない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。最新の依頼文を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然色の選手イラスト。参照画像の選手・数値・文言は不使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://r-zephyr.com/team/players/detail/id=17023?PlayerID=8488",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/753/2026-27/8488_01.jpg",
+        "use": "谷口光貴の容姿のみ。公式プロフィール画像を取得してview_imageで実見。写真自体・ロゴ・背番号・公式ページの成績は成果画像に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "谷口 光貴",
+        "selection": "ランダム",
+        "selection_pool": "固定本文の各ポジション表に登場する選手名を重複除去した13人",
+        "selection_method": "Python secrets.choiceで1名を一様ランダムに抽選",
+        "official_profile": "https://r-zephyr.com/team/players/detail/id=17023?PlayerID=8488",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/753/2026-27/8488_01.jpg",
+        "reference_viewed": true,
+        "observed_features": "短い黒髪を分けて上方へ流す髪型、額、縦長の輪郭と明確な顎、細めの目、まっすぐな鼻、薄い唇、ひげなし。自然な肌色と細身の運動選手体形。",
+        "depiction": "白・紺の無地ユニフォームでシュートを構える手描きのプレー姿。実際の試合場面の再現ではなくイメージ。",
+        "name_or_individual_stats_in_image": false
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, preferably 2048x1152 pixels (minimum width 1000 pixels), PNG. This is a new original thumbnail, not a photo edit.\n\nReferences already visually inspected in this conversation:\n1. C-navy-fullcolor-20261218.png is STYLE REFERENCE ONLY: deep navy background, forceful large Japanese headline, vivid lime and orange brush streaks, full-color hand-painted basketball athlete. Do not copy any player identity, dates, stats or words from that style example.\n2. The official portrait of HIROKI TANIGUCHI (谷口光貴), from https://r-zephyr.com/team/players/detail/id=17023?PlayerID=8488 and https://bleague.bl.kuroco-img.app/v=2026122023/files/user/roster/753/2026-27/8488_01.jpg is LIKENESS REFERENCE ONLY. Do not paste or reproduce the photo. Paint him as a recognizable stylized illustration: Japanese adult man, short thick glossy black hair neatly swept up and to his right, off-center part, short sides, visible forehead, elongated oval face with defined angular jaw and cheekbones, narrow almond-shaped dark eyes, straight dark eyebrows, straight medium-length nose, thin lips, clean-shaven with NO moustache or beard, natural warm light-medium skin, lean athletic shoulders and arms. The official portrait's blue jersey, logos, words and number must NOT be copied.\n\nSubject / pose:\nOnly this one real player, Hiroki Taniguchi. Put him on the RIGHT 40 percent of the canvas in a dynamic jump-shot preparation pose, three-quarter view facing slightly left, ball lifted just above his forehead, both elbows naturally bent, shooting hand under the ball and support hand at the side, hands and fingers clearly anatomically plausible. His recognizable face is clearly visible between raised arms. Show from upper thigh to above the ball. Entire head, both hands and the entire ball must remain inside the frame with generous margin. Generic plain WHITE basketball jersey and shorts with NAVY trim, without names, numbers, team symbols, sponsor text, brand marks or logos. Natural skin and black hair colors, orange basketball, expressive ink contours and visible painterly brushwork. Clearly handmade illustration, never photorealistic.\n\nDesign:\nDeep navy #12305A background becoming darker into the distance, never a black or white background. Sparse energetic diagonal dry-brush streaks in lime #CCF43B and orange #F08A3C behind the player. Clear negative space on LEFT 58 percent for type. Keep background simple, no arena, no crowd, no scoreboard, no additional characters, no badges or category tags. A polished, high-contrast editorial thumbnail that reads well at small size. All type inside safe margins at least 4 percent from edges, no overlap with face, arms or ball. The main headline is very bold condensed Japanese sans serif with a subtle ink edge, lime and white. Three primary text lines maximum.\n\nRender the following text EXACTLY, with no additional words:\nMain text on the left:\nLine 1, very large lime: \"福岡 vs 横浜EX\"\nLine 2, equally large white: \"次戦の選手\"\nLine 3, large lime: \"2026.10.14\"\nUnder the date, smaller white: \"19:05 JST予定\"\nSupporting small white text: \"今季平均EFFで比較\"\nBelow it, clearly readable white qualifier: \"出場未確認\"\nAt bottom-left, clearly readable white disclosure: \"イラスト（AI生成）｜イメージ\"\n\nEditorial constraints:\nThe article is a comparison/list of registered players for a scheduled game. It is not a reported final result, and participation is unconfirmed. No winner, no score, no personal achievements, no player name anywhere in image. Taniguchi was randomly selected from players named in the frozen article as an illustrative subject only; the depicted pose is generic, not a reconstruction of an actual game moment or a claim he played. Do not add any rank, stat number, jersey number or implied victory. Use only the exact date, time, words and text specified above. Keep all requested disclosure text legible. No team logo, league logo, sponsor logo, watermarks or official photography.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "api_or_cli_used": false,
+      "generation_calls": 1,
+      "revisions": 0,
+      "result": "合格",
+      "original_output": "/Users/genjo/.codex/generated_images/01a2b83b-4e2c-7051-a417-e3d322284f7b/exec-25246669-3835-471a-8f95-56ad66787098.png",
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9b41540952181fc341c7/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "f9d4ae37b3795ed42cb3043eeb4716ddb433106fb74275654341993aeca73d14",
+      "inspection": "生成結果と保存後PNGを目視検品。対戦名・日付・時刻・EFF表記・出場未確認・AI生成/イメージ表記を確認。公式写真と髪型・輪郭・目鼻・ひげなしを照合。顔・手・ボールに見切れなし、手と腕に明らかな破綻なし。紺背景、自然色の人物、3行の主見出し、ロゴなしを確認。",
+      "ready_executed": false,
+      "published_or_sent": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T16:03:10.806744+00:00",
+  "publication_approved": false
+}
