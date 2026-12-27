@@ -1,6 +1,8 @@
+import json
 import re
+import tempfile
 import unittest
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from unittest import mock
 from urllib.parse import parse_qs, urlparse
@@ -90,6 +92,39 @@ class ResultsBudget(unittest.TestCase):
                                            update_results.MAX_REQUESTS, update_results.TIME_BUDGET)
         self.assertTrue(complete)
         self.assertEqual((len(found), client.request_count, client.failures), (34, 105, []))
+
+    def run_with_past_day(self, seconds_used, reads_used):
+        """当日の取得でこれだけ使ったあと、未確定の前日（24試合）を取り直すかどうか。"""
+        clock = Clock()
+        client = official.Client(max_requests=update_results.MAX_REQUESTS, time_budget=update_results.TIME_BUDGET, clock=clock)
+        now = datetime(2026, 12, 27, 18, 0, tzinfo=timezone(timedelta(hours=9)))
+        read = []
+
+        def run_date(root, client, year, now, date):
+            read.append(date)
+            clock.sleep(seconds_used)
+            client.request_count += reads_used
+            return {'date': date, 'changed': False, 'reason': 'unchanged', 'requests': client.request_count}
+
+        with tempfile.TemporaryDirectory() as root:
+            path = Path(root) / 'data/match_articles/article-games-20261226.json'
+            path.parent.mkdir(parents=True)
+            path.write_text(json.dumps({'date': '2026-12-26', 'games': [{'game_id': str(n)} for n in range(24)]}))
+            with mock.patch.object(update_results, 'run_date', run_date), \
+                    mock.patch.object(update_results.result_status, 'record_success', return_value=False), \
+                    mock.patch.object(update_results.result_status, 'apply_notice', return_value=False):
+                report = update_results.run(root, client, 2026, now)
+        return read, [r['reason'] for r in report['dates']], report['errors']
+
+    def test_past_day_waits_when_time_is_short(self):
+        # 75回・218秒（1回2.9秒）使ったあと：回数は残り75回で足りるが、時間が足りない
+        self.assertEqual(self.run_with_past_day(218, 75), (['2026-12-27'], ['unchanged', 'deferred_budget'], []))
+
+    def test_past_day_waits_when_reads_are_short(self):
+        self.assertEqual(self.run_with_past_day(10, 76), (['2026-12-27'], ['unchanged', 'deferred_budget'], []))
+
+    def test_past_day_is_read_when_both_fit(self):
+        self.assertEqual(self.run_with_past_day(90, 30), (['2026-12-27', '2026-12-26'], ['unchanged', 'unchanged'], []))
 
     def test_budgets_fit_the_job_timeout(self):
         workflow = (ROOT / '.github/workflows/results.yml').read_text()

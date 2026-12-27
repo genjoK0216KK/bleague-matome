@@ -45,6 +45,7 @@ def semantic(summary):
 # refresh_next_preview (600 seconds) this must stay inside the timeout of results.yml (20 minutes).
 MAX_REQUESTS = 150
 TIME_BUDGET = 420
+SECONDS_PER_READ = 3  # planning figure, slightly above the measured 2.3
 LOOKBACK_DAYS = 3  # past JST dates re-checked each run; older dates are never retried
 # run_date reasons that come from a successful official read (already_final / deferred do not read).
 READ_REASONS = ('unchanged', 'rankings_still_pending')
@@ -73,6 +74,16 @@ def estimate(summary):
     """Upper bound of official requests to re-check one saved date (schedule pages,
     game pages, both club rosters per game)."""
     return len(official.LEAGUES) + 3 * len(summary.get('games', []))
+
+
+def fits(client, summary):
+    """Whether a saved date can be re-checked with the reads and the time this run has left."""
+    reads = estimate(summary)
+    limit = getattr(client, 'max_requests', None)
+    if limit is not None and client.request_count + reads > limit:
+        return False
+    left = getattr(client, 'seconds_left', None)
+    return left is None or reads * SECONDS_PER_READ <= left()
 
 
 def league_semantic(summary, league):
@@ -162,7 +173,6 @@ def run(root, client, year, now):
     the first failure is raised (exit 1, no build) as before."""
     reports, errors, first = [], [], None
     today = now.astimezone(data.JST).date().isoformat()
-    limit = getattr(client, 'max_requests', None)
     status_changed = False   # reader-facing state changed (rebuild needed)
     status_path = Path(root) / result_status.PATH
     status_before = status_path.read_bytes() if status_path.exists() else None
@@ -170,7 +180,7 @@ def run(root, client, year, now):
         path = Path(root) / 'data/match_articles' / day_articles.filename(date).replace('.html', '.json')
         seen = len(getattr(client, 'failures', []))
         try:
-            if date != today and limit is not None and client.request_count + estimate(json.loads(path.read_text())) > limit:
+            if date != today and not fits(client, json.loads(path.read_text())):
                 reports.append({'date': date, 'changed': False, 'reason': 'deferred_budget', 'requests': client.request_count})
                 continue
             report = run_date(root, client, year, now, date)

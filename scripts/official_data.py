@@ -111,7 +111,11 @@ class Client:
             self.failures.append(problem(url, exc))
 
     def _budget_left(self, extra=0):
-        return self.request_count < self.max_requests and self.clock() + 32 + extra <= self.deadline
+        return self.request_count < self.max_requests and extra <= self.seconds_left()
+
+    def seconds_left(self):
+        """Time in which new GETs may still start (one full GET plus its pause is kept in reserve)."""
+        return self.deadline - self.clock() - 32
 
     def _download(self, url):
         """GET with a bounded retry for temporary failures; raises FetchError with public details.
