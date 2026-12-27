@@ -1,0 +1,85 @@
+{
+  "id": "3d6d6431e0a0f5051b76",
+  "article_path": "article-results-one-next-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "eb7ac5a5aa603b41ce754d7079aee437b6dca4b3",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f574f4cf5bfa295c50dcf2974fc704f9712974f3c7b31f69c1f9c39c43e8c129",
+  "last_observed_blob_sha": "eb7ac5a5aa603b41ce754d7079aee437b6dca4b3",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T03:22:44.911769+00:00",
+  "creation_event_id": "deba2de273ee24e3d2c4",
+  "event_blob_sha": "eb7ac5a5aa603b41ce754d7079aee437b6dca4b3",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3d6d6431e0a0f5051b76/thumbnail.png",
+  "image_sha256": "02613be5b6d128de002c33b1eb2e43f7c280071a170cb49c895a5d14db9973b0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "eb7ac5a5aa603b41ce754d7079aee437b6dca4b3",
+    "text_lines": [
+      "試合結果",
+      "12/26",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/source.html",
+        "role": "固定原稿・本文根拠",
+        "evidence": "タイトル「12/26 試合結果・当日のEFF」、試合日「2026.12.26」。複数試合を掲載する試合結果記事なので、個別スコアと勝ったチーム名を表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/source.txt",
+        "role": "固定原稿・本文根拠",
+        "evidence": "複数リーグの試合結果・当日EFFを掲載。奥田 雄伍の名前が本文の当日EFF表にある。成績、EFF、カード点、順位に関する数値や評価は画像に使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ参照。旧画像の人物・文言・数字は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "奥田 雄伍",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLの当日EFF・ポジション別TOP3の氏名欄から重複を除いた39人を候補とし、Python random.SystemRandom().choiceで1人を抽選。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/selection.json",
+        "source": "立川ダイス公式 選手プロフィール",
+        "url": "https://tachikawa-dice.tokyo/team/players/detail/id=61152?PlayerID=30350",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026122710/files/user/roster/2727/2026-27/30350_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/references/okuda-official.jpg",
+        "inspected": true,
+        "features_checked": "短く立ち上げた金髪、濃い眉、目鼻、幅のある卵型の輪郭、ひげのない顔を公式写真と生成イラストで目視照合。",
+        "usage": "容姿の参照のみ。公式写真を貼り付けず手描きイラスト化。白と紺の無地ユニフォームでロゴ・背番号なし。名前・成績・出場・活躍の文言は表示しない。特定試合の実場面ではなくシュートへ移る姿勢のイメージ。"
+      }
+    ],
+    "prompt": "Use case: style-transfer / ads-marketing.\nRedesign the first reference thumbnail into ONE finished Japanese basketball article thumbnail. Use the first reference only for the approved hand-inked full-color sports illustration style, deep navy background, large strong Japanese typography and lime/orange brush accents. Replace ALL old text and the old athlete. The second reference is an official identity reference for the sole athlete, Yugo Okuda (奥田雄伍). Transform him into a hand-painted illustration; do not paste any part of the official photograph. Preserve his recognizable short bleached golden-blond spiky hair brushed upward, dark straight eyebrows, dark eyes, broad oval jawline, straight nose, clean-shaven face and natural Japanese skin tone. No invented person.\nCanvas: 1920 x 1080, landscape 16:9, PNG, full bleed. One image only.\nScene: abstract deep navy #12305A darkening into depth, energetic lime #CCF43B and orange #F08A3C brush strokes, minimal elements. Clearly ink-and-paint artwork, never photographic.\nComposition: place the athlete on the right 42 percent, in a dynamic three-quarter-view basketball gather into a rising jump shot, knees bent, torso slightly turned, both anatomically coherent hands holding one orange basketball around upper chest height toward the right, so his entire face is unobstructed. Capture his head through thighs with the lower legs naturally extending out of frame. Keep face, ball, fingers and text comfortably inside edges. Jersey and shorts plain white with navy trim, entirely blank: no team logo, no league logo, no sponsors, no shirt number, no letters. Natural skin/hair colors, orange ball. Do not use the blue/orange uniform from the portrait. No extra people.\nLayout: quiet clear navy space on left 55 percent. Top-left small lime brush category tag with navy text 「試合結果」. Beneath it, only TWO huge headline lines, line 1 lime 「12/26」, line 2 white 「試合結果」. The date and Japanese headline must dominate the thumbnail and remain readable when small. Bold block Japanese type with subtle hand-brush texture. Do NOT add any other headline, no subtitle, no winner, no score, no player name, no statistics or jersey number. In bottom left put two small but readable white annotation lines: 「イラスト（AI生成）」 and 「イメージ」. Give all text safe margins of at least 5 percent.\nExact visible text, and no other visible text:\n試合結果\n12/26\n試合結果\nイラスト（AI生成）\nイメージ\nContext constraints: this is a roundup of many games on December 26, grounded only in the supplied fixed manuscript. The athlete was randomly chosen from named players in that manuscript, so the illustration must not make claims about his performance, participation, result, or a specific actual game moment. It is an imagined basketball pose, not a reconstruction or documentary scene. Do not carry over any date, player likeness, names, statistics, venue, or wording from the approved style image. No logos, no official-photo collage, no watermarks, no black/white background. Output a single polished thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "saved_image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3d6d6431e0a0f5051b76/generated.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T03:31:52.911212+00:00",
+  "publication_approved": false
+}

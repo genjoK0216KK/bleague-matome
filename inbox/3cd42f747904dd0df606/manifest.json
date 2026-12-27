@@ -1,0 +1,86 @@
+{
+  "id": "3cd42f747904dd0df606",
+  "article_path": "article-games-20261226.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261226.html",
+  "source_commit": "",
+  "source_blob_sha": "126f1dc21c69e8a4c84f9ce48029385c7af16ae5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f574f4cf5bfa295c50dcf2974fc704f9712974f3c7b31f69c1f9c39c43e8c129",
+  "last_observed_blob_sha": "126f1dc21c69e8a4c84f9ce48029385c7af16ae5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3cd42f747904dd0df606/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3cd42f747904dd0df606/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-27T03:22:44.344832+00:00",
+  "creation_event_id": "0738f9b32a5b1f43fdbd",
+  "event_blob_sha": "126f1dc21c69e8a4c84f9ce48029385c7af16ae5",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3cd42f747904dd0df606/thumbnail.png",
+  "image_sha256": "ef4f42df1ee3e59ecc454c288fa8f6af9582c5d501bccfa5f3d26ccd1f78797d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "126f1dc21c69e8a4c84f9ce48029385c7af16ae5",
+    "text_lines": [
+      "試合結果",
+      "12/26",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3cd42f747904dd0df606/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261226.html",
+        "role": "本文の根拠。ローカルHTMLのblob SHAを照合済み。複数試合の試合結果。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3cd42f747904dd0df606/source.txt",
+        "role": "本文の根拠。見出し「12/26 試合結果・当日のEFF」、試合日2026.12.26。単一試合ではないためスコアと勝者名は掲載しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで目視確認。紺背景、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの選手。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。記事内容の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "落合 知也",
+        "selection": "ランダム",
+        "selection_method": "固定HTMLの選手表 <td><strong> の選手名を登場順に重複除去した39名から、Python random.Random('3cd42f747904dd0df606').choiceで再現可能なランダム選出。",
+        "source": "B.LEAGUE公式 2026-27 選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=8648",
+        "image_url": "https://www.bleague.jp/files/user/roster/748/2026-27/8648_03.png",
+        "reference_use": "公式プロフィール写真をダウンロードしてview_imageで目視確認。容姿のみ参照し、公式写真を完成画像に貼り付けない。修正時は公式写真を容姿参照として内蔵画像生成へ渡し、ひげのない顔・髪・目鼻・輪郭を合わせた。完成画像は手描きイラスト。",
+        "observed_features": "黒い根元と短いサイド、上部は横へ流した金色系の短髪。ひげなし。縦長の卵形の輪郭、細い眉、切れ長の目、長めの鼻、口幅が広い。自然な肌色。",
+        "constraints": "選手名・背番号・所属・成績・出場や活躍を示す文言は画像に入れない。実際の試合場面の再現ではなくイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim)\n\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger. It is for a multi-game results roundup dated December 26, based on a fixed article. Make a polished original hand-drawn ink and brush illustration with large beautifully legible Japanese typography.\n\nVisual identity: deep navy #12305A background grading darker into the distance, never a black or white background. Energetic dry-brush diagonal strokes in lime #CCF43B and orange #F08A3C. Natural full-color skin and hair, orange basketball, white uniform with navy trim. Strong brush linework and painterly angular shading like the approved navy/full-color sports thumbnail viewed in this conversation. This is unmistakably illustration, never photography or a photographic cutout. Few elements, excellent readability at small thumbnail size.\n\nSubject: exactly ONE real basketball player, Tomoya Ochiai (落合 知也). He was randomly selected from names in the source, so DO NOT print his name, team, jersey number, statistics, rankings, or performance claims anywhere. Accurately draw his appearance from the official B.LEAGUE 2026-27 profile photo viewed in this conversation: lean muscular Japanese adult man, elongated oval face and gently tapered chin, clean-shaven, warm light-tan skin, short hair with very dark roots and close dark sides, the longer dyed honey-blond top swept across and back, clearly visible ears, fine dark eyebrows, almond-shaped dark eyes, relatively long straight nose, a broad mouth. Retain recognizable facial proportions. He wears a plain white basketball jersey and shorts with deep navy edging, without any logos, lettering, numbers, sponsors or badges.\n\nAction and composition: athlete occupies the right 44% of the canvas in an energetic three-quarter view, twisting his torso and stepping through a two-handed basketball pass. Basketball held with two anatomically correct hands near the right side of his chest, elbows flexed, looking toward his passing direction to the left. Keep his face, both hands and the whole orange basketball fully inside the image, separated clearly from the text; visible body to upper thighs, intentional crop only at lower thigh. No second person. No specific arena, hoop, scoreboard or identifiable game moment. This is an illustrative imagined pose, NOT a reconstruction of the December 26 games. Angular lime and orange brush trails behind the player create movement without clutter.\n\nText: print ONLY these exact strings, carefully spelled:\n1. Small lime brush label at top left with navy text: 「試合結果」\n2. Huge lime condensed bold date on the left, main first line: 「12/26」\n3. Huge bold white Japanese headline on the left, main second line: 「試合結果」\n4. Bottom-left footer, readable small white type: 「イラスト（AI生成）｜イメージ」\nDo not print the Japanese quotation marks. Main headline has exactly two lines. The date and main 試合結果 are the largest elements. The top-left category tag must be noticeably smaller. Set generous margins (at least 5% of canvas), keep all text fully inside the frame and away from the player's hands. Footer should remain readable at article-card size. No other text. No match score, no winner name, no claim of a particular player's participation or result, no logos, no watermark other than the required AI label.\n\nREVISION 1 PROMPT (verbatim)\n\nUse case: identity-preserve and precise-object-edit. Make ONE corrected final thumbnail from input image 1. Input image 1 is the generated thumbnail to edit. Input image 2 is the official B.LEAGUE profile photograph of the real player Tomoya Ochiai (落合 知也), provided ONLY as a visual appearance reference; NEVER paste this photograph into the output.\n\nKeep the 16:9 canvas, dark navy background, lime and orange brushstrokes, overall hand-painted ink sports-illustration style, white-and-navy blank uniform and basketball passing action. Preserve every existing text string verbatim and their large, legible two-line hierarchy: small upper-left tag 試合結果; huge lime 12/26; huge white 試合結果; bottom footer イラスト（AI生成）｜イメージ. Do not add any words, names, team, uniform numbers, logos, sponsors or scores.\n\nCorrect the athlete only:\n(1) Scale the entire athlete-and-ball group down enough (about 12%) and reposition it within the right half to leave a clearly visible navy margin above ALL hair and to the right of ALL fingers and the basketball. At least 35 pixels clear margin at the top and right. Do not clip his hair or hands. Keep the same natural two-handed pass pose with anatomically correct hands, orange basketball and bent elbows. Keep the left text unobstructed. Cropping his thighs at the bottom remains fine.\n(2) Match his face more closely to the official photograph in input 2 while keeping it an illustrated athletic expression and three-quarter view: elongated oval face, gently tapered chin, finer eyebrows, recognizably shaped eyes and nose, wide mouth, smooth clean-shaven upper lip and chin with NO moustache, goatee, beard or stubble. Hair is darker close-cropped sides with a lower, more natural honey-blond swept-over top and dark roots, matching the official photo. Avoid the excessively tall quiff from image 1. Natural warm skin tones and hand-painted angular shading. This must remain a full-color original illustration of this real player, never photorealism. No recreation claim about any actual game.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "final_file": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "api_or_cli_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-27T03:29:45.676190+00:00",
+  "publication_approved": false
+}
