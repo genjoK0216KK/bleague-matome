@@ -1,0 +1,92 @@
+{
+  "id": "df4dd43d325d67470db0",
+  "article_path": "article-daily-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "7c6cb6beb17d1217df6495a94845bb71cb0db85c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5a23ba79166030dfb636151b145f9f0600bd1adc49bd3677daf970ddc1530cd8",
+  "last_observed_blob_sha": "7c6cb6beb17d1217df6495a94845bb71cb0db85c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/df4dd43d325d67470db0/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/df4dd43d325d67470db0/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T23:17:49.238032+00:00",
+  "creation_event_id": "923e097da0a311330853",
+  "event_blob_sha": "7c6cb6beb17d1217df6495a94845bb71cb0db85c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/df4dd43d325d67470db0/thumbnail.png",
+  "image_sha256": "5fdf1cbf5d0eb8ebe1a62e42eb45a6d3a3fe4dc3d07875e2a34022ffd15b359c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7c6cb6beb17d1217df6495a94845bb71cb0db85c",
+    "text_lines": [
+      "試合前予想",
+      "琉球 vs 三河",
+      "12/30",
+      "リバウンドに注目",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/df4dd43d325d67470db0/source.html",
+        "role": "本文の根拠・固定HTML。記事タイトルと本文から対戦カード、12/30、試合前の予測、リバウンドへの注目を確認。Git blob SHAを指定値と照合済み。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/df4dd43d325d67470db0/source.txt",
+        "role": "本文の根拠・固定文章。HTMLと同じ内容であることを確認。外部ページの成績・日程・ニュースは本文の根拠に使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。元画像の人物・文字・数字は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デイビッド・ヌワバ",
+        "team_in_source": "琉球",
+        "selection": "ランダム",
+        "selection_method": "特定1人の選手分析ではなく両チームの試合前展望。本文に登場し退団・離脱が明記されていない琉球の選手から、Python random.SystemRandom().choiceで1人を抽選。",
+        "selection_pool": [
+          "ヌワバ",
+          "クーリー",
+          "大浦颯太",
+          "佐土原遼"
+        ],
+        "source": "https://goldenkings.jp/team/players/detail/id=26066?PlayerID=51000416",
+        "source_name": "琉球ゴールデンキングス公式プロフィール",
+        "image_source": "https://bleague.bl.kuroco-img.app/v=2026122811/files/user/roster/701/2026-27/51000416_01.jpg",
+        "reference_use": "公式プロフィール写真をview_imageで目視し、髪型・輪郭・ひげ・目鼻・体格の参考にした。写真自体は完成画像に使用していない。",
+        "observed_features": "短く縮れた黒髪、低めのサイド、顎下まで続く濃い黒ひげと口ひげ、やや縦長の輪郭、太めの鼻、厚めの唇、筋肉質の体格。白と紺の無地ユニフォームで手描き。",
+        "depiction": "ボールを持つ相手への守備姿勢。特定試合の再現ではない。名前・背番号・成績・出場や活躍の断定を画像内に記載していない。"
+      },
+      {
+        "name": "ダバンテ・ガードナー",
+        "team_in_source": "三河",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する三河の選手から、Python random.SystemRandom().choiceで1人を抽選。",
+        "selection_pool": [
+          "ガードナー",
+          "オマラ",
+          "ホワイト"
+        ],
+        "source": "https://go-seahorses.jp/team/players/detail/id=14186?PlayerID=9040",
+        "source_name": "シーホース三河公式プロフィール",
+        "image_source": "https://go-seahorses.bl.kuroco-img.app/v=1789089105/files/user/team/player/2026-27/54_blue.jpg",
+        "reference_use": "公式プロフィール写真をview_imageで目視し、髪型・輪郭・ひげ・目鼻・体格の参考にした。写真自体は完成画像に使用していない。",
+        "observed_features": "小さな束状の黒いツイスト・編み髪、濃いフルビアードと口ひげ、幅広く丸い輪郭、厚みのある頬、太い眉、幅広い鼻、厚めの唇、幅広くがっしりした体格。紺と白の無地ユニフォームで手描き。",
+        "depiction": "オレンジのボールを両手で持ってピボットするイメージ。特定試合の再現ではない。名前・背番号・成績・出場や活躍の断定を画像内に記載していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nAsset type: Japanese basketball article thumbnail, one finished PNG, landscape 2048x1152 (16:9).\nCreate a new fully hand-drawn editorial sports illustration and typography composition, using the attached references ONLY as described.\nInput images: Image 1 is the approved STYLE reference only (navy background, full-color ink/brushed athletes, lime/white bold type and lime/orange brush strokes). Do not copy its person, words, dates, names or statistics. Image 2 is official portrait likeness reference for David Nwaba / デイビッド・ヌワバ only. Image 3 is official portrait likeness reference for Davante Gardner / ダバンテ・ガードナー only. Do not paste, trace or reproduce either official photograph, uniform logos or sponsor text. Draw everything anew as an obvious illustration.\nArticle-grounded message: this is a pregame preview of 琉球 versus 三河 on 12/30. Rebounding/inside play is the key area of attention. It is NOT a completed game, no winner or score. The two real players were randomly selected from players named in the fixed article; no claim that these two actually faced each other in this pose, appeared, performed or scored in that game.\nStyle: strong hand-inked contours, expressive brush textures and natural full-color skin/hair. Detailed recognizable faces but unmistakably illustrated, no photography, no photorealism, no photographic cutouts. Refined dynamic sports editorial art, clean hierarchy and few elements.\nPalette: deep navy #12305A background becoming darker toward depth, never black overall or white. Headlines in lime #CCF43B and white. Diagonal brush streaks only lime #CCF43B and orange #F08A3C, restrained and behind subjects. Natural brown skin, black hair/beards, orange basketball.\nComposition: left roughly 52% is clean typographic space. Right roughly 48% shows an energetic imagined one-on-one basketball matchup, both players' faces clearly visible, hands anatomically coherent, subjects not obscuring text. Davante Gardner on the right in a plain navy sleeveless uniform with white trim, very broad strong stocky build, holding one orange basketball firmly with both hands in front of his torso as he pivots. David Nwaba slightly to his left in a plain white sleeveless uniform with navy trim, athletic muscular build, guarding with bent knees, one arm raised and the other lower; keep arms and hands distinct. Frame both to about mid-thigh, with deliberate lower-body crop only, no cut-off faces, hair, hands or ball. This is illustrative imagined play, not recreation of a real moment. No hoop, crowd or scoreboard needed.\nIdentity: Nwaba has short tightly curled black hair with low faded sides, thick black full beard tapering below chin, connected moustache, medium-long face, fairly straight brows, broad nose, full lips, dark brown eyes. Gardner has short black twists/braids in small raised knots, lower sides, thick full black beard and moustache, broad rounded face, fuller cheeks, heavy brows, broad nose, full lips, dark brown eyes, much broader and heavier torso. Preserve both distinct likenesses from their official portraits, not generic players. Optional Nwaba dark arm sleeve as portrait; do not reproduce tattoo lettering.\nText must be exactly the following, rendered as legible bold Japanese typography, no other text, numbers, logos or watermarks:\nSmall top-left category badge: 「試合前予想」\nLargest main headline first line: 「琉球 vs 三河」\nEqually dominant second headline line in lime: 「12/30」\nSmaller supporting line underneath: 「リバウンドに注目」\nBottom-left white annotation, clearly readable on navy: 「イラスト（AI生成）｜イメージ」\nThe main headline has only two large lines. Keep all text inside comfortable 5% margins. Match the thick energetic Japanese brush/sans typography of the style reference, without reducing legibility.\nHard constraints: exactly two real players, no invented third person. No player names written anywhere. No personal statistics, jersey numbers, scores, winner claims, sponsor words, team crests, league logos or official photos. Plain unbranded uniforms only. Date and matchup come only from provided fixed manuscript. Keep footer AI label fully readable. One final thumbnail only.",
+    "generator": "内蔵 image_gen.imagegen / built-in image_gen__imagegen。初回生成1回、修正0回。出力PNG 1672x941px（約16:9、横1000px以上）。API・CLI画像生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T23:20:42.189064+00:00",
+  "publication_approved": false
+}
