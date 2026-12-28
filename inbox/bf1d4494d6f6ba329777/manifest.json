@@ -1,0 +1,96 @@
+{
+  "id": "bf1d4494d6f6ba329777",
+  "article_path": "article-daily-20261228.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+  "source_commit": "",
+  "source_blob_sha": "05610a3a4432e0b7a7f7b3bb3b50135012ce6349",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fa59ed4bdd94eefaf560ad3e29ab062ae8223de63f321459cc6f070611a3cba8",
+  "last_observed_blob_sha": "05610a3a4432e0b7a7f7b3bb3b50135012ce6349",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bf1d4494d6f6ba329777/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bf1d4494d6f6ba329777/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T03:21:52.566094+00:00",
+  "creation_event_id": "f68e708964ca0f81f903",
+  "event_blob_sha": "05610a3a4432e0b7a7f7b3bb3b50135012ce6349",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bf1d4494d6f6ba329777/thumbnail.png",
+  "image_sha256": "e18314e2659965c7dc878252425bdb6f6bab3845cd0cbcd0b707c8bbdf71e2fa",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "05610a3a4432e0b7a7f7b3bb3b50135012ce6349",
+    "text_lines": [
+      "試合結果",
+      "群馬 勝利",
+      "107-95",
+      "富永啓生42得点も敗戦",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bf1d4494d6f6ba329777/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+        "use": "本文の根拠。試合結果の1試合記事。リード・得点表で群馬107対北海道95の勝利を確認。タイトルと富永啓生の節で42得点と敗戦を確認。次戦予測や関連記事の数値は画像に使用していない。"
+      },
+      {
+        "type": "fixed_manuscript_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bf1d4494d6f6ba329777/source.txt",
+        "use": "上記HTMLと同じ内容の固定原稿。名前・数字・勝敗を照合。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。今回の依頼で上書きされた条件は依頼文を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆の線、自然な肌色のフルカラー手描きイラスト。旧画像の選手・文言・数字は不使用。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122808/files/user/roster/702/2026-27/19755_01.jpg",
+        "use": "富永啓生の容姿だけを参照。記事内容・成績の根拠には使用せず、公式写真を成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_basis": "記事タイトル、専用の得点分析節、比較節で最も大きく扱われる選手。ランダム選出ではない。",
+        "source": "レバンガ北海道公式・富永啓生プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122808/files/user/roster/702/2026-27/19755_01.jpg",
+        "reference_viewed": true,
+        "appearance": "短い黒髪とやや横分けの前髪、丸みのある卵形の輪郭、まっすぐな眉、細めの目、小さめの口、ひげのない顔を参照してイラスト化。",
+        "depiction": "白と紺の無地ユニフォームで左手のシュート準備姿勢。実際の特定プレーの再現ではなく成績をもとにしたイメージ。ロゴ、スポンサー文字、背番号なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, preferably 1536 x 864 pixels (minimum width 1000), opaque PNG.\nReference image 1 is the approved visual STYLE only: deep navy, bold Japanese typography, energetic ink and dry-brush illustration, full-color skin and cloth, lime and orange strokes. Replace ALL its text and its player. Do not transfer its date, names, numbers, captions, goatee, or player identity.\nReference image 2 is the official portrait of real basketball player KEISEI TOMINAGA 富永啓生, for facial likeness ONLY. Do not paste the photo, reproduce its logos, sponsor lettering, number, green uniform, or photographic style. Redraw him by hand as an illustration.\n\nEditorial content: a SINGLE completed game from the supplied manuscript. Gunma won 107-95 over Hokkaido. Tominaga, on the losing Hokkaido side, scored 42. No other game, date, forecast, or extra statistic should appear.\nComposition: dramatic clean sports editorial; left 58% contains the type in generous safe margins; right 42% depicts ONLY Tominaga in an energetic LEFT-HANDED jump-shot preparation, holding an orange basketball near and just above his forehead with his left shooting hand underneath and right guide hand at the side. Both hands, the entire ball and the head must be comfortably inside the frame, distinct correct anatomy, no extra fingers, no tangled limbs. Three-quarter view with his face clearly visible, focused expression. His torso twists subtly, knees lightly bent, cropped below upper thighs at bottom is acceptable. This is a generic imagined playing pose based on the article's statistics, NOT a reenactment of an actual specific play, decisive shot or game photo.\nLikeness from portrait: short straight natural black hair with slight side part and forehead showing; softly rounded oval face and fairly broad jaw; natural straight dark eyebrows, modest narrow almond eyes, medium nose with rounded tip, small closed mouth, clean-shaven cheeks and chin. Youthful athletic proportions and natural Japanese skin tones. Do not reuse the long wavy hair or beard of the style-reference player.\nUniform: unbranded white basketball jersey and shorts with navy trim, NO emblems, NO team/league logos, NO sponsor text, NO jersey numbers. Natural skin and black hair, orange basketball, hand-drawn expressive shaded brushwork.\n\nBackground: deep navy #12305A fading into darker navy depth, not pure black or white. Only sparse diagonal lime #CCF43B and orange #F08A3C brush strokes behind the player to suggest motion. Keep text area quiet. Few elements.\nTypography: heavy legible bold Japanese sans-serif with lightly distressed brush edges, strongest hierarchy for the winning team and final score. High contrast lime and white. Main text at most THREE lines total: two enormous headline lines and one smaller supporting line. Put the small category badge at upper left, lime rectangle with navy lettering. Keep all text away from margins and never overlap the player.\n\nRender exactly these text strings, without quotes, no other words:\nUpper-left SMALL badge: 試合結果\nHeadline line 1, VERY LARGE in white: 群馬 勝利\nHeadline line 2, VERY LARGE in lime, at least as dominant as line 1: 107-95\nSupporting line 3, substantially smaller in white: 富永啓生42得点も敗戦\nBottom-left unobtrusive but clearly readable white disclosure, two short lines:\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nGunma and 107-95 MUST be the largest elements. Do not make 42 visually dominant. Preserve the loss qualifier も敗戦. No additional player, arena photograph, opposing player, logo, watermark, date, game clock, speech bubble, victory pose, or official photograph. This is a painted illustrated editorial thumbnail, visibly NOT photorealistic.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "image_count": 1,
+      "revision_count": 0,
+      "original_file": "/Users/genjo/.codex/generated_images/01a2baab-37a9-7ca0-a3f5-05bfb475bee3/exec-725b2680-2a9d-4414-b82a-3ae7ea6d36c2.png",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bf1d4494d6f6ba329777/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "e18314e2659965c7dc878252425bdb6f6bab3845cd0cbcd0b707c8bbdf71e2fa",
+      "validation": "生成結果の実画像を目視。文字・数値一致、勝利した群馬と107-95の優先表示、富永の敗戦留保、容姿、両手とボールの形および見切れなし、紺背景と指定配色、写真風でない描画、ロゴなし、AI生成とイメージの明記を確認。保存後にPNG形式、寸法、原本とのバイト一致、固定HTMLのblob SHAを再確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T03:24:21.898526+00:00",
+  "publication_approved": false
+}
