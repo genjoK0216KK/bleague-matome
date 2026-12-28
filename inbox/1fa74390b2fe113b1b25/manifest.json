@@ -1,0 +1,109 @@
+{
+  "id": "1fa74390b2fe113b1b25",
+  "article_path": "article-preview-507240.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507240.html",
+  "source_commit": "",
+  "source_blob_sha": "616037f0994ede68e091a067015eb1b5f1aad55a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "86d20e8c6f407c0e0cbabf4a61ac6f080ea507d2fba92845d8a28a4e4ffc5269",
+  "last_observed_blob_sha": "616037f0994ede68e091a067015eb1b5f1aad55a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fa74390b2fe113b1b25/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fa74390b2fe113b1b25/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T19:57:11.254806+00:00",
+  "creation_event_id": "bf121554610c90d26f0d",
+  "event_blob_sha": "f962693a543fce3e0c87145b78539503327297ba",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1fa74390b2fe113b1b25/thumbnail.png",
+  "image_sha256": "fde2cd7242c1e5e361399ac80177b41f9f2fa8342325b203fca24bada7ba1c0a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "616037f0994ede68e091a067015eb1b5f1aad55a",
+    "text_lines": [
+      "日程・順位",
+      "2026.10.14",
+      "選手順位",
+      "愛媛 vs 金沢",
+      "今季平均EFF／出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fa74390b2fe113b1b25/source.html",
+        "role": "記事内容の固定正本",
+        "article_url": "https://basuke-matome.jp/article-preview-507240.html",
+        "evidence": [
+          "題名：愛媛 vs 金沢｜次戦の選手",
+          "分類：順位・日程",
+          "日付：2026.10.14",
+          "2026年10月14日 19:05 JST予定",
+          "公式今季平均EFFで両チームの現在登録選手を比較",
+          "現在の登録は当日のエントリー・出場確定を意味しません"
+        ],
+        "scope": "記事の事実・日付・見出しは固定原稿のみを根拠とした。スコア・勝敗・選手個人の数値は掲載していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fa74390b2fe113b1b25/source.txt",
+        "role": "固定本文の照合",
+        "evidence": [
+          "各ポジションの選手順位表",
+          "出場未確認",
+          "資料取得 2026-10-14 17:31〜2026-10-14 17:35 JST"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みの紺背景・フルカラー選手・ライム白文字・ライム橙ブラシのスタイル参照。view_imageで実見。文字・人物は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョーダン・ナタイ",
+        "selection": "ランダム",
+        "selection_reason": "複数選手をポジション別に並列比較する記事で単独の主役がいないため。",
+        "selection_method": "固定本文の順位表に出る重複を除いた11人からPython secrets.choiceで等確率に1人を抽選。",
+        "candidate_names": [
+          "兒玉 貴通",
+          "請田 祐哉",
+          "村上 駿斗",
+          "富田 一成",
+          "満尾 竜次",
+          "シャキール・ハインズ",
+          "ジョーダン・ナタイ",
+          "玉木 祥護",
+          "ミッチェル・ワット",
+          "ネマニャ・ラドヴィッチ",
+          "キーガン・レコード"
+        ],
+        "references": [
+          {
+            "title": "B.LEAGUE公式 ジョーダン・ナタイ プロフィール",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=52433",
+            "image_url": "https://www.bleague.jp/files/user/roster/750/2026-27/52433_03.png",
+            "local_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fa74390b2fe113b1b25/reference-ngatai-official.png",
+            "usage": "公式プロフィール掲載のポートレートを取得しview_imageで容姿を実見。容姿参照のみで、写真・ユニフォームのロゴは完成画像へ貼り付けていない。"
+          }
+        ],
+        "observed_features": "短い黒髪、太い眉、長めの輪郭、目鼻の配置、口ひげにつながる濃く長い黒いひげ、がっしりした肩幅を確認して反映。",
+        "depiction": "両手でボールを構えたパス動作の手描きイメージ。実際の試合場面の再現ではない。白と紺の無地ユニフォーム。",
+        "text_policy": "ランダム選手の氏名・背番号・成績・出場確定・活躍は画像に記載していない。イラスト（AI生成）とイメージを明記。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, 1536x864 or 1920x1080, at least 1000 pixels wide. This is a newly drawn editorial illustration.\n\nStyle reference: match the approved navy/full-color basketball thumbnail visible in the conversation: deep navy background #12305A darkening toward the distance, lime #CCF43B and white bold Japanese typography, energetic dry ink and brush strokes in lime and orange #F08A3C. Natural full-color skin and hair; orange basketball; white uniform with navy trim. Clearly hand-painted ink and gouache illustration, not photorealistic. Few strong elements, excellent readability when reduced to a small article card.\n\nSubject: ONE real player, Jordan Ngatai (ジョーダン・ナタイ), selected randomly from the source article. Use the official B.LEAGUE profile portrait visible in this conversation solely as a facial likeness reference, never paste the photograph. His facial traits: short cropped dark nearly black hair, dark thick eyebrows, deep-set eyes, prominent straight nose, slightly long oval face, very full long dense curly black beard narrowing below the chin and a connected dark moustache. Light warm olive complexion, broad athletic shoulders and sturdy tall basketball physique. Do not substitute the clean-shaven or short-goatee player in the style reference. All likeness must be newly painted.\n\nComposition: strong text area on the LEFT approximately 57% of the canvas, illustration on the RIGHT. Vary the action from the reference: Ngatai is turning his upper body in a dynamic two-handed overhead outlet passing stance, with the orange ball firmly held in both hands slightly above and to the right of his head; elbows naturally bent, body twisting, one knee leading. His face is shown clearly in three-quarter view looking left down-court. Both hands must be anatomically plausible with correctly arranged fingers gripping the ball. Keep the entire ball, hands and head inside the frame with ample margin. Frame down to mid-thigh; no other player. Lime and orange brush strokes curve diagonally behind the athlete. Uniform is plain white with navy trim, without numbers, names, team marks, league marks, sponsors or logos.\n\nArticle type is 日程・順位: the source compares roster players by season-average EFF, with a scheduled date and appearances unconfirmed. Do not suggest any result, winner, actual completed play, guaranteed appearance, or player achievement.\n\nText must be exactly the following, with no additional text:\nSmall lime brush label at top left: 「日程・順位」\nGiant headline line 1 in lime: 「2026.10.14」\nGiant headline line 2 in white: 「選手順位」\nSmaller supporting line: 「愛媛 vs 金沢」\nSmall supporting line: 「今季平均EFF／出場未確認」\nBottom-left clear readable white footer: 「イラスト（AI生成）｜イメージ」\nThe DATE and 選手順位 are the dominant typography; only these two lines are giant. Team names are a smaller subtitle identifying the article matchup, with no score. All exact Japanese glyphs must be correct, sharp and not clipped. Footer must be readable and fully inside the frame. Keep at least 40 px safe padding around text. Use thick condensed Japanese sans/brush headlines. No player's name, jersey number, numerical performance, score or victory wording anywhere. The pose is a conceptual sports illustration and not a reconstruction of any real game. No photos, no watermarks, no extra text.",
+    "generator": "内蔵 image_gen.imagegen（初回1枚、修正0回）。API・CLI生成は使用していない。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T20:09:57.256384+00:00",
+  "publication_approved": false
+}

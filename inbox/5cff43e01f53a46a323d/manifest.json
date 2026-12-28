@@ -1,0 +1,80 @@
+{
+  "id": "5cff43e01f53a46a323d",
+  "article_path": "article-preview-507236.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507236.html",
+  "source_commit": "",
+  "source_blob_sha": "9a1a1072102e3686669bb116b820bd4f34f6106f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f22fa425331ff05eadc9aee046791690e71db13cc3b73252c662673f806571c5",
+  "last_observed_blob_sha": "9a1a1072102e3686669bb116b820bd4f34f6106f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5cff43e01f53a46a323d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5cff43e01f53a46a323d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T19:57:07.186991+00:00",
+  "creation_event_id": "c6336fabbe906d7ef484",
+  "event_blob_sha": "3f1b329d45c23ef3736a0a05cc6c920460a1c31e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5cff43e01f53a46a323d/thumbnail.png",
+  "image_sha256": "f29d06728165541a24215d643d1cfb6876cf69296178635545489f367d315927",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "9a1a1072102e3686669bb116b820bd4f34f6106f",
+    "text_lines": [
+      "岐阜 vs 埼玉",
+      "次戦の選手",
+      "2026.10.14 19:05予定",
+      "今季平均EFFで比較",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "記事本文の根拠（固定版のみ）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5cff43e01f53a46a323d/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507236.html",
+        "source_blob_sha": "9a1a1072102e3686669bb116b820bd4f34f6106f"
+      },
+      {
+        "role": "記事本文の根拠（固定版のみ）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5cff43e01f53a46a323d/source.txt"
+      },
+      {
+        "role": "承認済みスタイル。色・筆致のみを参照し、人物・日付・文字は継承しない",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "容姿の確認のみ。掲載成績などを本文の根拠として利用していない",
+        "url": "https://www.gifu-swoops.com/team/players/detail/id=62458?PlayerID=52471"
+      },
+      {
+        "role": "公式プロフィール写真を閲覧し容姿を確認。写真そのものは成果物に貼り付けていない",
+        "url": "https://gifu-swoops.bl.kuroco-img.app/v=1795497225/files/user/2026/Players/12_HP%E6%8E%B2%E8%BC%89%E7%94%A8_11.jpg"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "髙木 涼",
+        "selection": "ランダム",
+        "selection_method": "主役を一名に絞れない選手比較・一覧記事。本文の比較表の重複除外11名からPython random.SystemRandom().choiceで等確率に1名選出。",
+        "reference_source": "岐阜スゥープス公式プロフィール",
+        "reference_url": "https://www.gifu-swoops.com/team/players/detail/id=62458?PlayerID=52471",
+        "photo_url": "https://gifu-swoops.bl.kuroco-img.app/v=1795497225/files/user/2026/Players/12_HP%E6%8E%B2%E8%BC%89%E7%94%A8_11.jpg",
+        "appearance_verified": "写真を実見。黒髪の中央付近の分け目と額にかかる左右の毛束、卵形の輪郭、切れ長の目、まっすぐな眉・鼻筋、ひげのない顔を参照し、生成画像で特徴を確認。",
+        "depiction": "白・紺の無地ユニフォームでボールを両手に持ちパス動作に入るイラスト。実在の試合場面の再現ではない。氏名、背番号、個人成績、出場・活躍を示す文言は画像に入れていない。",
+        "article_classification": "選手の比較・一覧として種類札なし。対戦カードと記事主題を2行の大見出しにし、本文の予定日時、今季平均EFFで比較、出場未確認の留保を表示。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball article thumbnail, one finished landscape PNG, 1920x1080 pixels, 16:9.\n\nCreate an original full-color hand-painted sports editorial illustration with bold Japanese typography. Follow the approved visual style already shown: deep navy background #12305A getting darker into the distance; typography lime #CCF43B and white; two sweeping dry-brush accents in lime and orange #F08A3C; visible ink contours and expressive brush textures, few elements, very readable at thumbnail size. No white or black overall background.\n\nEditorial subject: the supplied fixed article is a list comparing current-season average EFF of players for 岐阜 vs 埼玉, scheduled in the manuscript for 2026.10.14 at 19:05. It does not establish any player's participation or match outcome. This is a player list/comparison, so do NOT add a category badge.\n\nIllustrated person: exactly one real basketball player, Ryo Takagi (髙木 涼), chosen randomly from the manuscript's comparison table. Likeness must follow his official Gifu Swoops profile portrait viewed for this task: youthful Japanese adult male, clean-shaven, natural light-medium warm skin, dark brown eyes with narrow almond shape, straight moderately thick dark eyebrows, oval-to-long face with rounded but defined jaw and tapered chin, straight medium nose, small closed lips, thick black hair parted slightly off-center, gently wavy curtain strands on either side of the forehead, sides close near the ears and a little length at the nape, athletic lean muscular guard build. He has NO beard or moustache. Do not substitute the bearded man from the approved style example. Keep the real person's facial identity and hairstyle recognizable while using clearly drawn brush-and-ink illustration, not a photo.\nWear a plain white basketball jersey and shorts with deep navy edging. No numbers, name, sponsor text, team emblem, league logo, or visible clothing brands.\nPose: on the RIGHT 42% of the canvas, dynamic mid-thigh-up three-quarter view, knees bent and torso turning toward the left while preparing a two-handed chest pass. Hold one orange basketball at chest level slightly to his right, both hands naturally contacting opposite sides of the ball. Face unobstructed, focused eyes toward the left, head and both hands and ball comfortably within the canvas. Clearly show anatomically plausible arms, wrists, hands and fingers. Original generic basketball movement, NOT a reconstruction of a real match moment. No other athletes, no audience, no scoreboard, no arena labels.\n\nComposition: reserve the LEFT 55% for typography, with generous safe margins and no overlap with athlete. The lime/orange brush motion behind the athlete may sweep diagonally to give energy but must not obstruct text. Keep all lettering fully within edges. Major headline occupies only TWO lines, heavy Japanese gothic/brush type, large and clear. Supporting lines are smaller. Avoid decorative boxes/badges.\nText, VERBATIM, with line breaks and hierarchy:\nMain headline line 1, huge lime: 「岐阜 vs 埼玉」\nMain headline line 2, huge white: 「次戦の選手」\nSupporting line, medium white: 「2026.10.14 19:05予定」\nSupporting line, medium white: 「今季平均EFFで比較」\nLower-left qualifier, small but clearly readable white: 「出場未確認」\nLower-left final line, small but clearly readable white: 「イラスト（AI生成）｜イメージ」\nRender only the text inside the Japanese quotation marks; do not draw quotation marks.\nDo not add player names or personal stats, scores, winning-team claims, game results, or claims of confirmed participation. No carried-over date, names or numbers from the style reference. No other text, watermarks, logos or photo collage.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1枚、修正0回）。出力PNG 1672x941、約16:9。実際の出力ファイルをview_imageで目視検品。API・CLI生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T19:59:34.436794+00:00",
+  "publication_approved": false
+}

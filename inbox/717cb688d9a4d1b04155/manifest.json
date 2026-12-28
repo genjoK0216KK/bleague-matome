@@ -1,0 +1,84 @@
+{
+  "id": "717cb688d9a4d1b04155",
+  "article_path": "article-preview-507239.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507239.html",
+  "source_commit": "",
+  "source_blob_sha": "d6fc4cdf25f05290f91c29f51a4ad5dc2ac9f346",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2a94f311d2412377f658b1466cb34b0f21b26464855255df40817165292f6f33",
+  "last_observed_blob_sha": "d6fc4cdf25f05290f91c29f51a4ad5dc2ac9f346",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/717cb688d9a4d1b04155/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/717cb688d9a4d1b04155/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T19:57:10.307429+00:00",
+  "creation_event_id": "15b0f072795003169e6c",
+  "event_blob_sha": "d1c97ffb85aee5037bea2d1951f033e9aab5489e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/717cb688d9a4d1b04155/thumbnail.png",
+  "image_sha256": "0a13316552233660a1ae781f1af71ff26289935efca2f55925c60d67ab307a13",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "d6fc4cdf25f05290f91c29f51a4ad5dc2ac9f346",
+    "text_lines": [
+      "岡山 vs 香川",
+      "次戦の選手",
+      "今季平均EFFで比較",
+      "2026.10.14 19:05予定",
+      "登録は出場確定を意味しません",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/717cb688d9a4d1b04155/source.html",
+        "role": "本文根拠。対戦カード、主題、今季平均EFF、日付と予定時刻、登録と出場確定の区別。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/717cb688d9a4d1b04155/source.txt",
+        "role": "本文根拠の照合。選手一覧・出場未確認の留保を確認。"
+      },
+      {
+        "type": "official_person_appearance_only",
+        "url": "https://tryhoop.com/team/players/detail/id=47402?PlayerID=49611",
+        "image_url": "https://tryhoop.com/files/rcms_conv_webp/files/user/nakamura_mizuki_hp_main.png_1789350699.webp?v=1789352071",
+        "role": "中村瑞稀選手の容姿参照専用。公式写真は完成画像へ貼り付けず、外部の成績・日付等は本文根拠に使用していない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "紺背景、ライムと白の文字、ライムとオレンジの筆線、自然なフルカラー手描きの参考。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。今回の本人指示を優先。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "中村 瑞稀",
+        "selection": "ランダム",
+        "selection_method": "固定本文に名前がある重複を除いた12選手からPython random.SystemRandom().choiceで1人抽選。",
+        "reference_source": "トライフープ岡山 公式選手プロフィール",
+        "reference_url": "https://tryhoop.com/team/players/detail/id=47402?PlayerID=49611",
+        "reference_image_url": "https://tryhoop.com/files/rcms_conv_webp/files/user/nakamura_mizuki_hp_main.png_1789350699.webp?v=1789352071",
+        "appearance_verified": "公式写真を実際に表示して、黒い直毛の丸みのある短髪と前髪、細めの目、卵形の輪郭、ひげのない顔、細身の体格を確認し、完成イラストと照合。",
+        "depiction": "シュート動作のイメージ。実際の試合場面や当日の出場を示さない。選手名、背番号、個人成績、活躍の断定は画像内に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, target 1600×900 pixels, at least 1000 pixels wide.\n\nArticle-derived copy is fixed below. This is a comparison/list of registered players before an Okayama vs Kagawa game, not a result and not an individual-player performance story. NO category badge.\n\nVisual direction: Match the approved style reference previously viewed: deep navy #12305A background darkening into depth, bold Japanese headline typography, lime #CCF43B and white text, energetic hand-painted ink and dry-brush illustration with a few lime and orange #F08A3C brush strokes. All visible skin, hair and basketball in natural full color. Strong editorial sports illustration, visibly painted, NOT photographic. Restrained elements, very readable at thumbnail size. Do not reproduce any text or person from the approved style reference.\n\nPerson: depict only real professional basketball player Mizuki Nakamura / 中村瑞稀, chosen randomly from the article's named players, using the official Tryhoop Okayama portrait previously viewed as facial-appearance reference ONLY. Observed appearance: young Japanese male, straight black bowl-shaped cropped hair with a dense slightly uneven fringe across forehead and closely cut sides around visible ears; slim oval face gently tapering to a rounded chin, narrow dark almond-shaped eyes, straight modest nose, thin relaxed lips, completely clean shaven, natural light warm skin, lean athletic guard physique, not heavily muscular. Preserve these distinguishing features. No goatee, no facial hair, no long swept-back hair. Draw him in original hand-painted art; do NOT paste or reproduce the photograph.\n\nComposition: left approximately 58 percent reserved for text, right approximately 42 percent occupied by Nakamura in an active basketball pose. Three-quarter view from upper thigh up, knees flexed and torso extending into a jump-shot setup, both hands correctly holding an orange basketball above and slightly in front of his forehead; elbows bent with anatomically coherent arms and hands. His face must remain clearly visible, looking up toward an off-frame basket. Plain white sleeveless basketball uniform with navy trim, no lettering, no numbers, no team logos, no sponsor marks, no league logo. This is a generic conceptual playing pose, not a re-creation of any real game event. Use diagonal lime and orange brushwork behind him for motion. Keep head, ball, fingers, text and arms safely within frame and separate from type. No other people or court diagrams.\n\nExact text, no additions:\nLarge headline line 1: \"岡山 vs 香川\" (lime, extremely bold)\nLarge headline line 2: \"次戦の選手\" (white, extremely bold)\nSmaller supporting line: \"今季平均EFFで比較\" (white)\nDate/time line: \"2026.10.14 19:05予定\" (lime or white, clearly secondary to headline)\nSmall clearly readable qualifier: \"登録は出場確定を意味しません\"\nSmall clearly readable qualifier: \"出場未確認\"\nBottom left exact label: \"イラスト（AI生成）｜イメージ\"\n\nUse only TWO large headline lines. Supporting lines and qualifiers smaller with generous hierarchy and spacing. No badge or pill at upper left. Leave a safe outer margin of at least 48 pixels at 1600 width. Text rendered accurately in clean bold Japanese, without crowding. Do not put the random player's name, jersey number, stats, achievements or appearance claims anywhere in the image. No scores, wins, results, invented claims, dates other than the supplied date, logos, watermarks or photographic textures. No actual match recreation; only conceptual illustration.\n\n--- One permitted revision ---\nEdit only this finished basketball thumbnail. Keep the canvas aspect ratio and resolution, every Japanese text character, number, line break, typography, text position, colors, navy background, lime/orange brush style, facial identity, hand-painted rendering and pose unchanged.\nSingle correction: the basketball is clipped by/touching the top edge. Uniformly scale the player together with ball and hands down to about 88 percent of their current size, anchored near the lower-right area. Ensure the entire basketball and all fingers are visible, with at least 55 pixels of clear navy margin above the top of the basketball and at least 45 pixels to the right of any raised hand. The upper thighs may remain naturally framed by the bottom edge. Preserve the two hands, correct anatomy, the real player's straight black bowl-cut/fringe, clean-shaven face and white/navy unbranded uniform. Repaint only the newly exposed navy and brush background as needed.\nKeep ALL text unchanged, verbatim:\n岡山 vs 香川\n次戦の選手\n今季平均EFFで比較\n2026.10.14 19:05予定\n登録は出場確定を意味しません\n出場未確認\nイラスト（AI生成）｜イメージ\nNo additional copy, no category badge, no player name, no jersey numbers, no logos. Output one corrected 16:9 PNG.",
+    "generator": "OpenAI built-in image_gen.imagegen. Initial generation: 1; corrective edit: 1. Final PNG: 1672x941. No API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T20:07:43.761411+00:00",
+  "publication_approved": false
+}
