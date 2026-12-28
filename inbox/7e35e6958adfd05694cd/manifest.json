@@ -1,0 +1,88 @@
+{
+  "id": "7e35e6958adfd05694cd",
+  "article_path": "article-daily-20261228.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+  "source_commit": "",
+  "source_blob_sha": "e631939ebb9f8ba6d6a8c68051a1cb627c3493b7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "0e070cb46e3fabf931df74cafe18154be244ab5876e71d0ee1cd98eaffebf152",
+  "last_observed_blob_sha": "e631939ebb9f8ba6d6a8c68051a1cb627c3493b7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e35e6958adfd05694cd/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e35e6958adfd05694cd/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T10:21:32.109754+00:00",
+  "creation_event_id": "991338226c2f68b65c56",
+  "event_blob_sha": "e631939ebb9f8ba6d6a8c68051a1cb627c3493b7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7e35e6958adfd05694cd/thumbnail.png",
+  "image_sha256": "efacd2d1e98be4125075d9d69e14025b8621f7823a12cbca3d3b1dedb0356648",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e631939ebb9f8ba6d6a8c68051a1cb627c3493b7",
+    "text_lines": [
+      "試合結果",
+      "12月27日",
+      "試合結果",
+      "予測の検証",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e35e6958adfd05694cd/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261228.html",
+        "usage": "本文の根拠。記事分類は試合結果、主対象の試合日は12月27日。固定HTMLのblob SHAを計算し指定値との一致を確認。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7e35e6958adfd05694cd/source.txt",
+        "usage": "本文の根拠。富永啓生がタイトル、専用節、比較分析で中心。群馬の次戦、北海道の次戦、12月20日の大阪対宇都宮の結果にも言及しているため、1試合限定のスコア・勝者表示を採らず、試合結果＋主対象試合日を表示。未来の試合の予測を確定結果として表示していない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。最新版のユーザー指示を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで目視。深い紺背景、ライムと白の見出し、ライム・オレンジの筆線、フルカラーの手描き人物。参照画像の文字・人物・数値は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_reason": "記事タイトル、富永選手の専用節、選手比較、敗因と次戦への課題で最も大きく扱われる選手。ランダム選出ではない。",
+        "source": "レバンガ北海道公式 選手プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122808/files/user/roster/702/2026-27/19755_01.jpg",
+        "reference_checked": "公式ページからプロフィール写真を取得し、view_imageで容姿を目視確認。",
+        "observed_features": "黒い短髪、少し中心を外した分け目、額の中央が見える前髪、幅のある頬と丸みのある輪郭、細めの目、濃い眉、目立つひげがない顔。",
+        "depiction": "左手でシュートを構えるプレー姿の手描きイラスト。白と紺の無地ユニフォーム。公式写真の貼付・チームロゴ・スポンサー・背番号は使用せず。特定の実試合場面の再現ではない。",
+        "final_visual_check": "公式写真と照らし髪型・輪郭・目眉・鼻口・ひげの有無を確認。両手の形とボール、指先の収まりを目視確認。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or larger, PNG. It must be a complete designed thumbnail with Japanese typography and a hand-drawn full-color sports illustration.\n\nApproved visual style: deep navy #12305A background fading into darker navy in the distance (never black or white background), bold brush-and-ink illustration, energetic but sparse lime #CCF43B and orange #F08A3C brush strokes, large heavy condensed Japanese headlines in lime and white. Full-color naturally shaded skin and dark hair. No photo realism.\n\nSubject: the real Japanese basketball player Keisei Tominaga / 富永啓生, alone, illustrated in dynamic three-quarter view as he rises into a left-handed jump shot, ball still held naturally above his forehead, left hand under ball and right guide hand at side. This is an invented illustrative pose, NOT a recreation of a documented game moment. Show his face clearly, hands anatomically believable, basketball fully within the canvas. Natural athletic proportions, not an exaggerated bodybuilder. White sleeveless basketball kit with simple navy trim, completely blank: no logos, sponsors, brand symbols, lettering or jersey numbers.\n\nLikeness reference already inspected: official Levanga Hokkaido player profile https://www.levanga.com/team/players/detail/id=19131 and its official portrait https://bleague.bl.kuroco-img.app/v=2026122808/files/user/roster/702/2026-27/19755_01.jpg. Depict his actual visible characteristics: straight short black hair with a slightly off-center parted fringe, forehead visible in the middle, short tidy sides, youthful broad rounded face and full cheeks, gently tapering rounded jaw, straight fairly low dark eyebrows, narrow dark almond-shaped eyes, moderate-width straight nose with rounded tip, closed small mouth and natural full lower lip, essentially clean-shaven without conspicuous beard or moustache. Light warm natural skin. Do not copy the green uniform, logos, sponsors, number or pose from the official photograph. Do not paste any photograph.\n\nLayout: left 56% clear typography field, player on right 44%, torso angled toward the left and face looking up toward the ball. Show roughly waist-up with lifted arms, plenty of headroom so ball and fingertips do not clip. The left text and right athlete must not overlap. Use a few slashing lime and orange strokes behind the player, keeping the typography field quiet. Hand-painted faceted shading and visible confident ink outlines, matching the approved navy/full-color thumbnail aesthetic. This composition should emphasize the elevated shooting pose rather than a dribbling pose.\n\nText, render EXACTLY these Japanese strings and no additional text:\n- Small rectangular lime brush-stroke category badge at upper left: 「試合結果」 in dark navy.\n- Huge main headline line 1 at left: 「12月27日」 in lime.\n- Huge main headline line 2 at left: 「試合結果」 in white.\n- Medium supporting line beneath main headline: 「予測の検証」 in white.\n- Bottom-left small but clearly legible disclosure on two lines: 「イラスト（AI生成）」 and 「成績をもとにしたイメージ」.\n\nMain headline must be only two large lines. Both huge headline lines should remain readable when reduced to a small article card. Keep a safe margin of at least 5% around the entire text block. Disclosure not clipped and readable against the navy background.\nDo not add scores, winning team names, player names, statistics, date years, additional labels, logos, watermarks, photographic elements, crowds or other people. No arena or identifiable match background. Only one orange basketball, held by the player.\nThe fixed manuscript is a game-results article with additional future game predictions and another historical result; therefore the main copy is date + game results, with no isolated score/winner pairing. The date is the primary game date in the fixed manuscript. Do not borrow any numbers, text or identity from the style reference.\n\nONE ALLOWED CORRECTION PROMPT\nEdit this existing Japanese basketball thumbnail. Make ONE targeted layout correction: the top of the basketball currently touches and slightly clips the top edge. Reduce the complete player-and-ball illustration as one coherent unit by about 12%, keeping its lower torso anchored near the lower right edge, so that the ENTIRE basketball, every fingertip, raised hands and head are fully within the canvas with at least 45 pixels of clear navy space above the ball. Preserve the left-handed shooting pose and the real player Keisei Tominaga's facial likeness. The face must remain clearly readable. Keep the canvas landscape, approximately 16:9 and at least 1000 pixels wide.\n\nPreserve ALL existing typography exactly, including its sizes, wording, colors and locations: upper-left badge 試合結果, huge 12月27日, huge 試合結果, supporting 予測の検証, and disclosures イラスト（AI生成） and 成績をもとにしたイメージ. Preserve the deep navy background and lime/orange brush strokes, natural full-color skin and black hair, white/navy blank uniform, ink and brush illustration style. No logos, no jersey numbers, no additional text, no new objects, no extra people. Do not change scores or add scores. Only fix the player-and-ball fit by scaling and repositioning the complete right-side illustration naturally. This is a conceptual illustration, not a recreation of a specific real game scene.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in image generation",
+      "generations": 1,
+      "corrections": 1,
+      "initial_rejection_reason": "ボール上端がわずかに見切れたためlayout不合格。",
+      "final_result": "修正後の画像を実見し5項目すべて合格。",
+      "final_source_file": "/Users/genjo/.codex/generated_images/01a2bc2b-6cc7-7021-a513-9f92d6b985a0/exec-47d03841-2f6e-4c95-b9a3-4df5d41a7ce8.png",
+      "api_or_cli_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T10:24:34.223757+00:00",
+  "publication_approved": false
+}
