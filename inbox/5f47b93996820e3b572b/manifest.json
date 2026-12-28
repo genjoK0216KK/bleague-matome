@@ -1,0 +1,70 @@
+{
+  "id": "5f47b93996820e3b572b",
+  "article_path": "article-analysis-nagasaki-20261228.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-nagasaki-20261228.html",
+  "source_commit": "",
+  "source_blob_sha": "bf0ad6490774546af6669ddb053674f89a0061e2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c749c5679f47924fee294e47821589df6df6e42420dff31dd6d22683f73fc438",
+  "last_observed_blob_sha": "bf0ad6490774546af6669ddb053674f89a0061e2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f47b93996820e3b572b/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f47b93996820e3b572b/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T03:36:15.068151+00:00",
+  "creation_event_id": "e9b63e1686a875204e30",
+  "event_blob_sha": "bf0ad6490774546af6669ddb053674f89a0061e2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5f47b93996820e3b572b/thumbnail.png",
+  "image_sha256": "41fde18a3a8f53c6ca797e6c74b38d95435156fbb24b4e0d97b5e65e86b1f8ab",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "bf0ad6490774546af6669ddb053674f89a0061e2",
+    "text_lines": [
+      "長崎ヴェルカ",
+      "ミスの少なさと",
+      "後半の守備が光る",
+      "直近5試合のチーム分析",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠・固定版HTML",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f47b93996820e3b572b/source.html",
+        "sha256": "66b3daaf98f2eb4d928295fe900d4dead69977dc8be36e2b4a5413ac286ccfdc"
+      },
+      {
+        "role": "本文の根拠・固定版文章",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f47b93996820e3b572b/source.txt",
+        "sha256": "c749c5679f47924fee294e47821589df6df6e42420dff31dd6d22683f73fc438"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "馬場雄大",
+        "selection": "ランダム",
+        "selection_basis": "チーム分析で単独の主役選手に絞れないため、固定原稿に名前のある4選手（ジャレル・ブラントリー、馬場雄大、リーヴァイ・ランドルフ、アキル・ミッチェル）からPython secrets.choiceで1人を抽選。",
+        "source": "長崎ヴェルカ公式・馬場雄大選手プロフィール",
+        "url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/2488/2026-27/12577_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f47b93996820e3b572b/references/yudai-baba-official.jpg",
+        "appearance_observed": "公式プロフィール写真をview_imageで確認。暗色の短髪と横分け、ひげなし、切れ長の目、輪郭と顎、鼻と唇、自然な肌色、肩と腕の体格をイラストへ反映。",
+        "usage": "容姿確認専用。公式写真を貼り込まず手描きイラストとして描写。画像には選手名、個人成績、出場・活躍の説明、背番号を入れていない。一般的なパス動作のイメージであり、実際の特定試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, horizontal 16:9, 1536x864 or larger. Rework the approved reference thumbnail into a new article design. This is a hand-painted editorial illustration, never a photograph.\n\nInput 1 is the approved STYLE reference only: keep its deep navy background, lime-and-white bold typography, energetic lime and orange ink brush strokes, full-color hand-drawn player rendering and sparse composition. Completely remove all of that reference's text, date, badges and depicted player.\nInput 2 is the official appearance reference for the one real basketball player Yudai Baba (馬場雄大). Use it only to study his face and physique; redraw him entirely in the approved illustration style. Do not paste, trace as a photo, or include any official photo, logos, jersey brands or lettering.\n\nSubject: ONE recognizable Yudai Baba. Match the official photo: short dark brown-black hair swept across and slightly upward with a side part, clean-shaven face, narrow dark eyes with straight brows, oval-to-angular face, defined jaw, straight nose, natural light warm skin, tall athletic muscular physique. Do not use the bearded/wavy-haired man in the style reference.\nPose/composition: Player on the LEFT 43 percent, three-quarter moving stance, knees flexed, torso twisting into a basketball pass with both hands controlling one orange basketball at chest height, focused face looking toward the right. Show his head, both hands, ball and useful body movement clearly inside the frame; a lower-thigh crop is acceptable. Keep anatomical hands credible. Simple plain WHITE basketball kit with NAVY trim, no logos, no number, no name, no sponsors. The scene is a generic imagined basketball movement, not a recreation of any actual game. No opponents or other people.\nOn the RIGHT 54 percent, place the huge headline, well separated from the player, in exactly THREE lines:\n「長崎ヴェルカ」\n「ミスの少なさと」\n「後半の守備が光る」\nRender the Japanese precisely, without the corner quotation marks. First line white, second and third lines lime #CCF43B. Strong, condensed, heavyweight hand-ink Japanese display lettering, crisp enough to read as an article-list thumbnail. The three lines must fit with generous safe margins, not overlap the athlete. Use the entire right half efficiently. No category badge, no top-left label, no score, no individual player name, no individual achievement/statistics, no date.\nUnder the headline, in smaller white text, write exactly:\n「直近5試合のチーム分析」\nAt bottom right, readable unobtrusive white footer text, exactly:\n「イラスト（AI生成）｜イメージ」\nOnly the five specified text lines may appear. No extra captions or invented text.\n\nBackground: deep navy #12305A fading darker into the distance, visibly navy not black. Bold painterly strokes of lime #CCF43B and orange #F08A3C behind the player without touching the headline. Natural skin and hair colors, orange basketball, full-color painterly shading with hand-ink linework and textured brush marks, matching the approved style. Simple editorial poster, high contrast and clear hierarchy. Avoid photorealism, logos, photographic inserts, stadium signage, stats panels, scoreboards, badges, white backgrounds, or any other text. This team analysis concerns the last five games; the selected player is illustrative only and is not credited with any performance.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。生成1回、修正0回。公式容姿資料と承認済みスタイルを参照。API・CLI生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T03:38:34.849814+00:00",
+  "publication_approved": false
+}
