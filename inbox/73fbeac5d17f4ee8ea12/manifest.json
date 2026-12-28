@@ -1,0 +1,123 @@
+{
+  "id": "73fbeac5d17f4ee8ea12",
+  "article_path": "article-games-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "68195ef3333b3f8ba1952c67064336dae296e53d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c37ac19a3ddfa4b5eb4063ddea01b3f73e5a2a8628e552058699f89c7c7fa67d",
+  "last_observed_blob_sha": "68195ef3333b3f8ba1952c67064336dae296e53d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73fbeac5d17f4ee8ea12/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73fbeac5d17f4ee8ea12/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-28T22:40:37.744606+00:00",
+  "creation_event_id": "ec36bda4e30fb260630e",
+  "event_blob_sha": "68195ef3333b3f8ba1952c67064336dae296e53d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/73fbeac5d17f4ee8ea12/thumbnail.png",
+  "image_sha256": "8b6d2845ca5e93b85f058d3ae8220a881567afb7ae324e579c56fe35dfbed987",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "68195ef3333b3f8ba1952c67064336dae296e53d",
+    "text_lines": [
+      "日程・順位",
+      "12/29",
+      "リーグ戦なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "2026.12.29 07:32時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73fbeac5d17f4ee8ea12/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261229.html",
+        "verified_blob_sha": "68195ef3333b3f8ba1952c67064336dae296e53d",
+        "facts": "12/29 リーグ戦なし。対象 B.PREMIER・B.ONE・B.NEXT。試合日 2026.12.29。資料取得 2026-12-29 07:32 JST。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73fbeac5d17f4ee8ea12/source.txt"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "visually_inspected": true
+      },
+      {
+        "role": "player_selection_and_current_roster_only_not_article_facts",
+        "url": "https://chibajets.jp/team/players/"
+      },
+      {
+        "role": "player_current_roster_only_not_article_facts",
+        "url": "https://www.bleague.jp/roster/?club=704&tab=1&year=2026"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐藤巧",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名・チーム名がないため、現役B.LEAGUE選手から選出。",
+        "selection_method": "千葉ジェッツ公式の現役選手一覧16人を掲載順で候補とし、Python random.Random('73fbeac5d17f4ee8ea12').randrange(16)で0始まりindex 9を選出。",
+        "candidate_pool": [
+          "渡邊雄太",
+          "富樫勇樹",
+          "ジョナサン・ウィリアムズ",
+          "田代直希",
+          "瀬川琉久",
+          "菅野ブルース",
+          "ブランドン・ランドルフ",
+          "金近廉",
+          "深水虎太郎",
+          "佐藤巧",
+          "ウィリアムスニカ",
+          "マット・コステロ",
+          "荒尾岳",
+          "菅原佳依",
+          "原修太",
+          "アイラ・ブラウン"
+        ],
+        "reference_sources": [
+          {
+            "type": "official_club_profile",
+            "url": "https://chibajets.jp/team/players/detail/id=26994?PlayerID=51000383"
+          },
+          {
+            "type": "official_league_profile",
+            "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000383"
+          },
+          {
+            "type": "official_profile_photo_appearance_reference_only",
+            "url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/704/2026-27/51000383_01.jpg",
+            "visually_inspected": true
+          }
+        ],
+        "observed_appearance": "短い黒髪を上・後方へ立ち上げた髪型、細長い輪郭、目立つ耳、細めの目、直線的な鼻、厚みのある唇、ひげなし。自然な肌色。",
+        "illustration": "顔の特徴を参照したフルカラーの手描きイラスト。白・紺の無地ユニフォームでボールを両手に持ち、膝を上げたプレーのイメージ。実際の試合場面の再現ではない。",
+        "restrictions_verified": "画像に選手名、背番号、所属チーム名、個人成績、出場・活躍の主張なし。公式写真の貼り付け、写真風表現、ロゴ・スポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustration-story.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. This is a new illustration, not a photograph.\n\nART DIRECTION: Match the approved navy/full-color style reference already viewed in this conversation (C-navy-fullcolor-20261218.png): deep navy #12305A background darkening into depth, vivid lime #CCF43B and white bold typography, expressive ink and brush artwork, only lime and orange #F08A3C motion brush accents. Natural full-color skin and hair, orange basketball, plain white uniform with navy edging. Sparse elements, strong small-thumbnail readability. Do not reuse any text, numbers or person from the style reference.\n\nSUBJECT: ONE real current B.LEAGUE player, Takumi Sato / 佐藤巧, based on the official portrait just viewed in the conversation, from https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/704/2026-27/51000383_01.jpg . Use the portrait ONLY as an appearance reference, never paste any photograph into the output. His visible features: young Japanese man, tall lean athletic build, long narrow oval face and defined jaw, prominent ears, short thick black hair swept up/back with a subtle central separation, dark relatively straight eyebrows, narrow dark eyes, straight nose, full lips, clean-shaven, natural light tan skin. Preserve those identifying features in expressive hand-painted editorial illustration. No beard. Do not substitute a generic athlete or the person from the style reference.\n\nCOMPOSITION: Text in the left approximately 60%, player in the right approximately 40%. Player dynamically gathering an orange basketball with BOTH HANDS around chest/upper abdomen while stepping into a forward leap, upper body twisting slightly left, face visible in three-quarter view, eyes focused up-left, one knee raised. Use a medium-wide action composition from head to upper shins, keep entire head, ball and both hands comfortably inside canvas. Clear natural hand anatomy; no extra fingers or limbs. The face should be large enough to inspect. This is an imagined generic basketball movement, NOT a documented game or a real scoring play. No opponent is required. No realistic arena, no scoreboard, no basket required. Two loose diagonal lime and orange brushstrokes behind the player provide motion and separation. Keep the text unobstructed.\n\nEXACT TEXT, all in Japanese bold legible sans serif, no other text:\n- Small category brush badge at top-left: 「日程・順位」\n- Very large headline line 1, lime: 「12/29」\n- Very large headline line 2, white: 「リーグ戦なし」\n- Smaller clear scope line below headline: 「B.PREMIER・B.ONE・B.NEXT」\n- Small legible white lower-left qualifier: 「2026.12.29 07:32時点」\n- Small legible white lower-left annotation beneath qualifier: 「イラスト（AI生成）｜イメージ」\nUse just TWO large headline lines. Keep at least 5% safe margins around text and labels; all text must be fully readable, exact, and uncut. The headline must dominate the composition. No quoted Japanese brackets in the rendered text.\n\nFACTUAL CONSTRAINTS: The only article facts are the fixed draft's headline “12/29 リーグ戦なし”, the three leagues B.PREMIER / B.ONE / B.NEXT, date 2026.12.29 and data acquisition 07:32 JST. The player was RANDOMLY selected as an illustration subject, not named in the article. Therefore do NOT print his name, jersey number, team name, individual results, participation claim or accomplishments. No scores, wins or invented numerical facts. The small AI illustration and image labels are mandatory.\n\nEXCLUSIONS: No team/league/sponsor logos, no wordmarks, no uniform writing or numbers, no photographic cutouts, no photorealism, no black or white background, no extra people, no unrelated text. The entire scene must be a full-color hand-drawn/painted sports illustration with navy background.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2bed0-161d-7221-a2bf-10db0ec873de/exec-838e8cc1-3ee9-436f-bb3e-8f5871f026d4.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/73fbeac5d17f4ee8ea12/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "inspection": "生成画像を表示し、保存前の原寸PNGをview_imageで再確認。文字・数字・留保・容姿・手の形・見切れ・AI表記を目視検品。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-28T22:43:00.709486+00:00",
+  "publication_approved": false
+}
