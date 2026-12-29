@@ -322,6 +322,14 @@ a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visi
 .wrap .game-eff th:first-child{width:36px}.wrap .game-eff th:nth-child(n+3){width:44px}
 .wrap .game-eff th:first-child,.wrap .game-eff td:first-child,.wrap .game-eff th:nth-child(n+3),.wrap .game-eff td:nth-child(n+3){padding-left:4px;padding-right:4px}
 .wrap .tablewrap{margin:8px 0 16px;scroll-margin-top:104px}
+/* 横に動く枠（.tablewrap など）に入っていない記事の表は、スマホでは折り返して画面の幅に収める（style.css の min-width:420px を外す） */
+@media(max-width:480px){
+.wrap .article table:not(.tablewrap table,.tblwrap table,[style*="overflow"] table){min-width:0}
+.wrap .article table:not(.tablewrap table,.tblwrap table,[style*="overflow"] table) :is(th,td){white-space:normal;overflow-wrap:break-word;line-break:strict}
+.wrap .article table:not(.tablewrap table,.tblwrap table,[style*="overflow"] table) :is(th,td):first-child{box-sizing:content-box;min-width:3em}
+.wrap .article table:not(.tablewrap table,.tblwrap table,[style*="overflow"] table):has(tr>:nth-child(5)) :is(th,td){font-size:14px;line-height:21px;padding:8px 4px}
+.wrap .article table:not(.tablewrap table,.tblwrap table,[style*="overflow"] table):has(tr>:nth-child(5)) :is(th,td):not(:first-child){box-sizing:content-box;min-width:2em}
+}
 .table-hint[hidden]{display:none}
 .table-hint,.wrap .article .table-hint{font-size:14px;line-height:21px;color:var(--muted);margin:8px 0 4px}
 /* 表の説明はCSSだけで本文の幅に収める（JSが動かない時も読める） */
