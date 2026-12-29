@@ -1,0 +1,97 @@
+{
+  "id": "5e6815f0f9a65605f746",
+  "article_path": "article-daily-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "cfc9cff7e46429602a7bc017fbf681b6896c320d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "25e8253c68598db3e5dddad4e4ecce9dc56911646ed6ad2466858c1fefc0bb62",
+  "last_observed_blob_sha": "cfc9cff7e46429602a7bc017fbf681b6896c320d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e6815f0f9a65605f746/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e6815f0f9a65605f746/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T03:16:16.435315+00:00",
+  "creation_event_id": "902f35cbdc2b2ca18357",
+  "event_blob_sha": "cfc9cff7e46429602a7bc017fbf681b6896c320d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5e6815f0f9a65605f746/thumbnail.png",
+  "image_sha256": "c3fdbc645236712136cca1f080aa3b8c9bf5f74bd2b39ccfe4834a6c8cb251a7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "cfc9cff7e46429602a7bc017fbf681b6896c320d",
+    "text_lines": [
+      "試合前予想",
+      "琉球 vs 三河",
+      "12/30",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e6815f0f9a65605f746/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261229.html",
+        "used_for": "本文・記事種別・対戦カード・開催日。原稿冒頭の『12月30日にシーホース三河と対戦』および『試合前の予測 / 独自分析』を確認。外部資料の試合データは採用していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5e6815f0f9a65605f746/source.txt",
+        "used_for": "原稿の本文照合。試合前予想のため、過去試合のスコア・勝者を表示しない。"
+      },
+      {
+        "type": "visual_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "view_imageで確認。深い紺、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。参照画像の人物・日付・文言は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キーファー・ラベナ",
+        "article_name": "ラベナ",
+        "team_in_manuscript": "琉球",
+        "selection": "ランダム",
+        "selection_method": "個人主役を1名に絞れない対戦展望記事。両チームから本文に名前の出る選手を1名ずつ選択。Python random.Random('5e6815f0f9a65605f746')を使い、琉球候補から先にchoice。退団したジョーンズと離脱中のジェレットは候補から除外。",
+        "selection_pool": [
+          "デイビッド・ヌワバ",
+          "ジャック・クーリー",
+          "大浦颯太",
+          "佐土原遼",
+          "キーファー・ラベナ"
+        ],
+        "official_profile_url": "https://goldenkings.jp/team/players/detail/id=26064?PlayerID=5100000062",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2026122811/files/user/roster/701/2026-27/5100000062_01.jpg",
+        "reference_scope": "公式写真をダウンロードしてview_imageで容姿のみ確認。写真の貼付・素材流用なし。",
+        "observed_features": "短い黒髪の横流し、短く整えた側頭部、やや角のある輪郭、濃い眉、目鼻、薄い口ひげとあごのひげ、自然な褐色の肌を確認。",
+        "illustration_check": "生成後に顔・髪型・自然な肌色・手の形を目視確認。白地に紺の縁取りの無地ユニフォーム。選手名・背番号・成績・出場を断定する文言なし。"
+      },
+      {
+        "name": "アーロン・ホワイト",
+        "article_name": "ホワイト",
+        "team_in_manuscript": "三河",
+        "selection": "ランダム",
+        "selection_method": "同じ乱数生成器で琉球選択の後、三河の本文記載候補からchoice。",
+        "selection_pool": [
+          "ガードナー",
+          "オマラ",
+          "ホワイト"
+        ],
+        "official_profile_url": "https://go-seahorses.jp/team/players/detail/id=23101?PlayerID=51000297",
+        "official_photo_url": "https://go-seahorses.bl.kuroco-img.app/v=1789105641/files/user/team/player/2026-27/30_blue.jpg",
+        "reference_scope": "公式写真をダウンロードしてview_imageで容姿のみ確認。写真の貼付・素材流用なし。",
+        "observed_features": "短い茶色の刈り込み髪、高い生え際、縦長で角のある輪郭、鼻筋、短いあごひげと口ひげ、明るい肌、右腕のタトゥーを確認。",
+        "illustration_check": "生成後に顔・髪型・ひげ・右腕のタトゥー・手の形を目視確認。紺地に白い縁取りの無地ユニフォーム。選手名・背番号・成績・出場を断定する文言なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing, original illustrated Japanese basketball editorial thumbnail.\nCreate exactly ONE finished landscape PNG image, approximately 16:9, ideally 1536x864 or 2048x1152, at least 1000px wide. This is for a pregame preview article, not a game result.\nContent source: supplied fixed manuscript only. It previews 琉球 vs 三河 on 12/30. No result, score, winner, player statistics, or assurance of player participation. The scene is a conceptual basketball illustration, NOT a reconstruction or prediction of a specific actual play.\n\nDesign/style: Match the approved visual language: deep navy #12305A background getting darker into the distance, NOT black and NOT white. Bold Japanese sports headline in lime #CCF43B and white; energetic hand-painted ink contours, visible gouache brush texture, sparse diagonal brush streaks in lime #CCF43B and orange #F08A3C. Fully colored athletes with natural skin/hair colors and an orange basketball. Polished editorial illustration, clearly hand-painted, absolutely not photorealistic. Few elements; strong thumbnail readability.\nComposition: broad clean typography area on the left about 48% of canvas. A dynamic one-on-one scene across the right 52%. Use mild overlap between the two players only, with both faces fully visible and distinct; do not overlap the typography. Keep heads, hands, ball, all wording within safe margins. Intentional thigh-up action framing is fine. No arena signage or crowd or logos.\n\nReal athlete subjects, selected randomly among manuscript-mentioned players from each team. Do not substitute fictional players:\n1. Kiefer Ravena, 琉球, dribbling forward in a low athletic stance in the front-center of the illustrated area, facing toward the defender. His appearance was checked in the official 琉球 profile photo https://goldenkings.jp/team/players/detail/id=26064?PlayerID=5100000062 : natural medium tan skin, short straight black hair swept sideways with neatly trimmed sides, broad softly rectangular face, pronounced straight dark eyebrows, dark eyes, broad straight nose, medium full lips, faint mustache and light chin stubble, compact athletic muscular build, comparatively shorter than White. Use a white basketball jersey and shorts with navy trim, completely blank (no name, numbers, logos or sponsor writing). His dribbling hand is visibly touching the upper side of the single orange ball. His free arm is naturally bent.\n2. Aaron White, 三河, distinctly taller, to the far right and a little behind, knees bent in a defensive slide facing Ravena with one open hand raised and the other reaching naturally low, not touching the other player's body. His appearance was checked in the official シーホース三河 profile photo https://go-seahorses.jp/team/players/detail/id=23101?PlayerID=51000297 : fair light skin, very short buzz-cut brown hair with high/receding hairline, short close brown beard and mustache along jaw and chin, elongated angular face, prominent straight nose, light eyes, long neck, tall lean athletic frame. A dark tattoo sleeve is visible on his RIGHT arm from shoulder to forearm; left arm uninked. Navy uniform with white trim, completely blank.\nMaintain a plausible height difference and correct human anatomy. Exactly two arms and two hands for each player; anatomically clear hands and fingers. Full-color painted shading, not monochrome. Do not paste or reproduce any official photograph. The photos are appearance references only.\n\nText: render exactly these five strings, no additional wording or numbers:\n- Small top-left lime brush rectangle label, navy text: 「試合前予想」\n- Main headline first line, very large bold Japanese lime lettering: 「琉球 vs 三河」\n- Main headline second line, equally prominent huge white date: 「12/30」\n- Lower-left readable white note: 「イラスト（AI生成）」\n- Directly below it, readable white note: 「イメージ」\nThe main large text is TWO lines only. Keep the two team names equally emphasized; 'vs' can be slightly smaller. Both matchup and date should dominate. Ensure perfect Japanese spelling, the full-width parentheses around AI生成, no duplicated characters, no cropping.\n\nAvoid: player names on the image, jersey numbers, individual statistics, predicted score, victory claims, injury claims, team/league/manufacturer/sponsor logos, watermarks, official photo collage, photographic skin texture, neon skin, generic invented athletes, excessive background detail.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正0回。生成画像を目視検品して採用。API・CLI画像生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T03:18:57.146193+00:00",
+  "publication_approved": false
+}
