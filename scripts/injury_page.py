@@ -63,6 +63,7 @@ def render(state, now, *, failed=False, offline=False):
         warning += ' 保存した公式データによるローカル検証版です。'
     body += '<div class="note il-warning" id="il-freshness" data-retrieved="' + esc(fetched or '') + '"' + ('' if warning else ' hidden') + '>' + esc(warning) + '</div>'
     body += '<p class="il-jump"><a href="#il-removed">IL抹消の公示（最近の5件）へ ›</a></p>'
+    body += '<p class="il-jump"><a href="article-injury-list-guide-20261229.html">ILとは？30日ルールと復帰までの流れ ›</a></p>'
     body += '<h2>取得時点のIL登録中 <span class="il-count">' + str(len(active)) + '人</span></h2>'
     if not records:
         body += '<p>公式一覧を取得できていません。登録者がいないという意味ではありません。</p>'

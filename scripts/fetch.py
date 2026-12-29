@@ -13,6 +13,7 @@
 出力:
   data/news.json      … 見出し・URL・日付・出典（本文は保存しない）
   data/standings.json … 順位表
+  data/standings-lower.json … B.ONE・B.NEXT の順位表
   data/matome.json    … まとめブログの見出し・URL・日付・出典（本文は保存しない）
 
 方針:
@@ -630,6 +631,8 @@ def fetch_club_news(today=None, feeds=None):
 # -------------------------------------------------------- source: standings
 
 STANDINGS_URL = "https://www.bleague.jp/standings/"
+# B.ONE・B.NEXT の順位表（12/29 固定ページ standings-one-next.html 用）。タブの番号はリーグと同じ
+LOWER_LEAGUES = (("B1", "B.ONE", STANDINGS_URL + "?tab=2"), ("BN", "B.NEXT", STANDINGS_URL + "?tab=3"))
 COLUMNS = ["rank", "team", "w", "l", "pct", "gb", "pf", "pa", "diff"]
 
 
@@ -645,24 +648,24 @@ def team_name(link):
     return max(parts, key=len)
 
 
-def fetch_standings():
+def fetch_standings(url=STANDINGS_URL, label="順位表"):
     """順位表ページから地区ごとのテーブルを抜き出す。"""
     result = {
         "updated": datetime.now(JST).strftime("%Y-%m-%d %H:%M"),
-        "source": STANDINGS_URL,
+        "source": url,
         "groups": [],
         "started": False,
     }
     try:
-        page = get(STANDINGS_URL)
+        page = get(url)
         soup = BeautifulSoup(page.text, "html.parser")
     except FetchFailure as e:
-        log(f"!! 順位表の取得に失敗: {e}")
-        record_failure("順位表", e)
+        log(f"!! {label}の取得に失敗: {e}")
+        record_failure(label, e)
         return None
     except Exception as e:  # noqa: BLE001
-        log(f"!! 順位表の処理に失敗: {e}")
-        record("順位表", STANDINGS_URL, "other", kind=type(e).__name__, note=str(e))
+        log(f"!! {label}の処理に失敗: {e}")
+        record(label, url, "other", kind=type(e).__name__, note=str(e))
         return None
 
     for table in soup.find_all("table"):
@@ -689,18 +692,35 @@ def fetch_standings():
             rows.append(row)
 
         if rows:
-            result["groups"].append({"name": heading or "順位表", "rows": rows})
+            result["groups"].append({"name": heading or label, "rows": rows})
 
     result["started"] = any(
         row.get("w") not in ("-", "", None)
         for g in result["groups"] for row in g["rows"]
     )
-    log(f"順位表: {len(result['groups'])}グループ / 開幕済={result['started']}")
-    record("順位表", STANDINGS_URL, "ok" if result["groups"] else "parse", page.status_code,
+    log(f"{label}: {len(result['groups'])}グループ / 開幕済={result['started']}")
+    record(label, url, "ok" if result["groups"] else "parse", page.status_code,
            attempts=page.fetch_attempts,
            items=sum(len(g["rows"]) for g in result["groups"]),
            note="" if result["groups"] else "順位表のテーブルが見つからない")
     return result if result["groups"] else None
+
+
+def fetch_lower_standings(previous=None, premier=()):
+    """B.ONE・B.NEXT の順位表。取れなかったリーグは前回の表と取得時刻を残す。
+    premier（B.PREMIER のクラブ名）が混ざっていたら、公式が別のリーグの表を返したとみて使わない。"""
+    leagues = dict((previous or {}).get("leagues") or {})
+    changed = False
+    for key, name, url in LOWER_LEAGUES:
+        got = fetch_standings(url, name + " 順位表")
+        if got and any(row["team"] in premier for g in got["groups"] for row in g["rows"]):
+            log(f"!! {name} 順位表に B.PREMIER のクラブがあるため使いません")
+            record(name + " 順位表", url, "parse", note="別のリーグの表が返った")
+            continue
+        if got:
+            leagues[key] = dict(got, name=name)
+            changed = True
+    return {"leagues": leagues} if changed else None
 
 
 # --------------------------------------------------------------------- main
@@ -768,6 +788,15 @@ def main():
         save_json(os.path.join(DATA_DIR, "standings.json"), standings)
     else:
         log("順位表は取得できなかったため、既存データを維持します")
+
+    lower_path = os.path.join(DATA_DIR, "standings-lower.json")
+    premier = {row["team"] for g in load_json(os.path.join(DATA_DIR, "standings.json"), {}).get("groups", [])
+               for row in g["rows"]}
+    lower = fetch_lower_standings(load_json(lower_path, {}), premier)
+    if lower:
+        save_json(lower_path, lower)
+    else:
+        log("B.ONE・B.NEXT の順位表は取得できなかったため、既存データを維持します")
 
     # クラブ公式サイトのお知らせ（別枠の時間予算。ニュース・まとめ・順位表の取得のあとに行う）
     club_in = fetch_club_news()

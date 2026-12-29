@@ -806,6 +806,7 @@ def update_category(cat, page, news, articles, standings, updated):
                     + browse_ui.results(ROOT) + '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>')
         if n == 1 and cat == 'data':
             lead = ('<p class="page-lead"><a href="standings.html">東地区・西地区の順位と首位争いの次の試合は「Bリーグ 順位表」へ ›</a></p>'
+                    '<p class="page-lead"><a href="standings-one-next.html">B.ONE・B.NEXTの順位は「Bワン・Bネクスト 順位表」へ ›</a></p>'
                     + schedule_calendar.render(ROOT) + render_standings_table(standings))
         content = LIST_PAGE.format(title=esc(CATEGORY_LABEL[cat]), desc=esc(CATEGORY_LABEL[cat]),
             site=SITE_URL, file=page_file(base,n), ver=CSS_VER, header=HEADER_HTML,

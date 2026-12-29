@@ -42,7 +42,7 @@ def current_section(filename, content=''):
             return 'cat-' + category + '.html'
         if filename.startswith('article-') and re.search(r'class=["\'][^"\']*\btag\b[^"\']*\b' + category + r'\b', content):
             return 'cat-' + category + '.html'
-    if filename in ('stats.html', 'standings.html'):
+    if filename in ('stats.html', 'standings.html', 'standings-one-next.html'):
         return 'cat-data.html'
     if filename == 'results.html':
         return 'cat-kekka.html'

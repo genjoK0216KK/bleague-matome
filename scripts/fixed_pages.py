@@ -1,10 +1,11 @@
-"""検索で探しに来る人向けの固定ページ2つ（12/21 SEO 係の候補 → 木村さん「進めて」）。
+"""検索で探しに来る人向けの固定ページ3つ（12/21・12/28 SEO 係の候補 → 木村さん「進めて」「3つとも」）。
 
 - standings.html … 「Bリーグ 順位表」。data/standings.json（公式順位表を1日3回取得）から作る。
+- standings-one-next.html … 「Bワン・Bネクスト 順位表」。data/standings-lower.json（同じく1日3回）から作る。
 - results.html  … 「Bリーグ 試合結果 速報」。data/match_articles/article-games-*.json（試合後に
   公式の結果を確かめて保存）から作る。
 
-どちらも build.py が毎回作り直す（試合結果は results.yml → update_results.py → build.py の流れで
+どれも build.py が毎回作り直す（試合結果は results.yml → update_results.py → build.py の流れで
 試合後にも作り直される）。データに無いことは書かない。取れていないときは「確認中」と出す。
 """
 import json
@@ -91,6 +92,21 @@ def race_html(group, calendar, today, done=()):
     return out + '</div>'
 
 
+def table_html(group):
+    heads = ['順位', 'クラブ', '勝', '負', '勝率', '差', '得点', '失点', '得失差']
+    keys = ['rank', 'team', 'w', 'l', 'pct', 'gb', 'pf', 'pa', 'diff']
+    out = '<div class="tblwrap"><table class="stdtbl"><thead><tr>' + ''.join('<th scope="col">' + h + '</th>' for h in heads) + '</tr></thead><tbody>'
+    for row in group.get('rows') or []:
+        cells = ''
+        for k in keys:
+            if k == 'team':
+                cells += '<th scope="row"' + club_attr(row.get(k)) + '>' + escape(row.get(k) or '-') + '</th>'
+            else:
+                cells += '<td>' + escape(row.get(k) or '-') + '</td>'
+        out += '<tr>' + cells + '</tr>'
+    return out + '</tbody></table></div>'
+
+
 def standings_body(standings, calendar, today, done=()):
     updated = standings.get('updated') or '未確認'
     body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-data.html">順位・日程</a> ／ 順位表</div>'
@@ -103,20 +119,8 @@ def standings_body(standings, calendar, today, done=()):
         return body + '<p class="note">順位表を確認中です。' + _src(STANDINGS_URL, '公式の順位表') + 'をご覧ください。</p>'
     jumps = ['<a href="#g' + str(i) + '">' + escape(g.get('name') or '') + 'の順位表</a>' for i, g in enumerate(groups)]
     body += '<nav class="page-jump" aria-label="このページの中">' + ' ／ '.join(jumps + ['<a href="#race">首位争いの次の試合</a>']) + '</nav>'
-    heads = ['順位', 'クラブ', '勝', '負', '勝率', '差', '得点', '失点', '得失差']
-    keys = ['rank', 'team', 'w', 'l', 'pct', 'gb', 'pf', 'pa', 'diff']
     for i, group in enumerate(groups):
-        body += '<h2 id="g' + str(i) + '">' + escape(group.get('name') or '') + 'の順位表</h2>'
-        body += '<div class="tblwrap"><table class="stdtbl"><thead><tr>' + ''.join('<th scope="col">' + h + '</th>' for h in heads) + '</tr></thead><tbody>'
-        for row in group.get('rows') or []:
-            cells = ''
-            for k in keys:
-                if k == 'team':
-                    cells += '<th scope="row"' + club_attr(row.get(k)) + '>' + escape(row.get(k) or '-') + '</th>'
-                else:
-                    cells += '<td>' + escape(row.get(k) or '-') + '</td>'
-            body += '<tr>' + cells + '</tr>'
-        body += '</tbody></table></div>'
+        body += '<h2 id="g' + str(i) + '">' + escape(group.get('name') or '') + 'の順位表</h2>' + table_html(group)
     body += '<p class="note">「差」は1位とのゲーム差です。同じ勝率のときの並びは公式の順位表のとおりです。</p>'
     body += '<h2 id="race">首位争いの次の試合</h2>'
     for group in groups:
@@ -124,6 +128,7 @@ def standings_body(standings, calendar, today, done=()):
     body += ('<p class="note">日程は ' + _src(SCHEDULE_URL, 'B.LEAGUE公式 日程・結果') + ' から読み込んだものです。'
              '時刻・会場の変更は公式でご確認ください。</p>')
     body += ('<h2>あわせて見る</h2><ul class="page-links">'
+             '<li><a href="standings-one-next.html">Bワン・Bネクスト 順位表</a></li>'
              '<li><a href="results.html">Bリーグ 試合結果 速報（最新の試合のスコア）</a></li>'
              '<li><a href="cat-data.html">順位・日程（月ごとの試合日程）</a></li>'
              '<li><a href="stats.html">スタッツリーダー・貢献度ランキング</a></li>'
@@ -143,6 +148,68 @@ def standings_page(root, now=None):
     desc = ('Bリーグ（B.PREMIER）2026-27の順位表。東地区・西地区の勝敗・勝率・ゲーム差・得失点差を'
             '公式の順位表から1日3回更新。首位を争うクラブの次の試合日程も載せています。')
     return _finish(stats.page('Bリーグ 順位表 2026-27（東地区・西地区）', desc, 'standings.html', body), 'standings.html')
+
+
+# ------------------------------------------------------------------ B.ONE・B.NEXT 順位表
+
+# 昇格のしくみの根拠（12/29 に公式で確かめた。年が変わったら見直す）
+NEW_LEAGUE_URL = 'https://www.bleague.jp/new-bleague/'
+LICENSE_URL = 'https://www.bleague.jp/news_detail/id=660278'
+AREA_URL = 'https://www.bleague.jp/news_detail/id=667329'
+FORMAT_URL = 'https://www.bleague.jp/regulation/'
+LOWER_JP = {'B1': 'Bワン（B.ONE）', 'BN': 'Bネクスト（B.NEXT）'}
+
+
+def lower_body(lower):
+    leagues = lower.get('leagues') or {}
+    body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-data.html">順位・日程</a> ／ Bワン・Bネクスト 順位表</div>'
+            '<h1><span class="nb">Bワン・Bネクスト</span> <span class="nb">順位表 2026-27</span></h1>'
+            '<p>公式の順位表を1日3回読み込んでいます。昨季B2の14クラブは、12クラブがB.ONE、信州と神戸がB.PREMIERにいます。</p>'
+            '<nav class="page-jump" aria-label="このページの中"><a href="#one">Bワンの順位表</a> ／ <a href="#next">Bネクストの順位表</a>'
+            ' ／ <a href="#up">昇格のしくみ</a></nav>')
+    for key, anchor in (('B1', 'one'), ('BN', 'next')):
+        data = leagues.get(key) or {}
+        source = data.get('source') or STANDINGS_URL
+        body += '<h2 id="' + anchor + '">' + LOWER_JP[key] + 'の順位表</h2>'
+        if not data.get('groups') or not data.get('started'):
+            body += '<p class="note">順位表を確認中です。' + _src(source, '公式の順位表') + 'をご覧ください。</p>'
+            continue
+        body += ('<p class="source">最終更新：' + escape(data.get('updated') or '未確認') + ' ／ 出典：'
+                 + _src(source, 'B.LEAGUE公式 順位表') + '</p>')
+        for group in data['groups']:
+            if key == 'B1':
+                body += '<h3>' + escape(group.get('name') or '') + '</h3>'
+            body += table_html(group)
+        if key == 'B1':
+            body += '<p>プレーオフに出るのは16クラブです。各地区の1位・2位と、残りのクラブの上位6つが進みます。</p>'
+        else:
+            body += '<p>地区分けとプレーオフはありません。48試合のリーグ戦の順位が、そのまま年間順位になります。</p>'
+    body += '<p class="note">「差」は1位とのゲーム差です。</p>'
+    body += ('<h2 id="up">昇格のしくみ</h2>'
+             '<p>順位では昇格も降格も決まりません。2026-27シーズンから、クラブの入場者数・売上・アリーナの審査で決まります。</p>'
+             '<p>2027-28シーズンの審査の基準は、次のとおりです。</p>'
+             '<div class="tblwrap"><table class="stdtbl license-tbl"><thead><tr><th scope="col">区分</th><th scope="col">平均入場者数</th><th scope="col">売上高</th></tr></thead><tbody>'
+             '<tr><th scope="row">B.ONE</th><td>2,000名<br>（2季連続）</td><td>4億円<br>（2期連続）</td></tr>'
+             '<tr><th scope="row">B.ONE 仮入会</th><td>1,500名<br>（2025-26）</td><td>2.5億円<br>（2025年度）</td></tr>'
+             '<tr><th scope="row">B.NEXT</th><td>なし</td><td>1億円<br>（2期連続）</td></tr></tbody></table></div>'
+             '<p>仮入会は、B.NEXTのライセンスのままB.ONEに入れる制度です。</p>'
+             '<p>ウォルガ湘南はこの制度で、2027-28シーズンからB.ONEに入ります。B.ONEは26クラブ、B.NEXTは3クラブになります。</p>'
+             '<p>次の審査は2028-29シーズンの分です。結果は2027年10月末までに決まる予定です。</p>'
+             '<p class="source">出典：' + _src(LICENSE_URL, 'クラブライセンス判定結果（2026年10月20日）') + ' ／ '
+             + _src(AREA_URL, '2027-28シーズンの地区分け（2026年11月10日）') + ' ／ '
+             + _src(NEW_LEAGUE_URL, 'B.革新') + ' ／ ' + _src(FORMAT_URL, 'B.LEAGUEフォーマット') + '</p>')
+    body += ('<h2>あわせて見る</h2><ul class="page-links">'
+             '<li><a href="standings.html">B.PREMIER 順位表（東地区・西地区）</a></li>'
+             '<li><a href="results.html">Bリーグ 試合結果 速報</a></li>'
+             '<li><a href="next-games.html">次の試合の登録選手</a></li></ul>')
+    return body
+
+
+def lower_page(root, now=None):
+    body = lower_body(_load(root, 'data/standings-lower.json', {}))
+    desc = ('Bワン（B.ONE）とBネクスト（B.NEXT）の2026-27順位表。北・東・中・西・南の5地区とB.NEXTの勝敗・勝率・ゲーム差を'
+            '公式の順位表から1日3回更新。昨季B2のクラブの行き先と、昇格のしくみも載せています。')
+    return _finish(stats.page('Bワン・Bネクスト 順位表 2026-27（B2・B3に代わる新リーグ）', desc, 'standings-one-next.html', body), 'standings-one-next.html')
 
 
 # ------------------------------------------------------------------ 試合結果 速報
@@ -212,7 +279,7 @@ PAGE_STYLE = ('<style>.fixed-page .page-jump{margin:.6em 0 1.2em;line-height:1.9
               '.fixed-page h1,.fixed-page h2,.fixed-page h3{text-wrap:balance}'
               '.fixed-page .stdtbl th[scope=row]{min-width:9.5em;text-align:left;white-space:normal}'
               '.fixed-page .match-row small::after{content:"記事を見る \\203A";margin-left:.7em;text-decoration:underline;text-underline-offset:3px}'
-              '.fixed-page .race-game{margin:.3em 0}</style>')
+              '.fixed-page .race-game{margin:.3em 0}.fixed-page .nb{display:inline-block}.fixed-page .license-tbl{min-width:0}.fixed-page .license-tbl th[scope=row]{min-width:0}.fixed-page .license-tbl tbody td{text-align:center;font-weight:400}</style>')
 
 
 def _finish(html, name):
@@ -226,9 +293,9 @@ def _finish(html, name):
 
 
 def write(root, now=None):
-    """2ページを書く。中身が変わったときだけ書き、変わったかどうかを返す。"""
+    """3ページを書く。中身が変わったときだけ書き、変わったかどうかを返す。"""
     changed = False
-    for name, make in (('standings.html', standings_page), ('results.html', results_page)):
+    for name, make in (('standings.html', standings_page), ('standings-one-next.html', lower_page), ('results.html', results_page)):
         try:
             html = make(root, now)
         except Exception as exc:  # データが欠けていても、ほかのページの自動更新は止めない（前の版を残す）
