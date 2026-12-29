@@ -99,6 +99,14 @@ class FetchClubNews(unittest.TestCase):
         )})
         self.assertEqual([i['url'] for i in items], ['https://k.example/3'])
 
+    def test_banner_entries_without_a_page_are_skipped(self):
+        # 茨城の配信には、トップの画像だけの項目が開けない URL で入る
+        items = self.run_feeds({'茨城ロボッツ': atom(
+            ('【月間MVP|11月】#12 赤間賢人', '2026-11-06', 'https://www.ibarakirobots.win/school/cheer-school/id=25494'),
+            ('選手 負傷のお知らせ', '2026-11-05', 'https://www.ibarakirobots.win/news/20261105_01_team/'),
+        )})
+        self.assertEqual([i['url'] for i in items], ['https://www.ibarakirobots.win/news/20261105_01_team/'])
+
     def test_same_title_twice_in_one_club_is_listed_once(self):
         items = self.run_feeds({'広島ドラゴンフライズ': atom(
             ('#1 選手 復帰のお知らせ', '2026-11-06', 'https://h.example/1'),

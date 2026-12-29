@@ -597,6 +597,9 @@ CLUB_DROP_RE = re.compile(
     re.I,
 )
 
+# 茨城ロボッツの更新情報には、トップの画像だけの項目が、開けない URL（404）で入っている（12/30 確認）
+CLUB_DEAD_URL_RE = re.compile(r"ibarakirobots\.win/school/cheer-school/id=")
+
 
 def club_relevant(title):
     """クラブ公式のお知らせを載せるかどうか（選手とチームの動きだけ）。"""
@@ -619,7 +622,7 @@ def fetch_club_news(today=None, feeds=None):
         source = club + CLUB_SOURCE_SUFFIX
         for it in fetch_feed_items(source, url, club_relevant, run_left=left, pause=CLUB_PAUSE, source=source):
             key = (club, it["title"])
-            if not (oldest <= it["date"] <= today) or key in seen:
+            if not (oldest <= it["date"] <= today) or key in seen or CLUB_DEAD_URL_RE.search(it["url"]):
                 continue
             seen.add(key)
             it["club"] = club
