@@ -1,0 +1,94 @@
+{
+  "id": "fdcdba3ef24029e80aba",
+  "article_path": "article-analysis-shimane-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-shimane-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "58270fdcebd77f946b11191b171893072d24726b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fb26e3e57765133c0d1d757707ee353d161b9df9b4106752daeccd8a398c8d61",
+  "last_observed_blob_sha": "58270fdcebd77f946b11191b171893072d24726b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fdcdba3ef24029e80aba/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fdcdba3ef24029e80aba/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T03:24:17.284580+00:00",
+  "creation_event_id": "75586de9591da9af6a3d",
+  "event_blob_sha": "58270fdcebd77f946b11191b171893072d24726b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fdcdba3ef24029e80aba/thumbnail.png",
+  "image_sha256": "2bf89e38002c2191101679df7a6893e1a3ea18ddcfd33a1e9aaf70208400bb5d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "58270fdcebd77f946b11191b171893072d24726b",
+    "text_lines": [
+      "島根の守備",
+      "平均失点 66.6",
+      "直近5試合で26チーム最少",
+      "相手の強さ・日程の違いは未調整",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fdcdba3ef24029e80aba/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-shimane-20261229.html",
+        "role": "本文の根拠。内容に基づきチーム分析と判定し種類の札は付けない。直近5試合における島根の平均失点66.6、比較26チーム、相手の強さ・日程差未調整を採用。単一試合のスコアや勝者表示は使用しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fdcdba3ef24029e80aba/source.txt",
+        "role": "固定HTMLと照合した本文の根拠。外部ページの数値は使用しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認した承認済みの画風・配色のみ参照。既存文字・日付・数値・人物は引き継がない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.susanoo-m.com/lp_page/roster202627_04",
+        "image_url": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/04cR4wMm/main_kay.jpg",
+        "local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fdcdba3ef24029e80aba/references/nick-kay-official.jpg",
+        "role": "ニック・ケイの容姿だけを参照。公式写真をview_imageで実見し、完成画像に写真を貼り付けていない。本文や成績の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ニック・ケイ",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する6選手からPython random.SystemRandom().choiceで1人抽選。チーム分析のため特定選手を記事の主役としない。",
+        "candidates": [
+          "デクスター・デニス",
+          "ニック・ケイ",
+          "岡田侑大",
+          "ジョーダン・ヒース",
+          "介川アンソニー翔",
+          "飯尾文哉"
+        ],
+        "reference_source": "島根スサノオマジック公式 2026-27シーズン ニック・ケイ プロフィール",
+        "reference_url": "https://www.susanoo-m.com/lp_page/roster202627_04",
+        "reference_image_url": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/04cR4wMm/main_kay.jpg",
+        "observed_features": "短い濃い茶色の髪、高い額、太い眉、奥まった目、長めでまっすぐな鼻、縦長の輪郭、はっきりした顎、茶色の口ひげと顎周りの短いひげ。",
+        "depiction": "ボールを両手で確保し体をひねるプレー姿の手描きイラスト。特定試合の再現ではない。選手名・個人成績・出場・活躍を示す文字は入れていない。白と紺の無地ユニフォームでロゴ・スポンサー・背番号なし。",
+        "visual_comparison_completed": true
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports thumbnail.\nEdit the supplied approved thumbnail template into ONE new 16:9 basketball article thumbnail, 1536x864 or larger. Replace ALL of the old text and replace the old illustrated player. Keep the approved visual language only.\nInput 1: approved navy/full-color hand-painted basketball thumbnail template. Preserve its deep navy atmosphere, chunky Japanese typography, full-color ink/brush illustration, lime and orange brush marks. Do NOT preserve its date, labels, numbers, player, pose, or wording.\nInput 2: official Nick Kay appearance reference ONLY. Redraw him entirely as a hand-painted illustration; never paste any photo pixels, do not copy the graphic design, lettering, uniform marks, or background.\n\nArticle topic: team analysis of Shimane's defense across the most recent five games, not a single-game result or a player analysis. There must be NO category badge. The figure is a randomly chosen real athlete appearing in the supplied article: Nick Kay. Do NOT print his name or claim any individual statistic, participation, or actual-game feat.\n\nComposition: strong left text zone about 57% width, on right a dynamic three-quarter depiction of Nick Kay securing an orange rebound basketball with both hands above his right shoulder as he turns, elbows bent, torso visibly twisting. Show face clearly, eyes looking toward the ball, head not hidden by his arms. One person only. Face, both hands and ball must be fully within the frame; lower legs may crop naturally at bottom. This is a generic conceptual basketball illustration, not a reenactment of a particular game. Tall, broad-shouldered, muscular athletic build. Match the official facial reference: fair natural skin, short dark-brown slightly wavy hair cropped close at the sides, high forehead, thick brown eyebrows, deep-set pale eyes, long straight nose, angular long face and defined jaw, brown moustache with subtle chin/jaw stubble. No full heavy beard. Keep natural skin/hair colors.\nPlain white basketball uniform with deep navy edging; no team logo, no league logo, no sponsor lettering, no jersey name or number. Anatomically correct arms and hands, five fingers per hand, believable two-handed ball grip.\nBackground: deep navy #12305A shading darker in depth, not pure black. A few energetic diagonal dry-brush swashes in lime #CCF43B and orange #F08A3C behind player. No busy court, hoop, scoreboard, or crowd. Rough ink edges and visible brush hatching, not photorealistic, not 3D, not monochrome.\n\nExact Japanese text; no additional text:\nTwo main headline lines on left, huge and immediately readable:\n「島根の守備」\n「平均失点 66.6」\nMake first line lime; second line white with 66.6 lime and particularly bold. Keep the number visually attached to the team defensive average label, never attached to player.\nOne smaller but clear supporting line:\n「直近5試合で26チーム最少」\nSmall legible source qualifier below:\n「相手の強さ・日程の違いは未調整」\nBottom-left label, fully readable and safely inset:\n「イラスト（AI生成）｜イメージ」\nAll text should be placed on clean navy negative space, with at least 55px safe margins. Large copy limited to two lines. Supporting text must be subordinate. Do not put any top-left badge or box. No date, no scores, no win-loss record, no other numbers. The only substantive numeric claim is the team's average points allowed of 66.6 across the last 5 games compared to 26 teams, exactly as written above.\nDeliver one polished readable thumbnail with coherent hand-painted illustration; not a grid of options.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "source_output": "/Users/genjo/.codex/generated_images/01a2bfd3-c878-70e3-b93e-e910a5639169/exec-06d19289-7d60-43f0-8bcb-20726f16243d.png",
+      "inspection": "生成結果を実際に表示して、全文字・数値・比較条件・顔の特徴・手の形・顔と手とボールの見切れなし・AI表記を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T03:26:47.409710+00:00",
+  "publication_approved": false
+}
