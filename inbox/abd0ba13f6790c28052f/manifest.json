@@ -1,0 +1,99 @@
+{
+  "id": "abd0ba13f6790c28052f",
+  "article_path": "article-preview-507232.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507232.html",
+  "source_commit": "",
+  "source_blob_sha": "333d4c832af68494431ed49cf76eeec08169f196",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f3962a174d8872b3a12186c63c22d81c14f85ebf268a2d119b88868f239cf6e7",
+  "last_observed_blob_sha": "333d4c832af68494431ed49cf76eeec08169f196",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:50.470591+00:00",
+  "creation_event_id": "623765f4a5aff55a1880",
+  "event_blob_sha": "7338ffd1bca3a51b8a9e7660c9965cf6127e1ec7",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/abd0ba13f6790c28052f/thumbnail.png",
+  "image_sha256": "a37564f28337b6cb63aa75483acc04bf7af8f619324e1cac646732a335b90b4f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "333d4c832af68494431ed49cf76eeec08169f196",
+    "text_lines": [
+      "越谷 vs FE名古屋",
+      "次戦の選手",
+      "2026.10.14 19:05予定",
+      "今季平均EFFで比較",
+      "出場状況は本文参照",
+      "イラスト（AI生成）｜イメージ",
+      "実際の出場・対戦を示すものではありません"
+    ],
+    "sources": [
+      {
+        "type": "article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/source.txt",
+        "use": "本文内容・日時・留保の根拠。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507232.html",
+        "use": "固定版のh1、lead、選手一覧、出場状況および注記を確認。両チームの比較一覧記事として種類の札は付けない。最終スコア・勝者なし。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。主役選定とランダム選手の注記は最新依頼を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "目視確認した紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラーの選手の作風だけを参照。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "四家 魁人",
+        "selection": "ランダム",
+        "selection_method": "固定本文に名前のある選手をチーム別の候補とし、越谷からrandom.choiceで1名選択。選択記録はselection.json。",
+        "official_profile": "https://www.koshigaya-alphas.com/team/players/detail/id=47109",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026123002/files/user/roster/745/2026-27/51000285_01.jpg",
+        "reference_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/shike-reference.jpg",
+        "observed_features": "中央分けの黒に近い焦茶の髪、なめらかな輪郭、すっきりした目、ひげなし。公式写真と生成画像を目視比較。",
+        "article_qualifier": "本文は出場未確認。画像に名前・成績・活躍の記述なし。出場を示すものではないとの注記を表示。"
+      },
+      {
+        "name": "マイロ・マーフィー",
+        "selection": "ランダム",
+        "selection_method": "固定本文に名前のある選手をチーム別の候補とし、FE名古屋からrandom.choiceで1名選択。選択記録はselection.json。",
+        "official_profile": "https://www.fightingeagles.jp/team/players/detail/id=17169?PlayerID=51000501",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026123002/files/user/roster/717/2026-27/51000501_01.jpg",
+        "reference_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/abd0ba13f6790c28052f/murphy-reference.jpg",
+        "observed_features": "上に密集した短いカール、側面の短い髪、褐色の肌、細長い顔、高い鼻筋、薄い口ひげと小さな顎ひげ。公式写真と生成画像を目視比較。",
+        "article_qualifier": "本文では取得時点で公式IL登録中、次戦時点の解除・登録は再確認が必要。実戦再現ではなくイメージとしてのみ描写。画像に名前・成績・出場・活躍の記述なし。実際の出場・対戦を示すものではないと明記。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: バスケまとめの記事一覧用サムネイル。最終画像は1枚のみ、横1600×縦900px（16:9）のPNG。\nPrimary request: 固定原稿「越谷 vs FE名古屋｜次戦の選手」のための、迫力と読みやすさのある日本語スポーツ編集イラスト。\nReference roles: 参照1 C-navy-fullcolor-20261218.png は配色・太い見出し・筆致だけのスタイル参照。参照1の人物、文言、数字、構図をコピーしない。参照2 shike-reference.jpg は実在選手・四家魁人の容姿専用。参照3 murphy-reference.jpg は実在選手・マイロ・マーフィーの容姿専用。公式写真は顔と髪の観察だけに使い、画像内に貼付したり写真として使わない。\nScene/backdrop: 深い紺 #12305A から奥へ暗くなる背景。背景の筆の線はライム #CCF43B とオレンジ #F08A3C の2色のみ。白背景や黒背景にはしない。余計なコート・観客・得点板は不要。\nSubjects: 右側に実在の男性バスケット選手2人のプレー姿をフルカラーの手描きで描く。四家魁人は自然な明るい肌、黒に近い焦茶色の中央分けで耳上に丸みがある髪、なめらかな輪郭、すっきりした目、ひげなし、コンパクトな体格。マイロ・マーフィーは褐色の肌、側面短めで上に密集した短い黒いカール、少し明るい毛先、細長い顔、高い鼻筋、薄い口ひげと小さな顎ひげ、長身で細身の体格。2人とも参照写真の固有の目鼻・輪郭を丁寧に保つ。架空の顔へ置き換えない。\nAction/composition: 左側約55%に文字、右側約45%に2人の迫力ある1対1のイメージ。手前の四家が低い姿勢からオレンジのボールを両手で胸付近に抱えて切り込む。奥の長身のマーフィーが横へ踏み出して片腕を上げ、守備の動き。両者の顔を見せ、顔と手とボールは切らず、顔を重ねない。下半身は意図的に太もも付近でフレームアウトしてよい。手指と関節は自然で、体や腕が融合しない。四家は白地に紺の縁、マーフィーは紺地に白の縁の無地ユニフォーム。背番号・名前・ロゴ・スポンサー文字は一切描かない。これは抽選で選んだ選手による概念イラストで、当該試合への出場、実際の対戦場面、活躍を表すものではない。\nStyle/medium: 全面が明瞭に手描きとわかるインクとブラシのスポーツイラスト。肌、髪は自然な色で、筆跡のある面とくっきりした線。写真風・写真加工・3Dにしない。要素は少なく、記事一覧の縮小表示でも大きな主題が読める。\nTypography/layout: 左上から余白を48px以上取り、大きな見出しは次の2行だけ。1行目は白、2行目はライム。太く力強い日本語ゴシックを少し傾斜させ、筆の質感を控えめに混ぜる。種類の札は付けない。この本文は両チームの選手比較一覧であり、試合結果・予想や単独選手の成績記事として装わない。主題の下に中サイズの日時、さらに小さい説明。最下部左に注記を読み取れる大きさで配置。テキスト領域に人物やブラシを重ねない。\nText (verbatim, these strings only):\n大見出し1「越谷 vs FE名古屋」\n大見出し2「次戦の選手」\n日時「2026.10.14 19:05予定」\n補足「今季平均EFFで比較」\n注記1「出場状況は本文参照」\n注記2「イラスト（AI生成）｜イメージ」\n注記3「実際の出場・対戦を示すものではありません」\nConstraints: 全文を正確な日本語で描く。指定文言以外は加えない。主役2人の名前・成績・活躍の見出しは書かない。最終スコア、勝者、勝敗予想を書かない。参照作例の2027.1.17、オールスター、出場選手26名一覧、名古屋・IGアリーナ等は持ち越さない。チーム／リーグロゴ、写真、透かしは使わない。AI表記とイメージ表記を必ず残す。",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_attempts": 1,
+      "corrections": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c2cd-17b1-7d31-ac39-44b1e47a6a3c/exec-dc327efa-66bf-4eea-9a7c-2ee6521cde74.png",
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "format": "PNG"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:18:41.067606+00:00",
+  "publication_approved": false
+}

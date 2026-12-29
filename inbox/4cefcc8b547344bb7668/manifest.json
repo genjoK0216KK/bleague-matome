@@ -1,0 +1,84 @@
+{
+  "id": "4cefcc8b547344bb7668",
+  "article_path": "article-games-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "1779eb7b7990db6f0555493cecbec3779d61a28d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "18de3d2c542800970911b91a4c2a6aa01134d3e73b89a6e5c9e2a3de31f4ad0e",
+  "last_observed_blob_sha": "1779eb7b7990db6f0555493cecbec3779d61a28d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cefcc8b547344bb7668/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cefcc8b547344bb7668/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:47.612861+00:00",
+  "creation_event_id": "467443b3c59bd8ed6a03",
+  "event_blob_sha": "1779eb7b7990db6f0555493cecbec3779d61a28d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4cefcc8b547344bb7668/thumbnail.png",
+  "image_sha256": "81f85db44595a4bce94155cf63c2f106980ec58a999785cadac72e2044cd3d4d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1779eb7b7990db6f0555493cecbec3779d61a28d",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "全試合の公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cefcc8b547344bb7668/source.html",
+        "role": "本文根拠（固定版）。複数試合を掲載し、試合結果・当日EFFはいずれも全試合の公式記録確定待ち。最終スコア・勝者を記載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cefcc8b547344bb7668/source.txt",
+        "role": "本文根拠（固定版）。試合日2026.12.30と確定待ちの留保を照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。参照画像の文字・日付・選手を転用しない。"
+      },
+      {
+        "url": "https://www.velca.jp/team/players/",
+        "role": "実在選手の在籍確認とランダム選出用。記事の本文根拠・成績根拠には使用しない。"
+      },
+      {
+        "url": "https://www.velca.jp/team/players/detail/id=50907?PlayerID=51000670",
+        "role": "選手本人の容姿確認専用。記事の本文根拠・成績根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/2488/2026-27/51000670_01.jpg",
+        "role": "公式プロフィール写真の視認・容姿参照専用。完成画像に写真を貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "リーヴァイ・ランドルフ",
+        "team": "長崎ヴェルカ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文の14チームからPython secrets.choiceで長崎を抽選。公式選手一覧に掲載された14選手から同様にリーヴァイ・ランドルフを抽選。",
+        "reference_url": "https://www.velca.jp/team/players/detail/id=50907?PlayerID=51000670",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/2488/2026-27/51000670_01.jpg",
+        "reference_local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4cefcc8b547344bb7668/references/levi-randolph-official.jpg",
+        "observed_features": "濃い茶色の肌、頭に沿ってコンパクトにまとめた短い黒髪、黒いヘッドバンド、卵形の輪郭、しっかりした眉、幅のある鼻、厚みのある唇、口ひげと顎ひげ、両上腕のタトゥー、左前腕の黒いスリーブ。修正版画像で公式写真との対応を目視確認。",
+        "depiction": "実際の試合場面ではなく、ボールを両手でつかむプレー姿のイメージ。画像内に氏名・チーム名・背番号・成績・出場や活躍の断定を入れない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story\nAsset type: one Japanese basketball news thumbnail, horizontal 16:9, 1600x900 or larger, PNG.\nCreate one polished hand-drawn editorial sports illustration matching the approved navy/full-color thumbnail style observed in the conversation: deep navy #12305A background fading darker into depth, very bold condensed Japanese lettering in lime #CCF43B and white, sparse energetic dry-brush accents in lime and orange #F08A3C. Rich full-color illustrated skin, black hair, orange basketball and white/navy uniform. Visible ink contours and painterly brush shading, not photographic or photorealistic.\n\nSubject: exactly one REAL basketball player, Levi Randolph (リーヴァイ・ランドルフ), selected randomly from Nagasaki Velca's official current roster. Match the official profile portrait observed in the conversation: dark brown skin, black textured short twists gathered back on top, wide plain black headband, full closely groomed black beard and mustache, strong oval face, broad nose, full lips, dark eyes and defined brows, tall muscular athletic build, tattooed upper arms, black compression sleeve on his left forearm. All face characteristics must be recognizable as Levi Randolph, not a generic or invented athlete. Wear a plain white basketball jersey and shorts with deep navy trim. Headband and clothing must have NO branding, NO logos, NO sponsor letters, NO name and NO jersey number. Tattoos are only subtle natural ink texture, no readable words.\n\nAction/composition: player on the right 43 percent, in a dynamic airborne two-handed rebound catch, torso slightly rotated toward viewer, face clearly visible between his raised arms, both hands naturally grasping one orange basketball above his head toward the upper-right. Keep head, basketball and both hands completely inside the canvas with comfortable margins. Only lower legs may crop naturally at bottom. Clear realistic anatomy and natural fingers; no additional players. This is an illustrative imagined basketball movement, NOT a recreation or assertion of a particular game, play, performance or appearance. No scoreboard, hoop, crowd, court signage or event identifiers.\n\nTypography/layout: spacious left 55 percent for copy, sharp legible Japanese bold lettering with light brush edges. Small category badge at top left reading exactly「試合結果」, navy letters on a lime brush patch. Below it TWO dominant large text lines only:\n「12/30」\n「試合結果」\nDate in lime and result headline in white, balanced huge visual importance. Do not add a score or winning team. Under the headline put the smaller white status line exactly:\n「全試合の公式記録確定待ち」\nAt bottom left put a small but clearly readable white disclosure exactly:\n「イラスト（AI生成）｜イメージ」\nNo other text anywhere.\n\nSource facts: fixed article dated 2026.12.30 covers multiple games. All official game records are pending. It does not establish any final score, winner, individual results or participation. Only the date and pending-results wording above may be used. Do not copy any date, player name, statistic, all-star headline or secondary copy from the style reference. No team name, league logo, team logo, sponsor branding, official photo pixels, watermarks, extra text, extra limbs or distorted hands. Ensure excellent readability at thumbnail size and at least 5 percent safe margins.\n\nONE ALLOWED CORRECTION PROMPT\nEdit the first image (the generated basketball thumbnail). The second image is ONLY an official likeness reference photograph of the real player Levi Randolph, not an image to paste into the thumbnail.\n\nMake exactly these focused corrections:\n1. Recompose the player on the right slightly smaller and lower so the entire orange basketball AND all raised fingers sit fully within the image. Leave clear navy space of at least 5 percent image height above the ball and hands and 4 percent width to the right. Preserve the two-handed airborne rebound-catch movement, clear face, and torso. Only lower legs may crop naturally at the bottom.\n2. Correct his likeness using the second image: match its compact SHORT black textured hair gathered close to the top/back of the head, with a plain black headband. Remove the long outward dangling twists/locs from the current illustration. Match the official portrait's oval, slightly narrower face, eyes, eyebrows, broad nose, lips and close full beard/mustache. Retain natural dark brown skin, tattooed arms, and black sleeve on his left forearm. This must depict Levi Randolph, not a generic fictional player. Do NOT copy any Nike mark, team logo, lettering, number, uniform design or photo pixels from the reference. His illustrated uniform remains plain white with navy trim.\n\nKeep the overall hand-painted ink/brush style, deep navy #12305A background, lime #CCF43B and orange #F08A3C energetic brush accents, full-color skin, exact Japanese text, high contrast, and all typography placement unchanged. Keep the category badge at upper-left and the two main large lines. Exact existing text to preserve, with no additions:\n試合結果\n12/30\n試合結果\n全試合の公式記録確定待ち\nイラスト（AI生成）｜イメージ\n\nFinal image: one horizontal 16:9 PNG, 1672x941 or larger. Keep hands anatomically natural and no added limbs. No names, scores, team names, player stats, jersey numbers, logos or brands. It is an illustrative imagined movement, never an actual game recreation.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、修正1回。採用画像1672×941 PNG。修正版を実際に目視し、文字、確定待ちの留保、本人の容姿、手の形、ボールの見切れ解消、紺×ライムとオレンジ、AI注記を確認。API・CLI生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:10:28.851902+00:00",
+  "publication_approved": false
+}

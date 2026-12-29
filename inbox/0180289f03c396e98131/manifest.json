@@ -1,0 +1,108 @@
+{
+  "id": "0180289f03c396e98131",
+  "article_path": "article-preview-507231.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507231.html",
+  "source_commit": "",
+  "source_blob_sha": "15e2d38bc175e4ae006481f61c2f9021c3fb6538",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "120cb13f76bad3842bdd4be27b0483fb775874402eea82128ffdf1131ec304ff",
+  "last_observed_blob_sha": "15e2d38bc175e4ae006481f61c2f9021c3fb6538",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0180289f03c396e98131/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0180289f03c396e98131/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:49.499847+00:00",
+  "creation_event_id": "996ba66cc77ed7ae073e",
+  "event_blob_sha": "9801f8a5f52ee46b49d6c970c0cdd5910738ca7e",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0180289f03c396e98131/thumbnail.png",
+  "image_sha256": "d0007f95800faf9ea006f48d3598081431e2b1d7a8bb0aa500129301cc976731",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "15e2d38bc175e4ae006481f61c2f9021c3fb6538",
+    "text_lines": [
+      "岩手 vs 東京Z",
+      "次戦の選手",
+      "今季平均EFFで比較",
+      "2026.10.14 19:05予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0180289f03c396e98131/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-507231.html",
+        "use": "記事内容の根拠。対戦カード、記事主題、今季平均EFFによる登録選手比較、予定日時、出場未確認の留保。選手一覧・比較記事として種類の札なし。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0180289f03c396e98131/source.txt",
+        "use": "HTMLと併せて本文内容・選手名・日付・留保を確認。記事本文の根拠はこの固定TXTとHTMLだけ。"
+      },
+      {
+        "type": "operating_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。参照画像の記事情報は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイコブ・ポラコヴィッチ",
+        "team_in_manuscript": "岩手",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する岩手の重複を除いた9選手から、random.SystemRandom().choiceで1人を抽選。複数選手を同じ扱いで比較する本文のため、個人を記事の主役とは扱わない。",
+        "official_profile": "https://www.bigbulls.jp/team/players/detail/id=22708?PlayerID=50008",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026122919/files/user/roster/709/2026-27/50008_01.jpg",
+        "reference_inspection": "公式プロフィールからリンクされた写真をダウンロードしview_imageで目視確認。短く波打つ明るい茶髪、明るい肌、広い顎と輪郭、明るい目、目立つひげなしを参照。",
+        "depiction": "白と紺の無地ユニフォームの守備姿。選手名・背番号・成績は画像に記載しない。写真は貼り付けず、ロゴやスポンサー表記も入れない。"
+      },
+      {
+        "name": "喜志永 修斗",
+        "team_in_manuscript": "東京Z",
+        "selection": "ランダム",
+        "selection_method": "固定本文に登場する東京Zの重複を除いた6選手から、random.SystemRandom().choiceで1人を抽選。",
+        "official_profile": "https://eftokyo-z.jp/team/players/detail/id=20525?PlayerID=51000243",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026121912/files/user/roster/715/2026-27/51000243_01.jpg",
+        "reference_inspection": "公式プロフィールからリンクされた写真をダウンロードしview_imageで目視確認。横へ流した短い濃茶の髪、太めの眉、切れ長の目、輪郭のはっきりした顎、ひげのない顔を参照。",
+        "depiction": "紺と白の無地ユニフォームでボールを扱うプレー姿。選手名・背番号・成績は画像に記載しない。写真は貼り付けず、ロゴやスポンサー表記も入れない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story\nAsset type: one finished Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 pixels or larger.\n\nCreate exactly ONE finished illustration for the article 岩手 vs 東京Z｜次戦の選手. The article is a list comparing many currently registered players by current-season average EFF, not a game result or a prediction. NO category badge. Only two huge headline lines, plus smaller supporting text and the required footnotes.\n\nReference roles: the navy/lime full-color approved thumbnail viewed earlier is STYLE ONLY; never transfer its old headline, date, player, venue or statistics. The two official profile photos viewed in this conversation are APPEARANCE REFERENCE ONLY. Do not paste photos, trace their portrait composition, reproduce uniforms, logos, lettering, sponsor marks, or jersey numbers.\n\nScene: an explicitly imagined basketball one-on-one between exactly TWO REAL athletes, Shuto Kishinaga and Jacob Polakovich. The pose is an editorial concept, not a recreation or assertion that this particular encounter happened. Kishinaga is in the right foreground, driving low and holding/controlling a single orange basketball with one hand. Polakovich is taller, behind and to his left within the right half, in an athletic defensive stance. Both faces must be visible in three-quarter view, enough separation for readable silhouettes and clearly connected hands and arms. No other people, no crowd, no arena branding. Show active, energetic player movement.\n\nLikeness of Jacob Polakovich: match the verified official Iwate portrait: tall broad-shouldered athletic man, fair natural skin, short tousled curly light brown hair with more volume on top, broad almost square face/jaw, straight nose, light blue eyes, no full beard, only very faint light facial stubble. Give him an entirely blank white basketball jersey with navy trim and blank white/navy shorts.\nLikeness of Shuto Kishinaga: match the verified Tokyo Z portrait: athletic Japanese young adult man, warm natural light-tan skin, short dark brown hair neatly swept sideways with short sides, thick straight eyebrows, dark almond-shaped eyes, straight nose, defined oval/angular jaw, clean-shaven. Give him an entirely blank navy jersey with white trim and navy/white shorts.\nNo names or player statistics or shirt numbers anywhere in the artwork.\n\nVisual style: premium expressive hand-drawn ink and paint sports illustration. Clearly illustrative with bold ink contours, visible brush hatching, painted color planes; NOT photorealistic or photo collage. Natural skin and hair colors. Use the approved style's deep navy #12305A background, darker into the depth, bold lime #CCF43B and white typography, sparse energetic dry-brush streaks in lime and orange #F08A3C. Basketball bright natural orange. Restrained visual elements, clean visual hierarchy, no white or black background.\n\nComposition: typographic block on the left approximately 52%, both athletes on the right approximately 48%. Faces, hands and ball stay fully in frame; lower bodies may crop naturally at the bottom. All text has safe margins at least 5% and never touches faces or hands. Two main headline lines extremely bold Japanese lettering, readable at thumbnail scale:\nLine 1 exactly: \"岩手 vs 東京Z\" (lime)\nLine 2 exactly: \"次戦の選手\" (white)\nSupporting line below, substantially smaller: \"今季平均EFFで比較\"\nNext smaller line exactly: \"2026.10.14 19:05予定\"\nBottom-left footnote exactly: \"出場未確認\"\nBottom-left final footnote exactly: \"イラスト（AI生成）｜イメージ\"\nMake footnotes sufficiently large and cleanly legible. Do not replace 予定 with a definite event claim.\n\nThese six lines are the ONLY text. Do not add a category label, branding, team logos, league logos, sponsors, watermarks, names, score, victory claim, points or rank numbers. No invented stats. The date and time are from the fixed manuscript, and the qualification 出場未確認 must remain clear. Produce the single final PNG as the whole thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "transparent_background": false,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c2ca-4c35-76e0-a4c2-b6eee20b6c0c/exec-275a1186-4b00-46db-98c4-7d207ac06e49.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0180289f03c396e98131/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d0007f95800faf9ea006f48d3598081431e2b1d7a8bb0aa500129301cc976731",
+      "result": "目視検品合格。原稿のblob SHA一致、PNG構造・CRC、寸法と保存コピー一致を確認。readyは未実行。",
+      "qa_notes": {
+        "text_and_numbers": "画像を目視し、6つの掲載文言と2026.10.14 19:05予定を固定原稿に照合。スコア・勝者・ランダム選手の名前や成績は記載なし。",
+        "source_qualifiers": "画像の『予定』『出場未確認』『イメージ』を確認。出場確定や実際の試合場面の再現とは表示していない。",
+        "likeness_or_no_named_person": "両選手の公式写真と生成画像を目視比較し、髪型・輪郭・眉目・ひげの有無を確認。2人とも実在選手を描き、写真風ではない。名前の表示なし。",
+        "layout": "紺地、ライムと白の見出し2行、ライムとオレンジの筆線、フルカラーの選手2人を確認。文字・顔・ボール・可視の手に読解や動作を妨げる欠損なし。ロゴ・スポンサー表記なし。",
+        "ai_label": "画像左下の『イラスト（AI生成）｜イメージ』を目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:15:50.457248+00:00",
+  "publication_approved": false
+}

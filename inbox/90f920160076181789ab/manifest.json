@@ -1,0 +1,92 @@
+{
+  "id": "90f920160076181789ab",
+  "article_path": "article-preview-507234.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507234.html",
+  "source_commit": "",
+  "source_blob_sha": "ac76b74dd95b97a9d990d722a4498b5c86d41437",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1ccc7276cda1e110c9a75ff0157990a8f6f1b8a9df5cb07a368ef7cd8708a900",
+  "last_observed_blob_sha": "ac76b74dd95b97a9d990d722a4498b5c86d41437",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/90f920160076181789ab/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/90f920160076181789ab/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:51.438756+00:00",
+  "creation_event_id": "2b7054a5ddcb85570ad6",
+  "event_blob_sha": "737a1b2e93eb78e34b8a56c2f98cbc417b788617",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/90f920160076181789ab/thumbnail.png",
+  "image_sha256": "89ba70174505233145efa856f1a9656067131bac46a9b98663314b5eb2065739",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ac76b74dd95b97a9d990d722a4498b5c86d41437",
+    "text_lines": [
+      "八王子 vs 熊本",
+      "次戦の選手",
+      "今季平均EFFで比較",
+      "2026年10月14日 19:05 JST予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/90f920160076181789ab/source.html",
+        "role": "本文の固定版・内容の根拠",
+        "article_url": "https://basuke-matome.jp/article-preview-507234.html",
+        "verified_blob_sha": "ac76b74dd95b97a9d990d722a4498b5c86d41437",
+        "notes": "両チームの登録選手をポジション別に今季平均EFFで比較する選手一覧の記事。単独選手分析・結果・勝敗予想ではないため種類札なし。日付・時刻は本文の2026年10月14日19:05 JST予定。現在の登録は当日のエントリー・出場確定を意味しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/90f920160076181789ab/source.txt",
+        "role": "本文の固定版・文章照合",
+        "notes": "見出し・対戦チーム・日付・予定・出場未確認を照合。取得日の2026-12-29や現在の日付を試合日として使用していない。ランダム選手の名前・成績・出場実績は画像に表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "notes": "view_imageで確認。紺背景、ライム・白文字、ライム・オレンジの筆線、フルカラー手描き選手を使用。参照画像の文言・選手・数値は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "クベマ スティーブ",
+        "team_in_source": "八王子",
+        "selection": "ランダム",
+        "selection_method": "固定本文の八王子の順位表に登場する重複除去した5人からPython random.SystemRandom().choiceで1人抽出。抽選記録はperson_selection.json。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=41165",
+        "official_portrait_page": "https://trains.co.jp/news/detail/id=19019",
+        "official_portrait_url": "https://trains.bl.kuroco-img.app/files/user/060_%E3%82%AF%E3%83%98%E3%82%99%E3%83%9E%20%E3%82%B9%E3%83%86%E3%82%A3%E3%83%BC%E3%83%95%E3%82%99_2_%E6%AD%A3%E9%9D%A2_%E3%83%90%E3%82%B9%E3%83%88%E3%82%A2%E3%83%83%E3%83%97.jpeg2627.jpg?v=1786943928",
+        "observed_features": "公式クラブの正面プロフィール写真をview_imageで実見。短く刈った黒髪、縦長の輪郭、濃い眉、幅のある鼻、厚い唇、薄い口ひげと短い顎ひげ、自然な濃褐色の肌、厚い肩。修正後の白い無地ユニフォームの人物で確認。",
+        "use": "容姿の参照のみ。公式写真の貼付・写真風表現・ロゴ・スポンサー・背番号・名前表示なし。"
+      },
+      {
+        "name": "グレゴリー・エチェニケ",
+        "team_in_source": "熊本",
+        "selection": "ランダム",
+        "selection_method": "固定本文の熊本の順位表に登場する重複除去した8人からPython random.SystemRandom().choiceで1人抽出。抽選記録はperson_selection.json。",
+        "official_profile_url": "https://www.bleague.jp/roster_detail/?PlayerID=18432",
+        "official_portrait_url": "https://www.bleague.jp/files/user/roster/724/2026-27/18432_03.png",
+        "observed_features": "B.LEAGUE公式プロフィール内の写真をview_imageで実見。幅広く丸みのある輪郭、短い黒髪、ヘッドバンド、口ひげにつながる豊かな黒いひげ、幅のある鼻、厚い胸肩と上腕のタトゥー。紺の無地ユニフォームの人物で確認。",
+        "use": "容姿の参照のみ。公式写真の貼付・写真風表現・ロゴ・スポンサー・背番号・名前表示なし。"
+      },
+      {
+        "scene_note": "実在する2人を用いた創作の対峙場面。実際の試合場面の再現・当日の出場確定・成績や活躍の主張ではない。イラスト（AI生成）とイメージを画像に明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT:\nUse case: ads-marketing / editorial sports illustration\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536×864 pixels or larger. A bold hand-painted, full-color ink-and-brush sports illustration, emphatically NOT a photograph.\n\nEditorial content from the fixed article only: title「八王子 vs 熊本｜次戦の選手」; a position-by-position comparison of the registered players' season average EFF. The scheduled tipoff is 2026年10月14日 19:05 JST, not confirmed participation. It is a player-list comparison article, so NO category badge.\n\nComposition: clear heavyweight Japanese typography in the left 52%; two real basketball players in a dynamic one-on-one post-up/pivot scene in the right 48%. No arena, logos or scoreboard. Both players' faces are large enough to recognize, visible in three-quarter view. Frame them from head to upper thighs. In front, Steve Kubema holds an orange basketball with both hands at chest/waist height, rotating his shoulders. Behind and to the right, Gregory Echenique takes a low defensive stance with one arm raised and the other bent, not covering faces or text. This is a newly composed illustrative scene, NOT a recreation of any actual game, shot, performance, or confirmed appearance. Exactly two people, anatomically natural arms and hands.\n\nLikeness based on visually inspected official portraits:\n1) Steve Kubema (クベマ スティーブ), Tokyo Hachioji: dark brown natural skin; close-cropped short black textured hair with neat tapered edges; oblong face, broad jaw and defined cheekbones, thick slightly arched eyebrows, dark almond eyes, broad nose, full lips, thin mustache and a short concentrated black goatee beneath the chin (cheeks mostly clean); tall muscular broad shoulders. White jersey and shorts with navy trim, completely blank, NO name, number, crest or sponsor.\n2) Gregory Echenique (グレゴリー・エチェニケ), Kumamoto: medium-deep brown natural skin, wide rounded face, close-cropped dark hair mostly beneath a plain dark headband; thick full black beard connected to mustache, rounded cheeks, strong eyebrows, broad nose, muscular and heavy broad-chested build; visible dark tattoo patterns on upper arms. Navy jersey and shorts with white trim and a plain navy headband. Absolutely NO headband brand mark, jersey name, number, sponsor or team crest.\nPlayers were randomly selected from the article, so NEVER print their names, achievements, statistics, jersey numbers or participation claims.\n\nApproved visual style: deep navy #12305A background fading into darker navy depth, never pure black or white background. Natural full-color skin/hair, orange ball. Strong hand-drawn ink contours and painterly highlights. Only two accent brushstroke colors: lime #CCF43B and orange #F08A3C. A few energetic diagonal brushstrokes behind the figures, minimal elements, no clutter, no photorealistic skin or pasted photos. Large lime and white Japanese type, crisp and highly readable when reduced to an article card.\n\nRender EXACTLY the following text, no extra text:\nLarge first headline, lime: 「八王子 vs 熊本」\nLarge second headline, white: 「次戦の選手」\nMedium supporting line, white: 「今季平均EFFで比較」\nSmaller schedule line, white: 「2026年10月14日 19:05 JST予定」\nSmall but clearly legible qualifier, white: 「出場未確認」\nSmall but clearly legible bottom label, white: 「イラスト（AI生成）｜イメージ」\n\nThe two headline lines are the dominant text, not more than two large lines. Keep every character exact. Maintain 5% safe margins around text. The bottom AI label must be entirely inside the canvas and clearly readable. No small category tag, no scores, no winner, no additional number, no names of the illustrated players, no copied reference-article headline or statistics.\n\nONE QA CORRECTION PROMPT:\nEdit image 1, the existing finished basketball thumbnail. This is the ONE allowed QA correction, not a new design.\nInput image 1 is the edit target. Input image 2 is the official portrait of Steve Kubema, likeness reference ONLY. Input image 3 is the official portrait of Gregory Echenique, likeness reference ONLY. Do not paste either photo or reproduce any logos, text, numbers, uniforms or sponsor marks from them.\nMake only these illustration corrections:\n- The foreground white-uniform player must clearly resemble Steve Kubema from image 2. Replace the overly long curly top with his very short close-cropped buzz cut, following the head silhouette in image 2. Use his natural deeper dark-brown complexion, oblong face with defined cheekbones, broad nose and full lips. Reduce the bulky chin beard to the neat short compact goatee seen in image 2, with a thin mustache and mostly clean cheeks. Preserve athletic pose and full-color painted ink style.\n- Place the background Gregory Echenique figure's raised hand entirely inside the image, with at least 35 pixels of navy space above the highest fingertip. Slightly lower/repose the raised forearm if needed; keep a natural five-finger hand. Retain his recognizability from image 3, thick full beard and plain navy headband.\nPreserve every other element: 16:9 landscape and at least 1500px width; navy background; lime/orange brushstrokes; two players; logo-free blank white/navy uniforms; ball; composition; all Japanese typography, lettering, line breaks, colors and sizes. Keep all text exactly as image 1:\n八王子 vs 熊本\n次戦の選手\n今季平均EFFで比較\n2026年10月14日 19:05 JST予定\n出場未確認\nイラスト（AI生成）｜イメージ\nDo not add any badges, names, stats, numbers, logos or other text. The scene remains an AI-generated conceptual illustration, not any actual match.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1回、検品修正1回。API・CLI生成は不使用）。最終画像1672×941 PNG。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:22:36.912189+00:00",
+  "publication_approved": false
+}

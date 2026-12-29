@@ -1,0 +1,75 @@
+{
+  "id": "6edd04d27477658daf63",
+  "article_path": "article-preview-506466.html",
+  "article_url": "https://basuke-matome.jp/article-preview-506466.html",
+  "source_commit": "",
+  "source_blob_sha": "5af852d8619bedf953cdc5a4cc6c9196c9185569",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "be83c207073aa4c647c3216ba31289da858274941bae6239225a4d2bf144e335",
+  "last_observed_blob_sha": "5af852d8619bedf953cdc5a4cc6c9196c9185569",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6edd04d27477658daf63/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6edd04d27477658daf63/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:48.562103+00:00",
+  "creation_event_id": "74e3bb41c1c8b2a6d949",
+  "event_blob_sha": "cf705258ec1f9898de3b8079e930523ea0ee3bcc",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/6edd04d27477658daf63/thumbnail.png",
+  "image_sha256": "8345861615da2154823668a3b60f5378358a23b68af0551560477c1c818cbc82",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5af852d8619bedf953cdc5a4cc6c9196c9185569",
+    "text_lines": [
+      "試合前予想",
+      "佐賀 vs 北海道",
+      "2026.10.16",
+      "19:05 JST予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6edd04d27477658daf63/source.html",
+        "role": "記事本文の根拠。固定HTMLのblob SHAを照合。試合前プレビュー、対戦カード、2026年10月16日19:05 JST予定、出場未確認を確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/6edd04d27477658daf63/source.txt",
+        "role": "固定本文の照合。全ポジションの比較記事で、特定選手を単独の主役としない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。背景・配色・手描き表現のみ参考。文字・日付・選手を流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デイミアン・ドットソン",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に氏名のある重複除外後14人からPython secrets.choiceで1人を抽選。",
+        "selection_reason": "両チームのポジション別比較で単独の主役を絞れないため。",
+        "source_title": "佐賀バルーナーズ公式 選手プロフィール",
+        "source_url": "https://ballooners.jp/team/players/detail/id=52153?PlayerID=51000561",
+        "image_url": "https://ballooners.bl.kuroco-img.app/v=1788971011/files/user/cheer/DOT.jpg",
+        "reference_scope": "公式プロフィール写真は容姿確認にのみ使用。写真・ロゴ・ユニフォーム文字は成果物へ転用していない。",
+        "observed_features": "短く刈り込んだ黒髪、縦長の輪郭と頬骨、濃い眉と目、幅のある鼻、厚めの唇、口ひげから顎と輪郭につながる短いひげ、自然な褐色肌を目視確認しイラストに反映。",
+        "depiction": "無地の白と紺のユニフォームでジャンプシュート姿のイメージ。実際の試合場面の再現ではない。画像内には選手名・成績・背番号を記載せず、出場や活躍も断定しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail as an original hand-drawn illustration, landscape 16:9, target 1536x864 pixels or larger. This is for a pregame preview article. All article facts below are from the fixed supplied manuscript.\n\nVisual style: match the approved reference seen in this conversation: deep navy #12305A fading darker into depth, strong full-color ink-and-brush sports illustration, a few energetic lime #CCF43B and orange #F08A3C brush strokes, huge bold Japanese lettering in lime and white. Keep the overall canvas navy, not black or white. Painterly natural skin and hair, clearly illustrated rather than a photograph.\n\nSubject: ONE real basketball player, Damyean Dotson (デイミアン・ドットソン), whose official Saga Ballooners profile photograph was examined. Render his recognizable identity: close-cropped short black textured hair with tidy hairline, long oval face with strong cheekbones, prominent dark eyebrows and deep-set dark eyes, broad nose, full lips, neatly connected short mustache and dark chin/jaw beard, natural deep warm brown skin, tall athletic build. Faithfully use these facial traits, not a fictional generic athlete and not the Japanese athlete in the style example. Clothing is an invented plain WHITE basketball jersey and shorts with NAVY edging, with absolutely NO writing, jersey number, team emblems, sponsor marks or league logos. The official photograph is for facial appearance only: never paste the photo into the output.\n\nComposition: strong left text block occupying about 60 percent of width, on right a dynamic three-quarter body view of Dotson rising into a jump shot, bent knees, both hands naturally holding an orange basketball just above his forehead, face fully visible in three-quarter view directed slightly left. Keep the entire ball, both hands, elbows, head inside the canvas with comfortable margins; no awkward crop at joints. Use physically coherent arms and five-finger hands. The lower legs may end below the frame. Do not overlap any text. Sparse diagonal lime and orange ink strokes behind him. This is a generic conceptual basketball pose, NOT a recreation or prediction of an actual game event.\n\nExact typography, all clear and professionally typeset:\n- Small upper-left lime brush tag with navy text: 「試合前予想」\n- Main headline line 1, huge bold WHITE: 「佐賀 vs 北海道」\n- Main headline line 2, equally huge bold LIME: 「2026.10.16」\n- Smaller supporting line in white: 「19:05 JST予定」\n- Small white qualifier below supporting line: 「出場未確認」\n- Bottom-left clearly legible white disclosure: 「イラスト（AI生成）｜イメージ」\nRender those exact strings without Japanese corner quotation marks. Only TWO huge headline lines, ample spacing, all visible within safe margins. The teams and date should be the first things legible when reduced to a small article card.\n\nConstraints: no other text, no names of players anywhere, no statistics, no score, no winner claim, no asserted participation or performance, no roster numbers, no logos, no official photos, no watermarks. Do not carry any names, numbers, dates, stats, or captions from the approved reference image. Retain the exact AI disclosure and the unconfirmed participation qualifier. Only one finished image.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。生成1回、修正0回。API・CLI不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:12:47.096500+00:00",
+  "publication_approved": false
+}
