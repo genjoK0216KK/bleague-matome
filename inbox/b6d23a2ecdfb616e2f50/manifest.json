@@ -1,0 +1,98 @@
+{
+  "id": "b6d23a2ecdfb616e2f50",
+  "article_path": "article-injury-list-guide-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-injury-list-guide-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "c1ad5cccc46f4f56bc63a889b7808bb608284a59",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4024fdf60174bbbe7a32cfc4cba436a71ead7aa65c93ffebfd7862cb77099ce9",
+  "last_observed_blob_sha": "c1ad5cccc46f4f56bc63a889b7808bb608284a59",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b6d23a2ecdfb616e2f50/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b6d23a2ecdfb616e2f50/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T10:42:53.386694+00:00",
+  "creation_event_id": "603cafe4fe783a995524",
+  "event_blob_sha": "c1ad5cccc46f4f56bc63a889b7808bb608284a59",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b6d23a2ecdfb616e2f50/thumbnail.png",
+  "image_sha256": "a120a7ff3cec01e56a8dad1d7ff68feec63c6b639de0f647aab5229c4f8d147c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c1ad5cccc46f4f56bc63a889b7808bb608284a59",
+    "text_lines": [
+      "Bリーグのインジュアリーリスト",
+      "ILとは？",
+      "30日ルール",
+      "登録から30日間は再登録できない",
+      "30日たっても自動では戻りません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b6d23a2ecdfb616e2f50/source.html",
+        "article_url": "https://basuke-matome.jp/article-injury-list-guide-20261229.html",
+        "usage": "本文内容・主題・30日間の再登録制限・自動復帰ではない留保の唯一の根拠（固定TXTと併用）。外部の規程や現行記事で本文を補完していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b6d23a2ecdfb616e2f50/source.txt",
+        "usage": "固定HTMLと同じ本文を照合。制度解説のため4種類の札はいずれも付けない。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで実見。紺の背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの選手イラストのみ参照。元画像の氏名・日付・成績・札は引き継がない。"
+      },
+      {
+        "type": "official_person_appearance_reference",
+        "url": "https://chibajets.jp/news/detail/id=26951",
+        "image_url": "https://chibajets.bl.kuroco-img.app/v=1783395821/files/user/team/2025%E2%80%9026/Brandon%20Randolph.jpeg",
+        "usage": "千葉ジェッツ公式の選手紹介写真をダウンロードしview_imageで実見。容姿だけ参照。写真の貼付やロゴの転載は行っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブランドン・ランドルフ",
+        "selection": "ランダム",
+        "selection_pool": [
+          "ブランドン・ランドルフ"
+        ],
+        "selection_reason": "記事の主題はIL制度であり特定選手の分析ではない。本人指定の優先順に従い本文中の記名選手から選択。本文中の候補が1名だけのため、その1名を採用。",
+        "reference_source": "千葉ジェッツ公式・2026-27シーズン 選手契約締結のお知らせ",
+        "reference_url": "https://chibajets.jp/news/detail/id=26951",
+        "reference_image_url": "https://chibajets.bl.kuroco-img.app/v=1783395821/files/user/team/2025%E2%80%9026/Brandon%20Randolph.jpeg",
+        "observed_features": "後ろへ流した黒いコーンロウ、短く刈った側頭部、縦長で先細りの輪郭、頬骨、茶色い目、はっきりした眉、細い口ひげと顎先のひげ、自然な褐色の肌を確認。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持ちパスを構える手描きイラスト。実際の試合や復帰の再現ではない。名前・背番号・成績・出場・活躍は画像内に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese editorial basketball article thumbnail, landscape 16:9, 1536x864 pixels or higher. This is a new fully illustrated artwork, not a photograph, not a photo collage.\nArticle topic: an explanatory guide to the B-league injury list (IL) and its 30-day re-registration restriction. The ONLY article claims to show are the exact Japanese text specified below. It is not a match report, not a prediction, not player performance analysis, and not a schedule article. Do not add a category badge, date, score, athlete name, team name, jersey number or statistics.\nStyle reference already inspected: approved navy full-color hand-painted basketball thumbnail. Deep navy #12305A background darkening into the distance, vivid lime #CCF43B and white heavy Japanese typography, a few energetic lime and orange #F08A3C brush sweeps behind the player. Textured ink contours and painterly brush shading, natural skin and hair colors, white/navy plain uniform. Keep the ground navy, not black or white. Sparse strong composition with excellent small-thumbnail legibility.\nPerson: depict the real professional basketball player Brandon Randolph, whose official Chiba Jets portrait was inspected. Preserve his actual recognizable appearance: medium warm brown skin, dark brown almond-shaped eyes, strong curved dark eyebrows, black tightly braided cornrows swept back from a center pattern with neatly faded short sides, long oval tapered face, distinct cheekbones, broad straight nose, full lips, fine narrow mustache with a small separated pointed goatee on the chin and sparse cheek hair. Lean tall athletic build. This is a full-color drawn likeness, never a pasted official photo. No fictional or additional players.\nPose and layout: put this one player in the right 43% of the canvas, a dynamic three-quarter knees-up basketball pass preparation. His body twists, knees flexed, both anatomically coherent hands gripping ONE orange basketball at upper chest level, ready to pass to his left. Face readable, calm focused game expression. Keep all of his head, both hands, the entire ball, and elbows within frame with comfortable margins. Plain white jersey and shorts with navy trim, no writing, logos, emblems, sponsors or numbers. Player and ball must not overlap text. Use an abstract background; no actual arena, scoreboard, injury depiction, bandage or suggestion of an actual documented match or a return to competition.\nText layout in the left 55%, with at least 60px outer margins. Typeset clean, accurate Japanese, bold condensed sports editorial typography with restrained brush texture. Only TWO very large headline lines, left aligned, with prominent lime headline and white contrast. No boxes or category tags.\nExact text, no substitutions:\nSmall unboxed overline: 「Bリーグのインジュアリーリスト」\nLarge headline line 1: 「ILとは？」\nLargest headline line 2: 「30日ルール」\nSmaller supporting line beneath the headline: 「登録から30日間は再登録できない」\nSmaller qualification below that: 「30日たっても自動では戻りません」\nLegible bottom-left footer: 「イラスト（AI生成）｜イメージ」\nThe 30-day rule is an administrative restriction, NOT a healing period or promised return date. The illustration is conceptual. Do not imply the pictured player has returned or is currently playing. Do not display his name or achievements.\nFinal QA priorities: exact readable Japanese including punctuation and AI disclosure; only the specified text; no category badge; no unsupported numbers; official-reference facial features; natural hands; no clipped text, face or ball; generous negative space; navy/lime/white typography and lime/orange brush strokes; fully drawn full-color player.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "generated_source_path": "/Users/genjo/.codex/generated_images/01a2c16c-4e89-7891-9405-bd9f23c4ce46/exec-2f474fcc-268c-4731-a27f-21d5e417f1ba.png",
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a120a7ff3cec01e56a8dad1d7ff68feec63c6b639de0f647aab5229c4f8d147c"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "実際の生成画像を目視。見出し2行、説明、注記の文字を固定原稿と照合。数字は本文の30日のみ。名前・スコア・日付・選手成績・背番号なし。",
+      "source_qualifiers": "実際の画像に「登録から30日間は再登録できない」「30日たっても自動では戻りません」を確認。治癒期間や復帰予定日として30日を示していない。「イメージ」を明記。",
+      "likeness_or_no_named_person": "公式写真と生成画像を実見比較。コーンロウ、輪郭、目鼻、口ひげと顎ひげの特徴が反映された実在選手1名のイラスト。架空の選手や公式写真貼付なし。",
+      "layout": "1672×941の約16:9。紺背景、ライム/白の文字、ライム/オレンジの筆線と自然色の人物を確認。文字、頭、両手、ボールに見切れなし。両手の形とボールの保持に不自然な欠損・増殖なし。人物と文字の重なり、チーム・リーグ・スポンサーのロゴなし。",
+      "ai_label": "画像左下に「イラスト（AI生成）｜イメージ」が読み取れることを目視確認。"
+    }
+  },
+  "prepared_at": "2026-12-29T10:53:05.874098+00:00",
+  "publication_approved": false
+}
