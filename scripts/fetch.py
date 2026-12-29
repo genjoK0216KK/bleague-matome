@@ -632,7 +632,8 @@ def fetch_club_news(today=None, feeds=None):
 
 STANDINGS_URL = "https://www.bleague.jp/standings/"
 # B.ONE・B.NEXT の順位表（12/29 固定ページ standings-one-next.html 用）。タブの番号はリーグと同じ
-LOWER_LEAGUES = (("B1", "B.ONE", STANDINGS_URL + "?tab=2"), ("BN", "B.NEXT", STANDINGS_URL + "?tab=3"))
+# 最後の数字は 2026-27 の形（地区の数・クラブの数）。合わない表は別のリーグか欠けた表とみて使わない。シーズンが変わったら直す
+LOWER_LEAGUES = (("B1", "B.ONE", STANDINGS_URL + "?tab=2", (5, 25)), ("BN", "B.NEXT", STANDINGS_URL + "?tab=3", (1, 4)))
 COLUMNS = ["rank", "team", "w", "l", "pct", "gb", "pf", "pa", "diff"]
 
 
@@ -706,20 +707,36 @@ def fetch_standings(url=STANDINGS_URL, label="順位表"):
     return result if result["groups"] else None
 
 
+def games_played(standings):
+    """1試合でも終わっているか（全クラブ「-」や0勝0敗は開幕前）。"""
+    return any(str(row.get(k) or "").isdigit() and int(row[k]) > 0
+               for g in standings["groups"] for row in g["rows"] for k in ("w", "l"))
+
+
 def fetch_lower_standings(previous=None, premier=()):
-    """B.ONE・B.NEXT の順位表。取れなかったリーグは前回の表と取得時刻を残す。
+    """B.ONE・B.NEXT の順位表。取れなかった・形が合わないリーグは前回の表と取得時刻を残す。
     premier（B.PREMIER のクラブ名）が混ざっていたら、公式が別のリーグの表を返したとみて使わない。"""
     leagues = dict((previous or {}).get("leagues") or {})
     changed = False
-    for key, name, url in LOWER_LEAGUES:
+    for key, name, url, shape in LOWER_LEAGUES:
         got = fetch_standings(url, name + " 順位表")
-        if got and any(row["team"] in premier for g in got["groups"] for row in g["rows"]):
-            log(f"!! {name} 順位表に B.PREMIER のクラブがあるため使いません")
-            record(name + " 順位表", url, "parse", note="別のリーグの表が返った")
+        if not got:
             continue
-        if got:
-            leagues[key] = dict(got, name=name)
-            changed = True
+        teams = [row["team"] for g in got["groups"] for row in g["rows"]]
+        played = games_played(got)
+        problem = ""
+        if (len(got["groups"]), len(set(teams))) != shape or len(teams) != shape[1]:
+            problem = f"地区とクラブの数が合わない（{len(got['groups'])}地区・{len(teams)}クラブ）"
+        elif set(teams) & set(premier):
+            problem = "B.PREMIER のクラブがある"
+        elif not played and (leagues.get(key) or {}).get("started"):
+            problem = "開幕後なのに勝敗がない"
+        if problem:
+            log(f"!! {name} 順位表を使いません: {problem}")
+            record(name + " 順位表", url, "parse", note=problem)
+            continue
+        leagues[key] = dict(got, name=name, started=played)
+        changed = True
     return {"leagues": leagues} if changed else None
 
 

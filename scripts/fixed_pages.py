@@ -1,7 +1,7 @@
 """検索で探しに来る人向けの固定ページ3つ（12/21・12/28 SEO 係の候補 → 木村さん「進めて」「3つとも」）。
 
-- standings.html … 「Bリーグ 順位表」。data/standings.json（公式順位表を1日3回取得）から作る。
-- standings-one-next.html … 「Bワン・Bネクスト 順位表」。data/standings-lower.json（同じく1日3回）から作る。
+- standings.html … 「Bリーグ 順位表」。data/standings.json（公式順位表を毎日取得）から作る。
+- standings-one-next.html … 「Bワン・Bネクスト 順位表」。data/standings-lower.json（同じく毎日取得）から作る。
 - results.html  … 「Bリーグ 試合結果 速報」。data/match_articles/article-games-*.json（試合後に
   公式の結果を確かめて保存）から作る。
 
@@ -112,7 +112,7 @@ def standings_body(standings, calendar, today, done=()):
     body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-data.html">順位・日程</a> ／ 順位表</div>'
             '<h1>Bリーグ 順位表 2026-27（B.PREMIER）</h1>'
             '<p class="source">最終更新：' + escape(updated) + ' ／ 出典：' + _src(STANDINGS_URL, 'B.LEAGUE公式 順位表') + '</p>'
-            '<p>B.PREMIER の東地区・西地区の順位です。公式の順位表を1日3回読み込んで作り直しています。'
+            '<p>B.PREMIER の東地区・西地区の順位です。公式の順位表を毎日読み込んで作り直しています。'
             '勝ち・負け・勝率・ゲーム差・得点・失点・得失点差は公式の数字のままです。</p>')
     groups = standings.get('groups') or []
     if not groups or not standings.get('started'):
@@ -146,7 +146,7 @@ def standings_page(root, now=None):
             if preview_data.is_verified_final(g) or g.get('status') in ('cancelled', 'postponed')}
     body = standings_body(standings, calendar, today, done)
     desc = ('Bリーグ（B.PREMIER）2026-27の順位表。東地区・西地区の勝敗・勝率・ゲーム差・得失点差を'
-            '公式の順位表から1日3回更新。首位を争うクラブの次の試合日程も載せています。')
+            '公式の順位表から毎日更新。首位を争うクラブの次の試合日程も載せています。')
     return _finish(stats.page('Bリーグ 順位表 2026-27（東地区・西地区）', desc, 'standings.html', body), 'standings.html')
 
 
@@ -157,6 +157,7 @@ NEW_LEAGUE_URL = 'https://www.bleague.jp/new-bleague/'
 LICENSE_URL = 'https://www.bleague.jp/news_detail/id=660278'
 AREA_URL = 'https://www.bleague.jp/news_detail/id=667329'
 FORMAT_URL = 'https://www.bleague.jp/regulation/'
+LOWER_SOURCE = {'B1': STANDINGS_URL + '?tab=2', 'BN': STANDINGS_URL + '?tab=3'}
 LOWER_JP = {'B1': 'Bワン（B.ONE）', 'BN': 'Bネクスト（B.NEXT）'}
 
 
@@ -164,12 +165,13 @@ def lower_body(lower):
     leagues = lower.get('leagues') or {}
     body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-data.html">順位・日程</a> ／ Bワン・Bネクスト 順位表</div>'
             '<h1><span class="nb">Bワン・Bネクスト</span> <span class="nb">順位表 2026-27</span></h1>'
-            '<p>公式の順位表を1日3回読み込んでいます。昨季B2の14クラブは、12クラブがB.ONE、信州と神戸がB.PREMIERにいます。</p>'
+            '<p>公式の順位表を毎日更新しています。昨季B2の14クラブのうち12クラブがB.ONEに移りました。</p>'
+            '<p>信州と神戸はB.PREMIERにいます。</p>'
             '<nav class="page-jump" aria-label="このページの中"><a href="#one">Bワンの順位表</a> ／ <a href="#next">Bネクストの順位表</a>'
             ' ／ <a href="#up">昇格のしくみ</a></nav>')
     for key, anchor in (('B1', 'one'), ('BN', 'next')):
         data = leagues.get(key) or {}
-        source = data.get('source') or STANDINGS_URL
+        source = data.get('source') or LOWER_SOURCE[key]
         body += '<h2 id="' + anchor + '">' + LOWER_JP[key] + 'の順位表</h2>'
         if not data.get('groups') or not data.get('started'):
             body += '<p class="note">順位表を確認中です。' + _src(source, '公式の順位表') + 'をご覧ください。</p>'
@@ -186,7 +188,7 @@ def lower_body(lower):
             body += '<p>地区分けとプレーオフはありません。48試合のリーグ戦の順位が、そのまま年間順位になります。</p>'
     body += '<p class="note">「差」は1位とのゲーム差です。</p>'
     body += ('<h2 id="up">昇格のしくみ</h2>'
-             '<p>順位では昇格も降格も決まりません。2026-27シーズンから、クラブの入場者数・売上・アリーナの審査で決まります。</p>'
+             '<p>順位による昇格・降格はありません。所属リーグは、入場者数や売上などの審査で決まります。</p>'
              '<p>2027-28シーズンの審査の基準は、次のとおりです。</p>'
              '<div class="tblwrap"><table class="stdtbl license-tbl"><thead><tr><th scope="col">区分</th><th scope="col">平均入場者数</th><th scope="col">売上高</th></tr></thead><tbody>'
              '<tr><th scope="row">B.ONE</th><td>2,000名<br>（2季連続）</td><td>4億円<br>（2期連続）</td></tr>'
@@ -194,7 +196,7 @@ def lower_body(lower):
              '<tr><th scope="row">B.NEXT</th><td>なし</td><td>1億円<br>（2期連続）</td></tr></tbody></table></div>'
              '<p>仮入会は、B.NEXTのライセンスのままB.ONEに入れる制度です。</p>'
              '<p>ウォルガ湘南はこの制度で、2027-28シーズンからB.ONEに入ります。B.ONEは26クラブ、B.NEXTは3クラブになります。</p>'
-             '<p>次の審査は2028-29シーズンの分です。結果は2027年10月末までに決まる予定です。</p>'
+             '<p>次の審査は2028-29シーズンの分です。2027年10月末までに理事会で審議する予定です。</p>'
              '<p class="source">出典：' + _src(LICENSE_URL, 'クラブライセンス判定結果（2026年10月20日）') + ' ／ '
              + _src(AREA_URL, '2027-28シーズンの地区分け（2026年11月10日）') + ' ／ '
              + _src(NEW_LEAGUE_URL, 'B.革新') + ' ／ ' + _src(FORMAT_URL, 'B.LEAGUEフォーマット') + '</p>')
@@ -208,7 +210,7 @@ def lower_body(lower):
 def lower_page(root, now=None):
     body = lower_body(_load(root, 'data/standings-lower.json', {}))
     desc = ('Bワン（B.ONE）とBネクスト（B.NEXT）の2026-27順位表。北・東・中・西・南の5地区とB.NEXTの勝敗・勝率・ゲーム差を'
-            '公式の順位表から1日3回更新。昨季B2のクラブの行き先と、昇格のしくみも載せています。')
+            '公式の順位表から毎日更新。昨季B2のクラブの行き先と、昇格のしくみも載せています。')
     return _finish(stats.page('Bワン・Bネクスト 順位表 2026-27（B2・B3に代わる新リーグ）', desc, 'standings-one-next.html', body), 'standings-one-next.html')
 
 
