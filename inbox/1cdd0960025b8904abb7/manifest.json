@@ -1,0 +1,98 @@
+{
+  "id": "1cdd0960025b8904abb7",
+  "article_path": "article-daily-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "b5f94eef64cf880f417ee0e09cce08450248aab2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "452836953f6e224aae16728cac08f94dbae6647c85b5de76687ad281571eea6e",
+  "last_observed_blob_sha": "b5f94eef64cf880f417ee0e09cce08450248aab2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cdd0960025b8904abb7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cdd0960025b8904abb7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T10:15:54.702618+00:00",
+  "creation_event_id": "0142fd58094579c157e8",
+  "event_blob_sha": "b5f94eef64cf880f417ee0e09cce08450248aab2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1cdd0960025b8904abb7/thumbnail.png",
+  "image_sha256": "6e350a846a1e627581f837c2ac6e5773ad36fe24594c5b040b0bdc4ed2f83d54",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b5f94eef64cf880f417ee0e09cce08450248aab2",
+    "text_lines": [
+      "試合前予想",
+      "琉球 vs 三河",
+      "12/30",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cdd0960025b8904abb7/source.html",
+        "role": "固定版本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20261229.html",
+        "evidence": [
+          "タイトルの「琉球ゴールデンキングス対三河を予測」「12/30」",
+          "本文の「琉球ゴールデンキングスは12月30日にシーホース三河と対戦します」",
+          "本文の「分かれ目はゴール下のリバウンドと見ます」"
+        ],
+        "qualifiers": "試合前の予測。マキューエンの出場は未確認で、本文の予測は不出場が前提。サムネには試合前予想の札と対戦カード・予定日だけを載せ、スコア・勝者・選手の出場や活躍を断定しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1cdd0960025b8904abb7/source.txt",
+        "role": "固定版本文の文章照合",
+        "evidence": "本文の試合日・対戦カード・選手名を照合。記事の内容の根拠はこの文章と固定HTMLだけ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。記載されていた文字・数字・選手は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャック・クーリー",
+        "team": "琉球",
+        "selection": "ランダム",
+        "selection_method": "本文に名前のある選手から、出場未確認の新加入選手・退団選手・負傷離脱中の選手を除いて各チーム1人をランダム抽選",
+        "candidate_pool": [
+          "デイビッド・ヌワバ",
+          "ジャック・クーリー",
+          "大浦颯太",
+          "佐土原遼",
+          "キーファー・ラベナ"
+        ],
+        "reference_source": "琉球ゴールデンキングス公式プロフィール",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122918/files/user/roster/701/2026-27/26914_01.jpg",
+        "visual_check": "公式写真を実際に表示して確認。短く横へ流した濃い茶色の髪、明るい肌、角張った輪郭、短いひげ、目鼻と大柄な体格を参照。完成絵で特徴を確認。",
+        "usage": "容姿の参照のみ。写真の貼付けなし。選手名・背番号・個人成績の表示なし。"
+      },
+      {
+        "name": "ダバンテ・ガードナー",
+        "team": "三河",
+        "selection": "ランダム",
+        "selection_method": "本文に名前のある選手から、出場未確認の新加入選手・退団選手・負傷離脱中の選手を除いて各チーム1人をランダム抽選",
+        "candidate_pool": [
+          "ダバンテ・ガードナー",
+          "ショーン・オマラ",
+          "ジェイク・ホワイト"
+        ],
+        "reference_source": "シーホース三河公式プロフィール",
+        "url": "https://go-seahorses.jp/team/players/detail/id=14186?PlayerID=9040",
+        "image_url": "https://go-seahorses.bl.kuroco-img.app/v=1789089105/files/user/team/player/2026-27/54_blue.jpg",
+        "visual_check": "公式写真を実際に表示して確認。短い黒いツイスト状の髪、豊かな黒いひげ、濃い褐色の肌、広い輪郭・鼻、厚い体格を参照。完成絵で特徴を確認。",
+        "usage": "容姿の参照のみ。写真の貼付けなし。選手名・背番号・個人成績の表示なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: one editorial thumbnail for the Japanese basketball site バスケまとめ.\nCreate exactly ONE finished original landscape PNG, 1536 × 864 pixels (16:9). Not a contact sheet.\n\nArticle-grounded content: this is a PRE-GAME PREVIEW of 琉球 vs 三河 on 12/30. No final score exists in this preview. All displayed words must match the text block below. Two real players were randomly selected among the players named in the supplied article; they are illustrative subjects, not a claim about their participation or performance in the coming game. The action is an imagined basketball matchup, never a recreation of an actual event.\n\nVisual style: bold Japanese sports editorial artwork, expressive hand-drawn ink outlines, angular painted shadow planes, visible brush texture. Natural full-color skin and hair, orange basketball. Clearly an illustration, never photographic or a photo collage. Match the approved navy/full-color style seen in this conversation: deep navy #12305A fading into darker navy in the distance; vibrant lime #CCF43B and white typography; only lime and orange #F08A3C brush streak accents. Background must remain navy, not white or black.\n\nComposition: strong asymmetric layout. The left roughly 47% is clean, highly readable type. Right roughly 53% contains TWO large, dynamic, waist-to-thigh-up players in a post-up matchup, with both faces legible. Davante Gardner in the right foreground turns into a post move while holding one orange basketball securely at waist/chest level. Jack Cooley slightly behind and to Gardner's left adopts a defensive stance, one open hand raised, the other lowered. Avoid interwoven hands; show clear silhouettes and anatomically plausible joints and fingers. Heads, raised hand, ball and all text must stay fully inside the canvas with comfortable margins. Lower thighs may end at the bottom. Two restrained diagonal lime/orange brush streaks behind the athletes convey motion; no crowd, scoreboard or hoop is necessary.\n\nReal-person likeness, based on the official team profile photographs visually verified for this job:\n- Jack Cooley (琉球): very tall, broad strong build, fair natural skin, short dark-brown hair neatly side-parted/swept with short sides, broad somewhat rectangular face, strong jaw, light short brown stubble over jaw and upper lip, straight nose, light-colored eyes, pronounced brow. The official photo shows short tidy hair and LIGHT stubble, not a bushy beard. Plain WHITE basketball jersey and shorts with NAVY edging.\n- Davante Gardner (三河): very broad powerful stocky build, dark-brown natural skin, broad face, thick eyebrows, deep-set dark eyes, broad nose, full lips, thick full BLACK beard and mustache, short black twisted hair grouped into small knots/twists on top with close-cut sides. Larger/heavier torso than Cooley. Plain NAVY basketball jersey and shorts with WHITE edging.\nBoth must look like these specific real players, not generic fictional players. Paint the identities and action from scratch; do not paste any official photograph. Clothing has NO names, NO numbers, NO logos, NO sponsor marks, NO team emblems, NO league marks.\n\nTypography: very bold condensed Japanese sans-serif with a subtle rough print edge, easy to read at thumbnail size. Large headline is EXACTLY TWO lines. Do not add any other title.\nText (verbatim), with placements:\n1. Small lime brush-backed category badge in the upper left, navy lettering: \"試合前予想\"\n2. Large first headline line beneath it, white: \"琉球 vs 三河\"\n3. Large second headline line, lime: \"12/30\"\n4. Bottom-left small but clearly legible white credit, a single line: \"イラスト（AI生成）｜イメージ\"\nThe matchup and date are the most prominent text. No player names or individual statistics anywhere. No score, win/loss language, winner designation, predictions of certainty, arena name, additional date, jersey numbers, English slogans, watermarks, signatures or other letters. Preserve exactly the Japanese characters, parentheses and separator shown.\nFinish as one polished wide thumbnail with strong contrast, generous type spacing and natural full-color athletes.\n\nONE CORRECTION PASS\nUse case: identity-preserve / precise-object-edit.\nEdit the FIRST reference image, the generated basketball preview thumbnail. This is the sole correction pass. Return exactly ONE wide 16:9 PNG at least 1536 pixels wide.\nOther references: second image is Jack Cooley's official profile photo, third image is Davante Gardner's official profile photo. They are likeness references ONLY. Fourth image is the approved navy/full-color style reference ONLY. Never paste any photo, logos, numbers, sponsor text, or copy any wording from these reference images.\n\nKeep the existing navy/white/lime/orange hand-painted ink illustration style, the two real players in their current post-up matchup, white/navy blank uniforms, and all four existing text strings. Preserve the same white matchup and large lime date, with no new text.\nMake these bounded corrections:\n1. Recompose the illustrated player group slightly smaller and inward, especially the rightmost player and basketball, so the entire basketball and EVERY visible finger of BOTH ball-holding hands are inside the frame with at least 50px navy breathing room at the right edge. Both heads and the raised hand must also have at least 35px safe margin. Cropping the lower thighs at the bottom is okay. Do not cut fingers, ball, elbows at the right edge. Retain convincing natural post-up action, with five fingers per visible open hand and no fused limbs.\n2. Make the upper-left lime category badge \"試合前予想\" visibly SMALL, approximately 65% of its present width and height, keeping it in the upper left and secondary to the matchup/date. Keep generous empty navy space around it.\n3. Bring Jack Cooley's facial hair and hair silhouette closer to the SECOND reference: shorter, neater side-parted dark-brown hair with close sides, SHORT LIGHT stubble on the cheeks and chin rather than a dense beard. Retain his broad rectangular jaw, fair skin, light eyes, strong brows and straight nose. Gardner must retain the THIRD reference's broad stocky powerful build, short dark twists, close sides, full black beard, broad nose and natural dark-brown skin.\n4. Ensure all typography has comfortable left/right safe margins and remains perfectly legible. Exact displayed text only:\nsmall badge: 試合前予想\nlarge first headline line: 琉球 vs 三河\nlarge second headline line: 12/30\nbottom-left small credit: イラスト（AI生成）｜イメージ\nNo player names, scores, individual statistics, extra words, jersey numbers, team/league/sponsor logos. Clearly an imagined illustration of two real players, not a photo or claim that this scene happened.\nKeep the date and matchup the strongest type elements, and the title at exactly two large lines.\n",
+    "generator": "内蔵 image_gen.imagegen。初稿1回＋修正1回。API・CLIによる生成なし。採用画像は1672×941のPNG。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T10:19:56.822258+00:00",
+  "publication_approved": false
+}
