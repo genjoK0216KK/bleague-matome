@@ -1,0 +1,86 @@
+{
+  "id": "1e62693fd0a06f83e3e7",
+  "article_path": "article-preview-507235.html",
+  "article_url": "https://basuke-matome.jp/article-preview-507235.html",
+  "source_commit": "",
+  "source_blob_sha": "49d85b5047e22ca7e4bd641ad97e60a5cd9f57e8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c1d2136c25002a1064ff87f3cf2bcbb6b8fff1deddefa5f2194b9df309dcbaec",
+  "last_observed_blob_sha": "49d85b5047e22ca7e4bd641ad97e60a5cd9f57e8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e62693fd0a06f83e3e7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e62693fd0a06f83e3e7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T17:06:52.301848+00:00",
+  "creation_event_id": "2d93161947c939d08c08",
+  "event_blob_sha": "9b08a8034e9354e13c1835662150a9a2c79916b1",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1e62693fd0a06f83e3e7/thumbnail.png",
+  "image_sha256": "93e6e79e3671789d966deb219b2daf252de3168e06940eb3ed28a3c86e2bc353",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "49d85b5047e22ca7e4bd641ad97e60a5cd9f57e8",
+    "text_lines": [
+      "福井vs山形",
+      "次戦の選手",
+      "今季平均EFFで比較",
+      "2026.10.14 19:05予定",
+      "登録は出場確定を意味しません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e62693fd0a06f83e3e7/source.html",
+        "role": "固定版の本文根拠",
+        "article_url": "https://basuke-matome.jp/article-preview-507235.html",
+        "verified_blob_sha": "49d85b5047e22ca7e4bd641ad97e60a5cd9f57e8",
+        "used_facts": [
+          "福井 vs 山形｜次戦の選手",
+          "2026年10月14日19:05 JST予定",
+          "公式今季平均EFFで両チームの現在登録選手を比較",
+          "登録は当日のエントリー・出場確定を意味しない"
+        ],
+        "article_treatment": "複数選手の一覧・比較。指定4区分の札は付けず、主題を大きく表示。勝者・スコア・個人成績は表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1e62693fd0a06f83e3e7/source.txt",
+        "role": "固定版本文の照合",
+        "qualifiers": "資料取得2026-10-14 17:31〜17:34 JST。各掲載選手は出場未確認。画像には予定・出場未確定・イメージを明示。外部ページの数値を本文根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "常田 耕平",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に氏名がある重複を除いた18人を候補としてPython secrets.choiceで1人を選出。",
+        "source": "福井ブローウィンズ公式選手プロフィール",
+        "url": "https://www.fukuiblowinds.com/team/players/detail/id=51417?PlayerID=5100000040",
+        "official_image_url": "https://www.fukuiblowinds.com/v=1790296771/files/user/common/17_Tsuneta_2026-27_HP.jpg",
+        "reference_review": "公式プロフィール写真を実際に開き、黒髪の分け目と前髪、面長寄りの輪郭、眉・目・鼻・唇、薄い顎のひげを確認した。完成画像も比較して目視確認。",
+        "usage": "容姿参照のみ。写真の貼付や写真風表現なし。ロゴ・スポンサー・背番号なし。実在選手の架空のパス動作をイメージとして描写。ランダム選出のため画像内に選手名・個人成績・出場や活躍の主張を入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustrated Japanese editorial thumbnail.\nCreate exactly ONE finished landscape basketball article thumbnail, 1536x864 or another approximately 16:9 size at least 1000 pixels wide.\nInputs: The first supplied image is ONLY an approved brand style reference (deep navy backdrop, lime and white bold type, hand-painted full-color athlete, lime/orange brush strokes). Replace ALL its content. The second supplied image is ONLY an official appearance reference for the real basketball player Kohei Tsuneta (常田耕平). Do not paste or reproduce the photograph. Create a new hand-painted illustration of this same real player, preserving his face.\nAppearance: Japanese adult male, natural fair-to-warm skin, straight glossy black medium-short hair parted slightly off center with curtains sweeping down to the temples, oval face with slightly broad cheekbones and tapered rounded chin, straight dark brows, narrow dark eyes, straight medium-width nose, full lower lip, faint chin stubble but no full beard or moustache. Athletic build. Match the actual reference face, not the athlete in the style sample.\nLayout: about the left 58 percent is an uncluttered typographic block, right 42 percent contains one large dynamic player. Head, orange basketball and both hands must be fully inside frame. Show a three-quarter view of Tsuneta stepping forward and twisting his torso, holding an orange basketball in both hands at chest level just before a pass, focused eyes looking left toward an unseen teammate. This is an imagined generic basketball action, not a recreation of a real game or confirmed appearance. Only one person; no audience or other players. Plain white uniform with navy trim; absolutely no logos, team insignias, sponsor text, jersey number or player name. Natural skin/hair colors. Ball is a prop held by the player.\nStyle: expressive full-color hand-drawn sports editorial illustration with bold ink outlines and visible dry-brush paint strokes, not photorealistic, no pasted photographic textures. Dark navy #12305A background becoming deeper navy toward back, never plain black or white. Restrained diagonal lime #CCF43B and orange #F08A3C brush accents behind the player. Same approved visual identity as first reference but new pose and typography.\nType: very heavy Japanese Gothic with slight ink edge texture, crisp readable kanji, excellent thumbnail-scale contrast. All text is horizontal. No article category badge at top-left because this is a multi-player comparison/list rather than a single-player analysis, result or prediction. Use exactly these text lines and no other text:\nLarge headline line 1, lime: 「福井 vs 山形」\nLarge headline line 2, white: 「次戦の選手」\nSmaller supporting line, white: 「今季平均EFFで比較」\nSmall date line, white: 「2026.10.14 19:05予定」\nSmall legible qualifier near bottom-left, white: 「登録は出場確定を意味しません」\nBottom-left attribution line, white, clearly legible: 「イラスト（AI生成）｜イメージ」\nDo not render the Japanese quotation marks around the specified strings. Only the two headline lines are huge. Keep all text well within safe margins of at least 45px. Footer labels must be legible and entirely on the navy background. No score, win/loss claim, actual scene claim, athlete name, individual statistics, ranks, watermarks or extra wording. Do not carry over any dates, player, event, location or statistics from the style reference. Carefully draw natural hands, five fingers per hand with proper ball contact and believable arms. Finished polished thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c2d3-8fe1-7110-93c1-a1940d981cb7/exec-e266e11f-c342-4803-a067-95abaa1003a6.png",
+      "inspection": "生成された画像を実際に表示して確認。原稿に沿う全テキスト・日時と予定の表記、出場未確定の留保、公式容姿との対応、手とボールの自然な接触、文字や頭・手・ボールの見切れがないこと、紺×ライム・オレンジの配色、AI生成とイメージの明記を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T17:25:23.777548+00:00",
+  "publication_approved": false
+}
