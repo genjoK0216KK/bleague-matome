@@ -1,0 +1,95 @@
+{
+  "id": "92470414414f563cdfff",
+  "article_path": "article-results-one-next-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "8f9144482c6b111a609672a54aea5e4f3b8c339f",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "673e12447b659e7f13f51c2095042532847ff8f2154e748bcc6cbbb08277a280",
+  "last_observed_blob_sha": "8f9144482c6b111a609672a54aea5e4f3b8c339f",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92470414414f563cdfff/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92470414414f563cdfff/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T20:09:07.565076+00:00",
+  "creation_event_id": "f9af94940599687f81dc",
+  "event_blob_sha": "8f9144482c6b111a609672a54aea5e4f3b8c339f",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/92470414414f563cdfff/thumbnail.png",
+  "image_sha256": "f52afb163118c22f51041b9103fd47ee3fbfa3a4329ba35365481c03c351cf35",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8f9144482c6b111a609672a54aea5e4f3b8c339f",
+    "text_lines": [
+      "12/30",
+      "今季平均EFF",
+      "ベスト5",
+      "対象試合の登録選手から選出",
+      "出場確定ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92470414414f563cdfff/source.html",
+        "role": "本文の根拠（固定版HTML）",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+        "notes": "HTMLのblob SHAを指定値と照合。主題は登録選手の今季平均EFFベスト5。複数選手の一覧として種類札なし。試合結果は全試合の公式記録確定待ちであり、勝者・最終スコアは表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92470414414f563cdfff/source.txt",
+        "role": "本文の根拠（固定版文章）",
+        "notes": "12/30、今季平均EFF、ベスト5、対象試合の現在登録選手からの選出、出場確定を示さない留保の根拠。個人の当日成績・出場・活躍は表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。文字・数値・人物は流用しない。"
+      },
+      {
+        "url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "role": "公式の人物容姿参照のみ。記事内容・成績・見出しの根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026123003/files/user/roster/693/2026-27/51000410_01.jpg",
+        "role": "公式プロフィール掲載の写真をview_imageで目視。容姿参照のみで、完成画像への写真貼り付けなし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マーク・スミス",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に名前がある10選手からPython secrets.choiceで1人選出。",
+        "selection_pool": [
+          "マーク・スミス",
+          "ブライアン・アンゴラ",
+          "アンジェロ・カロイアロ",
+          "ニック・ケイ",
+          "ジャック・クーリー",
+          "岡田 侑大",
+          "デイビッド・ヌワバ",
+          "ジェイク・ヴァン・タバーゲン",
+          "ザック・オーガスト",
+          "チャールズ・ジャクソン"
+        ],
+        "reference_source": "秋田ノーザンハピネッツ公式プロフィール",
+        "reference_url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026123003/files/user/roster/693/2026-27/51000410_01.jpg",
+        "appearance_checked": "短い黒の巻き毛、太い眉、目鼻、長めの輪郭、薄い口ひげと顎ひげ、自然な褐色の肌を公式写真と完成イラストで確認。",
+        "depiction": "シュート動作のイメージ。特定の実際の試合場面ではない。選手名・背番号・個人成績・出場や活躍の文言は画像に入れていない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, 16:9 landscape, 1600 x 900 pixels or larger equivalent. This is a new original hand-drawn illustration, not a photograph.\n\nApproved visual style: deep navy background #12305A fading darker into distance, large bold condensed Japanese display lettering, natural full-color skin and hair, white and navy clothing, energetic ink lines and dry brush textures. Two brush accent colors ONLY: lime #CCF43B and orange #F08A3C. Main text lime and white. Minimal elements, polished sports editorial cover, exceptionally legible at thumbnail size. Do not use a white or black background.\n\nArticle topic: 12/30 registered-player seasonal average EFF best five. A multi-player list, not an individual analysis or a confirmed game result. No category badge. Only print the following exact text, with no additional letters or numerals.\nThree large headline lines, occupying the RIGHT 60%:\n\"12/30\"\n\"今季平均EFF\"\n\"ベスト5\"\nMake ベスト5 the largest line in lime; the date also bold lime; 今季平均EFF bold white. All three lines must be visibly separate, not wrapped to additional lines.\nBelow headline, smaller readable white text:\n\"対象試合の登録選手から選出\"\n\"出場確定ではありません\"\nAt the bottom, readable white disclosure:\n\"イラスト（AI生成）｜イメージ\"\nDo not put any name, score, individual statistic, team name, team logo, league logo, jersey number or sponsor text anywhere.\n\nSubject: exactly one REAL player, MARK SMITH (マーク・スミス), who was randomly selected from the named players in the manuscript. Use his verified official 2026-27 portrait appearance as identity guide, translating it into hand-drawn art. Appearance observed from Akita Northern Happinets official player portrait: young adult man, medium warm brown skin, short dense black tight curls slightly higher on top with close sides, broad upper forehead, thick fairly straight dark eyebrows, almond-shaped dark eyes, long oval face narrowing to a defined chin, straight nose with a rounded wider tip, full lips, faint thin mustache and small short sparse chin hair, nearly clean-shaven jaw, muscular athletic shoulders and upper arms. No long hair, no full beard. He must have his own recognizable face, not the Japanese man in the approved style sample. No fictional extra players.\nPose: place player on LEFT 40%, a dynamic three-quarter-view jump-shot preparation, knees bent and torso rising, eyes focused up and right, elbows bent, both hands naturally controlling an orange basketball held above his left forehead. Keep his face visible, entire ball and both hands clearly inside canvas. Anatomically correct fingers, one ball only. Crop below upper thighs if needed with intentional athletic framing. White jersey with navy trim, entirely blank fabric without words, numbers, emblems or symbols. Natural skin and hair colors; do not tint skin lime.\nThe pose is a generic basketball play illustration only; do not depict or imply an actual recorded game, a game-winning shot, confirmed appearance or performance. Use abstract lime and orange brush strokes behind the player, no stadium scoreboards or opponents.\nKeep all lettering within generous 5% safe margins. The text area is clean navy, free of overlapping limbs or ball. Keep small qualifiers and AI disclosure fully readable. Use the exact Japanese parentheses in イラスト（AI生成）.\nOutput only the single complete thumbnail.\n\nONE PERMITTED REVISION\nEdit this existing basketball thumbnail once. Image 1 is the edit target. Image 2 is the official Mark Smith portrait, for facial likeness reference ONLY, never paste or reproduce the photograph.\nCorrect the player's framing: his basketball and fingertips are currently cut off at the top edge. Redraw/reframe ONLY the left-side illustrated player and ball, scaling the whole figure down about 15% and lowering it so that the ENTIRE ball and ALL fingers have at least 35 pixels of navy clearance from the top and stay entirely inside the canvas. Keep a dynamic basketball shooting pose and exactly two anatomically correct arms and hands. The face stays visible.\nRefine his short tight black curls to the official photo: compact rounded short curls on top, short sides and back, no extended curly mullet. Match the reference's very faint thin mustache and sparse small chin hair; avoid a strong outlined goatee or full beard. Preserve warm natural skin and the player's recognizability.\nEverything else is invariant: 16:9 landscape image, same navy background, lime and orange brush accents, blank white/navy uniform with NO logos, numbers, sponsors, and the exact existing right-side text and its three-line hierarchy. Do not add a badge or a name.\nText must remain:\n12/30\n今季平均EFF\nベスト5\n対象試合の登録選手から選出\n出場確定ではありません\nイラスト（AI生成）｜イメージ\nKeep all text fully visible. No extra text. Maintain the hand-drawn ink and brush illustration style. Output one corrected thumbnail only.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1回・修正1回。API/CLI生成なし）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T20:12:12.500290+00:00",
+  "publication_approved": false
+}
