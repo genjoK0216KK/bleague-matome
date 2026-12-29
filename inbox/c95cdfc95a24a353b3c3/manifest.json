@@ -1,0 +1,101 @@
+{
+  "id": "c95cdfc95a24a353b3c3",
+  "article_path": "article-daily-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "1a3e3d63a05413679502df7ada88067685f9f111",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1ebf3311efcb622a93ea59b7c2e7c038fba651568130efd89995eaf8776418e3",
+  "last_observed_blob_sha": "1a3e3d63a05413679502df7ada88067685f9f111",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c95cdfc95a24a353b3c3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c95cdfc95a24a353b3c3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T23:17:18.325090+00:00",
+  "creation_event_id": "f23c471524ce5f2dece1",
+  "event_blob_sha": "1a3e3d63a05413679502df7ada88067685f9f111",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c95cdfc95a24a353b3c3/thumbnail.png",
+  "image_sha256": "7a428ab916b1f4a90d657d2c01974cef453e5176f3e9be252b9acd89d748cfd4",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1a3e3d63a05413679502df7ada88067685f9f111",
+    "text_lines": [
+      "試合前予想",
+      "北海道 vs 大阪",
+      "12/30",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c95cdfc95a24a353b3c3/source.html",
+        "role": "本文の根拠・固定HTML",
+        "evidence": "見出しと本文に北海道対大阪、12月30日、試合前の予測と記載。富永啓生が見出しと独立分析節の主役。保存直前にGit blob形式のSHA-1が指定値と一致することを確認。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c95cdfc95a24a353b3c3/source.txt",
+        "role": "本文の根拠・固定文章",
+        "evidence": "固定HTMLと記事の主題・対戦カード・日付・予測であることが一致。画像には勝敗予測、最終スコア、過去の試合結果、選手成績を記載していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール",
+        "evidence": "固定原稿以外の本文根拠には使用していない。本人の最新指定を優先し、実在の本文主役を描いた。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "evidence": "view_imageで実見。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描き人物のみを参照。参考画像の人物・日付・文字・成績は転用していない。"
+      },
+      {
+        "url": "https://www.levanga.com/team/players/detail/id=19131",
+        "role": "レバンガ北海道公式プロフィール・容姿参照のみ"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026122818/files/user/roster/702/2026-27/19755_01.jpg",
+        "role": "公式プロフィール掲載写真・容姿参照のみ",
+        "evidence": "ローカルに取得してview_imageで実見。公式写真そのものを成果物に貼り付けていない。"
+      },
+      {
+        "url": "https://www.levanga.com/roster/players/detail/id=19131",
+        "role": "公式選手プロフィール・ポーズの確認のみ",
+        "evidence": "Q&Aの利き手『左』を確認。本文に関する数字・主張の根拠には使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿の見出しに名前があり、直近2試合の分析節でも中心的に扱われているため。ランダム選定ではない。",
+        "official_profile": "https://www.levanga.com/team/players/detail/id=19131",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2026122818/files/user/roster/702/2026-27/19755_01.jpg",
+        "observed_appearance": "短い黒髪とゆるい分け目、丸みを帯びた頬と輪郭、直線的な眉、細めの目、ひげのない若い顔立ちを写真で確認。生成後の顔・髪・輪郭も目視照合。",
+        "depiction": "白と紺の無地ユニフォームで左手のジャンプシュートを構えるフルカラー手描きイラスト。実際の試合場面の再現ではなくイメージ。写真、チームロゴ、リーグロゴ、スポンサー文字、背番号は不使用。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing\nAsset type: Japanese basketball news website thumbnail. Produce EXACTLY ONE finished opaque PNG, landscape 16:9, preferably 1536x864 or 2048x1152, with width over 1000 pixels.\n\nREFERENCE ROLES:\nReference image 1 (navy thumbnail) is STYLE ONLY: deep navy, bold lime/white typography, hand-painted full-color basketball athlete and a few lime/orange brush strokes. Do NOT reuse its player identity, hairstyle, goatee, wording, dates, stats, layout-specific details or dribbling pose.\nReference image 2 is the official portrait of real player Keisei Tominaga (富永啓生). Use it ONLY to understand and faithfully illustrate his facial identity. Never paste, collage or reproduce the photograph itself. Change his uniform and pose as below.\n\nCONTENT:\nThis article is a PRE-GAME PREVIEW of Hokkaido vs Osaka on December 30. It is NOT a game result. Keisei Tominaga is the principal player discussed in the fixed manuscript and the only athlete to depict. The drawing is a generic imagined basketball action, not a reenactment of an actual game.\nDo not add results, scores, predictions of a win, player stats, rankings, jersey numbers, years, extra names or extra captions.\n\nSCENE AND SUBJECT:\nDraw Keisei Tominaga alone, in a dynamic three-quarter view on the RIGHT, gathering the orange basketball above his forehead for his LEFT-HANDED jump shot. His anatomical left hand supports the underside/back of the ball and his right hand guides the side. Keep the face clearly visible with both hands and ball entirely in frame. Frame from upper thighs to a little above the ball. Believable elbows, shoulders, wrists and five natural fingers on each hand; no extra limbs.\nPreserve the reference portrait likeness: short black hair with a soft off-centre part and neat short sides, youthful oval-to-rounded face, full cheeks, straight dark brows, dark slightly narrow eyes, straight medium-width nose, small relaxed mouth, clean-shaven chin and upper lip, natural light warm skin. No long hair and no goatee. Focused expression, looking up toward an imagined off-frame basket. White basketball jersey and shorts with simple navy trim, entirely blank: no number, name, logos, sponsor marks or team insignia. Natural full-color skin and black hair; not lime-tinted or monochrome. Hand-drawn ink contours and layered painted brush shading, not photographic.\n\nDESIGN:\nDeep navy #12305A background darkening into the distance, never black or white. A restrained diagonal sweep of lime #CCF43B and orange #F08A3C brush strokes behind the athlete suggests upward movement. Spacious bold Japanese lettering on the LEFT, not over the face or hands. Small classification badge at top-left. The matchup and date are the two BIGGEST lines with very high contrast and strong readability at card size. At most two big headline lines. Use the lower left for discreet yet legible white AI disclaimer. All text sits within generous safe margins, no clipping. No hoop, crowd, extra player, watermark or decorative pseudo-text.\n\nEXACT VISIBLE TEXT (all and only these):\nTop-left small lime badge with navy text: 「試合前予想」\nLarge bold white headline on ONE line: 「北海道 vs 大阪」\nLarge bold lime date beneath: 「12/30」\nBottom-left smaller white footer: 「イラスト（AI生成）｜イメージ」\n\nEnsure accurate Japanese glyphs. Keep the style recognizably consistent with reference 1 while depicting the correct real player from reference 2 and a completely different shooting pose.",
+      "revision": "Edit this existing Japanese basketball thumbnail. Make ONLY this framing correction: the top of the basketball touches the top edge. Scale the entire illustrated Keisei Tominaga figure together with both arms, both hands and the basketball down slightly, keeping their proportions and the same position on the right, so there is a clear navy gap of at least 45 pixels above the complete basketball at this image size. Keep the exact same likeness, left-handed shooting pose, facial features, natural full-color skin and black short hair, blank white/navy uniform, ink-and-brush illustration, navy background and lime/orange brush strokes. Keep ALL typography exactly as it is, at exactly its current size, color and position, without reflow or any new text: top-left badge 「試合前予想」, main line 「北海道 vs 大阪」, date 「12/30」, footer 「イラスト（AI生成）｜イメージ」. Retain the 16:9 landscape aspect ratio and width over 1000px. No logos, extra figures, added numbers, scores or photographic rendering. This is an imagined action, not an actual game scene. Output exactly one finished opaque PNG."
+    },
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初回候補のボールが上端に接していたため、人物とボールを少し縮小して上余白を確保。",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_sha256": "7a428ab916b1f4a90d657d2c01974cef453e5176f3e9be252b9acd89d748cfd4",
+      "inspection": "修正後の生成画像を実見して5項目を確認。表示データと保存元PNGの一致をCRC32・サイズで照合し、コピー後はSHA-256で同一性を再確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T23:20:36.869677+00:00",
+  "publication_approved": false
+}
