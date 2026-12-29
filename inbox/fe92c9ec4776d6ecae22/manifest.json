@@ -1,0 +1,98 @@
+{
+  "id": "fe92c9ec4776d6ecae22",
+  "article_path": "article-osaka-evessa-license-20261229.html",
+  "article_url": "https://basuke-matome.jp/article-osaka-evessa-license-20261229.html",
+  "source_commit": "",
+  "source_blob_sha": "e710b0cdc100e32feaca48438ec2dbbd2c2bf87d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d6706240e1055d72ac3f92de0816b111a1a45463bee3fa181801f559d13d42ab",
+  "last_observed_blob_sha": "e710b0cdc100e32feaca48438ec2dbbd2c2bf87d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe92c9ec4776d6ecae22/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe92c9ec4776d6ecae22/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-29T10:42:53.963212+00:00",
+  "creation_event_id": "8266578bfce2cbdb98b9",
+  "event_blob_sha": "e710b0cdc100e32feaca48438ec2dbbd2c2bf87d",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fe92c9ec4776d6ecae22/thumbnail.png",
+  "image_sha256": "5b9b117f89d46fec1002f49c5308cb9d150c0714a81f8375a806538afb003afa",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e710b0cdc100e32feaca48438ec2dbbd2c2bf87d",
+    "text_lines": [
+      "大阪エヴェッサ",
+      "2028-29シーズン",
+      "Bプレミア不交付",
+      "2027-28まではB.PREMIER",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe92c9ec4776d6ecae22/source.html",
+        "role": "固定版原稿・本文内容の根拠",
+        "article_url": "https://basuke-matome.jp/article-osaka-evessa-license-20261229.html",
+        "verified_blob_sha": "e710b0cdc100e32feaca48438ec2dbbd2c2bf87d"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe92c9ec4776d6ecae22/source.txt",
+        "role": "固定版原稿・本文内容の根拠",
+        "grounding": "大阪エヴェッサは2028-29シーズンのB.PREMIERライセンス不交付。2027-28シーズンまではB.PREMIER。B.ONE参入は申請方針、2030-31復帰は目標なので確定と表現しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。本文内容の根拠には使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。目視確認済み。記事種別はクラブライセンスのため4種類の札に該当せず札なし。参照元の人物・文字・数字は流用していない。"
+      },
+      {
+        "url": "https://www.evessa.com/team/players/",
+        "role": "ランダム選択候補となる現役所属選手の確認のみ。本文内容の根拠には使用していない。",
+        "accessed_on": "2026-12-29"
+      },
+      {
+        "url": "https://www.evessa.com/team/players/detail/id=25213?PlayerID=51000735",
+        "role": "選択選手の氏名と所属の公式確認のみ。プロフィール画像は404だったため容姿確認に使用せず。",
+        "accessed_on": "2026-12-29"
+      },
+      {
+        "url": "https://www.evessa.com/news/detail/id=25176",
+        "role": "選択選手の公式加入発表。掲載写真による容姿確認のみ。本文内容の根拠には使用していない。",
+        "accessed_on": "2026-12-29"
+      },
+      {
+        "url": "https://evessa.bl.kuroco-img.app/v=1798174265/files/user/news/2026-27/2026_27_signed_yamamoto.png",
+        "role": "山本真輝選手の公式加入発表掲載写真。view_imageで目視確認後、人物容姿の参照としてのみ画像生成へ指定。成果物への写真・ロゴ貼付はなし。",
+        "accessed_on": "2026-12-29"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "山本 真輝",
+        "romanized_name": "Masaki Yamamoto",
+        "team": "大阪エヴェッサ",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿に選手名がなく、チームのクラブライセンスが主題のため、優先順位2の本文登場チームの現役選手から選択。",
+        "selection_method": "公式現役選手一覧に掲載されていた18人を対象にPython random.SystemRandom().choiceで1人を抽選。抽選結果は山本真輝。",
+        "reference_page": "https://www.evessa.com/news/detail/id=25176",
+        "reference_image": "https://evessa.bl.kuroco-img.app/v=1798174265/files/user/news/2026-27/2026_27_signed_yamamoto.png",
+        "visual_features_observed": "黒く量の多い中央分けの波打つ髪、若いひげのない顔、丸みのある卵形の輪郭と細くなる顎、濃い目と比較的まっすぐな眉、厚みのある唇、細身で長い腕。",
+        "rendering": "白と紺の無地ユニフォームでボールを両手で確保するプレー姿の手描きイラスト。公式写真そのものやロゴは使用しない。",
+        "qualification": "ランダム選手のため画像内に氏名・背番号・成績・出場・活躍の記載はなし。実際の試合場面の再現ではなく、イラスト（AI生成）とイメージを明記。",
+        "likeness_verified_visually": true
+      }
+    ],
+    "prompt": "Use case: style-transfer / editorial sports illustration.\nEdit and redesign reference image 1 as ONE new Japanese basketball article thumbnail. Reference 1 is the approved brand template: preserve its navy background, bold Japanese typography, lime and orange brushwork, and full-color hand-painted illustration style. Replace ALL of its text and replace its player. Reference image 2 is an OFFICIAL APPEARANCE REFERENCE ONLY for the replacement player, Masaki Yamamoto (山本真輝). Do not paste or reuse any pixels, text, logos, red/gold design, or uniform from the official photo. Draw him from scratch as an expressive hand-painted illustration.\n\nOutput: one opaque PNG, wide 16:9, preferably 1920x1080 or 1536x864, width at least 1000 pixels. No collage, no alternate variants.\nScene: deep navy #12305A backdrop, darker into the distance, sparse energetic lime #CCF43B and orange #F08A3C painted slashes. Minimal abstract court atmosphere, no detailed building or actual match setting.\nLayout: bold text on the left roughly 62%, athlete on the right roughly 38%, clean separation and generous safe margins. Change the template's low dribble pose into a dynamic airborne rebound-gather pose: one player leaping, torso slightly twisting, both hands naturally securing one orange basketball above and to the right of his face. His face, both hands and the whole ball must be visible, anatomically credible and within the canvas. Frame from head through thighs; intentional lower-body crop only, no clipped fingers or ball. No other people.\nIdentity: the player must resemble Masaki Yamamoto in reference 2: youthful clean-shaven face, softly rounded oval face and tapered chin, full lips, dark eyes, fairly straight dark eyebrows, abundant wavy black medium-length hair loosely parted in the center with curls at the sides. Natural light warm skin, long lean athletic arms, slim athletic build. Avoid the older goateed face of reference 1 entirely. Painterly ink outlines and clearly visible colored brush planes, NEVER photographic or photorealistic. Plain white basketball uniform with navy trim, NO jersey numbers, NO lettering, NO team, league, manufacturer or sponsor logos.\nText: typeset the following EXACT Japanese strings, with main headline exactly three lines, very bold and highly legible at thumbnail scale:\nLine 1: \"大阪エヴェッサ\"\nLine 2: \"2028-29シーズン\"\nLine 3: \"Bプレミア不交付\"\nUse white and lime headline text; make the subject very prominent. No category tag/badge because this is a club licensing article, not a game result, game preview, player statistics or schedule/rankings article.\nBelow the main headline, smaller white qualifier, one line:\n\"2027-28まではB.PREMIER\"\nBottom-left footer, clearly legible, white:\n\"イラスト（AI生成）｜イメージ\"\nNo other text whatsoever, no player name, no statistics, no result score, no purported victory, no signature or logo.\n\nEditorial meaning: this is an illustration of a real randomly selected current Osaka player, NOT a reconstruction of a real game and NOT a claim that this player caused the licensing issue. The article's license denial is for the 2028-29 season. The team remains in B.PREMIER through 2027-28. Do not imply B.ONE participation or a return to B.PREMIER is already decided. Do not import any date, number, wording, person, or event from either reference other than the intended visual identity and style.",
+    "generator": "内蔵 image_gen（image_gen.imagegen）。初回生成1回、修正0回。保存画像1672×941 PNG。外部画像生成API・CLIは使用していない。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-29T10:50:14.378628+00:00",
+  "publication_approved": false
+}
