@@ -1,0 +1,94 @@
+{
+  "id": "95523f5f4b80ec8bdee8",
+  "article_path": "article-analysis-osaka-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-osaka-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "8663a328a8879dd118f169ddbe6e10988097aa48",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fb3259a58d03bb02618efb17d4e9870e73145f0f8ba2a532983be0b630f990b6",
+  "last_observed_blob_sha": "8663a328a8879dd118f169ddbe6e10988097aa48",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95523f5f4b80ec8bdee8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95523f5f4b80ec8bdee8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T10:58:53.888765+00:00",
+  "creation_event_id": "7fcdd3ddcc62a6133a4c",
+  "event_blob_sha": "8663a328a8879dd118f169ddbe6e10988097aa48",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/95523f5f4b80ec8bdee8/thumbnail.png",
+  "image_sha256": "c55cffac2ca190af3666f8ceb72f2bca1c02e5833b03d8380f11ff81af12eb1e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8663a328a8879dd118f169ddbe6e10988097aa48",
+    "text_lines": [
+      "大阪エヴェッサ",
+      "直近5試合の前半",
+      "−78点",
+      "5試合合計の得失点差",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95523f5f4b80ec8bdee8/source.html",
+        "role": "固定原稿。記事本文と見出しの根拠。HTMLのblob SHAを計算し指定値との一致を確認。",
+        "article_url": "https://basuke-matome.jp/article-analysis-osaka-20261230.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95523f5f4b80ec8bdee8/source.txt",
+        "role": "固定原稿。チーム分析として扱い、直近5試合の前半の合計得失点差マイナス78点を採用。個人成績・1試合のスコア・勝者を示す文字は不採用。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。紺背景、白とライムの文字、ライムとオレンジの筆線、フルカラーの手描きイラスト。"
+      },
+      {
+        "url": "https://www.evessa.com/lp/PlayerID_51000188/",
+        "role": "大阪エヴェッサ公式。人物の容姿の確認のみ。本文・数値の根拠としては使用しない。"
+      },
+      {
+        "url": "https://evessa.bl.kuroco-img.app/v=1759241729/files/user/_/lp/player_2025_26/7/img/takahashi_massage.png",
+        "role": "公式ページ掲載のプロフィール写真。顔・髪の特徴を目視確認し、生成の容姿参照に使用。公式写真そのものは完成画像へ貼り付けない。"
+      },
+      {
+        "url": "https://evessa.bl.kuroco-img.app/v=1759269979/files/user/_/lp/player_2025_26/photo/0906/7.png",
+        "role": "公式ギャラリー写真。動作時の容姿を目視確認。実際の場面を再現しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "高橋快成",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する7選手を本文の登場順に並べ、Python random.Random('95523f5f4b80ec8bdee8').choiceで選択。",
+        "candidate_names": [
+          "ヴォーディミル・ゲルン",
+          "ジェイムズ・パルマージュニア",
+          "セバスチャン・サイズ",
+          "ディー・ジェイ・ステフェンズ",
+          "高橋快成",
+          "橋本拓哉",
+          "ダモンテ・ドッド"
+        ],
+        "reference_source": "大阪エヴェッサ公式プロフィール",
+        "reference_url": "https://www.evessa.com/lp/PlayerID_51000188/",
+        "image_url": "https://evessa.bl.kuroco-img.app/v=1759241729/files/user/_/lp/player_2025_26/7/img/takahashi_massage.png",
+        "observed_features": "短い黒〜濃茶の髪、額へ流れる前髪、若い丸みのある卵形の輪郭、ひげなし、自然な目鼻と口元のほくろを確認。",
+        "portrayal": "白と紺の無地ユニフォームでシュート動作をする手描きイラスト。名前・背番号・個人成績・出場や活躍の文言は入れない。本文の負傷情報に対して復帰や当該試合出場を示唆しない。実際の試合場面ではなくイメージ。",
+        "inspected_against_generated_image": true
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball article thumbnail, one final horizontal PNG, 16:9, 2048x1152 desired.\nCreate a new original hand-drawn editorial illustration using the attached visual references.\nInput images: Reference 1 is ONLY the approved art style and color palette, never copy its text or its player's identity. Reference 2 is ONLY the official facial likeness reference for the real player Kaisei Takahashi (高橋快成). Do not paste or reproduce the photo. This must be an illustration.\n\nArticle topic: TEAM ANALYSIS of Osaka Evessa. Over the last five games, their combined first-half point differential is minus 78. These are TEAM aggregate numbers, never this player's statistics. Do not imply he played in all five games, returned from injury, or performed this exact action in an actual game. No article category badge because this is team analysis.\n\nDesign: deep rich navy background #12305A, getting darker with depth but remaining blue, not a black background. High contrast white and lime #CCF43B type. Only lime and orange #F08A3C brush strokes behind the player. Natural full-color skin and dark brown-black hair. Orange basketball, generic white and navy uniform, no letters, no numbers, no logos, no team emblem, no sponsor text. Visible bold ink contours, lively hand-painted brush shading, slightly rough sports editorial illustration, not photorealistic, not a photo collage. Few elements, crisp typography, strong hierarchy readable at small thumbnail size.\n\nPlayer: exactly one REAL player, Kaisei Takahashi, faithfully based on reference 2: youthful rounded-oval face, smooth clean-shaven jaw, straight dark eyebrows, brown almond eyes, natural nose and lips, small mole near the right corner of his mouth (viewer left), dark straight short hair with soft side-swept forward fringe, neat short sides, natural fair warm skin, compact athletic build. No beard or moustache, no invented player. This is a generic imaginative playing pose, not an actual game reconstruction.\nPose on right 43% of the canvas: dynamic three-quarter view of a rising jump shot, torso slightly twisting toward the left, both arms lifted naturally with the ball just above the forehead, face clearly visible and unobstructed, focused expression. His right shooting hand supports the ball from below, left guide hand touches the side, anatomically plausible hands and fingers. The orange ball remains close to his hands. Frame from head/ball to knees; deliberate crop at lower thighs is fine, but keep the whole ball, head and hands inside the canvas with ample margin. No second person, arena signage, scoreboard or hoop.\n\nTypography on left 55%, left aligned with 5% safe margin, keep clear of player. Exactly THREE prominent lines, the following text verbatim:\n1. \"大阪エヴェッサ\" in bold white Japanese lettering, large.\n2. \"直近5試合の前半\" in bold white, large.\n3. \"−78点\" in extremely large lime, the dominant headline; a clear mathematical minus sign before 78.\nBeneath those three lines add smaller but highly legible white context: \"5試合合計の得失点差\"\nAt bottom left, separated by generous spacing, add the mandatory legible white disclosure: \"イラスト（AI生成）｜イメージ\"\nDo not add any other text. Do not write the player's name, jersey number, scoring totals, individual performance or appearance claims. No category badge, no date, no win/loss score, no logo. The actual player is a random illustrative choice from the article, while the three-line headline clearly describes the entire team. This distinction must be obvious.\nEnsure all Japanese glyphs and the AI disclosure render correctly. No clipped text or faces.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1枚、修正0回。外部画像生成API・CLIは不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T11:01:33.902567+00:00",
+  "publication_approved": false
+}
