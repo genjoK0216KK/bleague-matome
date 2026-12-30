@@ -1,0 +1,119 @@
+{
+  "id": "d1c8ee1e98e5876c6ad7",
+  "article_path": "article-preview-506465.html",
+  "article_url": "https://basuke-matome.jp/article-preview-506465.html",
+  "source_commit": "",
+  "source_blob_sha": "1809a2054de4ee541583d5310bebcb1406e183b5",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6bef89ac61a0bde98757951e2f1a434be9b3c1dd51bbf47178b362ca4c386e64",
+  "last_observed_blob_sha": "1809a2054de4ee541583d5310bebcb1406e183b5",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1c8ee1e98e5876c6ad7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1c8ee1e98e5876c6ad7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T19:46:08.956454+00:00",
+  "creation_event_id": "b5ec43be554d237329bf",
+  "event_blob_sha": "1809a2054de4ee541583d5310bebcb1406e183b5",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d1c8ee1e98e5876c6ad7/thumbnail.png",
+  "image_sha256": "9f79214d87f235245bc341dd92302be7ec99f01aa1c75bbe273ac025d16537e5",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1809a2054de4ee541583d5310bebcb1406e183b5",
+    "text_lines": [
+      "試合前予想",
+      "横浜BC",
+      "vs 琉球",
+      "2026.10.16",
+      "19:05 JST予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1c8ee1e98e5876c6ad7/source.html",
+        "article_url": "https://basuke-matome.jp/article-preview-506465.html",
+        "evidence": "固定原稿は横浜BC vs 琉球の次戦プレビュー。2026年10月16日19:05 JST予定。掲載選手は出場未確認。資料取得2026-10-14 02:14〜02:16 JST。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d1c8ee1e98e5876c6ad7/source.txt",
+        "evidence": "固定HTMLと同じ対戦カード、日付、予定時刻、出場未確認の留保を照合。選手名・成績・勝者・スコアは画像に掲載しない。"
+      },
+      {
+        "role": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "evidence": "実画像を目視。紺背景、自然なフルカラーの人物、ライムと白の文字、ライムとオレンジの筆線のみ参照。"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "name": "カイル・リチャードソン",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=9435",
+        "image_url": "https://www.bleague.jp/files/user/roster/694/2026-27/9435_03.png",
+        "evidence": "公式ページに記載されたプロフィール画像を取得して目視。記事の内容や成績の根拠には使用しない。"
+      },
+      {
+        "role": "official_appearance_reference_only",
+        "name": "デイビッド・ヌワバ",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000416",
+        "image_url": "https://www.bleague.jp/files/user/roster/701/2026-27/51000416_03.png",
+        "evidence": "公式ページに記載されたプロフィール画像を取得して目視。記事の内容や成績の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "カイル・リチャードソン",
+        "selection": "ランダム",
+        "selection_basis": "本文の比較表に載る横浜BCの選手6人から、作業IDをシードとするPython random.Randomで1人を抽選。",
+        "selection_pool": [
+          "並里 成",
+          "キング 開",
+          "新井 楽人",
+          "アイザイア・リバース",
+          "マイク・コッツァー",
+          "カイル・リチャードソン"
+        ],
+        "selection_seed": "d1c8ee1e98e5876c6ad7",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=9435",
+        "image_url": "https://www.bleague.jp/files/user/roster/694/2026-27/9435_03.png",
+        "observed_appearance": "頭頂で分けた細い黒い編み髪、耳から顎付近までの長さ、短い口ひげと顎ひげ、面長の輪郭、褐色の肌、筋肉質の肩。公式写真で確認できない腕のタトゥーを修正で除去。",
+        "depiction": "手前、白地と紺の無地ユニフォーム。ボールを両手で保持したプレーのイメージ。氏名・背番号・個人成績・出場確定の表記なし。"
+      },
+      {
+        "name": "デイビッド・ヌワバ",
+        "selection": "ランダム",
+        "selection_basis": "本文の比較表に載る琉球の選手4人から、上記と同じ乱数系列の次の抽選で1人を選択。",
+        "selection_pool": [
+          "キーファー・ラベナ",
+          "デイビッド・ヌワバ",
+          "ケビン・ジョーンズ",
+          "ジャック・クーリー"
+        ],
+        "selection_seed": "d1c8ee1e98e5876c6ad7",
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=51000416",
+        "image_url": "https://www.bleague.jp/files/user/roster/701/2026-27/51000416_03.png",
+        "observed_appearance": "短い黒い巻き髪と短く刈った側頭部、濃く厚いひげ、幅広い顎、褐色の肌、厚い肩、上腕のタトゥー、右腕の黒いスリーブ。",
+        "depiction": "奥、紺地と白の無地ユニフォーム。腕を広げた守備のイメージ。氏名・背番号・個人成績・出場確定の表記なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 2048 × 1152 pixels, 16:9. This is an original hand-painted editorial illustration with integrated Japanese typography.\n\nVisual references already shown in this conversation:\n1) Approved C-navy-fullcolor-20261218 thumbnail: STYLE reference only. Match its deep navy backdrop, broad lime and orange brush strokes, bold Japanese lettering and natural full-color ink-painted athletes. Do not copy that image's player, text, statistics, dates or composition.\n2) Official B.LEAGUE portrait of Kyle Richardson: IDENTITY reference only.\n3) Official B.LEAGUE portrait of David Nwaba: IDENTITY reference only.\nUse the two real athletes' appearances from the portraits. Do not paste photographs, logos, uniforms, sponsor marks, jersey numbers, or photo backgrounds.\n\nScene: on the right half of the image, dynamic illustrative one-on-one basketball matchup. Kyle Richardson in the near foreground, three-quarter view, leaning forward in a strong drive with ONE orange basketball firmly held by both hands near his waist as he gathers his dribble. David Nwaba slightly behind and farther right, crouched in a defensive stance, one arm raised diagonally and the other open to the side. Both faces clearly readable, visible, separate, recognizably distinct; both athletes have coherent shoulders, arms and fingers. Show upper bodies and thighs; no need to show full feet. Keep faces, all visible hands and ball away from the canvas edges. This is a conceptual illustration, not a depiction of an actual confirmed game play.\nKyle Richardson: athletic muscular build, warm medium-brown skin, longish oval face, thin individually defined dark braids parted at the top and hanging to just below the ears/jaw, a short neat mustache and close-trimmed beard with a slightly fuller chin, eyes and broad friendly nose as in his official portrait. Expression focused. Plain white basketball uniform with navy trim.\nDavid Nwaba: powerful muscular shoulders, rich brown skin, short tightly curled black hair with tapered sides, substantial full dark beard and mustache, strong broad jaw, dark eyebrows and nose as in his official portrait. Expression focused. Plain navy basketball uniform with white trim, plain dark sleeve on his right arm. Subtle non-readable ink tattoo texture on upper arms as in the portrait, no lettering.\nTheir appearance is based on real players but their names MUST NOT be printed.\n\nBackdrop and style: deep navy #12305A shading toward darker navy into the background, NOT black and NOT white. Sparse energetic diagonals in lime #CCF43B and orange #F08A3C behind the athletes, a few restrained ink flecks. Strong hand-painted ink and brush texture, natural skin and hair colors, clear colorful illustration rather than photorealism. No crowd, no extra people, no logos, no sponsor marks, no league branding, no watermarks.\n\nTypography and layout: left approximately 51% reserved for text, right approximately 49% athletes; no text obscured by people. Safe margins approximately 5%. At upper left a small lime brushstroke category tag with dark navy lettering, exact text:\n「試合前予想」\nBelow, exactly THREE large headline lines, heavy bold legible Japanese sports typography, left aligned:\n「横浜BC」\n「vs 琉球」\n「2026.10.16」\nAll three headline lines prominent, especially the matchup and date; alternating white and lime with date in lime. Lettering must fit within the canvas. No fourth large headline line.\nBelow the large date, smaller but clean readable white text, exact:\n「19:05 JST予定」\nBelow it a small white qualifier, exact:\n「出場未確認」\nAt the bottom left with ample padding and readable small white text, exact:\n「イラスト（AI生成）｜イメージ」\n\nRender ALL text verbatim with the exact Japanese characters and digits above. Do not print any additional words or numbers. No score, win claim, EFF statistic, player name, jersey number, confirmed appearance, actual-play claim, date other than 2026.10.16, or content from the style reference. The fixed source is a preview scheduled for October 16, 2026 at 19:05 JST, and player participation is unconfirmed.\n\nONE CORRECTION\nEdit the first reference image, the finished basketball thumbnail. References 2 and 3 are official portraits of Kyle Richardson and David Nwaba used only to correct their appearance.\nMake a localized athlete-appearance correction ONLY:\n- Foreground Kyle Richardson in the white uniform must have natural clean bare shoulder and upper-arm skin, as in his official portrait. Remove the invented tattoos from BOTH of his shoulders/upper arms; preserve the painterly skin shading and anatomy.\n- Background David Nwaba in the navy uniform wears a plain dark compression sleeve on his anatomical RIGHT arm, which is the raised arm on the viewer's left. Move the dark sleeve from his lower arm on the viewer's right to the raised arm on the viewer's left. His anatomical left arm on the viewer's right should be bare below the tattooed upper arm, matching the reference.\nKeep EVERYTHING else unchanged: both faces and hairstyles, their poses, hands, orange ball, navy/white uniform designs without logos or numbers, deep navy background, lime/orange brushstrokes, exact wording and placement of all Japanese text, and 16:9 composition. Do not replace the illustration with photographs.\nThe visible text must remain exactly: 試合前予想 / 横浜BC / vs 琉球 / 2026.10.16 / 19:05 JST予定 / 出場未確認 / イラスト（AI生成）｜イメージ. No other text, no names, no scores.\nReturn one completed PNG only.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 initial generation and 1 correction; no external generation API or CLI",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T20:02:09.709002+00:00",
+  "publication_approved": false
+}

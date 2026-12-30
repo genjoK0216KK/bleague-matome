@@ -1,0 +1,92 @@
+{
+  "id": "0151876711a64cd0a672",
+  "article_path": "article-nagoya-luther.html",
+  "article_url": "https://basuke-matome.jp/article-nagoya-luther.html",
+  "source_commit": "",
+  "source_blob_sha": "7f167297d6b5a4525d8d28b0af8848cefd64b7f7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "300152eaa957d6a11c48cd6bf0edd66fff7bf09a23d4cf3de02d0e0f5c5a5c50",
+  "last_observed_blob_sha": "7f167297d6b5a4525d8d28b0af8848cefd64b7f7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0151876711a64cd0a672/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0151876711a64cd0a672/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T19:46:07.137891+00:00",
+  "creation_event_id": "7d7119b70fb539a7cdb8",
+  "event_blob_sha": "7f167297d6b5a4525d8d28b0af8848cefd64b7f7",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0151876711a64cd0a672/thumbnail.png",
+  "image_sha256": "cfc8dc67c7450b304a965fa8415387a0137931281aa383a19cab92b16f69f9d5",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7f167297d6b5a4525d8d28b0af8848cefd64b7f7",
+    "text_lines": [
+      "ライアン・ルーサー",
+      "名古屋Dへ加入",
+      "昨季 平均16.0得点",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0151876711a64cd0a672/source.html",
+        "role": "本文の根拠（固定版HTML）",
+        "article_url": "https://basuke-matome.jp/article-nagoya-luther.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0151876711a64cd0a672/source.txt",
+        "role": "本文の根拠（固定版文章）",
+        "facts_used": [
+          "主役はライアン・ルーサー",
+          "名古屋ダイヤモンドドルフィンズへの新規加入",
+          "昨シーズンの平均16.0得点"
+        ],
+        "qualifiers": "16.0得点は昨季の1試合平均として表示。現在の成績・単一試合の得点・移籍後の成績には読み替えない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。人物・文字・数字は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ライアン・ルーサー",
+        "selection": "本文の主役",
+        "selection_reason": "記事全体が同選手の名古屋Dへの新規加入を扱っているため。",
+        "source_title": "名古屋ダイヤモンドドルフィンズ公式「#11 ライアン・ルーサー選手 契約締結（新規）のお知らせ」掲載プロフィール写真",
+        "source_url": "https://nagoya-dolphins.jp/news/detail/id=23864",
+        "image_url": "https://nagoya-dolphins.bl.kuroco-img.app/v=1785750421/files/user/common/2026-27/player/%EF%BC%8311%20%E6%96%9C%E3%82%81.png",
+        "use": "容姿の目視確認とイラストの顔の参照のみ。公式写真の貼付、ロゴ、スポンサー、背番号の使用なし。本文情報は固定原稿2ファイルのみを根拠とする。",
+        "observed_features": "短く刈った明るい茶色の髪、薄い色の目、縦長であごの角がある輪郭、比較的まっすぐな鼻、あご周りの短い茶色のひげと薄い口ひげ。",
+        "illustration": "白・紺の無地ユニフォームでボールを両手に保持するピボット姿。実在する試合場面の再現ではなくイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, preferably 1536x864 or 2048x1152, at least 1000 pixels wide. This is a brand-new illustration, not a collage or photograph.\n\nArticle theme from supplied fixed manuscript only: Ryan Luther (ライアン・ルーサー) joins Nagoya Diamond Dolphins (名古屋D); last season's average was 16.0 points. This is a transfer/contract article, not a game result or player-stat analysis. No category badge.\n\nArt direction: match the approved thumbnail reference shown in the conversation: deep navy #12305A background darkening into the distance, bold Japanese headline lettering in lime #CCF43B and white, hand-drawn ink contours and painterly brush texture, just a few strong lime and orange #F08A3C brush strokes. The player must be full natural color, with natural skin and hair colors, an orange basketball, and a generic white jersey and shorts with navy trim. No flat lime skin. No pure black or white background.\n\nSubject: exactly one real player, Ryan Luther, based on the official Nagoya club portrait viewed in the conversation (official identity reference only; never reproduce or paste the photo). Preserve his fair lightly warm skin, short light-brown hair with closely cut sides and slightly raised textured top, light eyes, broad fairly straight nose, somewhat elongated angular oval face, square jaw, close-cropped brown beard along jaw and chin and subtle moustache. Strong tall athletic build, not excessively bulky. Draw as a confident hand-painted sports illustration, not photographic. Do not copy the Japanese player's facial features from the style reference.\n\nComposition: readable typography on the left around 57% of the canvas; Ryan Luther on the right around 43%, shown in an energetic three-quarter basketball pivot with bent knees, twisting torso and both hands securely holding the orange ball near his right shoulder before a pass. Face visible in three-quarter frontal view with focused eyes, looking toward the left. A coherent plausible basketball posture, exactly two arms, two anatomically sensible hands and five fingers per hand with natural occlusion. Keep head, ball and hands fully within the canvas; lower body may be intentionally cropped at mid-thigh. Add restrained sweeping lime/orange brush energy behind him without competing with text. No other people, no crowd, no scoreboard, no arena identifying details. This is a conceptual play illustration, not a recreation of an actual match.\n\nExact visible Japanese text, no other words:\nMain headline line 1 in bold white: 「ライアン・ルーサー」\nMain headline line 2, largest and bright lime: 「名古屋Dへ加入」\nSupporting line 3 in smaller bold white: 「昨季 平均16.0得点」\nSmall but clearly readable white footer line 1: 「イラスト（AI生成）」\nSmall but clearly readable white footer line 2: 「成績をもとにしたイメージ」\nRender the quoted text verbatim without the quotation marks. Make headline line 2 the main visual focus. Only three main text lines. Keep '昨季 平均' directly attached to '16.0得点' on the same line, never omit qualifiers. No date, no final score, no category badge.\n\nAvoid: team or league logos, sponsors, uniform lettering, jersey numbers, brand marks, watermarks, additional names or statistics, invented accomplishments, photorealism, pasted official photographs, tiny unreadable text, clipping of text or key anatomy. Generous safe margins on all sides. Fully opaque PNG.\n\nSINGLE CORRECTION PROMPT\nEdit the first image (the already generated navy Japanese basketball thumbnail). The second image is an official portrait of Ryan Luther supplied ONLY as an identity reference, never as a photo to paste into the output.\n\nMake ONE targeted correction: refine the illustrated player's head and face to resemble Ryan Luther in the second image more closely. His hair must be noticeably shorter, neat light-brown cropped hair with low textured top, no tall spiky quiff. His beard is short, light brown, closely trimmed stubble outlining the chin and jaw, much less dense and less dark than the first image. Preserve the natural light skin, light eyes, the portrait's longer oval rectangular face, gently squared jaw, broad straight nose, subtle moustache and understated lips. Keep a focused athletic expression and current three-quarter head direction. Repaint these facial details in the same strongly hand-drawn, full-color ink-and-brush style. Do not turn him into a photograph. Do not copy the black jersey, logos or number from the official portrait.\n\nPreserve everything else from the first image: exactly the same landscape 16:9 canvas, navy background, lime and orange brush accents, white/navy generic blank uniform, two-arm passing/pivot pose, both hands and the basketball, typography, line breaks, layout and colors. In particular preserve these exact texts verbatim:\nライアン・ルーサー\n名古屋Dへ加入\n昨季 平均16.0得点\nイラスト（AI生成）\n成績をもとにしたイメージ\n\nNo extra text, no category badge, no logos, no jersey numbers, no photo elements, no additional players. Keep all text, head, fingers and basketball inside the canvas with readable margins. Output a single fully opaque PNG, at least 1000 pixels wide.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_calls": 1,
+      "correction_calls": 1,
+      "correction_reason": "初稿の髪を短くし、ひげを薄く整えて公式写真の容姿へ寄せた。",
+      "selected_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0151876711a64cd0a672/generated.png",
+      "width": 1671,
+      "height": 941,
+      "format": "PNG",
+      "article_type": "移籍・契約（指定4分類の対象外のため種類札なし）",
+      "inspection": "最終PNGを実際に目視。文字と数値、昨季・平均の限定、容姿、顔とボールと手の見切れ、手の形、紺・ライム・オレンジの配色、AI生成注記を確認。PNG構造・CRC・寸法、コピーの一致、固定HTMLのblob SHAを確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T19:52:33.341686+00:00",
+  "publication_approved": false
+}

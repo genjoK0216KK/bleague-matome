@@ -1,0 +1,101 @@
+{
+  "id": "06b9dda0e0eac79d20dd",
+  "article_path": "article-osaka-roster.html",
+  "article_url": "https://basuke-matome.jp/article-osaka-roster.html",
+  "source_commit": "",
+  "source_blob_sha": "b8de14d8acd38cce54e8ed470ed5ccd7d4d6f673",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "713c4da05c8e6e18fdf30d35c4647f377befc478a08957014c76ea5cda97236b",
+  "last_observed_blob_sha": "b8de14d8acd38cce54e8ed470ed5ccd7d4d6f673",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06b9dda0e0eac79d20dd/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06b9dda0e0eac79d20dd/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T19:46:07.696811+00:00",
+  "creation_event_id": "e7a9ebead73daa328730",
+  "event_blob_sha": "b8de14d8acd38cce54e8ed470ed5ccd7d4d6f673",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/06b9dda0e0eac79d20dd/thumbnail.png",
+  "image_sha256": "0205fccba9fe047fa6287a25ca05211b40f10da39d87c52bc5e5423ddfbe34ad",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b8de14d8acd38cce54e8ed470ed5ccd7d4d6f673",
+    "text_lines": [
+      "大阪エヴェッサ",
+      "2026-27",
+      "開幕ロスター",
+      "報道で確認できた顔ぶれ",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06b9dda0e0eac79d20dd/source.html",
+        "role": "本文内容の根拠。チームの開幕ロスター紹介なので4種類の札を付けない。最終保存前に指定blob SHAとの一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/06b9dda0e0eac79d20dd/source.txt",
+        "role": "本文内容の根拠。記事の『報道で確認できた顔ぶれ』『確認できた範囲』の留保を補助行に反映。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで確認した紺背景・フルカラー選手・ライムとオレンジの筆線のスタイル参照。文字や人物を流用しない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.evessa.com/news/detail/id=24470",
+        "image_url": "https://evessa.bl.kuroco-img.app/v=1782348425/files/user/news/2025-26/2026_27_signed_saiz_1.png",
+        "role": "選手の容姿の参照のみ。画像を実際に確認。本文の根拠や公式写真の貼付には使用していない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/sebastian_saiz/",
+        "image_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1757670901/files/user/_/player_lp/sebastian_saiz/images/kv_pc.jpg",
+        "role": "公式プロフィール写真の顔と体格をview_imageで確認。容姿の参照のみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "セバスチャン・サイズ",
+        "selection": "ランダム",
+        "selection_method": "チームのロスター紹介で単独の主役に絞れないため、固定HTMLのロスター表に名前のある13選手からPython secrets.choiceで1名を抽選。",
+        "references": [
+          "https://www.evessa.com/news/detail/id=24470",
+          "https://www.alvark-tokyo.jp/player_lp/sebastian_saiz/"
+        ],
+        "observed_features": "短い黒い巻き毛、短く整えた側頭部、濃い眉、奥まった目、鼻筋、厚めの唇、角張った顎と頬、ほぼひげのない顔、自然な肌色、長身で筋肉質の肩・腕。",
+        "depiction": "公式写真を貼り付けないフルカラーの手描き風イラスト。両手でボールをつかむリバウンドのイメージ。特定試合の再現ではない。",
+        "visible_name_or_personal_stats": false,
+        "likeness_check": "生成PNGを実際に見て髪型・輪郭・眉・目鼻・口元・体格を公式資料と照合。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a new original hand-drawn illustration. Landscape 16:9, 1600x900 or 1536x864 pixels, at least 1000px wide. Opaque background.\nArticle subject: 大阪エヴェッサ 2026-27 開幕ロスター. Team roster overview, not a game result, not a personal stats analysis. Do not put a category badge anywhere.\n\nVisual style reference: the approved navy/full-color thumbnail already viewed in this conversation (C-navy-fullcolor-20261218.png). Match its deep navy background, bold Japanese headline, natural full-color painted player, ink outlines, energetic dry brush strokes, professional clean sports editorial finish. Do NOT copy its text, depicted player, dribbling pose, date or statistics. Main background navy #12305A, darker toward depth, never flat black or white. Headline lime #CCF43B and white. Only lime and orange #F08A3C brush accents. Sparse elements.\n\nSubject: ONE real basketball player, Sebastian Saiz / セバスチャン・サイズ, chosen randomly from the supplied article roster. His appearance has been checked against the official Osaka Evessa signing portrait and official Alvark Tokyo player profile visible in this conversation. Depict recognizable likeness: very short dense black curls on top with shorter sides, defined broad forehead, dark strong eyebrows and deep-set brown eyes, straight prominent nose, full lips, pronounced angular jaw and cheekbones, clean-shaven face with at most extremely faint stubble, warm natural tan/olive skin, tall strong athletic build and muscular shoulders/arms. Do not substitute a generic fictional player or the long-haired man from the style reference. Face clear and at a three-quarter angle, recognizable in an illustrative ink-and-gouache style, never photorealistic.\nAction: the player occupies the right 42 percent of the image, rising with a strong torso twist to secure an orange basketball in TWO raised hands just above his right shoulder, as an imagined rebound action. Both hands gripping the ball naturally, each with plausible thumb/finger anatomy, elbows and head entirely inside the image with margins. Keep ball within frame. Show from mid-thigh upward with dynamic bent posture, lower body can meet bottom edge naturally. Give face space, no ball over face. White basketball jersey and shorts with simple navy edging. Plain unbranded uniform: NO logos, sponsors, letters, player name or jersey numbers. Plain orange basketball with black seams, no brand.\n\nComposition: spacious left 57 percent for type, three large left-aligned headline lines; player on the right separated from type; restrained diagonal lime and orange brushstrokes behind the player. All headline letters and footnote fully inside frame, 5 percent outer safe margin. Sharp readable typography, thick Japanese Gothic with slightly hand-inked edges. No split-screen, no extra portraits, no scoreboard, no crowd, no opponent, no extra people, no logo.\n\nThe ONLY visible text must be exactly these five lines, with exact Japanese spelling:\nLarge headline line 1, white: 「大阪エヴェッサ」\nLarge headline line 2, lime: 「2026-27」\nLarge headline line 3, lime: 「開幕ロスター」\nSmaller supporting line below the headline, white: 「報道で確認できた顔ぶれ」\nSmall but clearly legible bottom-left note, white: 「イラスト（AI生成）｜イメージ」\nDo not print the Japanese quotation brackets around the lines. The three headline lines should dominate and remain readable in a small article-list card. The supporting line and AI note must be visibly smaller than the headline.\n\nFactual guardrails: only those exact article-based headline words and season are permitted. No player name, individual statistics, game score, victory claim, result, jersey number, award, appearance claim or fabricated play description. The illustration is an imagined basketball motion, not a reconstruction of an actual match. Do not paste, trace, collage or reproduce any official photograph; use the checked facial characteristics to create a fresh, clearly illustrated scene. No team/league logos or official-photo inserts. No fourth headline line or category badge.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_attempts": 1,
+      "corrections": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_sha256": "0205fccba9fe047fa6287a25ca05211b40f10da39d87c52bc5e5423ddfbe34ad",
+      "inspection": "生成結果および保存元PNGをview_imageで目視確認。文字・年・留保・顔の特徴・手の形・文字と顔の見切れ・配色・ロゴ等の不在・AI注記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T19:55:21.738121+00:00",
+  "publication_approved": false
+}

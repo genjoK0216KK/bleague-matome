@@ -1,0 +1,112 @@
+{
+  "id": "1f74507764ad4cf89d4a",
+  "article_path": "article-preview-506464.html",
+  "article_url": "https://basuke-matome.jp/article-preview-506464.html",
+  "source_commit": "",
+  "source_blob_sha": "5d83be990f6cdd48a0d4b35ce64df3b695f1d931",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d71d47d41050351a6f345a34af3c0414d010074e58396bcefffff14bfa7181ed",
+  "last_observed_blob_sha": "5d83be990f6cdd48a0d4b35ce64df3b695f1d931",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1f74507764ad4cf89d4a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1f74507764ad4cf89d4a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T19:46:08.227606+00:00",
+  "creation_event_id": "53249209dc246dd3404d",
+  "event_blob_sha": "5d83be990f6cdd48a0d4b35ce64df3b695f1d931",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1f74507764ad4cf89d4a/thumbnail.png",
+  "image_sha256": "93c71dac3fae95a24e34b52404f74cdac59aa78302cc3ebb42020c4fcf69e57c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5d83be990f6cdd48a0d4b35ce64df3b695f1d931",
+    "text_lines": [
+      "試合前予想",
+      "川崎 vs 茨城",
+      "2026年10月16日",
+      "19:05 JST予定",
+      "出場未確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1f74507764ad4cf89d4a/source.html",
+        "role": "本文の根拠（固定版）",
+        "evidence": "タイトル「川崎 vs 茨城 次戦プレビュー」。リード「2026年10月16日 19:05 JST予定」。ジェイデン・リディ、吉井 裕鷹は本文に登場し、出場未確認。登録は当日のエントリー・出場確定を意味しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1f74507764ad4cf89d4a/source.txt",
+        "role": "本文の根拠（固定版の文章）",
+        "evidence": "HTMLと対戦カード、日付、開始時刻、出場未確認の留保が一致。PV取得日の2026-12-29は試合日として使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。参照中の選手名・数字・日付は使用しない。"
+      },
+      {
+        "url": "https://kawasaki-bravethunders.com/team/players/detail/id=25407?PlayerID=51000627",
+        "role": "ジェイデン・リディの容姿のみ参照。記事内容の根拠には使用しない。"
+      },
+      {
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=20021",
+        "role": "吉井 裕鷹の容姿のみ参照。記事内容の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイデン・リディ",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある川崎の7選手から、作業ID 1f74507764ad4cf89d4a をseedとしたPython random.Random.choiceで1名選択。",
+        "candidate_pool": [
+          "松山 駿",
+          "モハメド-アリ・アブドゥル-ラフマン",
+          "荒谷 裕秀",
+          "ジェイデン・リディ",
+          "マット・ボンズ",
+          "アレックス・カーク",
+          "野本 建吾"
+        ],
+        "source": "川崎ブレイブサンダース公式プロフィール",
+        "url": "https://kawasaki-bravethunders.com/team/players/detail/id=25407?PlayerID=51000627",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1787897526/files/user/_/team/players/2026-2027/4.jpg",
+        "observed_features": "公式写真をview_imageで実見。非常に短い黒髪、濃い褐色の肌、やや縦長の輪郭、太めの眉、口ひげと顎・輪郭に沿う短いひげ、厚い肩と腕。",
+        "rendered_role": "白・紺の無地ユニフォームでボールを保持する選手。公式写真の貼り込みなし。名前・成績・背番号なし。実際の試合場面の再現ではない。"
+      },
+      {
+        "name": "吉井 裕鷹",
+        "selection": "ランダム",
+        "selection_method": "同じ乱数生成器の次のchoiceで、本文に名前がある茨城の8選手から1名選択。",
+        "candidate_pool": [
+          "長谷川 暢",
+          "福澤 晃平",
+          "ヴィック・ロー",
+          "吉井 裕鷹",
+          "ティム・ソアレス",
+          "小島 元基",
+          "中村 功平",
+          "久岡 幸太郎"
+        ],
+        "source": "B.LEAGUE公式プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=20021",
+        "image_url": "https://www.bleague.jp/files/user/roster/712/2026-27/20021_03.png",
+        "observed_features": "公式写真をview_imageで実見。左右に分けた厚みのある黒髪、太めの眉、細めの目、広い顎・頬骨、自然な明るい肌、ひげなし。",
+        "rendered_role": "紺・白の無地ユニフォームで守る選手。公式写真の貼り込みなし。名前・成績・背番号なし。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1600x900 or larger, opaque PNG. This is a new original full-color hand-painted ink illustration, NOT photography or photorealism.\n\nReference roles: the navy/lime approved thumbnail visible earlier is a STYLE reference only: deep navy, bold Japanese type, natural full-color player illustration, energetic ink/brush textures. Do not copy its person, old date, wording or statistics. The official portrait of Jaedon LeDee and the official portrait of Hirotaka Yoshii visible earlier are APPEARANCE REFERENCES ONLY; draw their recognizable faces anew, never paste photographs or copy uniforms, logos, sponsors or numbers.\n\nScene: a clearly conceptual basketball one-on-one matchup. Exactly two real players, Jaedon LeDee and Hirotaka Yoshii, both visible from head to roughly thighs in dynamic athletic poses on the RIGHT approximately 48% of the image. LeDee, slightly taller and muscular, in plain white basketball jersey and shorts with navy edging, leans into a protected drive while securely holding a single orange basketball at chest/waist height with two anatomically natural hands. His face: natural deep-brown skin, very short close-cropped black hair, slightly long oval face, strong brows, dark eyes, trimmed mustache and short outlined beard along chin and jaw as in the official portrait. Yoshii, in plain navy jersey and shorts with white edging, is in an engaged defensive stance facing him, one arm reaching outward and the other naturally bent, readable face in three-quarter view. His face: natural warm light skin, thick medium-short black hair parted slightly off center and swept to the sides, substantial straight eyebrows, narrower eyes, broad angular jaw/cheekbones, straight nose, no facial hair, as in official portrait. Do not invent generic substitute faces. No additional people. Hands and fingers must be coherent, separated, with no extra limbs or awkward joints. Heads, hands and ball entirely inside the image; intentional thigh-level crop only.\n\nComposition: editorial thumbnail readable in a small article grid. Clean LEFT text block approximately 52% width, ample separation from players. Strong two-line main headline occupying the left center. Slightly angled lime and orange brush sweeps behind the players create motion. Deep NAVY #12305A background darkening toward the far background, not pure black, no white background. Text uses LIME #CCF43B and white; brush streaks only lime and orange #F08A3C. Natural skin and hair color; orange ball; white and navy uniforms. Bold hand-drawn ink outlines and painterly brush shading, simplified editorial illustration. Restrained uncluttered elements.\n\nExact visible Japanese text only (do not add any other words or numbers):\nSmall category badge at top left: 「試合前予想」\nMain line 1, largest bold white: 「川崎 vs 茨城」\nMain line 2, comparably large bold lime: 「2026年10月16日」\nSecondary line below main date, smaller white: 「19:05 JST予定」\nSmall legible qualification near lower left: 「出場未確認」\nBottom-left readable small white footer: 「イラスト（AI生成）｜イメージ」\n\nPreserve those strings exactly without Japanese quote marks. Only the two main lines are large; date and matchup are the focal text. All text stays within a generous safe margin and must not overlap players. No player names, no player statistics, no jersey numbers, no team/league/sponsor logos, no trademarks on the basketball. No score, victory claim, exact game reenactment, actual-photo fragments, arena signage or invented game outcomes. This is a preview with unconfirmed player appearances, not an assertion that this matchup happened.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1枚、修正0回。生成結果を実見して合格。API/CLIによる画像生成は使用せず。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T19:58:04.844550+00:00",
+  "publication_approved": false
+}

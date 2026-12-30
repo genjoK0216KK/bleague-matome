@@ -1,0 +1,94 @@
+{
+  "id": "33636bd4142f95540b3a",
+  "article_path": "article-nagasaki-champ.html",
+  "article_url": "https://basuke-matome.jp/article-nagasaki-champ.html",
+  "source_commit": "",
+  "source_blob_sha": "41b9731a8fee901dfd55cb0c6683189318619789",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c1993cb18fb90c7090dd8be30b875ac957c5bc9d8593743291fba7ac95c9574c",
+  "last_observed_blob_sha": "41b9731a8fee901dfd55cb0c6683189318619789",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/33636bd4142f95540b3a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/33636bd4142f95540b3a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T19:46:06.603591+00:00",
+  "creation_event_id": "cd51befca09f44d2d362",
+  "event_blob_sha": "41b9731a8fee901dfd55cb0c6683189318619789",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/33636bd4142f95540b3a/thumbnail.png",
+  "image_sha256": "898c068e1e0fd06d89cb1d7ec6f751290c215318fa5ba66d580ef5edc4669303",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "41b9731a8fee901dfd55cb0c6683189318619789",
+    "text_lines": [
+      "試合結果",
+      "長崎ヴェルカ",
+      "72-64",
+      "初の年間王者",
+      "2026.05.26｜ファイナル",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/33636bd4142f95540b3a/source.html",
+        "role": "固定原稿・本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-nagasaki-champ.html",
+        "evidence": "1試合のファイナル。開催日2026年5月26日、結果は長崎ヴェルカ 72-64 琉球ゴールデンキングス。クラブ史上初の年間チャンピオンと記載。速報・確定待ちの留保なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/33636bd4142f95540b3a/source.txt",
+        "role": "固定原稿・本文照合",
+        "evidence": "HTMLと見出し、勝者、最終スコア、開催日、初の年間王者が一致。取得2026-12-29 10:59 JSTは閲覧数の取得時刻であり試合日には使用しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "observed": "view_imageで実見。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌色のフルカラー手描き選手。参照画像の文字・選手・数字は流用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "馬場雄大",
+        "selection": "ランダム",
+        "selection_reason": "チームが記事の主題で個人を唯一の主役に絞れないため、本文に登場する選手2名からsecrets.choiceで1名を選択。",
+        "selection_pool": [
+          "イ・ヒョンジュン",
+          "馬場雄大"
+        ],
+        "source_title": "長崎ヴェルカ公式・馬場雄大 選手プロフィール",
+        "source_url": "https://www.velca.jp/team/players/detail/id=46546?PlayerID=12577",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026123022/files/user/roster/2488/2026-27/12577_01.jpg",
+        "reference_observed": true,
+        "observed_features": "暗い髪を横分けにして立ち上げた前髪、短めの側頭部、ひげなし、細長い輪郭と明瞭な顎、細めの目、まっすぐな鼻、自然な肌色、長身で引き締まった体格。公式プロフィール画像をダウンロード後view_imageで実見し、生成画像と照合。",
+        "use_scope": "容姿参照のみ。公式写真自体、チームロゴ、スポンサー文字、背番号は完成画像に使用していない。氏名、個人成績、受賞、出場・活躍を表す文言も入れていない。",
+        "scene_qualifier": "想像上の一般的なプレー姿。実際のファイナルの特定場面の再現ではない。画像にイラスト（AI生成）とイメージを表示。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story.\nAsset type: one finished Japanese basketball article thumbnail, a wide 16:9 landscape PNG, 1536 x 864 pixels or larger. Create exactly one image.\n\nReference roles: The navy/lime/orange illustrated thumbnail already viewed in this conversation is ONLY the approved visual style reference. Do not reuse its player, words, date, or statistics. The official Nagasaki Velca profile photo of Yudai Baba already viewed in this conversation is ONLY a reference for his facial identity and physique; do not paste the photograph or reproduce its jersey branding.\n\nScene/backdrop: deep navy #12305A, darker into the background, visibly navy rather than black. Sparse energetic dry-brush strokes in lime #CCF43B and orange #F08A3C. Minimal background, no crowd or extra people.\nSubject: one real basketball player, Yudai Baba (馬場雄大), in a full-color, clearly hand-drawn ink-and-brush illustration. Match the inspected official portrait: dark brown-black side-parted hair with voluminous swept-up top and shorter sides; clean-shaven narrow oval face, defined angular jaw and cheekbones, straight dark brows, narrow almond-shaped eyes, straight nose, natural light warm skin. Tall athletic lean muscular build. No beard, no headband. White uniform with navy trim, entirely unbranded and without numbers, lettering or logos.\nAction/composition: player fills the right 43 percent, body twisting dynamically in a running gather-step, orange basketball held securely in both hands near the right side of his chest, bent elbows, one knee raised; head and both hands and entire basketball must be fully inside the frame. Three-quarter view with face clearly visible. Thigh-up sports illustration framing is fine. Natural joints and hands, five fingers per hand where visible, no extra limbs. His whole image stays clear of headline text. This is a generic imagined basketball action, NOT a reenactment of the named final or a claim of a particular scoring play.\nStyle/medium: hand-painted full-color editorial sports illustration, bold ink contours and visible textured brush shading, natural hair/skin colors, orange ball; polished but emphatically non-photographic. Match the approved navy/full-color design, with bold, highly legible Japanese sports typography and few elements.\n\nText layout: left 57 percent, generous safe margin about 60 px. Tiny category badge at upper left, lime rectangle with navy letters. Main headline exactly three visual lines; team name and score dominate. Largest score line lime; team name bright white, wide thick Japanese gothic lettering; third headline smaller white or lime, visibly subordinate. No overlap with the player, no clipping. A small date/detail line below the headline. A small but legible white AI disclosure at bottom left.\nText (verbatim; these are ALL the permitted visible words):\nBadge: 「試合結果」\nMain headline line 1: 「長崎ヴェルカ」\nMain headline line 2: 「72-64」\nMain headline line 3: 「初の年間王者」\nSmall detail: 「2026.05.26｜ファイナル」\nFooter: 「イラスト（AI生成）」\nFooter alongside or immediately below: 「イメージ」\n\nContent grounding: the supplied fixed manuscript reports ONE final, Nagasaki Velca defeating Ryukyu Golden Kings 72-64 on 2026.05.26 and becoming first-time annual champion. These labels refer to the team result only. Baba was randomly selected from named players because the team is the article's main subject, so do NOT display his name, number, individual statistics, awards, or participation/heroics claims.\nAvoid: team/league/sponsor logos, official photographs, photorealism, extra text, player names, uniform numbers, invented statistics, trophies, crowns, real-game reenactment cues, white or black background. Render all Japanese exactly.\n\nONE PERMITTED REVISION PROMPT\nEdit this existing thumbnail with one targeted layout correction only. Keep the complete typography, every Japanese character, all numbers, font sizes, navy/lime/orange palette, brush style, facial identity of Yudai Baba, facial features, clean-shaven face, hair style, white/navy unbranded uniform, ball, hand anatomy and the same dynamic action unchanged.\nONLY make the illustrated player with his ball slightly smaller (about 92 percent of current size) and reposition the subject enough to leave a clear navy gap above his highest hair strand and a clear gap to the right of all fingers and the ball. Aim for at least 28 pixels of breathing room at the top and right of this 1672 x 941 landscape image. Keep natural intentional thigh cropping at the bottom. Do not alter, move or reword the typography. All text must remain exactly:\n「試合結果」\n「長崎ヴェルカ」\n「72-64」\n「初の年間王者」\n「2026.05.26｜ファイナル」\n「イラスト（AI生成）」\n「イメージ」\nNo new objects, no new people, no logos, no uniform numbers, no player names. Return one finished 16:9 PNG at the same or larger resolution.",
+    "generator": {
+      "tool": "image_gen",
+      "mode": "built-in",
+      "initial_candidate": "/Users/genjo/.codex/generated_images/01a2c87d-1114-7102-b5fa-477a45afe4ee/exec-7f51a6d6-6286-4fcb-8c9e-d939e50c2e4b.png",
+      "final_candidate": "/Users/genjo/.codex/generated_images/01a2c87d-1114-7102-b5fa-477a45afe4ee/exec-225f4f3c-9fde-43dd-ac08-2886fee0eaad.png",
+      "generation_calls": 1,
+      "revision_calls": 1,
+      "revision_reason": "初稿の髪が上端に近かったため、人物を少し縮小して上端・右端の余白を確保。",
+      "final_review": "修正版を実画像で確認。3行の見出し、勝者、スコア、日付、初優勝表現は固定原稿と一致。留保の省略なし。容姿は公式画像を参照した手描き表現で、架空の別選手ではない。髪・顔・両手・ボールは枠内、下部の太腿のみ意図した構図上のトリミング。指と腕の接続、文字の重なりと見切れ、自然な配色、ロゴなし、AI生成とイメージの表記を確認。",
+      "external_generation_api_used": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T19:49:12.094394+00:00",
+  "publication_approved": false
+}
