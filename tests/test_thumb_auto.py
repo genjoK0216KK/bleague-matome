@@ -13,6 +13,7 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 from contextlib import redirect_stdout
 from pathlib import Path
 
@@ -230,6 +231,30 @@ class Apply(Base):
         self.assertEqual(r['stale'], [{'article': self.PATH, 'reason': 'title_changed'}])
         self.assertNotIn('data-auto-thumb', self.page())
         self.assertIn('<img class="eyecatch" src="thumb-daily-20261025.svg"', self.page())
+
+    def test_changed_headline_without_default_image_keeps_text(self):
+        """12/31：既定の画像が無い記事（data-default-src=""）で見出しが変わっても、本文の行がつながらず、更新が止まらない。"""
+        plain, n = re.subn(r'(<div class="pmeta">.*?</div>)\s*', r'\1\n    <div class="adbox">広告</div>\n', article(eyecatch=None), count=1, flags=re.S)
+        self.assertEqual(n, 1)
+        (self.root / self.PATH).write_text(plain)
+        ta.apply_all(self.root)
+        self.assertIn('data-auto-thumb', self.page())
+        changed = self.page().replace('<h1>10/25 見出し</h1>', '<h1>10/25 直した見出し</h1>')
+        (self.root / self.PATH).write_text(changed)
+        r = ta.apply_all(self.root)
+        self.assertEqual(r['stale'], [{'article': self.PATH, 'reason': 'title_changed'}])
+        self.assertNotIn('data-auto-thumb', self.page())
+        self.assertEqual(ta.stable_fingerprint(self.page()), ta.stable_fingerprint(changed))
+
+    def test_text_change_skips_only_that_article(self):
+        """12/31：1本で本文の指紋が変わっても、その記事を元に戻して続ける（サイト全体の更新を止めない）。"""
+        before = self.page()
+        with patch.object(ta, 'apply_html', lambda html, entry: html.replace('</p>', 'x</p>', 1)), \
+                redirect_stdout(io.StringIO()) as out:
+            r = ta.apply_all(self.root)
+        self.assertEqual(r['stale'], [{'article': self.PATH, 'reason': 'text_changed'}])
+        self.assertEqual(self.page(), before)
+        self.assertIn(self.PATH, out.getvalue())
 
     def test_missing_derived_file_keeps_existing_display(self):
         entry = json.loads((self.root / ta.REGISTRY).read_text())['entries'][self.PATH]

@@ -427,8 +427,9 @@ def restore_html(html):
             back = f'<img class="eyecatch" src="{escape(default)}" alt="{escape(_attr(tag, "alt") or "")}">'
             html = html[:img.start()] + back + html[img.end():]
         else:
-            end = img.end() + (1 if html[img.end():img.end() + 1] == '\n' else 0)
+            # apply_html が入れた「改行＋画像」だけを外す（後ろの改行も消すと前後の行がつながり、本文の指紋が変わる。12/31）
             start = img.start() - (1 if html[img.start() - 1:img.start()] == '\n' else 0)
+            end = img.end()
             html = html[:start] + html[end:]
     # 記事ジョブの SVG の指定も外す（SVG は SNS のカード画像に使えない）。外した結果 og:image が1つも
     # 残らない時だけ、その場で既定のカード画像（page_assets.ensure_default_og）を付けて、画像の指定が0件の間を
@@ -473,7 +474,10 @@ def apply_all(root, force=False):
             if stable_fingerprint(new) != stable_fingerprint(html):      # 安全確認：本文は変えていない
                 tmp.write_text(html, encoding='utf-8')
                 os.replace(tmp, target)
-                raise RuntimeError('サムネ差し替えで本文の指紋が変わったため元に戻しました: ' + path)
+                # この記事だけ元に戻して次へ進む（1本のためにサイト全体の更新を止めない。12/31）
+                print('!! サムネ差し替えで本文の指紋が変わったため元に戻しました: ' + path)
+                result['stale'].append({'article': path, 'reason': 'text_changed'})
+                continue
             result['applied'].append(path)
         else:
             result['unchanged'] += 1
