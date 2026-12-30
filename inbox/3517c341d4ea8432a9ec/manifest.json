@@ -1,0 +1,110 @@
+{
+  "id": "3517c341d4ea8432a9ec",
+  "article_path": "article-daily-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "2395810ad59cfa7d77c5d0cf79788b04b01b1c7b",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5b91389d3aa4cd1427d67e8f39fd291acc3a7ffc82e2486af396e540277da1a8",
+  "last_observed_blob_sha": "2395810ad59cfa7d77c5d0cf79788b04b01b1c7b",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3517c341d4ea8432a9ec/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3517c341d4ea8432a9ec/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T10:35:34.868760+00:00",
+  "creation_event_id": "c80f487938ec7df119d1",
+  "event_blob_sha": "2395810ad59cfa7d77c5d0cf79788b04b01b1c7b",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/3517c341d4ea8432a9ec/thumbnail.png",
+  "image_sha256": "a94605bba009196f8fb75df8054f517dd374bb2345a67f8de61a69edc9f1eb0a",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2395810ad59cfa7d77c5d0cf79788b04b01b1c7b",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "試合前予測も掲載",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3517c341d4ea8432a9ec/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261230.html",
+        "usage": "本文の根拠。試合結果カテゴリ・12/30・長崎対秋田の試合前予測の併載を確認。複数試合を扱うためスコアと勝者名を表示しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3517c341d4ea8432a9ec/source.txt",
+        "usage": "HTMLと照合。記事内容の根拠は固定HTMLとTXTの2つのみ。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き人物。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026123019/files/user/roster/693/2026-27/51000410_01.jpg",
+        "usage": "マーク・スミスの容姿のみ参照。写真をview_imageで目視し、修正時にも容姿参照として入力。写真自体・ユニフォームのロゴ・背番号は成果画像に使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マーク・スミス",
+        "selection": "ランダム",
+        "selection_method": "固定原稿本文に名前が出る18選手を候補とし、Python random.SystemRandom().choiceで1人を抽選。",
+        "selection_context": "複数チームと複数選手の試合結果・予測を扱い、単独選手を主役とする記事ではない。",
+        "candidate_names": [
+          "ジョン・ハーラー",
+          "マークイーズ・ボールデン",
+          "富永啓生",
+          "ジェイムズ・パルマージュニア",
+          "ヴォーディミル・ゲルン",
+          "ゲイリー・クラーク",
+          "関野剛平",
+          "ドワイト・ラモス",
+          "ディー・ジェイ・ステフェンズ",
+          "セバスチャン・サイズ",
+          "橋本拓哉",
+          "ダモンテ・ドッド",
+          "ジャレル・ブラントリー",
+          "馬場雄大",
+          "永野威旺",
+          "リーヴァイ・ランドルフ",
+          "マーク・スミス",
+          "ヤニー・ウェッツェル"
+        ],
+        "reference_source": "秋田ノーザンハピネッツ公式プロフィール",
+        "reference_url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026123019/files/user/roster/693/2026-27/51000410_01.jpg",
+        "visually_checked_features": "短く密な黒い巻き毛、長めの卵形の輪郭、眉・目鼻・唇、薄い口ひげと顎のひげ、自然な肌色を参照して最終画像と照合。",
+        "portrayal": "実際の試合場面の再現ではなく、シュート姿のイメージ。選手名・成績・出場・活躍・背番号の表示なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing / hand-drawn editorial sports illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger. It is a new artwork, not a photograph. Typography and illustration must be composed together with strong readability in a small article list.\n\nApproved visual reference already inspected: C-navy-fullcolor-20261218.png. Reproduce its overall editorial aesthetic: deep navy #12305A background fading to darker navy in the distance, bold slightly rough Japanese typography in lime #CCF43B and white, energetic sparse lime and orange #F08A3C brush streaks, hand-inked outlines and painterly full-color skin/hair. Keep few elements and generous margins. Do NOT reproduce any subject, wording, numbers or schedule from the style sample.\n\nSubject: one real basketball player, MARK SMITH (マーク・スミス), depicted as an original full-color hand-drawn illustration with recognizable facial likeness to his official Akita Northern Happinets profile portrait. Appearance visually verified from https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410 and portrait https://bleague.bl.kuroco-img.app/v=2026123019/files/user/roster/693/2026-27/51000410_01.jpg .\nFacial features: medium warm brown natural skin; short, dense, tightly curled black hair, shorter at sides; long oval face with well-defined cheekbones and jaw tapering to chin; thick straight dark brows, dark brown almond eyes; straight medium-width nose; thin understated moustache and sparse short goatee/chin stubble, NOT a full beard; full lips. Athletic broad-shouldered muscular build. Use natural skin and hair colors, not lime skin. Do not paste or reproduce a photo.\n\nComposition: text occupies left 53%; player occupies right 47%. Show him from mid-thigh upward in a dynamic three-quarter jump-shot preparation, torso angled slightly left, gaze aiming upward, basketball held above the right forehead, one shooting hand under/behind the ball and other hand naturally at its side. Both arms, hands, fingers, head and orange basketball completely inside the frame with margin. Anatomically credible elbows/wrists/fingers. White basketball uniform with navy edge trim, completely blank, no number or text. A few diagonal lime and orange brush marks behind him convey movement. The action is a generic imagined basketball moment, not a reenactment of a specific game or a claim about participation or performance.\n\nRender ONLY this exact text:\nSmall top-left lime brush label with navy text: 「試合結果」\nLarge main headline, exactly two lines, left aligned:\n「12/30」 (lime, extremely large)\n「試合結果」 (white, extremely large)\nBelow headline, smaller but legible white text: 「試合前予測も掲載」\nBottom-left footer in clear white, sufficiently large to read: 「イラスト（AI生成）」\nOn a separate adjacent or next footer line: 「イメージ」\n\nKeep all text unambiguous Japanese and exact. Do not render the Japanese corner quotation marks.\nThe fixed article covers multiple matches, including a finished result and still-pre-game predictions: therefore no score, winner, team name, player name, jersey number, stat, victory claim, result claim about Smith, or other number beyond 12/30 anywhere. No logo, league mark, club mark, brand mark, sponsor text, watermark, photorealism, white/black background, or extra people. Do not borrow the sample's date, player, venue, name, or statistics. The dominant words must be 12/30 and 試合結果. Bottom disclosure must remain clearly visible.\n\nSINGLE REVISION PROMPT\nUse case: identity-preserve / precise-object-edit.\nEdit the first image (the existing finished basketball thumbnail). The second image is the official portrait of real basketball player Mark Smith, and is ONLY an appearance reference, never an image to paste.\n\nMake one focused finishing revision to the athlete drawing: bring his facial likeness and hair closer to the second image. Match the shorter tightly curled black crop, long oval facial proportions, relatively straight thick brows, eyes/nose/full lips, tapered jaw, and very subtle thin moustache and sparse chin stubble. Remove the conspicuous thick dark goatee of the current illustration. Keep warm medium-brown skin and the same hand-drawn full-color ink-and-brush illustration style. The first image's action remains a generic imagined jump shot, not a real match reenactment. Keep the white and navy uniform completely blank.\n\nFit the entire athlete-plus-ball illustration a little more comfortably within the right-hand area: reduce and lower that group slightly so the top of the ball has a clear navy margin of at least 35 pixels. Keep hands anatomically natural and all fingers, hands, arms and ball uncropped. Maintain the current pose, with the player on the right and all type on the left. Do not paste the official photo, reproduce its pink jersey, logos or number.\n\nPreserve ALL typography, wording, exact date, text size hierarchy, left-side layout, navy background, lime and orange strokes, and image aspect ratio. The only text must stay:\ntop-left small category label 試合結果\nlarge headline line 1: 12/30\nlarge headline line 2: 試合結果\nsmaller line: 試合前予測も掲載\nfooter: イラスト（AI生成）\nfooter: イメージ\n\nDo not add names, score, winner, team, performance numbers, jersey numbers, logos, extra people or additional words. This is the single allowed correction; deliver one finished landscape PNG.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_generated_file": "/Users/genjo/.codex/generated_images/01a2c685-00e3-7380-88f8-21165eebcc19/exec-891badd6-d4e7-4ff8-90ec-19d841648eb5.png",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/3517c341d4ea8432a9ec/generated.png",
+      "width": 1671,
+      "height": 941,
+      "format": "PNG",
+      "qa_method": "最終PNGをview_imageで実際に開き、全テキスト・日付・原稿の予測併載・公式容姿・手指・ボールと頭部の収まり・AI表記を目視確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T10:38:58.671850+00:00",
+  "publication_approved": false
+}
