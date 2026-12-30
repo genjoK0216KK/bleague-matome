@@ -1,0 +1,96 @@
+{
+  "id": "19cb8a4951668f2a2a2c",
+  "article_path": "article-analysis-hokkaido-20261125.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-hokkaido-20261125.html",
+  "source_commit": "",
+  "source_blob_sha": "390ec8eb6686aaebc6274f4345b81a1d0b961f8c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "25f0165b182e6d782bc186150770e8ef492fb0159042baa79fff258307732e47",
+  "last_observed_blob_sha": "390ec8eb6686aaebc6274f4345b81a1d0b961f8c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T08:15:04.090573+00:00",
+  "creation_event_id": "4a9d8d61ed771463a19d",
+  "event_blob_sha": "390ec8eb6686aaebc6274f4345b81a1d0b961f8c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/19cb8a4951668f2a2a2c/thumbnail.png",
+  "image_sha256": "5ff05fbaf57f0918ad07b838802da65b0dfd5d70647e6a08a7af0cb0f6e3483a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "390ec8eb6686aaebc6274f4345b81a1d0b961f8c",
+    "text_lines": [
+      "レバンガ北海道",
+      "ペイント内得点",
+      "リーグ1位",
+      "直近5試合・1試合平均50.0点",
+      "26チームの直近5試合比較／相手・日程の違いは未調整",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-hokkaido-20261125.html",
+        "use": "本文・見出し・数値の根拠。固定HTML以外のライブ記事は参照していない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/source.txt",
+        "use": "北海道のペイント内得点は直近5試合で1試合平均50.0点、全26チームで1位。各チームの直近5試合比較で、対戦相手・日程は未調整。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物選択と記事分類は今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "目視確認済み。紺の背景、白とライムの文字、ライムとオレンジの筆線、自然な肌色のフルカラー手描きイラスト。参照元の人物・文字・数字は転用していない。"
+      },
+      {
+        "type": "classification",
+        "value": "チーム分析",
+        "use": "個人分析でも単一試合の結果でもないため、種類札・勝者スコアは使用せず、チームの主題を3行で表示。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マークイーズ・ボールデン",
+        "selection": "ランダム",
+        "selection_method": "本文に名前が出るジョン・ハーラー、マークイーズ・ボールデン、富永啓生の3人からPython random.SystemRandom().choiceで1人を選出。",
+        "source": "レバンガ北海道公式 選手プロフィール",
+        "url": "https://www.levanga.com/team/players/detail/id=22511?PlayerID=51000637",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122814/files/user/roster/702/2026-27/51000637_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/refs/marques-bolden-official.jpg",
+        "visually_reviewed": true,
+        "observed_features": "短い黒髪、太い眉、暗褐色の目、広めの鼻、厚みのある唇、濃い黒い口ひげとあごひげ、褐色の肌、長身で肩幅のある体格。公式写真と生成画像の髪・輪郭・ひげ・目鼻を目視比較した。",
+        "use_limits": "公式写真は容姿参照のみ。写真を完成画像へ貼り付けていない。ユニフォームは無地の白と紺で、ロゴ・スポンサー文字・番号なし。画像内に選手名・個人成績・出場や活躍の主張なし。架空の試合再現ではなくイメージとして明記。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG.\nUse the supplied approved thumbnail only as a STYLE reference: deep navy #12305A shading darker into depth, natural full-color hand-inked athlete, lime #CCF43B and white typography, energetic lime and orange #F08A3C brush streaks. Replace all its text, player, pose and layout. No white or black background. This is a fresh composition with the athlete on the LEFT and headline on the RIGHT.\nThe other reference is the official portrait of real player Marques Bolden (マークイーズ・ボールデン), solely for accurate facial likeness. Draw him as a recognizable full-color hand-painted illustration: warm deep brown skin, close-cropped textured black hair, thick black eyebrows, dark brown eyes, broad straight nose, full lips, dense short black full beard and mustache with defined cheek edges, tall powerful athletic build and broad shoulders. Preserve his facial proportions from the official reference. Do not paste any photo pixels or make a photorealistic image. Do not use the Japanese athlete from the style reference.\nScene: Bolden in a dynamic basketball driving/post-move pose, body angled forward, both hands securing ONE orange basketball beside his torso, knees flexed, eyes focused toward the basket outside the composition. Face clear and expressive, not obscured by arms. Show head, torso, both hands and upper legs without awkward cropping; all fingers anatomically sound. Only one athlete. The action is an editorial imagined illustration, not a reconstruction of a real match or winning shot. Plain white uniform with navy trim, absolutely no logos, no sponsors, no names, no jersey number. Background minimal, two expressive diagonal brush streaks behind the athlete, no scoreboard and no crowd detail.\nLayout: athlete occupies about the left 43%, large type on right 54%, generous safe margins. Clear readable text without any overlap with the figure. Exactly three large headline lines, with the third largest in lime. A team-analysis article, so NO category badge. No player name or player statistics anywhere.\nExact text to render, and no other text:\nMain headline line 1 (bold white): 「レバンガ北海道」\nMain headline line 2 (bold white): 「ペイント内得点」\nMain headline line 3 (largest, vivid lime): 「リーグ1位」\nSupporting line below headline (smaller bold white): 「直近5試合・1試合平均50.0点」\nBottom full-width small readable qualification: 「26チームの直近5試合比較／相手・日程の違いは未調整」\nBottom full-width small readable disclosure: 「イラスト（AI生成）｜イメージ」\nDo not render Japanese quotation marks around the text. Headline is about TEAM scoring in the paint, never an individual player stat. Typography: heavy Japanese gothic type with subtle brush texture but exact, intact glyphs. Keep all typography crisp and legible at thumbnail scale. Main text remains three lines, footer and supporting text subordinate. Do not add scores, dates, awards, extra statistics, branding or category labels. No official logos, league marks, watermarks or official photographic material in the finished art.\n",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c604-5c9d-7483-8e6f-23710810be48/exec-e1137544-924a-45c8-9894-b70d6a761ac1.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/19cb8a4951668f2a2a2c/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "5ff05fbaf57f0918ad07b838802da65b0dfd5d70647e6a08a7af0cb0f6e3483a",
+      "qa_method": "生成画像を実際に目視して5項目を確認。日本語全文・50.0点と1位・直近5試合の比較留保・公式写真との顔の特徴・両手の形・文字と顔の余白・AI表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T08:17:37.706297+00:00",
+  "publication_approved": false
+}
