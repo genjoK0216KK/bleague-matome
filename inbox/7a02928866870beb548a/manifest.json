@@ -1,0 +1,86 @@
+{
+  "id": "7a02928866870beb548a",
+  "article_path": "article-results-one-next-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "a05c7d9bb038dc9f7b207258882fd7af0937d537",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "168c735e70474bb272b9bd305c34f2893b3d4a38a452ca90177143982a4fa835",
+  "last_observed_blob_sha": "a05c7d9bb038dc9f7b207258882fd7af0937d537",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a02928866870beb548a/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a02928866870beb548a/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T05:24:39.374208+00:00",
+  "creation_event_id": "850dc7147b916a84518d",
+  "event_blob_sha": "a05c7d9bb038dc9f7b207258882fd7af0937d537",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7a02928866870beb548a/thumbnail.png",
+  "image_sha256": "e8ec9973f5d35e1dead3564faa534773476ba928441084a5d8141d6ddcaf453a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a05c7d9bb038dc9f7b207258882fd7af0937d537",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "公式記録の確定待ち",
+      "14:20時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a02928866870beb548a/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+        "use": "本文・日付・試合結果記事の分類・公式記録未確定の留保。HTMLのblob SHAを指定値と照合。"
+      },
+      {
+        "type": "fixed_manuscript_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7a02928866870beb548a/source.txt",
+        "use": "本文の内容根拠。12/30の複数試合、14:20時点の公式記録確定待ち。スコア・勝者・当日選手成績を画像に記載しない。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "配色と手描きイラストのスタイルのみ。文字・人物・成績は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岡田 侑大",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に名前が登場する10選手からPython random.SystemRandom().choiceで1名を抽選。",
+        "candidates": [
+          "マーク・スミス",
+          "ブライアン・アンゴラ",
+          "アンジェロ・カロイアロ",
+          "ニック・ケイ",
+          "ジャック・クーリー",
+          "岡田 侑大",
+          "デイビッド・ヌワバ",
+          "ジェイク・ヴァン・タバーゲン",
+          "ザック・オーガスト",
+          "チャールズ・ジャクソン"
+        ],
+        "source": "島根スサノオマジック公式 2026-27 岡田侑大プロフィール",
+        "source_url": "https://www.susanoo-m.com/lp_page/roster202627_77",
+        "image_url": "https://www.susanoo-m.com/files/user/lp09/images/202627lineup/77vG2CQh/main_okada.jpg",
+        "supplemental_official_profile": "https://www.bleague.jp/roster_detail/?PlayerID=18475",
+        "reference_inspected": true,
+        "observed_features": "黒い短髪と丸みのある前髪、太めの眉、切れ長の目、鼻筋、卵形から顎へ細くなる輪郭、ひげなし。公式画像を実際に目視して容姿参照した。",
+        "use": "容姿参照のみ。新規のパス動作イラストであり実際の試合場面の再現ではない。画像に選手名・成績・出場・活躍・背番号を記載しない。写真、チームロゴ、リーグロゴ、スポンサーは不使用。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing\nAsset type: Japanese basketball news article thumbnail. Create exactly ONE finished 16:9 landscape PNG, ideally 1600x900 or 1920x1080, minimum width 1000 px. No variants.\n\nPrimary request: Create an original hand-painted editorial sports illustration thumbnail for the fixed article titled \"12/30 試合結果（公式記録の確定待ち）\". It contains multiple games whose official final records are pending as of 14:20. There is no verified final score or winner. Do not show any score, winning team, player name, player statistics, ranking, participation assertion, or victory language.\n\nVisual references already inspected in this conversation:\n- Approved style C-navy-fullcolor-20261218.png is STYLE ONLY: deep navy backdrop, oversized lime and white brush/gothic Japanese headline, visible ink brush strokes, fully colored player. Do not copy its player's face, dribble pose, event, date or text.\n- Official Shimane Susanoo Magic 2026-27 profile of 岡田 侑大 / Yuta Okada, https://www.susanoo-m.com/lp_page/roster202627_77 and its main_okada.jpg is LIKENESS ONLY. Create a fresh drawing, never paste a photograph, no photographic texture. Player was randomly chosen from the article's named players and is an illustrative subject only.\n\nScene/backdrop: Deep navy #12305A with darker navy depth toward edges, no pure black or white backdrop. Sparse energetic diagonal brush strokes in lime #CCF43B and orange #F08A3C behind the player. No arena signage, spectators, logos or extra people.\n\nSubject: Exactly one recognizable real professional basketball player, Yuta Okada (岡田侑大). Natural Japanese skin tone, slim athletic build, clean-shaven face, straight black short rounded bowl/fringe hairstyle, tapered sides, thick fairly straight dark eyebrows, dark almond-shaped eyes, narrow straight nose, oval face with tapered jaw and a subtly pointed chin, defined lips. Maintain his actual likeness as observed in the official portrait, not a fictional substitute. Natural skin/hair colors. White basketball uniform with navy trim, plain and completely blank: no numbers, names, club logos, league logos, brand or sponsor marks.\nAction/composition: Player on the RIGHT 43% of the frame, dynamic three-quarter view, stepping into a two-handed chest pass, holding one orange basketball near his right upper chest, torso twisting left, alert eyes looking toward the left off-frame. Both hands naturally attached and anatomically plausible around the ball, exactly two arms. Face, hair, hands and entire ball safely inside frame. Crop lower legs deliberately at the bottom but keep head and ball clear. This is a conceptual action illustration and does not recreate a real game moment. Strong ink linework, visible painterly brush texture, natural full color, clearly illustrated rather than photorealistic.\n\nTypography/layout: All text on LEFT approximately 56% with comfortable 4% canvas safe margins. Bold extremely legible Japanese brush/gothic typography readable at small card size. Flat coherent lettering, no pseudo-letters. Exactly two dominant big headline lines. Small lime brush badge at upper-left with navy lettering. Smaller qualifier below the headline, readable and unambiguous. Footer inside safe margin. Ensure text never overlaps player/ball.\nRender ONLY this exact Japanese copy, no additional characters:\nUpper-left small badge: \"試合結果\"\nMain headline line 1, HUGE LIME: \"12/30\"\nMain headline line 2, HUGE WHITE: \"試合結果\"\nBelow headline, medium bold WHITE: \"公式記録の確定待ち\"\nSmall line below qualifier WHITE: \"14:20時点\"\nBottom-left small but clearly readable WHITE: \"イラスト（AI生成）｜イメージ\"\n\nConstraints: Final date must be 12/30, not the reference's date. No player name anywhere, no uniform number, no scores, no team names. Preserve all pending-record qualifiers. Two dominant headline lines only. No watermarks beyond required AI disclosure. No pasted official photo. No photographic output. Do not reproduce any reference composition exactly. Make one polished final thumbnail.\n\nONE ALLOWED REVISION\nUse case: identity-preserve. Edit this generated 16:9 basketball thumbnail once. Make ONE targeted layout correction: slightly reduce the right-side illustrated player and ball together by approximately 8-10% so there is visibly clear navy background above ALL his hair and to the right of ALL his fingertips. Give at least 3% of canvas height above hair and 3% of canvas width to the right of fingers, with the entire basketball safe inside the frame. Keep the lower torso deliberately cropped at the bottom. Keep his face recognizable as Yuta Okada (岡田侑大), same clean-shaven face and straight short black fringe, natural full color, same dynamic two-handed pass pose and anatomically correct hands. Do not add people or numbers.\nPreserve EVERYTHING else: overall 16:9 size at least 1000 pixels wide, all typography, text position, deep navy #12305A background, lime #CCF43B and orange #F08A3C brush strokes, white and navy plain uniform, no photos, no logos, no sponsor lettering. The only text remains exactly: small top-left badge \"試合結果\"; main headline \"12/30\" and \"試合結果\"; qualifier \"公式記録の確定待ち\"; small time \"14:20時点\"; footer \"イラスト（AI生成）｜イメージ\". No player names, score, team names, uniform numbers, statistics, or victory claims. Do not change correct Japanese characters or any words. Keep same hand-painted ink/brush illustration style. One final image only.",
+    "generator": "Built-in image_gen.imagegen; one initial generation and one layout correction; no API/CLI generation.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T05:32:01.883698+00:00",
+  "publication_approved": false
+}
