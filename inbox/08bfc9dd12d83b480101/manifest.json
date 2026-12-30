@@ -1,0 +1,72 @@
+{
+  "id": "08bfc9dd12d83b480101",
+  "article_path": "article-daily-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "5d041eeb247c8ef8029fd0eff45342705ba5b2a9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "667fdd14cb467546c46da5333b077064099626f5200aa46f73bb00e2c984b055",
+  "last_observed_blob_sha": "5d041eeb247c8ef8029fd0eff45342705ba5b2a9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/08bfc9dd12d83b480101/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/08bfc9dd12d83b480101/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T03:29:43.548419+00:00",
+  "creation_event_id": "21b080e275c4f95fb481",
+  "event_blob_sha": "5d041eeb247c8ef8029fd0eff45342705ba5b2a9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/08bfc9dd12d83b480101/thumbnail.png",
+  "image_sha256": "ff6dbea9f306559eb7585e704516e8fe7f6880795e5f24d4f93dcbc787269bfe",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5d041eeb247c8ef8029fd0eff45342705ba5b2a9",
+    "text_lines": [
+      "試合前予想",
+      "12/30",
+      "長崎 vs 秋田",
+      "マーク・スミスをどう抑える",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/08bfc9dd12d83b480101/source.html",
+        "role": "本文内容の根拠。固定版HTMLのみを使用。h1・導入・12時更新部分により長崎対秋田の試合前予想と判断。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/08bfc9dd12d83b480101/source.txt",
+        "role": "本文内容の根拠。固定版文章とHTMLの主題・日付・選手名を照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "目視確認した承認済みスタイル参照。文字・日付・選手は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "マーク・スミス",
+        "selection": "本文の主役",
+        "selection_basis": "固定版のタイトル・導入・独立した分析節で扱われる主役。ランダム選出ではない。",
+        "official_profile_url": "https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2026123012/files/user/roster/693/2026-27/51000410_01.jpg",
+        "reference_accessed_on": "2026-12-30",
+        "visual_reference_checked": true,
+        "observed_features": "公式プロフィール画像を実際に目視。短い黒い巻き毛、褐色の肌、太めで比較的まっすぐな眉、やや縦長の輪郭、厚めの唇、薄い口ひげと顎の短い毛を参照。修正画像で濃いひげを抑え、顔の特徴を再確認。",
+        "usage": "容姿確認だけに使用。公式写真の貼り付けなし。白と紺の無地ユニフォーム、背番号・スポンサー・ロゴなし。シュート姿は試合前予想のイメージで、実際の試合の再現ではない。"
+      }
+    ],
+    "prompt": "初回生成プロンプト:\nUse case: illustration-story.\nAsset type: one Japanese basketball editorial website thumbnail, landscape 16:9, high resolution 1536x864 or larger. Create exactly one finished image.\n\nPrimary request: A dynamic, hand-painted sports illustration featuring the REAL basketball player Mark Smith (マーク・スミス) for a pre-game prediction article. The article's main matchup is 長崎 vs 秋田 on 12/30. This is a conceptual illustration, NOT a reconstruction of an actual game or a claim about the result.\n\nVisual reference roles: the approved navy/lime Japanese sports thumbnail already viewed in the conversation is a STYLE REFERENCE ONLY: emulate its bold ink and brush energy, deep navy gradient, clean hierarchy, natural full-color athlete. Do not copy its person or any words/numbers. The official Mark Smith portrait already viewed is an APPEARANCE REFERENCE ONLY; do not paste or reproduce the photograph, jersey logos, sponsor lettering, or number. Official reference page: https://northern-happinets.com/team/players/detail/id=22786?PlayerID=51000410 . The referenced Mark Smith has short dense black curls with subtly tapered sides, medium brown skin, dark broad mostly straight eyebrows, deep-set brown eyes, a relatively long oval face and firm jaw tapering to rounded chin, straight medium-width nose, full lips, faint thin moustache and small light chin stubble, visible ears, strong athletic shoulders. Preserve those recognizable facial proportions, NOT a generic fictional player. No long hair, no beard, no headband.\n\nComposition: roughly the left 60 percent is text, the right 40 percent is Mark Smith in a vivid three-quarter basketball shooting action. His face is clearly visible. He is rising into a pull-up jump shot, holding ONE orange basketball above and slightly forward of his forehead with a natural right shooting hand and left guide hand; both elbows, hands, all visible fingers, and the entire ball remain within frame. His body twists slightly toward the left, and his knees bend dynamically. Show the figure down to the upper shins if needed; natural intentional lower-body crop is fine. Do not crop his head, hands or ball. He wears an unbranded white sleeveless basketball kit with navy edging, plain navy/white shorts. No jersey numbers or jersey text. No second person, crowd, visible opponent, scoreboard or court signage.\n\nStyle and palette: clearly an ILLUSTRATION, never photorealistic, textured ink outlines and visible dry-brush / gouache strokes, lively angular painted shadows on natural skin. Deep navy #12305A background receding into darker NAVY (not a black or white background). Typography only lime #CCF43B and white, except dark navy letters inside the lime category tab. Behind the figure use a few decisive diagonal brush accents in lime #CCF43B and orange #F08A3C. Natural black hair, brown skin, orange ball. Sparse and readable at small thumbnail size.\n\nText (verbatim, accurate Japanese, no additional text anywhere):\n- Small category label at upper left on a lime brush rectangle: 「試合前予想」\n- Huge main heading line 1 in lime: 「12/30」\n- Huge main heading line 2 in white: 「長崎 vs 秋田」\nThese are the two dominant lines; make BOTH date and matchup very large and legible. Matchup should stay on one line.\n- One clearly smaller supporting line below the main heading: 「マーク・スミスをどう抑える」\n- Small but fully legible bottom-left footer: 「イラスト（AI生成）｜イメージ」\n\nKeep all text within generous safe margins, about 5 percent from edges, separated from the player and decorative brush lines. Use heavy condensed Japanese Gothic typography with slight athletic slant and subtle ink texture, crisp readable glyphs, avoid distorted strokes. The category is visibly much smaller than the two main heading lines. Only 2 large text lines.\n\nConstraints: no actual team logos, league logos, brand marks, sponsor text, watermark, official photos, photographic collage, extra digits, score, winner claim, statistics, result assertions, or made-up players. No reuse of the reference image's 2027 date, all-star words, or numbers. Ensure the AI illustration footer is fully visible.\n\n修正プロンプト（1回）:\nEdit the first image (the newly generated basketball thumbnail) as the target. The second image is the official Mark Smith portrait, supplied ONLY as a visual likeness reference. Do not paste or reproduce any part of the photograph in the output.\n\nMake one focused revision to the illustrated athlete:\n1. Reduce the figure INCLUDING ball and both hands as one coherent unit by about 12 percent, keeping his lower body anchored near the bottom right. Place the COMPLETE orange ball inside the frame with at least 45 pixels of navy space above it. His entire head, both arms, both hands, and ball must be visible with comfortable edge clearance. Preserve the same shooting action and anatomically believable hand-to-ball contact.\n2. Refine his face to match the real Mark Smith in the official reference: short tight black curls, medium brown skin, mostly straight thick eyebrows, oval-to-long face, firm jaw with rounded chin, straight medium-width nose and full lips. Remove the thick goatee and dark moustache of the initial illustration. He has only a very faint thin moustache and a small subtle chin stubble patch, with otherwise essentially clean-shaven cheeks and jaw. Preserve an illustrated athlete with natural skin color, NOT a photo or a generic different person.\n\nKeep all typography EXACTLY as it is, with these same strings, locations, hierarchy, size and colors:\n試合前予想\n12/30\n長崎 vs 秋田\nマーク・スミスをどう抑える\nイラスト（AI生成）｜イメージ\n\nKeep the deep navy background, lime and orange brush strokes, white/navy plain unbranded kit, high-quality hand-painted ink/gouache style, and landscape approximately 16:9 resolution at least 1536 pixels wide. Adjust the plain navy background naturally where the player was resized. No new text, no new people, no uniform number, no team or league logo, no sponsors. No changes to article meaning. This is a conceptual pre-game illustration, not an actual match scene. Create exactly one corrected image.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初回生成1回、人物の収まり・ひげの修正1回。最終候補: exec-69fdfa6e-6161-42eb-99c2-8f9ab2c0bde5.png。API・CLI生成なし。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T03:33:03.241813+00:00",
+  "publication_approved": false
+}
