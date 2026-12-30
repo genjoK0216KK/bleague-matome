@@ -1,0 +1,93 @@
+{
+  "id": "8fc99784ae13123f23af",
+  "article_path": "article-games-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "f712b49a77c1200f15a1fad0026e5c52a46056cb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b0c06134fa6a6c14041ea1d6cd99110b23d33e6e82661a04577cd171aa7e925c",
+  "last_observed_blob_sha": "f712b49a77c1200f15a1fad0026e5c52a46056cb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8fc99784ae13123f23af/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8fc99784ae13123f23af/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T07:32:45.675819+00:00",
+  "creation_event_id": "48248b76a1846cd776ab",
+  "event_blob_sha": "f712b49a77c1200f15a1fad0026e5c52a46056cb",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8fc99784ae13123f23af/thumbnail.png",
+  "image_sha256": "8d79830e755a8d963bd447f1b60f2072bc5e2ba5bcc369b2d13c418e24bbc9b9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f712b49a77c1200f15a1fad0026e5c52a46056cb",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "全試合の公式記録確定待ち",
+      "16:31時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8fc99784ae13123f23af/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261230.html",
+        "evidence": "記事見出しは12/30 試合結果・当日のEFF。複数試合を掲載し、試合前・開始／公式記録未確定・終了が混在する。記事の状態は2026-12-30 16:31 JST時点。全試合の公式記録確定待ちの留保を表示。スコアと勝利チーム名は掲載しない。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8fc99784ae13123f23af/source.txt",
+        "evidence": "固定HTMLと本文内容を照合。本文中に個人選手名がないため、本文に出てくるチームの現役選手からランダム選出。"
+      },
+      {
+        "type": "production_rules",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "note": "本人の今回の指定を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。深い紺、ライムと白の見出し、ライムとオレンジの筆線、フルカラーの人物イラスト。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "堀田 尚秀",
+        "team": "秋田ノーザンハピネッツ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文にある14チームからPython secrets.choiceで秋田を選出。公式選手一覧に掲載された13人からsecrets.randbelowで堀田尚秀を選出。",
+        "roster_source": "https://northern-happinets.com/team/players/",
+        "profile_source": "https://northern-happinets.com/team/players/detail/id=19922?PlayerID=51000599",
+        "official_photo_source": "https://bleague.bl.kuroco-img.app/v=2026122810/files/user/roster/693/2026-27/51000599_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8fc99784ae13123f23af/references/hotta-official.jpg",
+        "reference_scope": "現役選手の所属確認と容姿参照のみ。外部ページの試合記録・数字は記事や画像の根拠として使用していない。",
+        "visual_observations": "公式プロフィール写真をview_imageで確認。中央分けの暗い髪、耳周りにかかる柔らかいウェーブ、ひげのない細めの卵形の顔、暗いアーモンド形の目、細めの鼻と柔らかい顎の輪郭を手描き化。",
+        "portrayal": "白と紺の無地ユニフォームでシュートを構える概念イラスト。実際の試合場面の再現ではない。選手名・背番号・成績・出場や活躍の記述を画像に入れていない。公式写真やロゴは画像に貼り付けていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE polished Japanese basketball article thumbnail, landscape 2048×1152 pixels, approximately 16:9, PNG.\nInput image 1 is the approved STYLE reference only: keep its deep navy, lime/white bold Japanese typography and full-color hand-drawn basketball illustration. Do not carry over its player, words, date or statistics.\nInput image 2 is the official IDENTITY reference for real player Naohide Hotta / 堀田尚秀. Use only his appearance as the subject reference; never paste the photograph, reproduce the photo pose, logos or pink uniform.\n\nArticle meaning: a daily multi-game results roundup dated 12/30, frozen at 16:31 JST, with several games still awaiting final official records. This illustration is a conceptual basketball image, not a documented game scene or assertion that this player appeared or performed that day. The player was randomly selected. Do not print his name or any player statistics, game scores, team names or jersey numbers.\n\nScene and subject: one identifiable Naohide Hotta in a dynamic rising jump-shot preparation on the RIGHT 43% of the canvas, torso slightly twisted, face visible three-quarter view toward upper-left, ball held with both hands slightly above the shoulder and clear of his face. Show athletic motion, a bent knee and strong diagonal composition, no other people. His real likeness: young Japanese man, natural fair skin, clean-shaven narrow oval face, medium-length thick dark brown-black hair with a middle part and soft wavy curtain locks around temples and ears, slender straight eyebrows, almond dark eyes, straight small nose, modest closed lips and softly tapered chin, lean athletic build. Faithfully use the second reference's face and hairstyle, not the first reference player's hair, face, beard or muscles.\nStyle: unmistakably hand-drawn full-color sports editorial illustration, bold ink outlines and visible expressive brush shading, natural skin and hair colors, orange basketball. White basketball jersey and shorts with simple navy trim, completely blank, no letters, numbers, emblems, logos or sponsor marks. Avoid photorealism, photograph collage, and exaggerated bodybuilder anatomy.\nBackground: rich deep navy #12305A fading into darker NAVY depth, not black; sparse energetic lime #CCF43B and orange #F08A3C brushstrokes behind the subject. Few elements and ample clear text space. No scoreboard or actual game venue.\n\nTypography and layout: highly readable at thumbnail size. LEFT 57% contains left-aligned heavy Japanese headline, only TWO large headline lines, with ample margins and no illustration overlapping text.\nTop-left small lime category badge, navy letters EXACTLY: 「試合結果」\nHuge headline line 1, lime: 「12/30」\nHuge headline line 2, white: 「試合結果」\nBelow headline, smaller but clearly readable white qualifier, EXACTLY: 「全試合の公式記録確定待ち」\nBelow that, small white timestamp: 「16:31時点」\nBottom-left clearly readable white disclosure, EXACTLY: 「イラスト（AI生成）｜イメージ」\nOnly print the six specified text elements. Do not print quotation marks or add any other text. Correct Japanese glyphs, accurate numerals, no garbled text. Keep main headline lines visually dominant, badge small, qualification subordinate but legible.\n\nQuality constraints: ball and both hands fully inside frame, coherent hand anatomy and natural finger counts/grip, no fused or extra limbs. Face and hair fully visible and not cropped. Text and bottom disclosure fully inside generous safe margins. Any lower-body crop must be intentional and below mid-thigh. Render the entire composition as a unified high-quality hand-painted illustration, no photographic pixels. This is an image concept only, not reenactment of a specific shot or actual match.",
+    "generator": {
+      "name": "image_gen",
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "attempts": 1,
+      "revisions": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c5dd-a367-7d50-a823-74f060a12b58/exec-a0dd85b6-5317-4c53-8348-d0bff5921d34.png",
+      "sha256": "8d79830e755a8d963bd447f1b60f2072bc5e2ba5bcc369b2d13c418e24bbc9b9",
+      "visual_inspection": "内蔵生成結果と、元PNGから作った1200px幅の検品用プレビューを実際に目視。文字・数字・留保・顔の特徴・手の形・見切れ・レイアウト・AI表記を確認。最終PNGは生成元のバイト列をそのまま保存。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T07:35:40.775920+00:00",
+  "publication_approved": false
+}
