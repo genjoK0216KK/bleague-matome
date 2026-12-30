@@ -1,0 +1,76 @@
+{
+  "id": "e5c05b858b1bf5884c6c",
+  "article_path": "article-results-one-next-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "dc4fc135ee263a2a58795054191ad5b7c800074d",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e72927db9d1225a3f0a35c570f60ccee104db92ee35ae463af3ab4d60e16c731",
+  "last_observed_blob_sha": "dc4fc135ee263a2a58795054191ad5b7c800074d",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e5c05b858b1bf5884c6c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e5c05b858b1bf5884c6c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T07:32:46.449455+00:00",
+  "creation_event_id": "5069ac014cd6feeda6de",
+  "event_blob_sha": "6c15a0543731f0aee372382c91e6d7bf243ea670",
+  "repinned_at": "2026-12-30T07:40:56.398862+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e5c05b858b1bf5884c6c/thumbnail.png",
+  "image_sha256": "77dde6a25527e382ad84a6afbb10f6365eed802466548b754c4898f4b062e3d9",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "dc4fc135ee263a2a58795054191ad5b7c800074d",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "公式記録に未確定あり",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e5c05b858b1bf5884c6c/source.html",
+        "role": "本文の唯一の根拠（source.txtと併用）",
+        "notes": "見出し「12/30 試合結果・当日のEFF」。複数試合。2026-12-30 16:36 JST時点で終了・公式記録未確定・試合前が混在。EFFは全試合の公式記録確定待ち。個別スコア・勝者名を画像に採用しない。HTMLのblob SHAを依頼値と照合済み。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e5c05b858b1bf5884c6c/source.txt",
+        "role": "固定本文の文章版",
+        "notes": "source.htmlの本文内容を照合。選手名の記載なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認済み。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "グラント・ジェレット",
+        "team": "琉球ゴールデンキングス",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文登場14チームからSystemRandomで琉球を抽選。公式選手一覧検索で確認した10名の候補からSystemRandomでグラント・ジェレットを抽選し、現行公式選手一覧・本人プロフィールで在籍と容姿を確認。本文の主役・当日の出場者として選んだものではない。",
+        "roster_url": "https://goldenkings.jp/team/players/",
+        "profile_url": "https://goldenkings.jp/team/players/detail/id=26065?PlayerID=18430",
+        "photo_url": "https://bleague.bl.kuroco-img.app/v=2026122917/files/user/roster/701/2026-27/18430_01.jpg",
+        "reference_usage": "公式写真は容姿の確認にのみ使用。view_imageで実見し、短い黒の巻き毛、太い眉、面長の輪郭、鼻、濃い口ひげと丸みのあるあごひげ、自然な肌色を確認。完成画像は手描きイラスト。写真・ロゴ・スポンサー文字を使用せず、選手名・背番号・成績・出場・活躍の文字情報も入れない。",
+        "scene": "ボールを両手で保持し体をひねるプレー姿のイメージ。特定試合や実際のリバウンド場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: Japanese basketball news thumbnail, single finished PNG, horizontal 16:9, 1536×864 pixels or larger.\nCreate ONE new editorial thumbnail for バスケまとめ. The article covers multiple basketball games on 12/30 with some official records not yet finalized. It is not a single-game score report.\n\nScene/backdrop and style: Deep navy #12305A fading to darker navy in depth. Full-color HAND-DRAWN ink-and-brush sports illustration with visible confident brush facets, tasteful rough edges and natural skin and hair. Follow the approved navy/full-color style reference visible in this conversation, but do not reuse its person, date, text, or pose. Only a few energetic diagonal strokes, lime #CCF43B and orange #F08A3C. No white or black background, no photography, no photorealism, no collage.\n\nSubject: Exactly one REAL professional basketball player: Grant Jerrett (グラント・ジェレット), randomly chosen from the official current Ryukyu Golden Kings player list. Use his official portrait inspected in this conversation strictly as an appearance guide; draw him afresh. His observed features: warm medium-tan skin; short dense dark curly hair, gently tapered at sides, several short curls at hairline; dark thick arched eyebrows; deep-set brown eyes; long straight nose; defined oval face, substantial dense black full beard with rounded lower shape and connected moustache; tall, long-limbed athletic power-forward build. Preserve these distinctive facial features. A dynamic illustrative basketball action: torso twisting in midair just after gathering a rebound, holding an orange basketball securely with BOTH hands at upper-chest/shoulder level to the viewer's right, elbows naturally bent, eyes looking left toward open court. Three-quarter view so his eyes, nose and beard remain clearly visible. Plain WHITE basketball jersey and shorts with NAVY edging. No jersey number, no text or logo on the clothing. Crop tastefully near upper thighs; keep head, ball, both hands and elbows entirely inside canvas. Hands anatomically correct and clearly separate with natural fingers. He is the large visual subject on the right half. No other people, no floating ball, no hoop needed.\n\nComposition: Large readable typography on the left 51%, player on the right 49%, no overlap between text and face/hands/ball. Maintain generous outer safe margins of at least 5%. Small lime brush-backed category tag at upper left. The two main headline lines must be huge and readable at small thumbnail size, with a rough-edged heavy Japanese Gothic/brush lettering feel. Huge date lime; huge headline white. Restrained small white supporting annotation below, and a readable white disclosure line at bottom left. Do not make the annotation compete with the two headline lines.\n\nText, verbatim, and ONLY this text:\nSmall upper-left category tag: 「試合結果」\nMain headline line 1, huge lime: 「12/30」\nMain headline line 2, huge white: 「試合結果」\nSmaller supporting note: 「公式記録に未確定あり」\nBottom-left disclosure, clearly readable: 「イラスト（AI生成）｜イメージ」\nRender the full-width parentheses and Japanese characters accurately. No additional words or numerals.\n\nConstraints: This is an illustrative imagined basketball pose, never a depiction of a documented play from these games. Do not show or mention player name, jersey number, team name, individual performance, winner, score, TOP3, EFF numbers, victory celebrations, actual venue, team or league logos, brand logos, sponsor text, or official photos. The player is present only as a visual basketball illustration. The text must preserve the article's provisional status. A polished single graphic, full bleed, no border, no watermark other than the requested AI disclosure.",
+    "generator": "内蔵 image_gen.imagegen（API・CLI不使用）。初回生成1枚、修正0回。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T07:43:35.742506+00:00",
+  "publication_approved": false
+}
