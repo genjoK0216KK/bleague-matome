@@ -33,6 +33,17 @@ def season():
 
 
 class Metrics(unittest.TestCase):
+    def test_overtime_is_read_from_period_17_not_max_period(self):
+        games = season()
+        none = {k: 0 for k in side(0, 0, 0, 0, 0, 0)}
+        games[3]['summaries']['17'] = {'home': dict(none), 'away': dict(none)}
+        for g, minutes in ((games[4], '45:00'), (games[5], '60:00')):
+            g['summaries']['17'] = {'home': side(2, 4, 1, 2, 0, 0), 'away': side(1, 4, 0, 2, 1, 2)}
+            g['players']['home'] = [{'name': str(i), 'time': minutes} for i in range(5)] + [{'name': 'x', 'time': ''}]
+        self.assertEqual([x['overtime'] for x in t.metrics(games, 'A')['log']], [0, 0, 0, 1, 4])
+        games[4]['players']['home'] = []
+        self.assertEqual([x['overtime'] for x in t.metrics(games, 'A')['log']], [0, 0, 0, 1, 4])
+
     def test_points_split_adds_up_and_uses_last_five(self):
         r = t.metrics(season(), 'A')
         tot = r['totals']

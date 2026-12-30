@@ -201,6 +201,19 @@ def team_games(games, team, n=LAST_N):
     return [g for g in games if team in (g['home'], g['away'])][-n:]
 
 
+def _overtimes(g):
+    """延長の回数。公式の MaxPeriod は延長の試合でも 4 のままなので使わない。
+    延長の成績（17）があるかで見分け、回数は出場時間の合計（40分×5人＝200分、延長1回ごとに25分）から出す。"""
+    extra = g['summaries'].get('17') or {}
+    if not any(v for s in extra.values() for v in s.values()):
+        return 0
+    sec = 0
+    for r in g['players']['home']:
+        m = re.fullmatch(r'(\d+):(\d+)', r.get('time') or '')
+        sec += int(m[1]) * 60 + int(m[2]) if m else 0
+    return max(1, round((sec / 60 - 200) / 25))
+
+
 def metrics(games, team, n=LAST_N):
     last = team_games(games, team, n)
     if len(last) < n:
@@ -234,7 +247,7 @@ def metrics(games, team, n=LAST_N):
             quarters[i][1] += g['quarters'][o][i] or 0
         log.append({'date': g['date'], 'opponent': g[o], 'venue': 'ホーム' if s == 'home' else 'アウェー',
                     'score': f'{x}-{y}', 'result': '勝ち' if x > y else '負け',
-                    'overtime': max(0, (g.get('max_period') or 4) - 4), 'key': g['key'], 'url': g['url'],
+                    'overtime': _overtimes(g), 'key': g['key'], 'url': g['url'],
                     'quarters': [[g['quarters'][s][i], g['quarters'][o][i]] for i in range(4)]})
     k = len(last)
     m = {
