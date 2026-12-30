@@ -1,0 +1,92 @@
+{
+  "id": "be029884963c3dd38c29",
+  "article_path": "article-results-one-next-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "4436f214aab7022d041071e9971a07c6b1e279d3",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1d6ee111f15bd86f1767b70fc0bd268ea67a09ce8ed8c91353a524112df54cf3",
+  "last_observed_blob_sha": "4436f214aab7022d041071e9971a07c6b1e279d3",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be029884963c3dd38c29/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/be029884963c3dd38c29/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T12:53:47.941058+00:00",
+  "creation_event_id": "51946103e02f3f3cae7f",
+  "event_blob_sha": "4436f214aab7022d041071e9971a07c6b1e279d3",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/be029884963c3dd38c29/thumbnail.png",
+  "image_sha256": "ee13a9614c26b8565fa36287bcec40bf77ebf1b1f5a26b990e69bcbd74bfb044",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4436f214aab7022d041071e9971a07c6b1e279d3",
+    "text_lines": [
+      "試合結果",
+      "12/30",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "source.html",
+        "role": "固定原稿。記事分類・日付・本文の登場選手の根拠。複数試合の結果記事なのでスコアと勝者名は不使用。"
+      },
+      {
+        "path": "source.txt",
+        "role": "固定原稿の本文。12/30 試合結果・当日のEFFを確認。選手の個人成績や名前は画像へ表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラーの手描き人物。"
+      },
+      {
+        "url": "https://grouses.jp/team/players/detail/id=24443?PlayerID=51000682",
+        "role": "富山グラウジーズ公式プロフィール。容姿の参照のみ。記事内容・数値の根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2026123021/files/user/roster/696/2026-27/51000682_01.jpg",
+        "role": "上記公式ページの本人写真をview_imageで確認。写真を完成画像へ貼り付けず、髪型・顔・ひげをイラスト化。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブライアン・アンゴラ",
+        "selection": "ランダム",
+        "selection_reason": "複数試合の結果・ポジション別TOP3・最高の手札を扱う記事で、単独の主役を絞れないため。",
+        "selection_method": "本文の主要な選手10名の重複を除いた候補からPython secrets.choiceで1人を抽選。",
+        "candidate_pool": [
+          "岡田 侑大",
+          "松山 駿",
+          "マーク・スミス",
+          "ブライアン・アンゴラ",
+          "今村 佳太",
+          "デイビッド・ヌワバ",
+          "アンジェロ・カロイアロ",
+          "ダラル・ウィリス ジュニア",
+          "ニック・ケイ",
+          "ジョン・ハーラー"
+        ],
+        "reference_source": "富山グラウジーズ公式選手プロフィール",
+        "reference_url": "https://grouses.jp/team/players/detail/id=24443?PlayerID=51000682",
+        "portrait_url": "https://bleague.bl.kuroco-img.app/v=2026123021/files/user/roster/696/2026-27/51000682_01.jpg",
+        "observed_features": "後ろへ編んだ黒いコーンロウと耳の後ろから首に垂れる細い編み髪、縦長の輪郭、高い額、褐色の肌、黒い口ひげと顎を覆うひげ、細身で長身の体格を確認。",
+        "illustration": "本人をイメージしたプレー姿。実際の試合場面の再現ではない。白と紺の無地ユニフォーム。名前・成績・背番号・チーム名・ロゴの文字は入れない。",
+        "likeness_review": "生成画像の顔、編み髪、肌色、口ひげ・顎ひげを公式写真と見比べて確認。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 pixels or larger equivalent. This is for a multi-game results article. All article text below comes only from the supplied fixed manuscript.\nArt direction: approved navy and full-color hand-drawn sports illustration look. Deep navy #12305A background darkening into the distance, clearly navy rather than black. A few energetic dry-brush swashes in lime #CCF43B and orange #F08A3C. Bold readable Japanese lettering, hand-inked contours and brush-painted natural color on the athlete. Minimal elements, strong visual hierarchy, clean at small thumbnail sizes.\nLayout: left 56 percent reserved for text, athlete on right 44 percent. All text and head/hands/ball completely inside generous 5 percent safe margins. Exactly two huge headline lines. Small lime category brush tag in top-left with dark navy text. Do not repeat the old reference's date, headline or player.\nText to render verbatim, and NO other visible text:\nSmall top-left category tag: 「試合結果」\nHuge first line, lime: 「12/30」\nHuge second line, white: 「試合結果」\nSmall but clearly readable bottom-left white footer: 「イラスト（AI生成）｜イメージ」\nSubject: the real professional player Braian Angola (ブライアン・アンゴラ), selected at random from players named in the manuscript; not an invented player. His physical appearance was checked against Toyama Grouses' official portrait https://grouses.jp/team/players/detail/id=24443?PlayerID=51000682 with portrait https://bleague.bl.kuroco-img.app/v=2026123021/files/user/roster/696/2026-27/51000682_01.jpg . Use the following observed features faithfully: medium-deep warm brown skin; narrow oval face; high forehead; black close-to-scalp cornrow braids swept straight backward, short thin braids hanging behind the ears to the neck; dark brown almond eyes and straight thick eyebrows; defined medium-wide straight nose; full lips; connected black moustache and dense neatly rounded full beard along jaw and chin; lean tall athletic frame; ink tattoo patterns on his left arm, simplified in hand-drawn strokes with no lettering.\nDraw his entire face clearly in three-quarter view. Energetic basketball action as he rises into a running lay-up gather, orange basketball held securely in both hands near his chest and right shoulder, torso twisting slightly, one knee raised, eyes looking toward an unseen basket. Anatomically correct arms, hands and digits. Preserve face readability and recognizable cornrows and beard. Crop body at lower thighs deliberately if needed while keeping hands and ball fully visible. Clothing is a completely plain white basketball jersey and white shorts with navy trim, no numbers or words. Natural skin and hair colors, orange ball. This is clearly a hand-drawn full-color ink-and-brush illustration, NEVER photographic or a pasted photo.\nThis is a generic imagined pose, not the reproduction of an actual game moment. No score, no winning team, no team names, no player name, no individual stat or accomplishment text, no opponent, no scoreboards, no official photography, no team/league/sponsor logos, no watermarks. Do not infer any personal results from the pictured player. The image must visibly retain both AI-generated illustration and imaginary-scene labels exactly as the footer above.",
+    "generator": "内蔵画像生成ツール image_gen.imagegen（functions内のimage_gen__imagegen）。初回1枚で合格、修正0回。API/CLIは不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T12:59:30.837672+00:00",
+  "publication_approved": false
+}

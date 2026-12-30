@@ -1,0 +1,84 @@
+{
+  "id": "c405f6ac3478713408f2",
+  "article_path": "article-stats-20261230.html",
+  "article_url": "https://basuke-matome.jp/article-stats-20261230.html",
+  "source_commit": "",
+  "source_blob_sha": "b9a2cd93d80c7b54c09b0899024838a5bf07de1c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "49f48b48e45adc2f090f58820646baa6c4816cc306bd92019868e88cbbbbe7c7",
+  "last_observed_blob_sha": "b9a2cd93d80c7b54c09b0899024838a5bf07de1c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c405f6ac3478713408f2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c405f6ac3478713408f2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T12:53:48.490879+00:00",
+  "creation_event_id": "29cd923357b3ce81c936",
+  "event_blob_sha": "b9a2cd93d80c7b54c09b0899024838a5bf07de1c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/c405f6ac3478713408f2/thumbnail.png",
+  "image_sha256": "5f8d55dedc3ec75b27d020577f5ab79bc966b78ec78a14ecec09081c8694755d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b9a2cd93d80c7b54c09b0899024838a5bf07de1c",
+    "text_lines": [
+      "選手分析",
+      "12月30日｜貢献度ランキング",
+      "ダラル・ウィリス",
+      "ジュニア",
+      "EFF 42",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c405f6ac3478713408f2/source.html",
+        "article_url": "https://basuke-matome.jp/article-stats-20261230.html",
+        "usage": "記事内容の根拠。見出し・冒頭・TOP3・TOP10でダラル・ウィリス ジュニアのEFF 42を確認。原稿のblob SHAをファイルから計算して一致確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/c405f6ac3478713408f2/source.txt",
+        "usage": "記事内容の根拠。12月30日、貢献度ランキング、選手名、EFF 42を照合。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。最新依頼の実在選手必須・ready禁止・外部送信禁止を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで確認。紺背景、ライムと白の見出し、ライムとオレンジの筆線、自然なフルカラーの選手描写のみ参照。参照画像の文章・数値・人物は転用していない。"
+      },
+      {
+        "type": "official_player_appearance",
+        "url": "https://grouses.jp/team/players/detail/id=24441?PlayerID=51000318",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/696/2026-27/51000318_01.jpg",
+        "usage": "公式プロフィール写真を取得してview_imageで容姿のみ確認。外部ページの成績を本文根拠として使用していない。公式写真そのものは完成画像に使用していない。"
+      }
+    ],
+    "person_reference": {
+      "name": "ダラル・ウィリス ジュニア",
+      "selection": "本文の主役",
+      "selection_basis": "固定原稿のタイトルと冒頭で貢献度1位として最も大きく扱われているため。ランダム選出ではない。",
+      "reference_source": "富山グラウジーズ公式プロフィール",
+      "reference_url": "https://grouses.jp/team/players/detail/id=24441?PlayerID=51000318",
+      "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122812/files/user/roster/696/2026-27/51000318_01.jpg",
+      "observed_features": "短い黒い巻き毛、黒い長方形の眼鏡、縦長の輪郭と頬骨、幅のある鼻と唇、細い口ひげと顎ひげ、自然な褐色の肌、左腕のタトゥー。公式画像を目視し、完成イラストの特徴と照合。",
+      "scene": "本人をもとにしたボール確保のプレーイラスト。実際の12月30日の特定プレーを再現したものではない。白と紺の無地ユニフォーム、ロゴ・背番号なし。",
+      "article_treatment": "原稿には複数選手のランキングもあるが、見出し・冒頭の主役と主要指標を扱う成績記事として「選手分析」の札を使用。大きな数字はEFF 42の1つのみ。試合スコア・勝者表示は不使用。",
+      "qualifier_check": "国籍別ランキング未掲載という留保に対して国籍の表示や分類を行っていない。日付と貢献度ランキングを示し、シーズン平均のように表現していない。「成績をもとにしたイメージ」を明記。"
+    },
+    "prompt": "初回生成プロンプト（実使用）:\nUse case: ads-marketing\nAsset type: Japanese basketball news thumbnail, a single finished PNG, landscape 16:9, ideally 1536x864 or larger.\nPrimary request: Create one bold hand-drawn editorial basketball thumbnail for the fixed article dated December 30 about Darral Willis Jr.'s contribution metric EFF 42. This is an illustrative image, not a reconstruction of an actual game moment.\n\nVisual style: Follow the approved thumbnail visual language viewed in this conversation: deep navy background #12305A darkening into the distance, very bold condensed Japanese headlines in lime #CCF43B and white, energetic hand-drawn ink and textured brushwork, diagonal accents only in lime and orange #F08A3C. Full-color illustrated athlete with natural skin and hair. Few elements, strong readability at small thumbnail size. No photo-realism.\n\nSubject: Exactly one REAL basketball player, Darral Willis Jr. (ダラル・ウィリス ジュニア), the protagonist of the article, NOT a randomly selected or fictional player. Draw his recognizable facial features based on the official Toyama Grouses profile photograph that was viewed: short tightly curled black afro with a slightly squared front hairline, dark rectangular glasses with clear lenses, long oval/angular face, pronounced cheekbones, broad nose, full lips, slim mustache and small goatee/chin beard, natural deep brown skin, tall athletic muscular frame. His left shoulder/arm has dark tattoo patterns. Use a clean unbranded white basketball uniform with navy edging, without any jersey numbers, letters, sponsors, badges or logos. Re-illustrate him from scratch in expressive ink/brush artwork; never paste or reproduce the official photo.\n\nAction and composition: The player fills the right 43% of the frame, upper thighs to head, torso twisting upward as he secures an orange basketball with both hands above his right shoulder in a rebound-like movement. Keep the face clearly visible in three-quarter view, both arms and hands anatomically natural, every visible finger plausible, ball and hands completely inside the canvas. This is only a generic performance-inspired action pose. No second player, no hoop needed, no crowd, no scoreboard, no documentary setting. The left 57% contains the clean typography; no overlap of player and text. Generous safe margins.\n\nTypography and exact text:\nAt top-left a SMALL lime brushstroke category tag with dark navy text: 「選手分析」\nBelow it a modest white contextual line: 「12月30日｜貢献度ランキング」\nMain headline is exactly THREE large lines:\n「ダラル・ウィリス」\n「ジュニア」\n「EFF 42」\nThe first two name lines are very bold white; the third line is lime, with 42 especially large and EFF on the same baseline. EFF 42 is the only prominent statistic. Do not add any other statistics or ranking number.\nAt bottom-left place these two clearly readable small white notes, with safe margins:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\n\nConstraints: Exactly the specified Japanese text, correct characters, no duplicate words or invented glyphs. Only three large headline lines. No score, no victory claim, no player jersey number, no team/league/sponsor logo, no official photo fragments. Do not carry over the date, player, name, numbers or words from the earlier approved style image. Avoid white or black backgrounds, monochrome skin, neon skin, visual clutter, cropping the text/head/hands/ball, extra limbs or fingers. Deliver only one completed thumbnail.\n\n修正プロンプト（1回のみ・実使用）:\nEdit the supplied basketball thumbnail once for final QA. Keep the existing excellent navy/lime/orange hand-ink illustration style, all typography, all Japanese wording and statistic EFF 42 exactly unchanged. Keep the same real player Darral Willis Jr., glasses, hair, white/navy unbranded uniform, pose and overall design.\n\nOnly refine the player drawing and its framing:\n1. Scale the entire player+ball group down modestly, about 10%, and reposition it within the right side so the entire hair silhouette, the ball, all fingers and both elbows have visible navy breathing room from the top and right canvas edge (at least 25 px). Lower torso may exit through bottom. Keep type completely unobscured.\n2. Match the official face more closely: a thin modest mustache and short small chin goatee, otherwise largely smooth cheeks, not a thick full beard. Preserve short tight curly black afro, rectangular black glasses, long oval face, high cheekbones, broad nose and full lips.\n3. Official photo shows tattooing on his anatomical LEFT shoulder/arm only. Keep the nearer arm on the viewer's left un-tattooed; show subtle dark tattoo pattern on his anatomical left upper arm on the viewer's right if visible. Do not add tattoo text.\n\nNo text additions or deletions, no logos, no jersey numbers, no photo fragments. Keep the bottom-left notes exactly readable: イラスト（AI生成） / 成績をもとにしたイメージ. Keep the finished PNG approximately 16:9 at least 1500 pixels wide.",
+    "generator": "OpenAI内蔵 image_gen.imagegen。初回1枚＋修正1回。最終採用PNGは1672×941。API・CLI・外部生成サービスは不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-30T13:02:38.059295+00:00",
+  "publication_approved": false
+}
