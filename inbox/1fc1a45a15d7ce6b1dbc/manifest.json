@@ -1,0 +1,86 @@
+{
+  "id": "1fc1a45a15d7ce6b1dbc",
+  "article_path": "article-analysis-osaka-20261208.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-osaka-20261208.html",
+  "source_commit": "",
+  "source_blob_sha": "4392921abc51aeaa7a6d1d5f111bcec9fd424e74",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4b1b79ef234ec196492671b3a87f5026f383c69b448fa374b127f69a0c9b4823",
+  "last_observed_blob_sha": "4392921abc51aeaa7a6d1d5f111bcec9fd424e74",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fc1a45a15d7ce6b1dbc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fc1a45a15d7ce6b1dbc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T23:58:49.557726+00:00",
+  "creation_event_id": "d26d594f154a2ed0626d",
+  "event_blob_sha": "4392921abc51aeaa7a6d1d5f111bcec9fd424e74",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1fc1a45a15d7ce6b1dbc/thumbnail.png",
+  "image_sha256": "c6e59ab61de7148a55baf5c1cdee9a535ea3825a5b7d1ff929e422150671b3ed",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4392921abc51aeaa7a6d1d5f111bcec9fd424e74",
+    "text_lines": [
+      "大阪エヴェッサ",
+      "リバウンドが",
+      "得点につながらず",
+      "直近5試合のチーム分析",
+      "対象：11/10〜12/6｜12/30修正",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fc1a45a15d7ce6b1dbc/source.html",
+        "usage": "本文の根拠。チーム分析として分類。リバウンドで得たチャンスが点になっていないという本文の要点、対象期間11/10〜12/6、12/30時点の記録に合わせた修正を確認。カテゴリー札・単一試合スコア・勝者名・順位・個人成績は表示しない。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1fc1a45a15d7ce6b1dbc/source.txt",
+        "usage": "固定HTMLと見出し・内容・対象期間・修正日の記載を照合。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "view_imageで実見。紺背景、白とライムの文字、ライムとオレンジの筆線、フルカラーの手描き人物の様式のみ参照。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://www.evessa.com/team/players/detail/id=24669?PlayerID=51000625",
+        "image_url": "https://evessa.bl.kuroco-img.app/v=1790312522/files/user/_/common/img/team/player/2026_27_12.png",
+        "usage": "大阪エヴェッサ公式プロフィール写真をview_imageで実見。選手の容姿のみ参照。外部ページの成績や記事情報は見出しに使用せず、公式写真・ロゴを生成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジェイムズ・パルマー・ジュニア",
+        "selection": "ランダム",
+        "selection_method": "チーム分析記事で単独の主役が絞れないため、本文に名前が出る7選手からPython secrets.choiceで1名抽選。",
+        "candidates": [
+          "ヴォーディミル・ゲルン",
+          "木下誠",
+          "ディー・ジェイ・ステフェンズ",
+          "チュクゥディエベレ・マドゥアバム",
+          "ソン・ギョチャン",
+          "ジェイムズ・パルマー・ジュニア",
+          "佐藤武"
+        ],
+        "reference_source": "大阪エヴェッサ公式 選手プロフィール",
+        "reference_url": "https://www.evessa.com/team/players/detail/id=24669?PlayerID=51000625",
+        "reference_image_url": "https://evessa.bl.kuroco-img.app/v=1790312522/files/user/_/common/img/team/player/2026_27_12.png",
+        "observed_appearance": "非常に短い黒い巻き毛、太い眉、幅のある鼻、厚めの唇、口ひげから顎にかけての整えたひげ、幅広の輪郭、褐色の肌、腕のタトゥーを確認し、生成イラストと目視比較。",
+        "depiction": "白と紺の無地ユニフォーム、両手でボールを構えるプレー姿。実際の試合場面の再現ではない。選手名・背番号・出場・成績・活躍は画像内に記載しない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1792x1024 or 1536x864 or a larger near-16:9 PNG. This is a brand-new illustration for an article about Osaka Evessa's team performance. Render the final design, not a mockup.\n\nVisual references already inspected in this conversation: the approved navy/full-color thumbnail is STYLE ONLY (do not copy its player, any text, dates or stats). The official Osaka Evessa portrait of JAMES PALMER JR. is LIKENESS ONLY, not a photograph to paste into the artwork. The real player to illustrate is James Palmer Jr., chosen randomly from the article's named players. Do not invent a fictional player.\nLikeness: natural medium-dark brown skin, very short black tightly curled hair with a neat low hairline, broad oval face and strong jaw, thick dark eyebrows, brown eyes, broad nose, full lips, thin mustache joined to trimmed chin beard/goatee with shorter beard along the jaw. Strong athletic long-limbed physique, subtle arm tattoos. Recognizably based on the inspected official portrait; hand-drawn, full color, not photorealistic.\n\nScene and composition: on the right 43 percent, draw this single real player in a dynamic three-quarter basketball gather-to-shoot pose, knees flexed, torso turned slightly toward the text, holding one orange basketball at chest/shoulder level with both anatomically natural hands. Show his full head and both complete hands clearly, keep the ball unobstructed and inside the frame. His eyes focus beyond the frame toward an imagined basket. A generic white basketball jersey with navy trim and white/navy shorts. No jersey number, no lettering, no club or league logos, no sponsors, no brand marks. This is an illustrative imagined pose, not a reconstruction of any actual game, no opponent, no scoreboard, no arena branding. Lower legs may naturally leave the bottom boundary, but no abrupt head, hand or ball cropping.\nBackground: deep navy #12305A that darkens into the distance. Energetic textured lime #CCF43B and orange #F08A3C brush strokes diagonally behind the athlete, restricted to supporting accents. Natural full-color skin, dark hair, orange ball. Painterly sports editorial ink outlines and textured brushwork, crisp face and hands, restrained elements.\n\nTypography: left 57 percent, very bold clean Japanese headline with slight hand-painted texture; crisp readable Japanese glyphs. Three large lines ONLY, all fully inside safe margins. Exact large text:\n大阪エヴェッサ\nリバウンドが\n得点につながらず\nFirst line white and a little smaller; second and third lines lime, visually dominant. Make line three fit as a single line. Keep generous separation from the athlete, hands and ball. Do not use a category badge anywhere (this is team analysis).\n\nAdd just these smaller supporting lines in white below the headline, within safe margins:\n直近5試合のチーム分析\n対象：11/10〜12/6｜12/30修正\nAt bottom left, clearly readable mandatory annotation:\nイラスト（AI生成）｜イメージ\n\nArticle grounding: this team's five games from November 10 to December 6 are analyzed; the fixed manuscript says rebounds generate chances but those chances are not becoming points, and its figures were corrected December 30. All displayed figures refer to the team-analysis scope, not the illustrated player. Do not add rankings, scorelines, wins/losses, personal achievements, player names, more dates, additional words, English titles, or watermarks. Do not copy official photos or logos. Keep about 4 percent safe padding around all text. Aim for strong readability at thumbnail scale and cohesive approved navy/lime/orange aesthetic.",
+    "generator": "内蔵 image_gen.imagegen（tools.image_gen__imagegen）。生成1回、修正0回。出力を加工せずPNGで保存。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T00:03:47.098809+00:00",
+  "publication_approved": false
+}

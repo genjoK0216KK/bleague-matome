@@ -1,0 +1,122 @@
+{
+  "id": "7c8c96ce400d42878bf7",
+  "article_path": "article-analysis-ryukyu-20261123.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261123.html",
+  "source_commit": "",
+  "source_blob_sha": "581054529505c689b55ab53cc001a9953e856240",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "414a4b76582b38446cab81ec0b42fa53ab1d905205ec03438a4304014d9c9b74",
+  "last_observed_blob_sha": "581054529505c689b55ab53cc001a9953e856240",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c8c96ce400d42878bf7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c8c96ce400d42878bf7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T23:58:50.227538+00:00",
+  "creation_event_id": "06c360e9997d4b77541a",
+  "event_blob_sha": "581054529505c689b55ab53cc001a9953e856240",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/7c8c96ce400d42878bf7/thumbnail.png",
+  "image_sha256": "d6ede35b311e32a5fa061b999f937befb003e5030f967ab1fee2ea216a2fb3cb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "581054529505c689b55ab53cc001a9953e856240",
+    "text_lines": [
+      "琉球",
+      "直近5試合",
+      "2Pで40点差",
+      "11/7〜11/18 合計・琉球が下回る",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_fixed_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c8c96ce400d42878bf7/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-ryukyu-20261123.html",
+        "used_for": "本文内容の根拠。チーム分析／独自分析。11月7日から11月18日の直近5試合。2Pは琉球176点、相手216点、差-40点。"
+      },
+      {
+        "type": "article_fixed_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c8c96ce400d42878bf7/source.txt",
+        "used_for": "固定HTMLと照合。見出し・日付・数値はこの固定原稿2ファイルだけに基づく。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール",
+        "used_for": "画像生成方法、承認済み配色、イラスト表現、検品。本人の最新依頼を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "visually_reviewed": true,
+        "used_for": "深い紺背景、ライムと白の太い日本語、ライムとオレンジの筆線、フルカラー選手。見出し・数字・人物は流用していない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://goldenkings.jp/team/players/detail/id=26066?PlayerID=51000416",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026123017/files/user/roster/701/2026-27/51000416_01.jpg",
+        "used_for": "デイビッド・ヌワバの容姿参照のみ。外部ページの成績は画像へ使用せず、公式写真を成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デイビッド・ヌワバ",
+        "selection": "ランダム",
+        "selection_reason": "記事全体は琉球のチーム分析。本文に名前が出ている5選手からsecrets.choiceで等確率に1名選出した。",
+        "candidates": [
+          "ジャック・クーリー",
+          "大浦颯太",
+          "キーファー・ラベナ",
+          "デイビッド・ヌワバ",
+          "松脇圭志"
+        ],
+        "source": "琉球ゴールデンキングス公式選手プロフィール",
+        "source_url": "https://goldenkings.jp/team/players/detail/id=26066?PlayerID=51000416",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026123017/files/user/roster/701/2026-27/51000416_01.jpg",
+        "reference_visually_reviewed": true,
+        "observed_features": "短い黒い縮れ毛と短く整えた側頭部、濃い眉と目鼻、頬から顎に続く豊かな黒いひげと口ひげ、濃い茶色の肌、広い肩、筋肉質の腕、肩のタトゥー、右腕のスリーブ。",
+        "rendering": "本人の特徴に寄せたフルカラーの手描きプレーイラスト。白と紺の無地ユニフォーム。写真合成、ロゴ、背番号、選手名、個人成績はなし。",
+        "scene_status": "イメージ。実際の特定試合の再現、5試合すべてへの出場、負傷後の復帰や現在の健康状態を示すものではない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story / editorial sports thumbnail.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1600 x 900 pixels or larger. This is a team-analysis article, NOT a single-game result and NOT an individual-player analysis. No category badge.\n\nSTYLE: Approved visual direction is deep navy #12305A fading darker in depth, saturated lime #CCF43B and white bold Japanese typography, only lime and orange #F08A3C gestural brush streaks. Full-color hand-drawn ink-and-gouache sports illustration, naturally colored brown skin and black hair, orange basketball, white uniform with navy trim. Bold rough ink edges, painterly color planes, visible brush texture, very few elements, strong readable hierarchy at small article-card size. No photography or photorealism. Background remains visibly navy, not black or white.\n\nSUBJECT: exactly one REAL player, David Nwaba (デイビッド・ヌワバ), selected at random from players mentioned in the article as a team-themed illustrative presence. His official Ryukyu Golden Kings portrait was visually checked: dark warm brown skin; close-cropped tightly curled black hair with a gently higher textured top and neatly tapered sides; squared hairline; oval-to-rectangular face; dark almond eyes and strong brows; broad nose; full lips; thick full black beard down the cheeks, jaw and chin with connected mustache, longer at chin; powerful broad shoulders and muscular athletic arms; subtle dark shoulder/upper-arm tattoos; dark navy compression sleeve on his right arm. Accurately depict these distinctive facial features, not a generic or invented player. Uniform is plain white with navy trim, without number, lettering, club crest, league logo, sponsor or maker marks. Do not paste any official photograph into the image.\n\nCOMPOSITION: Huge type on left approximately 58% of canvas; full-color Nwaba on right approximately 42%, head clearly visible and large enough for likeness, dynamic three-quarter torso rotation while gathering an orange rebound ball securely with both hands at his upper chest/right shoulder, athletic bent-leg stance and sense of upward movement. Show head, both arms and hands, ball, torso and upper thighs. All of the head, ball and hands comfortably inside the frame with generous safe margins. Hands anatomically coherent, natural grip, five fingers each with believable occlusion. No other players or anonymous human figures. A few sweeping lime and orange brush accents behind him, not across the text. This is an imagined basketball-play illustration, not a reconstruction of a specific real game, score, winning moment, performance, appearance or injury recovery.\n\nEXACT TEXT, in Japanese, no other text:\nThree large lines on the left:\n「琉球」\n「直近5試合」\n「2Pで40点差」\nMake the last line the strongest lime headline; first and second white/lime with excellent contrast. Keep 2P and 40 clearly legible and on the same line.\nSmaller context line below headline:\n「11/7〜11/18 合計・琉球が下回る」\nBottom-left disclosure in small but clearly readable white lettering:\n「イラスト（AI生成）｜イメージ」\n\nAll main article claims are ONLY about the team's last five games: 2-point points scored 176, opponents 216, a 40-point team deficit over Nov 7 through Nov 18. Do not display 176 or 216 or any extra statistics. No player name anywhere, no personal statistics, no statement that Nwaba played all five games or is currently fit. Do not draw a score separator that suggests 2P/40 is a match score. No win label, no category tag, no decorative English, no logo, no watermark other than the requested Japanese AI disclosure.\nKeep typography clean and exact, 3 large lines only, all text fully inside generous canvas margins. Deliver a polished hand-painted editorial sports thumbnail.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "revision_calls": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c968-ef8e-77d3-a42d-d420334b572a/exec-e91151d0-245e-4f1e-af35-6db39306e91f.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/7c8c96ce400d42878bf7/generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d6ede35b311e32a5fa061b999f937befb003e5030f967ab1fee2ea216a2fb3cb"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    },
+    "qa_notes": {
+      "text_and_numbers": "生成画像と保存PNGを実際に見て、3行見出し『琉球／直近5試合／2Pで40点差』、11/7〜11/18、合計・琉球が下回るを確認。チームの2P差を表示し、試合の最終スコア・勝者表記や個人の成績を載せていない。",
+      "source_qualifiers": "5試合合計・対象期間・琉球が下回ることを画像中に明示。チーム分析のため種類札なし。ランダム選手の名前・出場・活躍は記載せず、『イメージ』を確認。本文の負傷や全治見込みを断定に変えず、復帰の主張もしていない。",
+      "likeness_or_no_named_person": "公式プロフィール画像と生成結果を目視比較。ヌワバの短い縮れ毛、濃いひげ、顔立ち、自然な肌色、体格を確認。実在人物1人のみ。写真風でなく手描き。ロゴ・スポンサー・選手名なし。",
+      "layout": "保存PNGをview_imageで確認。紺背景、ライム／白の太字、ライム／オレンジの筆線。大見出し3行、全文が画面内。顔・ボール・両手は見切れていない。指と腕のつながりに明白な破綻なし。太もも下は意図的な画角。PNG実寸1672×941、約16:9。",
+      "ai_label": "画像下部の『イラスト（AI生成）｜イメージ』を目視確認。"
+    },
+    "article_classification": {
+      "type": "チーム分析",
+      "category_badge": null,
+      "reason": "本文の中心は琉球の直近5試合のチーム指標。サイトの試合結果カテゴリにかかわらず、本人の『チーム分析は札なし』指定を適用。"
+    },
+    "handoff": {
+      "ready_executed": false,
+      "published": false,
+      "external_delivery": false,
+      "notion_written": false,
+      "record_location": "このbrief.json。今回の外部送信禁止に従い外部記録は更新していない。"
+    }
+  },
+  "prepared_at": "2026-12-31T00:06:31.257767+00:00",
+  "publication_approved": false
+}

@@ -1,0 +1,73 @@
+{
+  "id": "450e4994e44111022cd2",
+  "article_path": "article-analysis-gunma-20261129.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-gunma-20261129.html",
+  "source_commit": "",
+  "source_blob_sha": "5b1a03b4d7991ff6c2765aa2546c6b10e2e97397",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "63c834adcca9c9835006a01aa409d1067a41ff7f595261ed11a8871415bb69d1",
+  "last_observed_blob_sha": "5b1a03b4d7991ff6c2765aa2546c6b10e2e97397",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/450e4994e44111022cd2/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/450e4994e44111022cd2/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T23:58:49.053963+00:00",
+  "creation_event_id": "37a6cd4aae0da2dd926d",
+  "event_blob_sha": "5b1a03b4d7991ff6c2765aa2546c6b10e2e97397",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/450e4994e44111022cd2/thumbnail.png",
+  "image_sha256": "4e62c51a5a08e5892f411c6f62e362d85d713a47f94133d4ace0cb483308fcbb",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5b1a03b4d7991ff6c2765aa2546c6b10e2e97397",
+    "text_lines": [
+      "群馬",
+      "直近5試合",
+      "全勝の理由",
+      "対象：11/6〜11/18",
+      "イラスト（AI生成）｜イメージ",
+      "出場場面の再現ではありません"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/450e4994e44111022cd2/source.html",
+        "role": "固定版本文の根拠。meta analysis-team、チーム分析 / 独自分析の表示、見出し、対象期間、直近5試合全勝を確認。公開記事は再取得していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/450e4994e44111022cd2/source.txt",
+        "role": "固定版本文の根拠。チーム全体の分析として分類。単一試合のスコア、順位比較、個人成績を表示しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ参照。view_imageで確認。"
+      },
+      {
+        "url": "https://g-crane-thunders.jp/roster/players/detail/naoto-tsuji",
+        "role": "公式プロフィール。選手の容姿確認専用。記事内容や成績の根拠に使っていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "辻直人",
+        "selection": "ランダム",
+        "selection_method": "チーム分析で個人の主役は絞れないため、本文に名前のあるスタンリー・ジョンソン、ケリー・ブラックシアー・ジュニア、辻直人の3名から Python secrets.choice で1名選択。結果は辻直人。",
+        "official_profile": "https://g-crane-thunders.jp/roster/players/detail/naoto-tsuji",
+        "reference_image": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375635/files/user/images/roster/players/detail_2027/naoto-tsuji/fv.jpg",
+        "reference_viewed": true,
+        "observed_features": "中央付近で分けた茶黒の髪、短いサイド、太い眉、細めの目、厚めの唇、幅のある顎、ひげなし。公式写真をview_imageで見て生成イラストと照合。",
+        "depiction": "白と紺の無地ユニフォームでジャンプシュートの構え。1人。名前・背番号・個人成績・ロゴなし。写真の貼り付けなし。",
+        "qualifier": "原稿に対象5試合はすべて欠場と記載あり。出場や活躍を示す絵にせず、選手名・個人成績を出さない。イラスト（AI生成）｜イメージ、出場場面の再現ではありませんを表示。全勝は群馬のチーム成績。"
+      }
+    ],
+    "prompt": "初回生成:\nUse case: ads-marketing / editorial illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. This is a team-analysis article, not a single-game report or player analysis. No category badge.\n\nReference roles: the previously displayed approved C-navy-fullcolor-20261218 image is ONLY the visual style reference: navy background, bold Japanese lettering, natural full-color hand-drawn athlete, lime and orange ink strokes. Do not reuse its person, text, numbers, badge, or dribbling pose. The previously displayed official portrait is ONLY the identity reference for real basketball player Naoto Tsuji (辻直人). Do not paste or reproduce the photograph. Draw a fresh hand-inked illustration with his likeness.\n\nScene and composition: on the RIGHT 43 percent, one dynamic three-quarter-view basketball player preparing a jump shot, upper body turning slightly left, focused face visible beneath the orange ball held just above and forward of his forehead, naturally arranged shooting hand under the ball and guide hand at its side. Both hands anatomically clear with no extra digits; leave space above the ball. Crop intentionally around upper thigh, keeping head, elbows, both hands and ball fully inside canvas. This is a generic imagined playing pose, not a reconstruction of any game. The player is a supporting visual to a team topic, never a claimed participant in the analyzed games. Tsuji did not appear in those five games. No opposing fictional players, no arena, no scoreboard.\n\nIdentity: faithfully hand-draw Naoto Tsuji's official portrait features: adult Japanese man, athletic broad shoulders, natural tan skin, thick straight dark eyebrows, relatively narrow dark eyes, straight broad nose, full lips, broad jaw and softly squared chin, clean shaven with no moustache or goatee, dark brown-black medium-short hair parted near center, loose slightly curved curtain strands across both sides of forehead and shorter sides. Preserve the actual face proportions of the portrait, not the face in the style reference. Jersey and shorts plain WHITE with NAVY edging, no names, no numbers, no logos, no sponsors. Natural full-color skin, brown-black hair, orange basketball, coarse visible brush shapes and energetic ink outlines; strongly illustrated, never photographic.\n\nBackground: deep navy #12305A darkening into darker navy at depth, not black or white. A few directional lime #CCF43B and orange #F08A3C brush strokes behind the figure and restrained brushed underline. Flat clear negative space on the LEFT 57 percent for text. Match the visual punch and Japanese typographic weight of the approved style reference.\n\nText, verbatim, no other words or numbers. Large headline in EXACTLY these three lines, left aligned, approximately upper-left through center-left, with generous margins:\n「群馬」\n「直近5試合」\n「全勝の理由」\nMake 群馬 and 全勝の理由 vivid lime, 直近5試合 white. Heavy condensed bold Japanese print lettering with restrained rough ink edges. Keep every glyph clear and separate. No category tag.\n\nBelow the headline, small but clearly legible white text:\n「対象：11/6〜11/18」\n\nBottom-left, clear white disclosure on navy, not hidden or too small:\n「イラスト（AI生成）｜イメージ」\n「出場場面の再現ではありません」\n\nThe headline describes the team's five-game stretch in the supplied article only. No player name, individual stat, number on jersey, score, invented match outcome, league ranking, date of return, or implication that this player contributed to those wins. All text must be exactly as supplied. 5 percent safe margins. Few elements, clean mobile-thumbnail readability, no logos, no watermark except the required AI disclosure.\n\n修正1回目（最終）:\nEdit the supplied generated thumbnail. Make ONE targeted layout correction: the orange basketball is clipped at the top edge. Scale the entire illustrated player AND both arms AND both hands AND basketball together down by about 12 percent, keeping the figure on the right, and reposition the complete group so the TOP OF THE BALL has at least 55 pixels of visible navy background above it. Keep all head, hair, hands, ball, elbows fully within the canvas. Preserve the intentional lower torso crop if needed. Maintain exactly the same face identity, anatomy, shooting pose, brush illustration, plain white and navy uniform, navy background, lime and orange strokes. Keep canvas aspect ratio and pixel dimensions unchanged. Preserve all existing Japanese text EXACTLY, in exactly the same positions, sizes and colors. Do not add any badge, names, jersey number or logos. Do not change any content. Specifically preserve: 群馬 / 直近5試合 / 全勝の理由 / 対象：11/6〜11/18 / イラスト（AI生成）｜イメージ / 出場場面の再現ではありません. Only reduce and move the complete player-and-ball illustration to fix the top clipping.",
+    "generator": "内蔵 image_gen__imagegen。初回生成1回、ボール上端の見切れを直す修正1回。API/CLIは使用せず。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T00:01:31.955891+00:00",
+  "publication_approved": false
+}

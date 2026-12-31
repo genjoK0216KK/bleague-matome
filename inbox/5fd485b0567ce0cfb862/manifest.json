@@ -1,0 +1,103 @@
+{
+  "id": "5fd485b0567ce0cfb862",
+  "article_path": "article-daily-20261231.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+  "source_commit": "",
+  "source_blob_sha": "8fb5ac7b4c7c4bfeece9d1ecd7f6de8fd442d304",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8611e61b25fcc70f4bbc819201e485441996885f9968bf70bd2374f577be3403",
+  "last_observed_blob_sha": "8fb5ac7b4c7c4bfeece9d1ecd7f6de8fd442d304",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fd485b0567ce0cfb862/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fd485b0567ce0cfb862/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-30T23:58:50.776849+00:00",
+  "creation_event_id": "fab4bd746c00fddd3afe",
+  "event_blob_sha": "8fb5ac7b4c7c4bfeece9d1ecd7f6de8fd442d304",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5fd485b0567ce0cfb862/thumbnail.png",
+  "image_sha256": "b76e06f19a729ee881445bda40772484312828b4e21ac4a75daea1db181217b0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8fb5ac7b4c7c4bfeece9d1ecd7f6de8fd442d304",
+    "text_lines": [
+      "試合結果",
+      "琉球",
+      "ゴールデンキングス",
+      "84-81",
+      "延長勝利｜予測は外れ",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "role": "記事本文の唯一の根拠（固定HTML）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fd485b0567ce0cfb862/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+        "verified_facts": [
+          "1試合の確定結果。琉球ゴールデンキングスがシーホース三河に84-81で延長勝利。",
+          "当サイトの勝者予測は外れ。",
+          "コービー・マキューエンを冒頭、専用節、予測検証で重点的に扱っている。"
+        ],
+        "source_blob_sha_verified": true
+      },
+      {
+        "role": "記事本文の唯一の根拠（固定TXT）",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fd485b0567ce0cfb862/source.txt"
+      },
+      {
+        "role": "承認済みスタイルのみ",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "背景の紺、ライムと白の文字、ライムとオレンジの筆線、自然な肌色の手描きイラストを参照。人物・日付・成績・記事情報は継承していない。"
+      },
+      {
+        "role": "本人の容姿確認のみ・本文の根拠には不使用",
+        "title": "琉球ゴールデンキングス公式 #7 コービー・マキューエン選手 契約のご報告",
+        "url": "https://goldenkings.jp/news/detail/id=26724",
+        "image_urls": [
+          "https://goldenkings.jp/files/user/202612291048_2.jpg",
+          "https://goldenkings.bl.kuroco-img.app/v=1798508610/files/user/_/lp/2026/game/event/46177_2025-26-500x282.jpg"
+        ],
+        "usage": "公式発表内の肖像とプレー写真を実際に見て容姿を確認。写真を完成画像に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コービー・マキューエン",
+        "romanized_name": "Koby McEwen",
+        "selection": "本文の主役",
+        "selection_reason": "新加入選手を戦力に数えなかったことを予測が外れた主因として論じ、冒頭と専用節で重点的に扱っているため。",
+        "official_source": "https://goldenkings.jp/news/detail/id=26724",
+        "official_portrait": "https://goldenkings.jp/files/user/202612291048_2.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5fd485b0567ce0cfb862/references/mcewen-official-portrait-full.jpg",
+        "features_observed": "自然な褐色の肌、やや縦長の輪郭、耳から襟足付近の黒いツイスト／ロックス、ヘッドバンド、細い口ひげと短いあごひげ、目鼻と唇の形を公式写真と照合。",
+        "depiction": "1人のシュート動作を描いた手描きイラスト。白と紺の無地ユニフォーム、無地の紺のヘッドバンド。実際の試合場面を再現したものではない。"
+      }
+    ],
+    "prompt": {
+      "initial": "Use case: ads-marketing.\nAsset type: one Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger PNG, opaque.\nPrimary request: Redesign the supplied approved thumbnail reference into this article's single finished thumbnail. Replace all existing lettering and the existing player; retain the reference's navy, lime and white graphic language and full-color hand-drawn ink-and-brush rendering. The official announcement image is ONLY an identity reference, never a photo element or layout to copy.\nSubject: Exactly one real player, Koby McEwen (コービー・マキューエン), accurately recognizable from the official portrait. Medium-dark warm brown skin, elongated oval face, dark eyes, broad nose, full lips, fine moustache and compact chin goatee, short-to-medium thick black twists/locs hanging near ears and nape, plain dark headband. Athletic muscular shoulders and long arms. Draw him as a full-color hand-painted editorial sports illustration. Preserve these specific face/hair features instead of the player in the style example. The player wears an unbranded white basketball jersey and shorts with navy trim, without any lettering or numbers. Left arm tattoo areas may be simplified dark brush textures without text.\nComposition: Put dynamic upper-three-quarter figure on the right 42 percent, rising into a jump shot, both hands naturally supporting a single orange basketball above his forehead, body twisted slightly left. Face, hair, hands and basketball fully visible and clear, no cropped fingertips, anatomically coherent fingers and elbows. This is a conceptual basketball pose, not a reconstruction of any actual play. No additional players, no spectators, no scoreboard, no hoop required.\nScene: Deep navy #12305A textured background darkening into the distance. Sparse diagonal brush streaks in lime #CCF43B and orange #F08A3C behind the player. Natural skin and hair colors. Bold expressive hand-ink linework and visible paint strokes, crisp readable editorial layout; emphatically illustrated, not photorealistic.\nTypography: Left 58 percent is clean negative space. Small top-left lime label with navy text 「試合結果」. Main winner-and-score hierarchy in exactly three lines, very bold Japanese condensed athletic lettering:\nLine 1 「琉球」 very large white.\nLine 2 「ゴールデンキングス」 white, scaled to fit as one unbroken line; visibly part of the winning team name.\nLine 3 「84-81」 enormous lime, largest text.\nUnder that, a much smaller support line in white 「延長勝利｜予測は外れ」.\nBottom-left in small but clearly legible white type on plain navy, two lines:\n「イラスト（AI生成）」\n「成績をもとにしたイメージ」\nRender precisely those Japanese characters and that ASCII score, with generous safe margins. Main large text limited to those 3 lines. No date and no player name or player statistics. These text elements are grounded only in the supplied fixed article: Ryukyu Golden Kings beat Seahorses Mikawa 84-81 in overtime; the site's pregame winner prediction was wrong. Do not imply that the illustrated shooting pose depicts the actual match.\nConstraints: One complete polished thumbnail only. No logos, league emblems, team crest, sponsors, watermarks, brand marks, uniform numbers, official photographic pixels, pasted cutouts, or other text. Do not copy the reference thumbnail's date, headline, previous player, or figures. Do not copy the reference portrait's red uniform, sponsorships, 19, 7 or news layout. Avoid fake player identities, extra fingers, distorted hands, overlapping face/text, clipped type, busy backgrounds, black or white background.",
+      "revision": "Edit this existing thumbnail with exactly one localized change: remove the small white brand-like logo/three-stripe mark from the player's dark headband above his forehead. Repaint that tiny region as a completely plain unbranded solid dark navy headband, matching the existing painted fabric and lighting. There must be no logo, emblem, stripes forming a brand, letters, or numbers anywhere on the headband. Preserve every other pixel's design as closely as possible: identical Japanese lettering and punctuation, exact 84-81 score, existing AI illustration label, facial likeness of Koby McEwen, hair, pose, hands, ball, jersey, brush marks, navy background, colors, margins, composition and landscape 16:9 dimensions. Do not add anything and do not remove any text."
+    },
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "correction_reason": "初回画像のヘッドバンドにブランド風の白いマークが入ったため、無地に修正。修正後の画像を実見し、除去を確認。",
+      "final_size_pixels": [
+        1672,
+        941
+      ],
+      "final_png_sha256": "b76e06f19a729ee881445bda40772484312828b4e21ac4a75daea1db181217b0",
+      "final_inspection": "修正後画像を目視。試合結果の札、勝者名、84-81、延長勝利と予測は外れの文字、AI注記を読めることを確認。髪型・顔の特徴を公式資料と照合。両手・指・腕の形、顔とボールの見切れ、文字との重なり、紺背景と筆線、ロゴ不在を確認。大きな文字は3行。保存PNGの寸法、PNG各チャンクCRC、生成元と保存先のハッシュ一致、固定HTMLの指定SHA一致を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T00:09:35.506523+00:00",
+  "publication_approved": false
+}
