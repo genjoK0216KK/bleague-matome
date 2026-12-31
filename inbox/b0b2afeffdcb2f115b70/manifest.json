@@ -1,0 +1,95 @@
+{
+  "id": "b0b2afeffdcb2f115b70",
+  "article_path": "article-analysis-alvark-20261231.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-alvark-20261231.html",
+  "source_commit": "",
+  "source_blob_sha": "ccf34b0e86e569f8b9dd8a670e0012f7c0a855de",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fc6f7771042f21144e830fdf5f2afd53946feefd4c891ea57371b7dd0f07b7ce",
+  "last_observed_blob_sha": "ccf34b0e86e569f8b9dd8a670e0012f7c0a855de",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0b2afeffdcb2f115b70/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0b2afeffdcb2f115b70/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T06:28:06.950521+00:00",
+  "creation_event_id": "2ab3144a4a1150b22c85",
+  "event_blob_sha": "ccf34b0e86e569f8b9dd8a670e0012f7c0a855de",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b0b2afeffdcb2f115b70/thumbnail.png",
+  "image_sha256": "88ec00c04e8e6e7b8602cbaaff423879781cb9f0bd3b42bf062b659402b0c11a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "ccf34b0e86e569f8b9dd8a670e0012f7c0a855de",
+    "text_lines": [
+      "アルバルク東京",
+      "直近5試合 4勝1敗",
+      "光る守備",
+      "12/16〜12/27のチーム成績",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0b2afeffdcb2f115b70/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-alvark-20261231.html",
+        "use": "本文の根拠。チーム分析 / 独自分析。アルバルク東京の直近5試合4勝1敗、対象12/16〜12/27、守備が目立つという本文の要点のみ採用。ライブ記事や外部ページの成績は不使用。SHAをGit操作なしで再計算し一致確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b0b2afeffdcb2f115b70/source.txt",
+        "use": "固定HTMLとの照合。個人成績・出場・活躍は画像に記載せず、期間とチーム成績であることを明記。順位・100回あたりの数字・調整済みの優劣は画像に載せない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。人物を特定できない場合の旧ルールは今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の太字、ライムとオレンジの筆線、フルカラーの手描き選手のみ参照。人物・選手名・日付・成績は転用しない。"
+      },
+      {
+        "type": "official_person_profile",
+        "url": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki_base/",
+        "image_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1785072847/files/user/players/2026-27/serious/2627_75_400-500_serious.jpg",
+        "use": "小酒部泰暉の公式プロフィール写真を取得してview_imageで容姿確認。本文・数字の根拠には不使用。写真自体は完成画像に使用しない。"
+      },
+      {
+        "type": "official_person_action_reference",
+        "url": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki/",
+        "image_url": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441681/files/user/_/player_lp/2026-27/osakabe_taiki/images/bg_section_01_pc.jpg",
+        "use": "公式選手紹介内の写真を取得してview_imageで顔の角度・目鼻・髪型を確認。実際の試合場面の再現ではなく、守備姿勢のイメージとして描画。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "小酒部泰暉",
+        "selection": "ランダム",
+        "selection_reason": "記事はチーム分析で、主役となる1選手に絞れないため、本文に名前が登場する6選手からPython secrets.choiceで等確率に1人抽選した。",
+        "candidate_pool": [
+          "キヨンテ・ジョンソン",
+          "ディー・ジェイ・ホグ",
+          "ライアン・ロシター",
+          "ラクラン・オルブリッチ",
+          "小酒部泰暉",
+          "テーブス海"
+        ],
+        "official_reference": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki_base/",
+        "additional_official_reference": "https://www.alvark-tokyo.jp/player_lp/osakabe_taiki/",
+        "visual_features_checked": "黒い直毛と斜めに流れた前髪、短い側頭部、耳の輪郭、ひげのない細めの顎、目鼻、自然な肌色を公式写真と完成イラストで確認。",
+        "depiction": "白と紺の無地ユニフォームで低く構えた守備姿勢のイラスト。個人名・背番号・個人成績・出場や活躍の記載なし。ロゴ・スポンサー文字・公式写真の貼付なし。イラスト（AI生成）とイメージを明記。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT (verbatim):\nUse case: illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, wide 16:9, preferably 1536x864 or larger, opaque PNG. This is a new original full-color hand-drawn illustration with integrated Japanese typography.\n\nReference roles: The previously viewed approved navy thumbnail is STYLE REFERENCE ONLY: deep navy background, bold readable Japanese text, natural full-color player, rough ink and lime/orange brush accents. Do not reuse that thumbnail's person, labels, dates or facts. The previously viewed two official photographs of real basketball player Taiki Osakabe (小酒部泰暉) are LIKENESS REFERENCES ONLY, not photos to paste. Do not reproduce their photographic background, logos, sponsors, jersey text, jersey number or composition.\n\nSubject: exactly ONE real player, Taiki Osakabe. Faithfully illustrate the official portrait's youthful Japanese face, straight black hair with a long side-swept fringe across his forehead and closely cut sides, pronounced ears, narrow clean-shaven jaw, dark attentive almond-shaped eyes, straight nose, closed defined lips, natural warm skin and athletic shoulders. He must resemble the official reference, not the mature bearded man in the style reference. Fully hand-painted ink and gouache texture, NOT photorealistic. Plain white basketball uniform with navy trim and matching shorts; absolutely no logo, brand, sponsor, letters, numbers or tattoos.\n\nScene and composition: right 42% of canvas, large player in a dynamic low defensive lateral slide, bent knees and engaged posture, torso angled toward the left, face in a clear three-quarter view looking left. One forearm reaches outward at chest height and the other extends lower for balance; both hands visible, anatomically plausible, five natural fingers per hand. Frame head through knees and keep head, elbows and hands clear of the frame edges. No second person or crowd figures, no ball needed. This is a conceptual basketball play illustration, not a reconstruction of any real match, no hoop or scoreboard. Large unobstructed copy on left 58%. A few diagonal lime and orange brush strokes behind player convey movement. Strong crisp silhouettes, plenty of negative space, no unnecessary objects.\n\nPalette and typography: background deep navy #12305A fading darker into distance, never flat black or white. Text lime #CCF43B and white. Rough brush strokes only lime and orange #F08A3C. Natural skin/hair colors. Bold heavy Japanese sans-serif with hand-ink texture, exceptionally readable at small thumbnail size. Main headline consists of exactly THREE lines, all confined to left area with generous margins and no overlap with face or hands:\nLine 1 (white, bold): 「アルバルク東京」\nLine 2 (white, bold; highlight only 4勝1敗 in lime): 「直近5試合 4勝1敗」\nLine 3 (largest, lime): 「光る守備」\nThese are TEAM-level statements. Do not write the player's name, personal stats, or claim his participation or performance. This is a TEAM ANALYSIS article: no category badge, no upper-left tab, no 試合結果 or 選手分析 label. Do not add a single-game score.\n\nSmall clear supporting text beneath main headline, white, exactly:\n「12/16〜12/27のチーム成績」\nBottom-left disclosure, clean readable white, exact Japanese characters:\n「イラスト（AI生成）｜イメージ」\nThe disclosure must not be tiny or clipped. All text inset at least 4% from canvas edges. Text must be exactly as specified, no other text. Preserve the correct Japanese words and numbers. Do not reproduce any official photograph, team logo, league logo, sponsor, watermark, or actual uniform branding.\n\nSINGLE CORRECTION PROMPT (verbatim):\nEdit this thumbnail with ONE targeted layout correction: the player's hand on the viewer's right touches and is cut off by the right edge, and his hair is too close to the top edge. Uniformly scale the illustrated player down to approximately 88% of its current size, keeping him centered in the right half. Keep at least 4% of canvas width as empty navy margin between the ENTIRE rightmost hand, including every fingertip, and the right edge; keep at least 5% of canvas height above his hair. Preserve the same dynamic bent-knee defensive pose, real Taiki Osakabe likeness, clean-shaven face, side-swept straight black hair, full-color ink illustration, plain white/navy uniform and exactly two anatomically natural hands with five fingers each. Ensure neither hand overlaps text. The lower thighs/knees may continue beyond the bottom composition but no head or hands should be cut.\n\nPreserve ALL existing Japanese text verbatim, its positions, its three headline lines, its strong readability, and the deep navy #12305A, lime #CCF43B, white and orange #F08A3C palette:\nアルバルク東京\n直近5試合 4勝1敗\n光る守備\n12/16〜12/27のチーム成績\nイラスト（AI生成）｜イメージ\n\nDo not add a category tab, player name, personal statistic, jersey number, logo, sponsor, extra person, ball, photo or new text. Keep the same wide 16:9 resolution and polished hand-drawn editorial style. Return one final PNG.",
+    "generator": "内蔵 image_gen.imagegen。初回生成1回、見切れ修正1回。最終画像1672×941px PNG。CLI・外部画像生成API不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T06:31:44.230928+00:00",
+  "publication_approved": false
+}
