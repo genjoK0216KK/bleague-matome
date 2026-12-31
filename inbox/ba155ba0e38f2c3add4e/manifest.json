@@ -1,0 +1,105 @@
+{
+  "id": "ba155ba0e38f2c3add4e",
+  "article_path": "article-daily-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "b6ca0c2acabf68b5cc65e1057c4ff48d5c06e242",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "5a51935b366883337471521220166c6d86a4fa13c1d059a7bf09ed91ec80a31c",
+  "last_observed_blob_sha": "b6ca0c2acabf68b5cc65e1057c4ff48d5c06e242",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba155ba0e38f2c3add4e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba155ba0e38f2c3add4e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T23:26:01.832080+00:00",
+  "creation_event_id": "8d239396a5a599c4c5ab",
+  "event_blob_sha": "b6ca0c2acabf68b5cc65e1057c4ff48d5c06e242",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ba155ba0e38f2c3add4e/thumbnail.png",
+  "image_sha256": "a9d640ae756e7635e96847e919f9ca9058b345a3a1ddefb470265ed42c2c261a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b6ca0c2acabf68b5cc65e1057c4ff48d5c06e242",
+    "text_lines": [
+      "試合前予想",
+      "A東京 vs 群馬",
+      "2027.1.1",
+      "17:05 開始",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba155ba0e38f2c3add4e/source.html",
+        "role": "本文根拠（固定原稿）",
+        "evidence": "試合前予測 / 独自分析。アルバルク東京と群馬クレインサンダーズが1月1日17時5分に対戦。記事日付2027.01.01。記事URLは識別にのみ使用し、ライブ記事は取得していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ba155ba0e38f2c3add4e/source.txt",
+        "role": "本文根拠（固定原稿）",
+        "evidence": "HTMLと一致する対戦カード・日付・時刻を確認。過去対戦の100-86等を当日のスコアとして使用しない。予測や選手の出場を確定事項として記載しない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "evidence": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、自然な肌と髪のフルカラーイラスト。元画像の選手・日付・成績・文言は使用しない。"
+      },
+      {
+        "url": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/",
+        "role": "キヨンテ・ジョンソンの容姿のみを確認する公式資料"
+      },
+      {
+        "url": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "role": "ケリー・ブラックシアー・ジュニアの容姿のみを確認する公式資料"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キヨンテ・ジョンソン",
+        "team_in_source": "A東京",
+        "selection": "ランダム",
+        "selection_method": "本文に登場するA東京の4選手（キヨンテ・ジョンソン、ディー・ジェイ・ホグ、オルブリッチ、ロシター）からPython secrets.choiceで1人を選択。チーム比較の試合前予想であり、特定選手を記事唯一の主役とは扱わない。",
+        "official_source": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson/",
+        "reference_image": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441750/files/user/_/player_lp/2026-27/keyontae_johnson/images/kv_sp.jpg",
+        "supplementary_image": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441750/files/user/_/player_lp/2026-27/keyontae_johnson/images/bg_section_01_sp.jpg",
+        "visual_check": "公式画像をダウンロードしてview_imageで確認。短い密なアフロ、太い眉、明るい灰緑色の目、頬の輪郭、薄い口ひげとあごひげを参照。生成画像では白い無地ユニフォームで手前に描写。顔・髪・口ひげ・あごひげが参照に沿うことを目視確認。",
+        "image_treatment": "写真は容姿確認のみ。元写真の貼付・写真風表現・公式ロゴ・スポンサー文字・背番号は不使用。画像に選手名、出場、成績、活躍の記述はない。"
+      },
+      {
+        "name": "ケリー・ブラックシアー・ジュニア",
+        "team_in_source": "群馬",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する群馬の4選手（スタンリー・ジョンソン、ケリー・ブラックシアー・ジュニア、トレイ・ジョーンズ、ジェームズ・ベル）からPython secrets.choiceで1人を選択。",
+        "official_source": "https://g-crane-thunders.jp/roster/players/detail/kerry-blackshear-jr",
+        "reference_image": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375653/files/user/images/roster/players/detail_2027/kerry-blackshear-jr/fv.jpg",
+        "visual_check": "公式プロフィール画像をダウンロードしてview_imageで確認。短く刈った髪、広い額、太い眉、鼻と厚い唇、あごから輪郭に沿う短いひげを参照。生成画像では紺の無地ユニフォームで右奥に描写。顔・短髪・ひげ・体格の特徴を目視確認。",
+        "image_treatment": "写真は容姿確認のみ。元写真の貼付・写真風表現・公式ロゴ・スポンサー文字・背番号は不使用。画像に選手名、出場、成績、活躍の記述はない。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, wide landscape 16:9, 1600 x 900 pixels, opaque PNG. Built-in image generation only.\n\nEditorial content: a PRE-GAME PREVIEW of A東京 vs 群馬 on 2027年1月1日. This is an imagined basketball illustration, not a depiction of an actual game event or confirmation that a player will appear. The only article facts to put on the image are the matchup, date and start time listed below.\n\nApproved art direction: deep navy #12305A background becoming darker into the distance, lime #CCF43B and pure white typography, energetic dry-brush strokes in lime and orange #F08A3C. Full-color hand-painted sports editorial illustration with bold ink contours, visible brushwork, natural skin and hair colors, orange basketball. Match the approved navy/full-color reference visible in the conversation in medium and typography, but do NOT copy its player, wording, date, numbers or layout. No white or black background. Few strong elements. Refined, dynamic, readable as a small article card.\n\nTwo real players only, selected randomly from players named in the source article, one per team. Use the official portrait appearance checked in the conversation, but completely redraw as hand-painted illustrations, never paste photographs:\n1. Keyontae Johnson of A東京: muscular stocky young Black athlete, medium brown skin, short dense rounded black afro with tapered sides and softly squared top, prominent dark eyebrows, gray-green eyes, broad defined cheekbones, full lips, thin moustache and small pointed chin goatee, no full heavy beard. His official Alvark portrait is the one with a short afro and a chin goatee. Plain WHITE basketball jersey with NAVY trim, blank, unnumbered.\n2. Kerry Blackshear Jr of 群馬: taller strongly built Black athlete, warm deep brown skin, close-cropped black hair with visible high forehead, heavy slightly arched eyebrows, broad nose and full lips, neatly short trimmed beard along jaw and chin with moustache; subtly longer face than Johnson. His official Gunma portrait has very short hair and a short jaw beard. Plain NAVY basketball jersey with WHITE trim, blank, unnumbered.\n\nComposition: place both players on the right half in an energetic imagined one-on-one basketball play. Johnson in the foreground driving low and controlling a single orange basketball with one hand; taller Blackshear behind and toward the far right in a defensive stance, tracking him with one arm raised and the other extended. Show both recognizable faces in three-quarter view, with natural athletic motion, clearly separated arms, anatomically correct hands and plausible ball contact. Faces and hands fully inside the safe area; lower bodies may end in deliberate painterly strokes. No hoop needed, no extra people. Use diagonal lime and orange brush accents behind them, leaving the left half calm for type.\n\nTypography: very bold, slightly condensed Japanese sports headline with subtly rough ink edges, excellent contrast. All text completely unobstructed with generous 60px safe margins. The matchup and date are the dominant two large lines. No more than three large text lines.\n\nExact visible text, and no other text:\n- Small upper-left lime category tab, navy lettering: 「試合前予想」\n- Huge headline, first line, lime or white: 「A東京 vs 群馬」\n- Huge headline, second line, lime: 「2027.1.1」\n- Smaller supporting line, white: 「17:05 開始」\n- Bottom-left clearly readable small white disclosure: 「イラスト（AI生成）｜イメージ」\n\nDo not include quotation brackets around any printed text. Preserve the Japanese characters exactly. Print the disclosure clearly, not microscopic.\nNo player names anywhere, no individual statistics, no winning team claim, no score, no outcome prediction, no scoreboards, no jersey numbers, no team names on clothing, no logos of teams or league or sponsors, no brand marks, no watermarks, no official photographs or photographic textures. Do not imitate a real match photograph. Deliver one complete polished illustrated thumbnail.",
+    "generator": {
+      "name": "image_gen__imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output": "generated.png",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a9d640ae756e7635e96847e919f9ca9058b345a3a1ddefb470265ed42c2c261a",
+      "qa_method": "生成画像の表示を実際に目視。文字・数字・予想であること・両選手の顔・髪・ひげ・手・ボール接触・見切れ・ロゴ不使用・AI注記を確認。PNGヘッダーで寸法を確認し、保存後のバイト一致と固定HTMLのblob SHA一致を確認。",
+      "qa_notes": "試合前予想の札、A東京 vs 群馬、2027.1.1、17:05 開始が読める。最終スコア・勝者・選手名・個人成績を表示していない。両選手の顔と手、ボールは収まり、文字に遮蔽や欠けはない。描写は1対1のイメージで実際の試合場面を断定しない。下部にイラスト（AI生成）｜イメージを表示。",
+      "publication": "未実施。ready、git操作、公開、外部送信は行っていない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T23:28:34.208446+00:00",
+  "publication_approved": false
+}
