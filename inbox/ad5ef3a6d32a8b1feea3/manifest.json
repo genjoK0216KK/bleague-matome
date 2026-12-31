@@ -1,0 +1,133 @@
+{
+  "id": "ad5ef3a6d32a8b1feea3",
+  "article_path": "article-games-20261231.html",
+  "article_url": "https://basuke-matome.jp/article-games-20261231.html",
+  "source_commit": "",
+  "source_blob_sha": "8e1e7892768047139333694a7efd920db98666d3",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4d81cc815f59f8ccc227cdc2004d96feb3795aae792513404b1a4f4fb609bddf",
+  "last_observed_blob_sha": "8e1e7892768047139333694a7efd920db98666d3",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T00:09:52.581088+00:00",
+  "creation_event_id": "a068f3847f248c8ead60",
+  "event_blob_sha": "8e1e7892768047139333694a7efd920db98666d3",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ad5ef3a6d32a8b1feea3/thumbnail.png",
+  "image_sha256": "d9a6b077b3452160f031163efa3eb2a29d5934922f8651477b25868782296cba",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "8e1e7892768047139333694a7efd920db98666d3",
+    "text_lines": [
+      "日程・順位",
+      "2026.12.31",
+      "リーグ戦なし",
+      "B.PREMIER・B.ONE・B.NEXT",
+      "09:00 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20261231.html",
+        "used_for": "記事の種類、日付、リーグ戦なしの記述、対象3リーグ、資料取得時刻。本文根拠は固定HTMLとTXTのみ。"
+      },
+      {
+        "type": "article_body",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/source.txt",
+        "used_for": "固定HTMLから抽出された文章との照合。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "used_for": "画像生成・検品ルール。人物の選定と注記は今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "view_imageで目視確認。深い紺、ライムと白の見出し、ライムとオレンジの筆線、フルカラー手描き選手。"
+      },
+      {
+        "type": "official_player_pool",
+        "url": "https://www.bleague.jp/roster/?o=random&pageID=9&tab=1&year=2026",
+        "used_for": "検索結果に掲載されていたB.LEAGUE選手12名を候補に無作為抽選。ランダム順のため再閲覧で表示選手は変わり得る。記事本文の根拠には使用していない。"
+      },
+      {
+        "type": "official_current_roster",
+        "url": "https://www.sunrockers.jp/team/players/",
+        "used_for": "選出選手の現役在籍と公式プロフィールリンクの確認のみ。"
+      },
+      {
+        "type": "official_contract",
+        "url": "https://www.sunrockers.jp/news/detail/id=22693",
+        "used_for": "2026-27シーズン契約の確認のみ。成績は画像に使用していない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://www.sunrockers.jp/lp/josh-hawkinson/",
+        "used_for": "本人の容姿を確認する公式資料。記事本文の根拠には使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジョシュ・ホーキンソン",
+        "english_name": "Josh Hawkinson",
+        "selection": "ランダム",
+        "selection_reason": "固定原稿には選手名も個別クラブ名もないため、本人指定の第3順位であるB.LEAGUEの現役選手から選出。",
+        "selection_method": "B.LEAGUE公式選手一覧の検索結果に表示された12名を候補とし、Python random.SystemRandom().choiceで1名を抽選。",
+        "candidate_pool": [
+          "デリック・マイケル・エクスザビエロ",
+          "ジョシュ・ホーキンソン",
+          "中村 拓人",
+          "佐藤 巧",
+          "ホール 百音 アレックス",
+          "シェーファー アヴィ幸樹",
+          "岡田 侑大",
+          "泉 登翔",
+          "淺野 ケニー",
+          "高島 紳司",
+          "キング 開",
+          "介川 アンソニー翔"
+        ],
+        "profile_url": "https://www.sunrockers.jp/lp/josh-hawkinson/",
+        "official_image_urls": [
+          "https://sunrockers.bl.kuroco-img.app/v=1789703093/files/user/26-27_SEASON/lp/players/img/josh_profile_img01.png",
+          "https://sunrockers.bl.kuroco-img.app/v=1790335954/files/user/26-27_SEASON/lp/players/img/josh_mv_img01.png"
+        ],
+        "local_reference_files": [
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/tmp/imagegen/josh-official-profile.png",
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/tmp/imagegen/josh-official-main.png"
+        ],
+        "visual_reference_checked": true,
+        "observed_features": "短い茶色の髪を後ろと横へ流し、側頭部は短く刈る。広い額、明るい肌、青灰色の目、まっすぐな鼻、縦長で角のある輪郭、ごく薄い口周りと顎のひげ。大柄な体格。",
+        "rendered_as": "白と紺の無地ユニフォームでボールを両手に構えるパス動作の手描きイラスト。名前・背番号・チーム名・成績を表示せず、特定試合の再現としない。公式写真は貼り付けていない。",
+        "likeness_review": "生成画像を公式プロフィール写真と目視比較し、髪型、額、輪郭、目鼻、薄いひげの主要特徴を確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, 1536 x 864 pixels or larger equivalent, PNG. This is a new original hand-drawn editorial illustration with integrated typography.\n\nARTICLE FACTS (the only article content to display): The fixed manuscript headline is \"12/31 リーグ戦なし\"; article date is \"2026.12.31\". It says no league games on that day in B.PREMIER, B.ONE, and B.NEXT. Source retrieval time is 2026-12-31 09:00 JST. This is a schedule/no-league-games article, not a game result, not a prediction or player analysis.\n\nVISUAL STYLE: Match the approved navy/full-colour thumbnail reference previously inspected: deep navy #12305A background that darkens toward the distance, subtle rough ink texture, bold hand-inked contours, painterly full-colour athlete, natural skin and hair colours, orange basketball, energetic but sparse lime #CCF43B and orange #F08A3C dry-brush strokes. White and lime thick condensed Japanese typography. No white or pure-black background, no photography, no photorealism, no 3D. Crisp and readable at small article-list size.\n\nMAIN SUBJECT: Exactly one REAL player: Josh Hawkinson, ジョシュ・ホーキンソン. He was randomly selected; do NOT print his name, jersey number, team name, statistics, achievements, or participation claim anywhere. Depict recognizable likeness from the official Tokyo Sunrockers profile images previously inspected: a very tall, broad-shouldered athletic man with fair lightly pink skin; short light-to-medium brown hair swept back and sideways on top with closely faded sides; high broad forehead and slightly recessed temples; blue-grey eyes under straight medium-brown eyebrows; long straight nose; long oval-to-rectangular face, firm square chin and broad jaw; very light brown stubble along jaw/upper lip, NOT a thick beard. Concentrated natural expression. Avoid a generic invented player. Use plain white basketball jersey and shorts with navy edging and navy fabric shadows, with no marks, names, numbers, logos, sponsor lettering or brand symbols. An optional plain navy compression sleeve on his right forearm is fine.\nPOSE AND COMPOSITION: Place him in the right 40 percent of the frame, clearly the central illustrated subject. Dynamic three-quarter standing pivot in a wide athletic stance, torso turning slightly toward the left, holding an orange basketball securely in BOTH HANDS close to his right shoulder, preparing an overhead pass. His face remains clear and large. Show head, both arms and hands, torso and bent thighs. Crop only lower legs at the bottom if needed; do not clip head, ball, hands or elbows. Correct anatomy, plausible five-finger hands around the ball, exactly two arms. This is a generic imagined basketball movement, NOT a depiction of a specific actual game or event. No opponent, no crowd, no arena branding, no scoreboard, no hoop needed. Arrange diagonal lime and orange brush streaks behind him without crossing any text.\n\nTYPOGRAPHY, EXACT STRINGS:\n- Top-left SMALL lime brush label, navy lettering: \"日程・順位\"\n- Left area, first GIANT lime headline line: \"2026.12.31\"\n- Left area, second GIANT white headline line: \"リーグ戦なし\"\nThe above date and no-league-games message are the largest elements, only TWO large lines. Keep the entire second line intact and readable, allow generous width on the left. Do not substitute \"試合なし\": retain the league qualifier \"リーグ戦なし\".\n- Beneath the headline, one smaller white supporting line: \"B.PREMIER・B.ONE・B.NEXT\"\n- Lower-left small white timestamp line: \"09:00 JST時点\"\n- Bottom-left clearly legible white disclosure: \"イラスト（AI生成）｜イメージ\"\n\nNothing else should be written in the image. No player name, team name, score, jersey number, watermark, league logo, sponsor logo, trophy, result or invented statistic. The league names are plain text, not logos. Do not carry over any date, player, text or stats from the style reference. Keep all text comfortably within at least 5% safe margins and away from the player. Athlete skin is full colour; no monochrome lime athlete. Produce a polished, cohesive, clean high-impact thumbnail with hand-drawn brushwork and ample negative space.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "original_output": "/Users/genjo/.codex/generated_images/01a2c96e-83f1-7a43-85d6-235e20299ace/exec-197961ad-b7a0-4564-b7a8-96e1e98888d6.png",
+      "saved_output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad5ef3a6d32a8b1feea3/generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "d9a6b077b3452160f031163efa3eb2a29d5934922f8651477b25868782296cba",
+      "inspection": "生成画像を実際に表示して目視検品済み。日付と見出し、対象リーグと09:00 JST時点、人物の容姿、両腕・手指、文字の見切れなし、注記を確認。公式ロゴ・スポンサー文字・人物名・成績の表示なし。保存後に元PNGとのバイト一致と寸法を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T00:12:52.354559+00:00",
+  "publication_approved": false
+}
