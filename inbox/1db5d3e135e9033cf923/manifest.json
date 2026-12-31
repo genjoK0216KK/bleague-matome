@@ -1,0 +1,84 @@
+{
+  "id": "1db5d3e135e9033cf923",
+  "article_path": "article-daily-20261231.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+  "source_commit": "",
+  "source_blob_sha": "1b4b87d4a96452fbf04bd5393b77d9b93a44094a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f6e28e738bd1766745da0acad4a0e5cbb74f8523d5f10cd6d64aab780611da95",
+  "last_observed_blob_sha": "1b4b87d4a96452fbf04bd5393b77d9b93a44094a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T03:32:42.947724+00:00",
+  "creation_event_id": "ab16886f9249d1b1eaea",
+  "event_blob_sha": "1b4b87d4a96452fbf04bd5393b77d9b93a44094a",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1db5d3e135e9033cf923/thumbnail.png",
+  "image_sha256": "eed1c00b1518571509f009628854d1e1aa07fb1ad998e170fb4a4f0431a836c6",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1b4b87d4a96452fbf04bd5393b77d9b93a44094a",
+    "text_lines": [
+      "試合結果",
+      "12月31日",
+      "試合結果",
+      "予測の検証",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/source.html",
+        "role": "固定本文。記事種類・公開日・主役選手・表現の唯一の根拠（source.txtと併用）。",
+        "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+        "blob_sha_verified": true
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/source.txt",
+        "role": "固定本文。見出し「試合結果」、記事日付2026.12.31、「予測の検証 / 独自分析」を確認。",
+        "classification": "試合結果",
+        "headline_decision": "主題は12月30日の琉球対三河の検証だが、12月27日の別試合の結果と1月2日の次戦比較・予測も含む。1試合だけを扱う条件に限定せず、指定の代替表示として「試合結果」と記事日付「12月31日」を採用。スコア・勝者名は表示しない。",
+        "qualifiers": "次戦予想を確定した結果として扱わない。描写は特定の実際の試合・決勝シュート等の再現ではない。"
+      },
+      {
+        "url": "https://goldenkings.jp/news/detail/id=26724",
+        "role": "球団公式の選手紹介写真。容姿の参照にのみ使用し、本文の成績・日付・見出しの根拠には使用しない。",
+        "image_urls": [
+          "https://goldenkings.bl.kuroco-img.app/v=1798508922/files/user/202612291048_2-500x281.jpg",
+          "https://goldenkings.bl.kuroco-img.app/v=1798508610/files/user/_/lp/2026/game/event/46177_2025-26-500x282.jpg"
+        ]
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル。配色と手描き表現を参照し、人物・文字は持ち越さない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コービー・マキューエン（Koby McEwen）",
+        "selection": "本文の主役",
+        "selection_reason": "導入・専用見出し・予測検証で加入後初戦と戦力評価が大きく扱われているため。",
+        "reference_source": "琉球ゴールデンキングス公式「#7 コービー・マキューエン選手 契約のご報告」",
+        "reference_url": "https://goldenkings.jp/news/detail/id=26724",
+        "local_reference_paths": [
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/references/mcewen-official-profile.jpg",
+          "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1db5d3e135e9033cf923/references/mcewen-official.jpg"
+        ],
+        "observed_appearance": "黒い短めのツイスト状の髪、黒いヘッドバンド、縦長の輪郭、鼻と唇の形、口ひげとあごひげ、自然な褐色の肌を参照。公式写真は貼り込まずイラスト化。",
+        "depiction": "シュートに入る姿勢のイメージ。実際の試合場面の再現ではない。選手名・個人成績・背番号は画像に表示しない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: style-transfer / editorial sports illustration.\nCreate ONE finished Japanese basketball news thumbnail by editing the approved style template (first input). Landscape 16:9, 1600x900 or equivalent resolution above 1000px wide. Opaque PNG.\nInput 1 is the approved graphic template: retain its deep navy palette, full-color hand-inked player illustration, punchy Japanese typography and lime/orange brush texture, but replace ALL existing text and its player and change composition.\nInput 2 is an official club introduction portrait of Koby McEwen, solely an appearance reference. Input 3 is an official action photograph of the same player: he is the player in RED on the LEFT, wearing the black headband, not the black-uniform defender. Never copy/paste these photographs, their text, logos, or their composition into the output.\nSubject: one real player only, Koby McEwen / コービー・マキューエン. Faithfully illustrate the observed person: deep medium-brown skin, narrow oval face with defined cheekbones, dark attentive eyes, prominent nose, full lips, thin mustache and short chin goatee, black medium-short separated twist/braid locks ending around the ears and nape, plain dark headband. Athletic muscular basketball guard physique. No invented second player.\nScene: energetic generic jump-shot preparation, shown from thighs upward on the LEFT half, body on a diagonal, both elbows naturally bent, two anatomically correct hands controlling an orange basketball above and just forward of his forehead; keep his face unobstructed. No rim needed. Plain WHITE sleeveless uniform with NAVY edging and plain white/navy shorts. No jersey number, text, sponsor, brand, logo or crest. Natural skin and hair colors. Distinct visible ink and brush strokes, illustrated painted shadows, no photographic rendering.\nThis is an illustrative imagined basketball pose, NOT a reenactment of an actual game, winning shot or specific play. No scoreboard, opponent, trophy, crowd or arena identifiers.\nComposition: player dominates left 44%, headline dominates right 52%. Small article-type badge in the UPPER LEFT, with space between badge and player. Keep head, ball, fingers, all lettering within safe margins, at least 45px. Clear empty navy area behind all words. Few elements and very readable at small article-card size. Subtle lime #CCF43B and orange #F08A3C brush streaks behind player only.\nPalette: deep navy #12305A darkening into depth, never white or black background; lime #CCF43B and WHITE lettering; orange accents and orange ball. Full color player, NOT monochrome.\nEXACT TEXT, and no other text:\n- Upper-left SMALL lime brush badge, dark navy characters: 「試合結果」\n- Right-side HUGE bold Japanese headline on exactly TWO lines:\n「12月31日」\n「試合結果」\nFirst line lime, second line white, comparable bold size. Do not display Japanese quotation marks.\n- Under headline a smaller white line: 「予測の検証」\n- Bottom-right small but clearly legible footer on two lines:\n「イラスト（AI生成）」\n「イメージ」\nAll Japanese characters must be exact and readable; no clipping.\nDo NOT carry over any text, names, numbers or face from the style template. No score, winning team name, player name, player statistics, year, branding, league or team logos. The article includes multiple game references, so the only large number is the source article date 12月31日.\nFinish as a polished hand-drawn sports editorial illustration with confident ink outlines and dynamic brushwork.\n\nONE ALLOWED CORRECTION\nEdit this thumbnail with ONE precise change: remove the small white brand-like triangular mark from the black headband, replacing it seamlessly with plain black/navy fabric. The headband must be entirely unbranded, with NO logo, symbol, lettering or decorative mark. Preserve all other pixels and design elements as closely as possible: the same Koby McEwen facial likeness, hairstyle, natural skin colors, jump-shot pose, hands, ball, white/navy uniform, navy background, lime/orange brush strokes, all Japanese words, exact typography, layout, and image dimensions. Do not add any other content. Output one finished opaque PNG.",
+    "generator": "内蔵 image_gen__imagegen。初回生成1回、修正1回（ヘッドバンドの不要なマークを除去）。API・CLI生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T03:36:07.544393+00:00",
+  "publication_approved": false
+}
