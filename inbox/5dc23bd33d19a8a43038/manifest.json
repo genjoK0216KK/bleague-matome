@@ -1,0 +1,87 @@
+{
+  "id": "5dc23bd33d19a8a43038",
+  "article_path": "article-jpn-august.html",
+  "article_url": "https://basuke-matome.jp/article-jpn-august.html",
+  "source_commit": "",
+  "source_blob_sha": "6f34b14cf720027eeb24e0c03132dc695fd9df36",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "c3e05c1521efd9a2ff2b17d67bd8e9cfee682b9a4cc5e7a09ff2fe542e33f218",
+  "last_observed_blob_sha": "6f34b14cf720027eeb24e0c03132dc695fd9df36",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5dc23bd33d19a8a43038/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5dc23bd33d19a8a43038/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T17:06:26.678294+00:00",
+  "creation_event_id": "d2bec6e3c4a48f881ca8",
+  "event_blob_sha": "6f34b14cf720027eeb24e0c03132dc695fd9df36",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5dc23bd33d19a8a43038/thumbnail.png",
+  "image_sha256": "29fe69071056bb1f8ffd5d16129877066aa9ace0c1d60057905ae9cf5d8641ce",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6f34b14cf720027eeb24e0c03132dc695fd9df36",
+    "text_lines": [
+      "日程・順位",
+      "2026年8月",
+      "日本代表 強化試合",
+      "4試合 開催へ",
+      "報道時点の見込み",
+      "詳細は公式発表待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5dc23bd33d19a8a43038/source.html",
+        "role": "固定原稿・記事本文の根拠。HTMLのblob SHAを生成前後に照合。見出し、lead、概要表および未確定の注記を確認。関連記事は根拠にしない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5dc23bd33d19a8a43038/source.txt",
+        "role": "固定原稿・本文照合。2026年8月、男子日本代表、強化試合計4試合の開催見込み。会場・日程・試合数の詳細は公式発表待ち。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイルのみ参照。view_imageで確認。人物、記事内容、日付、数字は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "ランダム",
+        "method": "本文に選手名がないため、本文のチームである男子日本代表のJBA公式ロスター12名からPython random.SystemRandom().choiceで1人抽選。",
+        "selection_source": "https://www.japanbasketball.jp/japan/89448",
+        "selection_source_title": "JBA公式・2026年8月30日発表 男子日本代表12名ロスター。選手選定だけに使用し、本文の事実を補完しない。",
+        "candidate_names": [
+          "齋藤拓実",
+          "河村勇輝",
+          "八村塁",
+          "渡邊雄太",
+          "馬場雄大",
+          "西田優大",
+          "ジョシュ・ホーキンソン",
+          "富永啓生",
+          "シェーファー アヴィ 幸樹",
+          "佐々木隆成",
+          "高島紳司",
+          "吉井裕鷹"
+        ],
+        "appearance_source": "https://www.joc.or.jp/athletes/yukikawamura/index.html",
+        "appearance_image": "https://www.joc.or.jp/assets/kawamurayuki.webp",
+        "appearance_source_title": "日本オリンピック委員会（JOC）公式・河村勇輝プロフィール写真。容姿だけに使用。",
+        "inspected_features": "公式写真をview_imageで目視。短い黒髪の分け目と前髪、卵形から顎にかけての輪郭、暗い目、鼻、ひげのない頬と口元を確認。生成画は表情をプレー中の集中した表情に変えた手描きイラスト。",
+        "depiction": "パス動作のイメージ。特定試合の実景や当該4試合への出場を示さない。画像内に選手名・成績・背番号なし。白と紺の無地ユニフォーム、自然な肌と髪、オレンジのボール。",
+        "visual_qa": "生成PNGのプレビューに表示差があったため、PNGの画素を確認したうえでsipsによる確認用JPEGをview_imageで目視。本文由来の文字と数字、開催見込みの留保、人物の顔・手・腕、見切れ、ロゴ等の不在、AI表記を確認。納品PNGは生成原本の無加工コピー。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, target 1536x864 or 1920x1080 PNG.\nUse the approved navy/full-color hand-painted style visible in this conversation (C-navy-fullcolor-20261218.png). It is a STYLE reference only: do not carry over its person, date, statistics, or text. The other viewed image, the JOC official portrait of Yuki Kawamura, is a LIKENESS reference only. Do not paste or reproduce either reference image.\nBACKGROUND: deep navy #12305A fading darker into depth, subtle paper/ink texture. Energetic dry-brush strokes in lime #CCF43B and orange #F08A3C behind the player, sparse and confident. No white or black canvas.\nSUBJECT: the real professional basketball player Yuki Kawamura (河村勇輝), one player only. Faithful hand-drawn face based on the viewed JOC official portrait: short dark black-brown hair, natural side part and curved fringe swept away from forehead, tidy sides, dark straight eyebrows, alert dark almond eyes, youthful oval face tapering to rounded chin, defined ears, smooth clean-shaven cheeks and upper lip, natural light warm skin. Compact athletic guard build. Recognizably Kawamura, not a generic invented player. Natural full-color skin and hair, white basketball jersey and shorts with navy trim, completely blank with no logo, sponsor, letters, or number.\nPOSE: dynamic three-quarter action view on the RIGHT 43 percent, stepping into a fast two-handed chest pass, torso twisted left, orange basketball held by two anatomically correct hands just forward of his right chest before release, focused face clearly visible. Both arms connect naturally and both hands grip the ball naturally; proper fingers. Show head, torso, arms and bent legs to mid-thigh, deliberate lower-body crop only. Leave generous clearance around face, ball, hands. This is a conceptual illustration, NOT a reconstruction of a specific game, participation, scoring play, or actual moment.\nSTYLE: premium expressive sports editorial ink and brush illustration, bold hand-painted contours and lively color planes. Clearly illustrated, no photographic textures, no photorealism. Not anime or chibi. No stadium details or audience needed.\nLAYOUT: text LEFT 56 percent, player RIGHT, plenty of clean negative space behind text. Avoid text touching the player or ball. Outer safe margin at least 48px. Chunky highly legible Japanese gothic/brush headline, bold weight, no distressed holes in glyphs. Use lime and white text only; use navy text inside the lime badge.\nTEXT: render ONLY the following exact Japanese text. Small upper-left lime brush badge:「日程・順位」.\nThree large headline lines, clean left aligned:\n「2026年8月」\n「日本代表 強化試合」\n「4試合 開催へ」\nDate and 強化試合 must be visually prominent. Keep 「開催へ」 joined to 「4試合」, clearly readable, so the event is not asserted as confirmed.\nBelow in smaller but readable white text:\n「報道時点の見込み」\n「詳細は公式発表待ち」\nBottom-left readable white disclosure:\n「イラスト（AI生成）｜イメージ」\nThere must be no player name anywhere in the image, no player statistics, no scoreboard, no winner, no team/league logo, no official photo, no uniform number, no extra text. The four games refer to the planned national-team schedule, not to this randomly selected player's appearances. Do not imply he is confirmed to play. Keep the future/uncertain qualifier exact.\nFACTS: article's fixed source alone says August 2026, Japan men's national team, expected four international warm-up games; details and count subject to official confirmation. No additional factual content. Finish one polished single-panel thumbnail, not a mockup or variants.",
+    "generator": "OpenAI built-in image_gen (image_gen__imagegen); generation_count=1; revision_count=0; PNG 1672x941; no external generation API or CLI.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T17:12:58.840645+00:00",
+  "publication_approved": false
+}

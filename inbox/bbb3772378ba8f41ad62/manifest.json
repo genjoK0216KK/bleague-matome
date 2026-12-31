@@ -1,0 +1,92 @@
+{
+  "id": "bbb3772378ba8f41ad62",
+  "article_path": "article-kishimoto-kyoto.html",
+  "article_url": "https://basuke-matome.jp/article-kishimoto-kyoto.html",
+  "source_commit": "",
+  "source_blob_sha": "41ed93c1134651687cfe8f61fb7ab06b2fb57599",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d7981a5948b2d7c1ad1876eb24f8ffac982a29e2c09e80732cc09436bdb9bf26",
+  "last_observed_blob_sha": "41ed93c1134651687cfe8f61fb7ab06b2fb57599",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbb3772378ba8f41ad62/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbb3772378ba8f41ad62/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T17:06:27.775059+00:00",
+  "creation_event_id": "078a840ba803742f00c1",
+  "event_blob_sha": "41ed93c1134651687cfe8f61fb7ab06b2fb57599",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/bbb3772378ba8f41ad62/thumbnail.png",
+  "image_sha256": "cfc923612f1e1d7908378ed2e74ca555d02e8b4a2d7c3bd4c04b77755b41f15a",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "41ed93c1134651687cfe8f61fb7ab06b2fb57599",
+    "text_lines": [
+      "岸本隆一",
+      "京都へ移籍",
+      "新天地で日本一を目指す",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbb3772378ba8f41ad62/source.html",
+        "role": "本文の唯一の根拠（固定HTML）。記事の主役・移籍先・日本一を目指すという目標を確認。指定のGit blob SHAと一致。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbb3772378ba8f41ad62/source.txt",
+        "role": "本文の唯一の根拠（固定文章）。HTMLと同じ記事内容を確認。移籍記事のため4種類の札は付けず、主題を2行の大見出しで表示。契約年数は未公表のため書かず、日本一は達成済みの実績ではなく目標として表示。実際の試合場面の再現ではなくイメージ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで目視。紺背景・白とライムの文字・ライムとオレンジの筆線・フルカラーの選手という画風のみ参照。画像中の人物・文言・数値は転用していない。"
+      },
+      {
+        "url": "https://goldenkings.jp/team/players/detail/id=7231?PlayerID=8655",
+        "role": "公式プロフィール。容姿の確認だけに利用し、本文の根拠には利用していない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2025040811/files/user/roster/701/2024-25/8655_01.jpg",
+        "role": "公式プロフィールからリンクされた本人写真。view_imageで目視し、顔立ち・髪型・ひげを参照。完成画像への写真貼り付けなし。"
+      },
+      {
+        "url": "https://goldenkings.bl.kuroco-img.app/v=1699522516/files/topics/14833_ext_14_0.jpg",
+        "role": "公式プロフィールからリンクされた本人のプレー写真。view_imageで斜め向きの顔を確認した補助資料。写真・他の選手・実試合の場面は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "岸本隆一",
+        "selection": "本文の主役",
+        "selection_reason": "記事の表題および各節が岸本隆一の京都ハンナリーズへの移籍と決意を中心に扱うため。",
+        "reference_page": "https://goldenkings.jp/team/players/detail/id=7231?PlayerID=8655",
+        "reference_images": [
+          "https://bleague.bl.kuroco-img.app/v=2025040811/files/user/roster/701/2024-25/8655_01.jpg",
+          "https://goldenkings.bl.kuroco-img.app/v=1699522516/files/topics/14833_ext_14_0.jpg"
+        ],
+        "observed_features": "短い暗色の髪、短く刈った側頭部、斜めに流したトップ、やや縦長の輪郭、細めの口ひげ、あご先の特徴的なひげ、暗い眉と目を公式画像で確認し、生成画像と目視比較。",
+        "depiction": "1人。白と紺の無地ユニフォームでシュートへ移るプレー姿の手描きイラスト。オレンジのボールを小道具として使用。架空の選手・ロゴ・スポンサー・背番号・公式写真は入れていない。実試合の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 or larger. It is a transfer news article, NOT a match result or player-statistics article. Use only the exact editorial text specified below.\n\nArt direction: premium full-color hand-painted ink-and-brush sports illustration, deep navy #12305A background becoming darker in the distance, lime #CCF43B and white typography, energetic brush strokes in lime and orange #F08A3C only. Natural skin and hair colors, orange basketball, white and navy unbranded uniform. The approved reference's visual language is bold brush contours, dry-brush shading, visible ink texture, and a restrained graphic background. Do not copy its player, dates, numbers, category label or text.\n\nSubject: exactly ONE real Japanese basketball player, Ryuichi Kishimoto / 岸本隆一, the article's named main subject. His official portrait was inspected: a lean athletic adult man with a slightly long oval face, tapered angular jaw, dark brown almond-shaped eyes, straight medium-thick dark eyebrows, straight defined nose, short dark hair with subtly warm brown tips, closely clipped sides and a textured top swept diagonally across the forehead; a narrow neat mustache and a distinctly pointed dark goatee on the chin, otherwise clean cheeks. Preserve these specific identifying facial traits. He must not resemble the medium-length wavy-haired player in the style sample. No generic invented player.\n\nComposition: player on the LEFT 43 percent, clear three-quarter face looking up towards the right, body in a dynamic bent-knee rising shooting stance, holding one orange basketball at upper chest / shoulder level with both hands as he starts a jump shot. Give him natural anatomy and two plausible hands, with fingers wrapping around the ball; face fully visible, ball does not cover the face. Show head through upper thighs, with lower-leg crop intentionally below the shorts. Keep entire head, ball, elbows and hands comfortably within canvas. White jersey and shorts with plain navy trim, NO jersey numbers, NO wordmarks, NO logos, NO sponsors. It is a generic illustrative imagined play, not a reproduction of a real match or decisive shot. No opponents or background crowd.\nRIGHT 55 percent: ample clear space for the headline, readable even in an article grid. The headline must be visually dominant, exactly TWO large lines, bold thick Japanese brush/sans letterforms with clean legibility:\nLine 1 in white: 「岸本隆一」\nLine 2 in lime: 「京都へ移籍」\nBelow it, a smaller white supporting line: 「新天地で日本一を目指す」\nLower right, readable white disclosure on two small lines:\n「イラスト（AI生成）」\n「イメージ」\nDo not render the Japanese quotation brackets around these phrases. Preserve the text exactly, including full-width parentheses in the AI label.\nNo category badge, no additional headings, no score, no statistics, no dates, no team or league logos, no photography, no photo collage, no photorealism. A navy background throughout, no white/black background option. Leave safe margins around every text line; text and player never overlap. Output one polished final PNG.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "image_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "qa_method": "生成画像を実際に目視確認。本文にある名前・移籍先・目標と画像の文言を照合し、本人の容姿を公式資料と比較。顔・手・ボールの形、見切れ、文字の重なり、配色、AI生成とイメージの注記を確認。",
+      "saved_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/bbb3772378ba8f41ad62/generated.png"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T17:18:12.174689+00:00",
+  "publication_approved": false
+}

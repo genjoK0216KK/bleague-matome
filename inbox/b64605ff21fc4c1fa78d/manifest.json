@@ -1,0 +1,99 @@
+{
+  "id": "b64605ff21fc4c1fa78d",
+  "article_path": "article-kawamura.html",
+  "article_url": "https://basuke-matome.jp/article-kawamura.html",
+  "source_commit": "",
+  "source_blob_sha": "2a2eaf67d6e0680147227e1417daf9fd71ae9a6a",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "9022f9d7ae322909affb6c43040e461c08d1644ca2012bc1c0fd78bcf54daaa5",
+  "last_observed_blob_sha": "2a2eaf67d6e0680147227e1417daf9fd71ae9a6a",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b64605ff21fc4c1fa78d/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b64605ff21fc4c1fa78d/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T17:06:27.214004+00:00",
+  "creation_event_id": "862f5dff050f0988f148",
+  "event_blob_sha": "2a2eaf67d6e0680147227e1417daf9fd71ae9a6a",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b64605ff21fc4c1fa78d/thumbnail.png",
+  "image_sha256": "4aedd36d323cf260905af5e5452c715dcac177e23ad548505a436d4bf6d126b8",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "2a2eaf67d6e0680147227e1417daf9fd71ae9a6a",
+    "text_lines": [
+      "2026.06.22時点の報道",
+      "河村勇輝",
+      "日本代表",
+      "強化合宿に参加",
+      "7月 Window3は",
+      "出場予定なしと報道",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b64605ff21fc4c1fa78d/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-kawamura.html",
+        "sha256": "89f0ee65cddf8360efc1730b03fd8484d9862dd95042c6827c60477b5da08a70",
+        "evidence": [
+          "記事日付は2026.06.22。",
+          "河村勇輝が日本代表の第2次強化合宿に参加すると伝えられている。",
+          "7月のWindow3は出場予定なしと報じられている。"
+        ],
+        "qualifiers_preserved": "報道日と『予定なしと報道』を明記。合宿参加と公式戦出場を区別し、欠場確定・負傷・代表引退などに言い換えていない。",
+        "article_type": "日本代表への合流に関するニュース",
+        "category_badge": null
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b64605ff21fc4c1fa78d/source.txt",
+        "role": "本文の根拠（固定文章、HTMLとの内容照合）",
+        "sha256": "9022f9d7ae322909affb6c43040e461c08d1644ca2012bc1c0fd78bcf54daaa5"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照のみ。人物・日付・成績・札は転用しない。",
+        "visually_inspected": true
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "河村勇輝",
+        "selection": "本文の主役",
+        "source": "日本バスケットボール協会（JBA）公式・パリ2024日本代表選手紹介",
+        "source_url": "https://akatsukijapan.japanbasketball.jp/players/paris2024/",
+        "portrait_url": "https://akatsukijapan.japanbasketball.jp/img/players/player-men-kawamura_paris2024.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b64605ff21fc4c1fa78d/references/kawamura-jba-paris2024.jpg",
+        "reference_edition": "2024年度プロフィール（容姿確認のみに使用）",
+        "visually_inspected": true,
+        "observed_features": "短い黒髪、短く整えた側頭部、やや持ち上がる前髪、細めの目、直線的な眉、耳の形、顎へ細くなる輪郭、ひげなし。",
+        "usage": "本人に寄せた手描きイラスト。公式写真の貼り付けなし。白と紺の無地ユニフォーム。パスを準備する姿はイメージであり、実際の試合・合宿場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nAsset type: Japanese basketball editorial thumbnail for バスケまとめ. Generate ONE finished PNG, landscape 16:9, preferably 2048 x 1152 pixels (at least 1000 pixels wide).\n\nCreate a new hand-drawn editorial illustration with integrated Japanese typography. Use the approved navy/full-color thumbnail previously shown ONLY as the style reference: deep navy #12305A background darkening into the distance; lime #CCF43B and white text; energetic rough brush strokes ONLY in lime and orange #F08A3C; natural full-color skin, black hair, orange basketball; bold ink contours and angular painterly shading. Keep the background navy, not flat black, not white. Do NOT copy any name, dates, statistics, player, tag, or pose from the style example.\n\nSubject: exactly ONE real basketball player, 河村勇輝 (Yuki Kawamura), the subject of this article. Match the JBA Paris 2024 official profile portrait just shown for his identity only: young Japanese man, short straight black hair with neatly tapered sides and lightly lifted side-swept front, clean shaven, straight low eyebrows, narrow dark almond-shaped eyes, slightly prominent ears, compact oval face tapering to a small firm chin, slim straight nose, lean compact athletic build. Preserve these recognizable traits in a drawn likeness, not a generic or invented player. Do not use the older bearded player from the style image. Do not paste any official photograph.\n\nPose and composition: place the player in the right 43% of the frame, shown from head to mid-thigh with a deliberate lower-body crop. His body leans forward in an athletic bent-knee stance, torso turning toward the left, holding an orange basketball naturally in TWO anatomically correct hands near the right side of his chest, preparing a quick pass. His face is three-quarter view toward the text side and clearly visible. Both hands, ball and head remain fully inside the frame. White basketball jersey and white shorts with simple navy trim, entirely blank: no team, league, sponsor, clothing brand, flag, badge, lettering or jersey number. This is a generic imagined playing pose, NOT a recreation of any specific match or actual training session. No other people, no court scoreboard, no hoop, no crowd.\n\nLayout: strongest text on the left 55%, generous safe margins of at least 5%, no collision with figure. Legible at thumbnail size. Thick Japanese condensed gothic/brush-accent lettering with crisp readable glyphs. Three large headline lines maximum. Lime name largest, remaining two main lines white. Small plain date line above the headline, with NO category badge. This article is national team participation news, not a game result, preview, statistical player analysis, or schedule roundup. Therefore do NOT add any category tag.\n\nRender ONLY the following exact text, with no additional words, no quotation marks:\nSmall top-left date line:\n「2026.06.22時点の報道」\n\nThree large headline lines:\n「河村勇輝」\n「日本代表」\n「強化合宿に参加」\n\nBelow the headline, two clearly secondary smaller white lines (not headline-sized, but still readable):\n「7月 Window3は」\n「出場予定なしと報道」\n\nSmall yet readable bottom-left disclosure:\n「イラスト（AI生成）｜イメージ」\n\nContent constraints: the image is based on the supplied article snapshot, not current external news. Preserve the distinction between participation in the training camp and planned non-participation in July Window3. The words 「予定」 and 「と報道」 are mandatory; do not replace them with a definite absence, injury, withdrawal, retirement, or exclusion. No scores, wins, performance numbers, new claims or statistics. No category badge. No photos, photorealism, logos, watermarks, or extra text. Use only sparse lime/orange brush energy behind the player and subtle texture so the face and Japanese headline remain clear.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built_in",
+      "generations": 1,
+      "revisions": 0,
+      "source_output": "/Users/genjo/.codex/generated_images/01a2cd17-333c-7ab1-aaee-b5dfad5c2e22/exec-adfba1b9-42b9-4d5d-9341-c64ba75227bf.png",
+      "visual_inspection": "生成結果を表示後、保存元PNGをview_imageで再表示して実確認。",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "image_sha256": "4aedd36d323cf260905af5e5452c715dcac177e23ad548505a436d4bf6d126b8"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T17:15:34.785185+00:00",
+  "publication_approved": false
+}

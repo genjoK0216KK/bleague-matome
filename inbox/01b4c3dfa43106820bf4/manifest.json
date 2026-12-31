@@ -1,0 +1,87 @@
+{
+  "id": "01b4c3dfa43106820bf4",
+  "article_path": "article-korea-guide.html",
+  "article_url": "https://basuke-matome.jp/article-korea-guide.html",
+  "source_commit": "",
+  "source_blob_sha": "da4c5d728d54bd811f75f17168730501d219a428",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "efe9bb212d1d75b65125f45f14e46befc6354ccd7fa311ca74d51a09c8387fbf",
+  "last_observed_blob_sha": "da4c5d728d54bd811f75f17168730501d219a428",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/01b4c3dfa43106820bf4/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/01b4c3dfa43106820bf4/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T17:06:28.383952+00:00",
+  "creation_event_id": "ec5781508157c4755c36",
+  "event_blob_sha": "da4c5d728d54bd811f75f17168730501d219a428",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/01b4c3dfa43106820bf4/thumbnail.png",
+  "image_sha256": "3f6d6201200a5fb8a1419abfb924a74098f704624ceb95a371aa90f54906aa1a",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "da4c5d728d54bd811f75f17168730501d219a428",
+    "text_lines": [
+      "2026年7月6日",
+      "日本代表vs韓国",
+      "視聴ガイド",
+      "放送・配信は公式発表を確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "source.html",
+        "role": "固定本文・唯一の本文根拠（source.txtと併用）",
+        "evidence": "h1は7月6日の日本代表vs韓国戦の視聴ガイド。本文の日程表は2026年7月6日、韓国vs日本。視聴方法は公式発表の確認を案内し、放送局・配信サービスが変更される場合があると留保。",
+        "classification": "日本代表の視聴ガイド。試合結果・予想・選手分析・日程順位の専用記事とは断定せず、本人指定の迷う場合の扱いに従い種類の札なし。"
+      },
+      {
+        "path": "source.txt",
+        "role": "固定本文の文章版",
+        "evidence": "本文は代表戦・視聴方法が主題。名前が出る選手は富永啓生のみ。放送・配信の確定を示す文言、成績、選手の出場断定は採用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。文字・人物・成績は転用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富永啓生",
+        "selection": "ランダム",
+        "selection_reason": "代表戦の視聴ガイドで特定選手が本文の主役ではないため、本文に名前が出る選手を最優先の候補とした。候補集合は富永啓生1名であり、この1名を選定。画像中に選手名・成績・出場・活躍を記していない。",
+        "references": [
+          {
+            "publisher": "レバンガ北海道公式",
+            "url": "https://www.levanga.com/team/players/detail/id=19131?PlayerID=19755",
+            "image_url": "https://bleague.bl.kuroco-img.app/v=2026123122/files/user/roster/702/2026-27/19755_01.jpg",
+            "purpose": "公式プロフィール写真の容姿のみ。取得してview_imageで目視。記事の試合情報・数値の根拠には使用していない。"
+          },
+          {
+            "publisher": "日本オリンピック委員会（JOC）公式",
+            "url": "https://www.joc.or.jp/athletes/tominagakeisei/index.html",
+            "image_url": "https://www.joc.or.jp/assets/tominagakeisei.webp",
+            "purpose": "公式顔写真を取得してview_imageで目視し、輪郭・目鼻を補助確認。記事の試合情報・数値の根拠には使用していない。"
+          }
+        ],
+        "appearance_observed": "黒い短髪と分けた前髪、細めの目、丸みのある頬と輪郭、自然な肌色、濃いあごひげのない顔立ち。写真貼付ではなく新規の手描き風イラスト。",
+        "depiction": "白と紺の無地ユニフォームで左手シュートの構えを描いたイメージ。実際の対韓国戦の場面や出場を再現・断定していない。",
+        "visual_qa": "参照顔写真と生成画像を目視比較。文字・手指・顔・ボール・余白・ロゴなしを確認。初回のボール上端見切れを修正1回で解消。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing\nAsset type: ONE Japanese basketball editorial thumbnail, landscape 16:9, 1536x864 or larger, PNG, opaque.\n\nCreate a completely new thumbnail for an article about how to watch the July 6, 2026 Japan national basketball team vs Korea game. It is a viewing guide, not a result or a prediction. Treat it as an illustrative guide: no category badge.\n\nReference roles: The previously inspected approved thumbnail C-navy-fullcolor-20261218.png is a STYLE reference only: deep navy ground, full-color hand-painted basketball athlete, dramatic ink outlines, lively lime and orange dry-brush streaks, bold highly legible Japanese headline. Do NOT copy its person, dates, wording, badge, or statistics.\nThe previously inspected official Levanga Hokkaido and JOC portraits of Keisei Tominaga are APPEARANCE references only; draw a new hand-painted illustration, never paste a photograph. The latest official Levanga portrait is the primary likeness reference: short thick dark black hair parted off center with slightly longer front falling toward the sides, natural black eyebrows, narrow dark almond eyes, broad softly rounded cheeks and jaw, medium broad nose, small closed mouth, natural warm light skin, minimal faint facial stubble. Keep his recognizable face, no generic invented athlete, no long wavy hair or goatee from the style reference.\n\nSubject/composition: One real athlete only, Keisei Tominaga (富永啓生), occupying the right 38-42 percent, in a dynamic left-handed jump-shot preparation pose, orange basketball held above and slightly in front of his forehead with his left shooting hand underneath and right guide hand at the side. Face must remain clearly visible in three-quarter view, eyes toward upper left, both hands and all visible fingers anatomically plausible, ball and fingertips entirely inside frame. Body turned slightly left, energetic bent knees and torso, crop naturally at thighs. Plain white basketball uniform with navy trim, completely unbranded and unnumbered. Natural skin/hair colors, bold ink and painterly brushwork, visibly an illustration, never photorealistic. No other people. It is a generic imagined playing pose, NOT a reconstruction of any actual game, not a claim he played this fixture.\n\nBackground: deep navy #12305A fading darker into the distance, subtle paper/ink texture, restrained lime #CCF43B and orange #F08A3C diagonal brush marks behind the athlete. Rich full-color athlete. No white or black background, no scoreboard, no hoop or busy stadium.\n\nTypography/layout: Spacious, strong thumbnail readability, generous 5% safe margins. Reserve the left 58-62 percent for THREE large lines; headline lettering may be slightly condensed, heavy Japanese sans with restrained hand-ink edges. Avoid any contact with face or hands. First line lime, second white, third lime, with the main subject visually dominant.\nEXACT large text, exactly these three lines:\n「2026年7月6日」\n「日本代表vs韓国」\n「視聴ガイド」\nDo not render Japanese quotation marks. No category badge and no other headings.\nBelow headline, smaller readable white supporting text exactly:\n「放送・配信は公式発表を確認」\nAlong bottom-left, clear readable white disclosure, safe from cropping, exactly:\n「イラスト（AI生成）｜イメージ」\nAgain no quotation marks.\n\nContent restrictions: Use only the five specified text lines. No player name in the image, no jersey number, no statistics, no results or score, no winner, no predictions, no TV station names, no streaming provider names, no start time. No invented certainty about broadcast availability. No team/league/sponsor logos, no national badges or flags, no watermarks, no copied official photograph. The subject is a visual illustration randomly selected from the only player named in the frozen article; do not imply appearance or accomplishments in this match. Exactly one finished thumbnail, no collage, no multiple versions.\n\nSINGLE CORRECTION PROMPT\nUse case: precise-object-edit.\nEdit the attached basketball viewing-guide thumbnail with ONE targeted correction: the basketball is cropped at the top edge. Slightly reduce the entire athlete-and-ball illustration together, retaining its anatomy, face and left-handed shooting pose, and shift it slightly downward so the complete round basketball and every fingertip are within the image, with a clear navy margin at the top of at least 5% of total image height and a right safe margin. Preserve the 16:9 landscape aspect ratio and resolution above 1000 pixels. Preserve everything else: all text verbatim, exact three headline lines, text sizes and colors and left-side placement, footer, qualifier, navy background, lime and orange brush streaks, white/navy blank uniform, original hand-ink illustration style and recognizable Keisei Tominaga likeness. Do not add new text, badge, numbers, names, logos, photos or other people. Keep the figure separate from the text; bottom thigh crop is acceptable. Exact existing text must remain:\n2026年7月6日\n日本代表vs韓国\n視聴ガイド\n放送・配信は公式発表を確認\nイラスト（AI生成）｜イメージ\nThe picture is an illustrative imaginary playing pose, not an actual match reconstruction.",
+    "generator": "内蔵 image_gen.imagegen（image_gen__imagegen）。初回生成1回、見切れ修正1回。API/CLI不使用。合格した修正版1枚のみをgenerated.pngへ保存。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T17:21:39.250264+00:00",
+  "publication_approved": false
+}
