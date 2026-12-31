@@ -1,0 +1,72 @@
+{
+  "id": "fe0d66e085363231b73c",
+  "article_path": "article-daily-20261231.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+  "source_commit": "",
+  "source_blob_sha": "5014f66113ad3ab1d8447bb0f88c6edeaab26cb9",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4a31a841626aaf055b21351c0132fb045cb78dfa6af094b411557dbf8f2ca7dd",
+  "last_observed_blob_sha": "5014f66113ad3ab1d8447bb0f88c6edeaab26cb9",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe0d66e085363231b73c/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe0d66e085363231b73c/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2026-12-31T10:28:42.652049+00:00",
+  "creation_event_id": "4aa0b7ad82fe5947de1f",
+  "event_blob_sha": "5014f66113ad3ab1d8447bb0f88c6edeaab26cb9",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fe0d66e085363231b73c/thumbnail.png",
+  "image_sha256": "f26f8b0309417df0e17ff2b7a41ef0596f3284494114c62f3dc588351c80ef94",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5014f66113ad3ab1d8447bb0f88c6edeaab26cb9",
+    "text_lines": [
+      "試合結果",
+      "2026.12.31",
+      "試合結果",
+      "予測の検証",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe0d66e085363231b73c/source.html",
+        "role": "固定原稿・本文内容の根拠",
+        "article_url": "https://basuke-matome.jp/article-daily-20261231.html",
+        "article_type": "試合結果",
+        "publication_date": "2026.12.31",
+        "display_rule": "原稿は三河戦の検証のほか、別試合の結果・次戦予測・日程情報を含むため、スコアと勝者名を載せず、試合結果と原稿の日付を大見出しにした。",
+        "qualifiers": "日付は記事掲載日。予測を確定結果として表示しない。プレー姿は実際の試合場面の再現ではなくイメージ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fe0d66e085363231b73c/source.txt",
+        "role": "固定原稿の文章版・見出しと人物選定の照合"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コービー・マキューエン（Koby McEwen）",
+        "selection": "本文の主役",
+        "article_evidence": "導入と専用節「【事実】マキューエンは加入後初戦で19得点」で重点的に扱われている選手。",
+        "source": "琉球ゴールデンキングス公式「#7 コービー・マキューエン選手 契約のご報告」",
+        "url": "https://goldenkings.jp/news/detail/id=26724",
+        "official_images": [
+          "https://goldenkings.bl.kuroco-img.app/v=1798508922/files/user/202612291048_2-500x281.jpg",
+          "https://goldenkings.bl.kuroco-img.app/v=1798508610/files/user/_/lp/2026/game/event/46177_2025-26-500x282.jpg"
+        ],
+        "reference_scope": "公式掲載写真を容姿の確認だけに使用。公式写真自体やロゴは完成画像に使用していない。",
+        "likeness_checked": "耳周りに垂れる短い黒いロックス、黒いヘッドバンド、輪郭、目鼻、口ひげとあごひげ、自然な肌色を公式写真と生成画像で目視照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを構えるプレー姿。実際の特定場面を再現しないイメージ。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: illustration-story\nAsset type: Japanese basketball editorial thumbnail. Create exactly ONE finished landscape PNG, 1536x864, 16:9.\nInput image 1 is a STYLE REFERENCE ONLY: the approved navy/full-color basketball thumbnail at C-navy-fullcolor-20261218.png. Preserve its bold Japanese typography, navy background, ink and brush visual language, full-color painted athlete, and readable editorial hierarchy. Do not copy its person, text, numbers, or pose.\nInput image 2 is a LIKENESS REFERENCE ONLY: official Ryukyu Golden Kings signing announcement photo of Koby McEwen. Use the face of the large foreground man, not any text or logos or graphic layout. Never paste a photo.\nInput image 3 is a supplementary official photo of the SAME Koby McEwen, the player in red at the LEFT. Do NOT draw the defender or the audience.\n\nPrimary request: A dynamic hand-painted illustration of the REAL basketball player Koby McEwen (コービー・マキューエン), the main player discussed in the supplied article. This is an imagined general basketball pose, not a depiction/reconstruction of an actual recorded play. One man only, no imaginary players.\nLikeness: match the photographed man's face faithfully: medium dark brown skin, compact black twists/locs that hang around the temples and ears, broad black sports headband, dark focused eyes, broad nose, defined cheekbones and jaw, short thin mustache and small chin goatee, muscular shoulders and athletic guard build. Use natural full-color skin and black hair. Preserve this face, NOT the Japanese man in the style reference.\nAction and composition: subject dominates the RIGHT 44% of the frame in a low three-quarter driving/pivot pose, body angled diagonally, head turning toward the open court on the upper left. BOTH HANDS gather ONE orange basketball just below the chest; five anatomically plausible fingers per hand, distinct forearms and wrists, no extra limbs. Show head through upper thighs, intentional thigh crop only, no clipping of head/hands/ball. Plain WHITE basketball singlet and shorts with navy trim; no lettering, no number, no logo, no sponsors. Keep the face clearly visible. Paint the character completely as a textured sports illustration with ink contours and visible brushwork, NOT photographic or photorealistic. Do not replicate the reference photo pose or red uniform.\nBackdrop: deep navy #12305A fading darker into the distance, continuous full-bleed navy background, a FEW energetic lime #CCF43B and orange #F08A3C diagonal brush strokes behind the athlete. No floor diagram, no arena, no crowd, no scoreboard. Strong simple silhouette and excellent small-thumbnail readability.\n\nText: render ONLY these exact Japanese strings, with no other text or numbers:\n1. Small top-left lime brush tab, navy text: 「試合結果」\n2. Large left-side headline, first line, lime: 「2026.12.31」\n3. Large left-side headline, second line, WHITE: 「試合結果」\n4. Below headline, smaller supporting white text: 「予測の検証」\n5. Clearly legible white bottom-left disclaimer: 「イラスト（AI生成）｜イメージ」\nThe two headline lines must be the largest elements on the left, heavy slightly condensed Japanese gothic/brush lettering similar to reference. Keep date on ONE line. Use at least 55px safety margins around all text at 1536x864. Text and illustration must never overlap. Leave strong breathing space around the footer. Keep all text perfectly correct and legible; no cut-off lettering.\n\nEditorial constraints: the source article includes results and comparisons for multiple games and a future prediction, so deliberately DO NOT print any game score, winner's team name, player name, player statistics, jersey number, or future prediction. Date 2026.12.31 is the article publication date, not a claim that an illustrated play took place that day. The only source-based words on the thumbnail are the verbatim text specified above. Do not include the style reference's 2027 date, all-star text, location, or its player. No B.LEAGUE/team logos, no official photograph in the output, no watermarks, no signatures, no additional labels.\n\nONE CORRECTION PROMPT\nUse case: precise-object-edit.\nEdit this existing completed basketball thumbnail with ONE targeted correction only: remove the small WHITE TRIANGULAR LOGO/EMBLEM on the player's BLACK HEADBAND near the top center of his forehead. Replace the emblem area with plain black cloth texture and a subtle natural dark-gray cloth highlight. The entire headband must be completely unbranded and contain NO symbol, lettering, logo, emblem, or white mark.\n\nPreserve EVERYTHING ELSE exactly: the same Koby McEwen face, compact locs, facial hair, warm brown skin, eyes, pose, hands and fingers, orange ball, white and navy uniform, navy background, lime and orange brush strokes, composition, dimensions, and ALL Japanese text. The text must remain:\nsmall top-left badge: 試合結果\nlarge lime date: 2026.12.31\nlarge white title: 試合結果\nwhite subtitle: 予測の検証\nbottom-left disclosure: イラスト（AI生成）｜イメージ\nDo not add anything. Do not recompose, crop, or change the design. Output ONE corrected landscape PNG, same aspect ratio and same resolution as the input.",
+    "generator": "OpenAI built-in image_gen.imagegen; one initial generation and one permitted correction; PNG 1672x941; no API or CLI generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2026-12-31T10:32:12.377363+00:00",
+  "publication_approved": false
+}
