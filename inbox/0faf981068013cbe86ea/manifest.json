@@ -1,0 +1,90 @@
+{
+  "id": "0faf981068013cbe86ea",
+  "article_path": "article-daily-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "7c7c99d62be804b45c8e0592fa4a2c5de4947f22",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "f3057445b56fc90d2803a70ff3d6f03b4d64cb395e0d8d77e587da285f7aaa7e",
+  "last_observed_blob_sha": "7c7c99d62be804b45c8e0592fa4a2c5de4947f22",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0faf981068013cbe86ea/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0faf981068013cbe86ea/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T10:53:33.613422+00:00",
+  "creation_event_id": "f9e0258819927d93b157",
+  "event_blob_sha": "7c7c99d62be804b45c8e0592fa4a2c5de4947f22",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/0faf981068013cbe86ea/thumbnail.png",
+  "image_sha256": "6afe827881563cc604d47639b1267b1d86ca015c35c2355aec0e75c59f27d6d7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7c7c99d62be804b45c8e0592fa4a2c5de4947f22",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "群馬",
+      "84-80",
+      "vs A東京",
+      "イラスト（AI生成）",
+      "成績をもとにしたイメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0faf981068013cbe86ea/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-daily-20270101.html",
+        "verified_content": "1月1日の単一試合の最終結果。群馬84、A東京80、群馬勝利。日付2027.01.01。タイトルと専用節でスタンリー・ジョンソンを主役として扱う。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/0faf981068013cbe86ea/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "verified_content": "固定HTMLと同じ最終結果・日付・主役を確認。過去の10月17日の100-86、試合前予測、途中経過80-83、次回1月3日の情報は画像に使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。既存の名前・数字は流用しない。"
+      },
+      {
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "role": "公式資料による容姿確認のみ。記事の結果や数字の根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "本文の主役",
+        "selection_reason": "固定原稿のタイトルと「スタンリー・ジョンソン選手が29得点」の専用節で中心的に扱われているため。ランダム選択ではない。",
+        "source_name": "群馬クレインサンダーズ公式プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "viewed_reference": "公式写真を一時ファイルに取得しview_imageで実見。短い黒い縮れ毛、サイドの短い刈り込み、太い眉、幅広の鼻、厚い唇、短い口ひげと顎ひげ、強い輪郭・肩幅を確認。",
+        "rendering": "本人の顔の特徴を保つフルカラーの手描きイラスト。白と紺の無地ユニフォーム。公式写真の貼付け、チーム・リーグ・スポンサーのロゴ、背番号は使用しない。一般的なシュート準備のイメージであり実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a landscape PNG, 1600 × 900 pixels (16:9, width at least 1000). This is a new illustration, not a photograph or a photo collage.\n\nCONTENT AND TEXT\nThe article is a final single-game result: on 2027.01.01 Gunma beat A Tokyo 84-80. The featured real player is Stanley Johnson (スタンリー・ジョンソン), the main player in the fixed manuscript. Do not add any further statistics, player names, jersey numbers or text.\nRender these Japanese strings accurately and only once:\nSmall category badge at upper left: 「試合結果」\nSmall date next to the badge: 「2027.01.01」\nVery large first headline line: 「群馬」\nVery large second headline line: 「84-80」\nSmaller opponent line under score: 「vs A東京」\nReadable small footer line: 「イラスト（AI生成）」\nReadable small footer line immediately below: 「成績をもとにしたイメージ」\nThere are exactly TWO large headline lines. Team name and final score dominate, readable in a small article card. The score order is Gunma 84, A Tokyo 80. No alternative score, prediction, breaking-news claim or game-clock detail.\n\nSUBJECT AND ACTION\nOne real identifiable player: Stanley Johnson, based on the official Gunma profile portrait visually inspected in this conversation (https://g-crane-thunders.jp/roster/players/detail/stanley-johnson). The face reference shows naturally dark brown skin, short dense textured black afro with tapered sides, broad strong face and jaw, full eyebrows, slightly heavy-lidded dark eyes, broad nose, full lips, a short mustache and close chin/jaw beard. Powerful broad shoulders and athletic muscular build. Preserve these individual facial traits, do not depict a generic substitute player.\nDraw him in a dynamic three-quarter jump-shot preparation pose on the RIGHT, holding an orange basketball with both anatomically correct hands near the right forehead, elbows and hands fully visible, face unobstructed, torso twisting slightly, knees naturally bent. His gaze follows an imaginary basket out of frame. Frame head through upper legs, with a natural bottom crop; keep the basketball and fingers inside the canvas. White basketball uniform with navy trim, unbranded, no number, no sponsor, no lettering. No other people. No jewelry.\nThe pose is an editorial illustration of basketball play only, NOT a reconstruction of an actual shot, winning shot or documented moment.\n\nVISUAL STYLE\nFollow the approved navy/full-color style already inspected: deep navy base #12305A shading darker into the distance (clearly navy, not pure black); lime #CCF43B and white bold Japanese typography; rough ink and brush textures; just a few energetic diagonal paint strokes in lime and orange #F08A3C behind the player. Full-color hand-drawn sports editorial illustration, visible ink outlines and painterly color planes, natural skin and hair colors, orange basketball. No grayscale or monochrome player. Never photorealistic. No pasted official photograph. The official photo is likeness reference only; its black jersey, logos, sponsors, gold jewelry, ball colors and pose must not carry over.\nEditorial composition with strong negative space and a clean left text column occupying about 53% of the width, player on the right about 44%. Maintain safe margins of at least 45 px, readable footer, no overlap between letters, figure or fingers. Category badge is a compact lime brush rectangle with navy text; 「群馬」 in white and 「84-80」 in lime, equally emphatic. Use thick, slightly condensed Japanese sports display lettering with crisp counters. Keep supporting opponent and date modest. No court scenery, no crowd, no hoop, no logos, no brand marks, no watermarks, no extra text.",
+    "generator": {
+      "tool": "image_gen__imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "visual_inspection": "生成結果および保存元PNGをview_imageで実見。群馬・84-80・vs A東京・2027.01.01・試合結果・AI注記を確認。顔の特徴、両腕と手指、ボール、文字の見切れと重なり、紺背景・フルカラー・ライムとオレンジの筆線を確認。大見出しは群馬と84-80の2行。人物の下半身のみ自然なフレーム外へのトリミング。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T10:55:45.852203+00:00",
+  "publication_approved": false
+}
