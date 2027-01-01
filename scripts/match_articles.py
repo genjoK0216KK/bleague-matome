@@ -246,8 +246,6 @@ def readable_match(html):
             for sentence in sentences:
                 para=soup.new_tag('p');para.string=sentence;item.insert_before(para)
             item.decompose()
-    if not soup.select_one('link[href="match-reading.css?v=1"]'):
-        soup.head.append(soup.new_tag('link',attrs={'rel':'stylesheet','href':'match-reading.css?v=1'}))
     return str(soup)
 
 

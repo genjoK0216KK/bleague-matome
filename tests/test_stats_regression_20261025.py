@@ -45,14 +45,14 @@ class SharedHead(Base):
             text = (self.root / filename).read_text()
             self.assertEqual(text.count('AUTO:GA:START'), 1)
             self.assertEqual(text.count('gtag/js?id=G-TEST123'), 1)
-            self.assertEqual(text.count('href="design-system.css?v=1"'), 1)
-            self.assertIn('site-nav.js',text)
+            self.assertEqual(text.count(page_assets.THEME_CSS), 1)
+            self.assertEqual(text.count(page_assets.SITE_JS), 1)
             self.assertEqual(page_assets.ensure(text,'G-TEST123'), text)
 
     def test_empty_config_omits_tracking_but_not_css(self):
         text = stats.page('title','desc','stats.html','body')
         self.assertNotIn('googletagmanager',text)
-        self.assertIn('design-system.css?v=1',text)
+        self.assertEqual(text.count(page_assets.THEME_CSS), 1)
 
     def test_shared_assets_are_idempotent_and_build_compatible(self):
         raw='<html><head></head><body></body></html>'

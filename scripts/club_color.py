@@ -18,3 +18,7 @@ for _c in json.loads(_PATH.read_text("utf-8"))["clubs"]:
 def club_attr(team_name):
     short = _SHORT.get((team_name or "").strip())
     return f' data-club="{escape(short, quote=True)}"' if short else ""
+
+
+def short_name(team_name):
+    return _SHORT.get((team_name or "").strip(), team_name or "未確認")

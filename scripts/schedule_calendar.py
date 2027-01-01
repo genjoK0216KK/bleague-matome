@@ -109,4 +109,4 @@ def render(root):
 <div class="calendar-detail" aria-live="polite" aria-atomic="true"></div>
 <details class="calendar-notes"><summary>日程の出典・更新情報</summary><p>時刻は日本時間（JST）。日程・開始時刻は変更される場合があります。延期・中止はカードに表示します。</p><div class="calendar-sources"></div></details>
 <noscript><p>カレンダーにはJavaScriptが必要です。<a href="https://www.bleague.jp/schedule/">B.LEAGUE公式の日程を見る</a></p></noscript>
-<script type="application/json" id="calendar-data">'''+encoded+'''</script></section><link rel="stylesheet" href="schedule-calendar.css?v=1"><script defer src="schedule-calendar.js?v=1"></script>'''
+<script type="application/json" id="calendar-data">'''+encoded+'''</script></section>'''
