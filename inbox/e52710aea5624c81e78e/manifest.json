@@ -1,0 +1,94 @@
+{
+  "id": "e52710aea5624c81e78e",
+  "article_path": "article-games-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "1505500356c5ac26532e40889851bd8aac6be4c8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "fc698fe132495080ac2053fb74278c9e31b95225319c792ad3b86d9c3e022e43",
+  "last_observed_blob_sha": "1505500356c5ac26532e40889851bd8aac6be4c8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e52710aea5624c81e78e/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e52710aea5624c81e78e/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T07:52:24.327311+00:00",
+  "creation_event_id": "039de39170900d2639b4",
+  "event_blob_sha": "1505500356c5ac26532e40889851bd8aac6be4c8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e52710aea5624c81e78e/thumbnail.png",
+  "image_sha256": "5dbbac0e11b75b69a29c38373fee49a9e03564f97e71ca9750e310e2d625cffa",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1505500356c5ac26532e40889851bd8aac6be4c8",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "当日のEFF：確定待ち",
+      "16:51 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e52710aea5624c81e78e/source.html",
+        "role": "本文の根拠・固定HTML",
+        "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+        "verified_blob_sha": "1505500356c5ac26532e40889851bd8aac6be4c8",
+        "notes": "複数試合の結果記事。終了・開始後公式記録未確定・試合前が混在するため、スコアと勝者名は掲載しない。試合日は2027.01.01、状態は16:51 JST時点。当日のEFFは全試合の公式記録確定待ち。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e52710aea5624c81e78e/source.txt",
+        "role": "本文の根拠・固定文章",
+        "notes": "日付・記事種類・未確定の留保をHTMLと照合。本文中に選手名なし。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照",
+        "notes": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、選手の自然なフルカラーを参照。見本の人物・日付・成績は転用しない。"
+      },
+      {
+        "url": "https://www.b-warriors.net/team/players/",
+        "role": "人物選定のみ・公式選手一覧",
+        "notes": "信州の現役ロスター確認用。記事本文の根拠には使用しない。"
+      },
+      {
+        "url": "https://www.b-warriors.net/team/players/detail/id=20416?PlayerID=5100000087",
+        "role": "人物の在籍・容姿確認のみ・公式プロフィール",
+        "notes": "画像の文言・成績の根拠には使用しない。"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2027010113/files/user/roster/716/2026-27/5100000087_01.jpg",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e52710aea5624c81e78e/references/tobin-official.jpg",
+        "role": "容姿の確認のみ・公式プロフィール掲載写真",
+        "notes": "ダウンロード後view_imageで実見。公式写真そのものを完成画像へ貼り込んでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "トビン マーカス海舟",
+        "team": "信州ブレイブウォリアーズ",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文に登場する6チーム（神戸・信州・川崎・秋田・A東京・群馬）からSystemRandomで信州を抽選。その公式選手一覧13名から同方式でトビン マーカス海舟を抽選。",
+        "source": "https://www.b-warriors.net/team/players/detail/id=20416?PlayerID=5100000087",
+        "official_photo": "https://bleague.bl.kuroco-img.app/v=2027010113/files/user/roster/716/2026-27/5100000087_01.jpg",
+        "observed_features": "短い黒の巻き毛、面長の輪郭、太めの眉、細い口ひげと短い顎ひげ、自然な肌色、長い手足と鍛えた肩を公式写真と完成画像で比較確認。",
+        "depiction": "白・紺の無地ユニフォームで、ボールを両手で保持して身体をひねるプレー姿の手描きイラスト。実際の試合場面の再現ではない。",
+        "restrictions_verified": "選手名、背番号、成績、出場や活躍の主張、チーム名、チーム・リーグ・スポンサーロゴなし。顔と両手とボールを目視確認。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / hand-drawn editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or higher equivalent, PNG, opaque.\n\nSubject: depict the REAL basketball player Marcus Kaishu Tobin (トビン マーカス海舟), matching the official portrait just inspected in this conversation. His identifiable features are short dense curly black hair with a slightly higher tousled top, tapered temples, medium warm natural skin, a long oval face and angular tapered jaw, thick fairly straight eyebrows, dark almond-shaped eyes, straight medium nose, thin moustache and short sparse goatee on the chin. Lean athletic muscular shoulders and long limbs. Preserve this individual's likeness in an expressive hand-drawn ink-and-paint illustration; do not depict the man from the style sample. One person only.\nPose: dynamic three-quarter front view, torso twisting while gathering an orange basketball securely with BOTH hands at chest level as he drives forward, elbows angled out and knees flexed; gaze to the left. Right half of the frame. Head, face, both hands, ball and elbows entirely inside frame, lower legs may be cropped. Anatomically natural hands, five fingers per hand with correct occlusion around the ball. Plain white basketball uniform with navy edging, no letters, numbers, sponsors, logos, symbols or recognizable team uniform design.\nThis is an imagined generic basketball action, not a recreation of any specific game, performance or decisive moment.\n\nApproved visual style: deep navy #12305A background shading into darker navy depth. Match the viewed approved navy/full-color sample's bold rough-edged Japanese display lettering, natural full-color skin/hair, and hand-drawn ink outlines with angular painted highlights. Use a few sweeping dry-brush accent strokes in lime #CCF43B and orange #F08A3C behind the player. Keep background simple, dark, with plenty of clean negative space. Never a photographic image, photomontage, monochrome player, white background or black background. Do not reproduce an official photograph or logo.\n\nLayout: text on left about 57% of canvas, athlete on right about 43%, face stays clear of all typography. A compact small lime brush-stroke category badge at upper left. Two very large headline lines only, in heavy readable slightly condensed Japanese sports poster typography. Maintain at least 4% safe margins and all text inside frame. Contrast and hierarchy must read clearly when the thumbnail is small.\nExact visible text, no other words:\nSmall upper-left badge, navy lettering: \"試合結果\"\nLarge headline line 1 in lime: \"2027.01.01\"\nLarge headline line 2 in white: \"試合結果\"\nSmaller supporting line in white below: \"当日のEFF：確定待ち\"\nSmall white time qualifier below that: \"16:51 JST 時点\"\nClear readable small white footer at bottom left: \"イラスト（AI生成）｜イメージ\"\n\nEditorial constraints: the only article content source is the supplied fixed source.html/source.txt. It covers multiple games including unfinished records, so display NO score, NO team names or winners, NO player name, NO jersey number, NO player statistics, NO claim the illustrated player appeared or performed on this day. Do not import any text, date or statistics from the style sample or official portrait. The above date, EFF pending status and snapshot time are the only article facts to print. Render the Japanese text exactly and completely.",
+    "generator": "image_gen.imagegen（内蔵画像生成）。初回1枚・修正0回。PNG 1672×941 px。生成ファイルを無加工でgenerated.pngへコピーし、コピー一致・PNG形式・寸法を確認。保存先の画像もview_imageで実見。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T07:54:55.919250+00:00",
+  "publication_approved": false
+}
