@@ -1,0 +1,108 @@
+{
+  "id": "4bf8b6ef8d7f1d524c19",
+  "article_path": "article-iseki-late-june.html",
+  "article_url": "https://basuke-matome.jp/article-iseki-late-june.html",
+  "source_commit": "",
+  "source_blob_sha": "4cc6aba0a85b94b4f1c3284c47867fb770c7aff1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "1697e8fa5c7e1ab68dbb4fae768af086eec29c4025c8577b37d0bc1a9bb47d76",
+  "last_observed_blob_sha": "4cc6aba0a85b94b4f1c3284c47867fb770c7aff1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bf8b6ef8d7f1d524c19/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bf8b6ef8d7f1d524c19/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T17:16:57.541305+00:00",
+  "creation_event_id": "d9a93f525b79e93dac8f",
+  "event_blob_sha": "2347a218ae1a24855db2d10f048e7be78b607062",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4bf8b6ef8d7f1d524c19/thumbnail.png",
+  "image_sha256": "37207396228e071c39210baec5ffe97035c142afaf69cf127a3bb31a8600e6b7",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4cc6aba0a85b94b4f1c3284c47867fb770c7aff1",
+    "text_lines": [
+      "6月下旬",
+      "移籍まとめ",
+      "自由交渉リストも解説",
+      "正式情報は各クラブ公式で確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bf8b6ef8d7f1d524c19/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-iseki-late-june.html",
+        "verified_blob_sha": "4cc6aba0a85b94b4f1c3284c47867fb770c7aff1"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4bf8b6ef8d7f1d524c19/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "headline_basis": "記事タイトル「6月下旬の移籍まとめ」",
+        "subheading_basis": "本文の『「自由交渉選手リスト」とは？』で仕組みを解説",
+        "qualifier_basis": "本文の「最新の正式情報は必ず各クラブ公式サイト・公式リリースでご確認ください」を短縮して表記"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "目視した承認済みスタイル参考。文字・選手・成績は転用していない"
+      },
+      {
+        "url": "https://chibajets.jp/team/players/detail/id=26993?PlayerID=51000345",
+        "role": "選手の容姿確認専用。本文の根拠としては使用していない"
+      },
+      {
+        "url": "https://bleague.bl.kuroco-img.app/v=2027010120/files/user/roster/704/2026-27/51000345_01.jpg",
+        "role": "上記公式プロフィールに掲載された公式写真を目視。容姿参照のみ、サムネへの写真貼付なし"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "菅原佳依",
+        "selection": "ランダム",
+        "selection_method": "本文は複数選手の移籍まとめで主役1名に絞れないため、本文に登場する6名からPython secrets.choiceで1名を選択",
+        "candidate_pool": [
+          "菅原佳依",
+          "飯田遼",
+          "平良彰吾",
+          "トロイ・マーフィーJr.",
+          "ジェイク・レイマン",
+          "河田チリジ"
+        ],
+        "official_profile_url": "https://chibajets.jp/team/players/detail/id=26993?PlayerID=51000345",
+        "official_image_url": "https://bleague.bl.kuroco-img.app/v=2027010120/files/user/roster/704/2026-27/51000345_01.jpg",
+        "appearance_checked": "短く立ち上がる黒髪と短いサイド、少し縦長の輪郭、細めの目、直線的な眉、鼻、唇、ひげのない若い顔立ちを公式写真と完成画像で照合。初回の顎の陰影を含む顔を1回修正した",
+        "depiction": "白・紺の無地ユニフォームでシュートを構えるプレー姿の手描きイラスト。特定の試合場面の再現ではない",
+        "image_text_constraints": "選手名・背番号・成績・出場・活躍の断定なし。イラスト（AI生成）とイメージを明記"
+      }
+    ],
+    "prompt": "INITIAL GENERATION:\nUse case: illustration-story. Create exactly one finished Japanese basketball news thumbnail, landscape 16:9, 1536x864 PNG, opaque background.\nPrimary request: a thumbnail for the supplied fixed article about late-June basketball transfers. The article is a multi-player transfer roundup, not a game report or player analysis. No category badge.\nReference context: follow the approved navy/full-color thumbnail already viewed in this conversation for visual style only. Do not carry over its date, text, player, hair, facial hair, or pose. The official portrait of Kai Sugawara (菅原佳依) already viewed is an APPEARANCE REFERENCE ONLY, not an image to paste. Draw this actual real athlete recognizably in a newly painted playing pose, not a fictional player.\nAppearance: young adult Japanese man Kai Sugawara; short black textured spiky hair with closely trimmed sides, visible forehead; slightly long oval face tapering to a rounded chin; straight fairly level dark eyebrows, narrow almond-shaped dark eyes, modest straight nose, closed naturally full lips, clean-shaven, natural light warm skin. Athletic broad shoulders and long arms. Match the viewed official portrait's face and hairstyle; do not add beard, moustache, long waves, tattoos, or headband.\nComposition: strong editorial sports poster with very few elements. Large, highly readable Japanese headline in two lines on the left 55%, and one full-color hand-drawn player occupying the right 43%. Dynamic jump-shot preparation pose, shown from head to upper knees with clearly intentional lower-body crop, torso slightly turned, face visible, both hands naturally supporting one orange basketball above the forehead. Keep head, both hands, elbows and entire basketball comfortably inside the frame with ample top and right margins. The playing scene is a conceptual illustration, never an alleged recreation of a real match. No hoop, no opponent, no crowd, no scoreboard.\nStyle/medium: high-quality expressive hand-painted ink and brush illustration, visible purposeful brush marks and line art, sharp facial likeness, natural skin and black hair, flat and painterly color shading, not photorealistic and not a pasted official photograph. Plain white jersey and shorts with navy trim; no letters, numbers, logos, sponsor marks, or identifiable official team uniform patterns.\nPalette: deep navy #12305A background shading toward darker navy in depth, NOT a black or white background. Main text lime #CCF43B and white. Energetic diagonal brush streaks behind the athlete in only lime #CCF43B and orange #F08A3C. Keep the text area clean and high contrast.\nText (exact Japanese, no additions):\nMain headline line 1, very large bold lime: 「6月下旬」\nMain headline line 2, very large bold white: 「移籍まとめ」\nBelow headline, smaller bold white: 「自由交渉リストも解説」\nBottom left, compact but legible white qualifier: 「正式情報は各クラブ公式で確認」\nBottom left below it, compact but legible white: 「イラスト（AI生成）｜イメージ」\nUse confident thick Japanese gothic / brush-edged headline lettering. Only the two main headline lines are large. All text remains fully within generous safe margins and does not overlap the player's face, hands, or ball.\nConstraints: no category badge; no player name or statistics; no score, team name, event date beyond 6月下旬; no date or facts from the style reference; no logos; no extra decorative text; no claim of real match action. This is a transfer roundup illustration with the exact uncertainty/source qualifier above.\n\nONE PERMITTED CORRECTION:\nEdit the first image, the already-generated Japanese basketball transfer thumbnail. The second image is the official portrait of the real player Kai Sugawara (菅原佳依), used ONLY as a facial appearance reference.\nMake exactly one focused correction: redraw ONLY the player's face and hair to match the young adult man in the second image much more faithfully, while retaining the first image's upward-looking shooting pose. He is clean-shaven. Remove the beard-like dark stippled area on the chin and any moustache or stubble. Use smooth natural light warm skin with painterly broad light shadows rather than beard-like marks. Match the reference's narrower eyes, fairly straight thinner eyebrows, modest straight nose, naturally full lips, longer oval face and rounded tapering chin. Keep the short dark textured hair, short sides and visible forehead as in the official reference. Do not over-age, caricature, beautify or substitute another athlete. Preserve hand-painted ink illustration and natural full color, never paste the photograph.\nInvariants: keep the first image's exact canvas dimensions and aspect ratio, navy background, lime and orange brush strokes, all typography, text positions, text spelling, uniform, anatomy, ball, pose, framing, and every other element unchanged. Especially preserve all text verbatim: 6月下旬 / 移籍まとめ / 自由交渉リストも解説 / 正式情報は各クラブ公式で確認 / イラスト（AI生成）｜イメージ. Do not add any text, names, numbers, logos, or badges. No photo pixels may appear in the output. Return exactly one finished PNG thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2d250-5090-7532-bcdc-6da9f0344963/exec-522561c3-9763-442a-a5f0-d36ad93ac8eb.png",
+      "output_file": "generated.png",
+      "review": "生成画像を実際に目視。文字・日付・留保・本人の顔の特徴・手と指・ボール・見切れ・配色・AI表記を確認。移籍まとめは指定4分類外のため種類札なし。",
+      "qa_notes": {
+        "text_and_numbers": "6月下旬・移籍まとめ・自由交渉リストも解説を固定原稿と照合。別記事の日付、スコア、選手名、成績の混入なし。",
+        "source_qualifiers": "正式情報は各クラブ公式で確認、イメージの注記を確認。移籍先や試合の実際の場面を断定していない。",
+        "likeness_or_no_named_person": "菅原佳依の公式写真と顔・髪型を目視比較。顔を1回修正し、短髪・目鼻・輪郭・ひげなしを確認。",
+        "layout": "紺背景、ライムと白の見出し、ライムとオレンジの筆線、自然な色の人物。顔・手・ボールと文字の不適切な見切れなし。下半身のみ意図したフレーミング。",
+        "ai_label": "画面左下のイラスト（AI生成）｜イメージを目視確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T17:36:40.170263+00:00",
+  "publication_approved": false
+}
