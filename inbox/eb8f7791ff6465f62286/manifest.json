@@ -1,0 +1,111 @@
+{
+  "id": "eb8f7791ff6465f62286",
+  "article_path": "article-daily-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "a59e479c9f25191329fe8c1643ca69660b83e989",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "7e6862c9a1ba557113c7e0df5037f6751a6d1bfebfd13216deef303755b4e306",
+  "last_observed_blob_sha": "a59e479c9f25191329fe8c1643ca69660b83e989",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T23:28:39.272797+00:00",
+  "creation_event_id": "61ca18ef44db1daeb197",
+  "event_blob_sha": "a59e479c9f25191329fe8c1643ca69660b83e989",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/eb8f7791ff6465f62286/thumbnail.png",
+  "image_sha256": "665fe1d486722040c1ef25004c7e14884324f9b1b6598a79577a5e7ccc77ca00",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a59e479c9f25191329fe8c1643ca69660b83e989",
+    "text_lines": [
+      "試合前予想",
+      "琉球 vs 千葉J",
+      "1月2日",
+      "失点の差が鍵",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/source.html",
+        "role": "固定本文。対戦カード、1月2日、試合前予測、失点の差が鍵の根拠。関連記事と外部資料を本文の根拠にしていない。",
+        "article_url": "https://basuke-matome.jp/article-daily-20270102.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/source.txt",
+        "role": "固定本文の文章版。HTMLと内容を照合。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済み配色・画風のみ。掲載内容や選手は流用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "大浦颯太",
+        "team_in_source": "琉球",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する選手からチームごとにSystemRandomで1名を無作為選択。原稿が欠場または出場未確認とする選手は候補から除外。",
+        "candidate_pool": [
+          "コービー・マキューエン",
+          "ジャック・クーリー",
+          "デイビッド・ヌワバ",
+          "大浦颯太"
+        ],
+        "reference_source": "B.LEAGUE公式 選手プロフィール",
+        "url": "https://www.bleague.jp/roster_detail/?PlayerID=30513",
+        "image_url": "https://www.bleague.jp/files/user/roster/701/2026-27/30513_03.png",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/references/oura-profile-official.png",
+        "appearance_observed": "短い黒髪の前髪、丸みのある卵形の輪郭、ひげなし、目鼻と耳の形。公式プロフィール写真を実見。",
+        "use": "前景でドリブルする白基調ユニフォームの手描きイラスト。写真の貼り付け、ロゴ、番号、名前、個人成績の表記なし。"
+      },
+      {
+        "name": "マット・コステロ",
+        "team_in_source": "千葉J",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する選手からチームごとにSystemRandomで1名を無作為選択。原稿が欠場または出場未確認とする選手は候補から除外。",
+        "candidate_pool": [
+          "渡邊雄太",
+          "マット・コステロ",
+          "瀬川琉久",
+          "富樫勇樹"
+        ],
+        "reference_source": "千葉ジェッツ公式 選手プロフィール",
+        "url": "https://chibajets.jp/team/players/detail/id=26996?PlayerID=51000642",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010121/files/user/roster/704/2026-27/51000642_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/references/costello-official.jpg",
+        "appearance_observed": "短い茶髪、広い額、角張った輪郭、整った茶色のフルビアード、明るい色の目。公式プロフィール写真を実見。",
+        "use": "後景で守る紺基調ユニフォームの手描きイラスト。写真の貼り付け、ロゴ、番号、名前、個人成績の表記なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing, editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or larger. Original fully hand-painted ink-and-brush illustration, never photographic.\nReference roles: the already viewed approved navy thumbnail is ONLY a palette, brushwork and typography reference. Do not copy its text, date, player or pose. The official portrait of Sota Oura (大浦颯太), short black textured fringe, clean-shaven, rounded oval Japanese face, is a likeness reference ONLY. The official portrait of Matt Costello (マット・コステロ), light skin, close-cut brown hair, broad forehead and square jaw, full neatly trimmed brown beard, light-colored eyes, is a likeness reference ONLY. Redraw both real players from scratch. No photo pixels or logos from the references.\nBackground: deep navy #12305A, darker receding depth, sparse forceful diagonal lime #CCF43B and orange #F08A3C dry-brush marks. Natural full-color skin and hair, orange basketball. No white or black background.\nComposition: strong balanced editorial design. Left 49% contains readable thick Japanese headlines; right 51% contains both recognizable athletes in an energetic illustrative one-on-one confrontation. Oura in the foreground crouches low driving with one orange basketball beneath his right hand; Costello, taller and broader, is just behind and to his right, defending with knees bent, one hand raised and one reaching sideways. Both faces clearly visible, alert expressions, natural anatomy. Use invented plain white-and-navy uniforms: Oura predominantly white with navy trim, Costello predominantly navy with white trim. Entirely blank jerseys: no names, no numbers, no brand, sponsor, team or league marks. Torso-to-knee action framing is acceptable. Do not crop heads, hands or ball. Keep hands distinct with credible five-finger anatomy. This is an imagined illustrative matchup, NOT a recreation or assertion of an actual play, appearance, win or performance.\nTypography: bold condensed Japanese brush/gothic lettering, clean legible counters, lime and white. Large headline at most THREE lines. Keep all words within safe margins, no text over faces or hands.\nExact text, and ONLY these text elements:\n1. Small upper-left lime category label, navy text: 「試合前予想」\n2. Huge main headline line 1, white with smaller vs: 「琉球 vs 千葉J」\n3. Huge main headline line 2, lime: 「1月2日」\n4. Below headline, medium white supporting line: 「失点の差が鍵」\n5. Lower-left small readable white disclosure: 「イラスト（AI生成）」\n6. Immediately below disclosure, small readable white: 「イメージ」\nThe matchup and date MUST be the largest text. Supporting line is appreciably smaller. No player names, performance statistics, score, winning team claims, forecast certainty, additional dates, venue, small decorative English, watermarks, team logos, league logos or sponsor text. No basketball hoop or crowd needed. Retain the approved navy/lime/orange identity while using a fresh two-player action composition. Deliver only one polished finished thumbnail.\n\nONE CORRECTION\nEdit this exact thumbnail. Make ONE composition correction only: scale the entire two-athlete-and-ball illustration to about 86% of its current size and reposition it within the right half, leaving comfortable navy margin around all hands, all fingers, both heads, and the ENTIRE basketball. The ball is currently clipped along the bottom and the defender's low hand is clipped at the right edge. Fix both. The whole basketball must have at least 30px navy space below it, the defender's rightmost fingertips at least 35px space before the right edge, and the raised hand at least 30px below the top. Natural lower-thigh crops of the players are acceptable but never crop a hand, finger, head or ball. Preserve the exact two real players and their likenesses: foreground short-fringe, clean-shaven Sota Oura and tall brown-bearded Matt Costello behind. Preserve their poses, anatomy, two plain white/navy uniforms without numbers or logos, natural skin/hair colors, hand-painted ink-and-brush illustration, deep navy background, lime and orange brushstrokes. DO NOT change any typography, wording, date, text color, hierarchy or text positions: 「試合前予想」「琉球 vs 千葉J」「1月2日」「失点の差が鍵」「イラスト（AI生成）」「イメージ」. Keep the matchup and date biggest. No added words, player names, scores, logos, photo effects or new objects. Maintain the landscape 16:9 canvas at least 1536 pixels wide. Output ONE corrected final thumbnail.\n",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "correction_count": 1,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/eb8f7791ff6465f62286/generated.png",
+      "sha256": "665fe1d486722040c1ef25004c7e14884324f9b1b6598a79577a5e7ccc77ca00",
+      "accepted_origin": "/Users/genjo/.codex/generated_images/01a2d395-7e12-7e03-b944-9b6d2b0f5d4a/exec-b109154f-cb09-4f42-89c3-3655a95b9400.png",
+      "acceptance": "修正後の生成画像を実見し、文字・日付・試合前予想の区別・両選手の顔・手と指・ボールの見切れ解消・AI生成とイメージの注記を確認。保存元PNGのデータが実見した生成出力と完全一致することも確認。実際の試合場面や当日の出場を主張しない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T23:33:17.256554+00:00",
+  "publication_approved": false
+}
