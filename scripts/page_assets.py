@@ -156,7 +156,7 @@ def ensure_default_og(text):
     return text[:end] + metas + text[end:]
 
 
-ASSET_VERSION = "20270102-4"
+ASSET_VERSION = "20270102-5"
 THEME_CSS = f'<link rel="stylesheet" href="site.css?v={ASSET_VERSION}">'
 SITE_JS = f'<script defer src="site.js?v={ASSET_VERSION}"></script>'
 CALENDAR = ('<link rel="stylesheet" href="schedule-calendar.css?v=2">\n'

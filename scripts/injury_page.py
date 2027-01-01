@@ -52,7 +52,7 @@ def render(state, now, *, failed=False, offline=False):
     age = (now - datetime.fromisoformat(fetched)).total_seconds() / 3600 if fetched else None
     fetched_label = _jst(fetched) or '未取得'
     notice = records[0]['notice_date'] if records else '未確認'
-    body = '<div class="breadcrumb"><a href="index.html">ホーム</a> ／ IL・復帰情報</div><h1>インジュアリーリスト・復帰情報</h1>'
+    body = '<div class="breadcrumb"><a href="index.html">ホーム</a> ／ IL・復帰情報</div><h1>Bリーグの怪我人一覧・インジュアリーリスト（IL）【2026-27】</h1>'
     body += '<p class="source">最終取得：' + esc(fetched_label) + ' ／ <a href="' + URL + '">公式IL</a></p>'
     # 12/15 Astra 意見 b3（木村さん「やる」）：取得の説明はたためる形に、一覧の上に名前検索とクラブ絞り込み
     body += '<details class="il-status-fold"' + (' open' if failed else '') + '><summary>取得の状態と出典</summary>' + status_html(state, failed) + '</details>'
@@ -97,7 +97,7 @@ def render(state, now, *, failed=False, offline=False):
     body += '</div><p class="source">出典：' + articles.link(URL, 'B.LEAGUE公式インジュアリーリスト') + '。クラブ・リーグ・月日は公示時点の原表記です。</p>'
     body += '''<script>(function(){var q=document.getElementById('il-q'),s=document.getElementById('il-team'),hit=document.getElementById('il-hit');if(!q||!s)return;q.form.hidden=false;var cards=[].slice.call(document.querySelectorAll('#il-active .il-card'));function norm(v){return (v||'').normalize('NFKC').toLowerCase().replace(/[\\u3041-\\u3096]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+96);}).replace(/[\\s・･.]/g,'');}function run(){var w=norm(q.value),t=s.value,n=0;cards.forEach(function(c){var ok=(!w||norm(c.dataset.name).indexOf(w)>=0)&&(!t||c.dataset.team===t);c.hidden=!ok;if(ok)n++;});hit.textContent=(w||t)?n+'人が当てはまります':'';}q.addEventListener('input',run);s.addEventListener('change',run);})();</script>'''
     body += '''<script>(function(){var el=document.getElementById('il-freshness');function check(){var t=Date.parse(el.dataset.retrieved);if(!Number.isFinite(t)||Date.now()-t>12*3600000){el.hidden=false;if(!el.textContent.includes('12時間'))el.textContent+=' 最終取得から12時間超、または取得時刻未確認です。公式ページをご確認ください。';}}check();setInterval(check,60000);})();</script>'''
-    html = stats.page('インジュアリーリスト・復帰情報', '公式IL登録・抹消の公示と取得時刻を確認。', 'injury.html', body,
+    html = stats.page('Bリーグの怪我人一覧・インジュアリーリスト（IL）【2026-27】', 'Bリーグの公式インジュアリーリスト（IL）に登録中の怪我人を、クラブ・登録日・再登録不可期日とあわせて一覧で確認できます。ILから抹消された選手も直近5件掲載しています。', 'injury.html', body,
                       article_class='stats-article match-article injury-list')
     if offline:
         html = html.replace('</head>', '<meta name="robots" content="noindex,nofollow"></head>')
