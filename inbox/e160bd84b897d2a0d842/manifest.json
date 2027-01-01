@@ -1,0 +1,132 @@
+{
+  "id": "e160bd84b897d2a0d842",
+  "article_path": "article-results-one-next-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "94b028e19a74ed65b49922674ffd7e1c660c65bd",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e3bcc26250a46188f7203445432735c39772c333465c09090559e8d8dd0913c5",
+  "last_observed_blob_sha": "94b028e19a74ed65b49922674ffd7e1c660c65bd",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e160bd84b897d2a0d842/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e160bd84b897d2a0d842/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T07:52:24.891053+00:00",
+  "creation_event_id": "f799ef87e7daffad8871",
+  "event_blob_sha": "3b133856ecf9303a680802ade3cc0958fbeeab59",
+  "repinned_at": "2027-01-01T07:57:34.775330+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e160bd84b897d2a0d842/thumbnail.png",
+  "image_sha256": "48ab46e5de07b0c10fb554928af782f1f3c1ee48c1e1a73771f3a6e38138cc69",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "94b028e19a74ed65b49922674ffd7e1c660c65bd",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "公式記録未確定を含む",
+      "16:56 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e160bd84b897d2a0d842/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html",
+        "note": "固定HTMLを読了。複数試合を扱い、終了・開始後の公式記録未確定・試合前が混在。2027.01.01、16:56 JSTを確認。個別スコア・勝者は画像に使用しない。HTML内のcanonicalはarticle-games-20270101.htmlだが、指定作業IDと固定版を制作対象とする。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e160bd84b897d2a0d842/source.txt",
+        "note": "固定TXTを読了。本文に選手名なし。記事の数字・日付・状態の根拠は固定HTML/TXTのみ。"
+      },
+      {
+        "role": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで確認。深い紺、ライムと白の文字、ライムとオレンジの筆線、自然な肌・髪の色の手描き人物。参照画像の人物名・数字・記事内容は転用しない。"
+      },
+      {
+        "role": "current_roster_only",
+        "url": "https://www.bleague.jp/club_detail/?TeamID=706",
+        "note": "B.LEAGUE公式の2026-27 A東京選手一覧で現役所属を確認。外部の成績は記事内容や画像の文言に使用しない。"
+      },
+      {
+        "role": "official_person_profile_only",
+        "url": "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson_base/"
+      },
+      {
+        "role": "official_likeness_photo_reference_only",
+        "url": "https://alvark-tokyo.bl.kuroco-img.app/v=1787327354/files/user/players/2026-27/serious/2627_11_400-500_serious.jpg",
+        "note": "公式プロフィールからリンクされた写真を取得してview_imageで実見。容姿の参照のみ。写真の貼り込みやロゴの転用なし。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "キヨンテ・ジョンソン / Keyontae Johnson",
+        "team": "アルバルク東京（本文表記：A東京）",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がなく主役を絞れないため、本文の6チームからSystemRandom.choiceでA東京を選び、B.LEAGUE公式に記載された現役12選手からSystemRandom.choiceでキヨンテ・ジョンソンを選出。",
+        "team_candidates": [
+          "神戸",
+          "信州",
+          "川崎",
+          "秋田",
+          "A東京",
+          "群馬"
+        ],
+        "player_candidates": [
+          "ディー・ジェイ・ホグ",
+          "大倉颯太",
+          "テーブス海",
+          "中村浩陸",
+          "安藤周人",
+          "ザック・バランスキー",
+          "キヨンテ・ジョンソン",
+          "飯田遼",
+          "平岩玄",
+          "ライアン・ロシター",
+          "ラクラン・オルブリッチ",
+          "小酒部泰暉"
+        ],
+        "sources": [
+          "https://www.alvark-tokyo.jp/player_lp/keyontae_johnson_base/",
+          "https://alvark-tokyo.bl.kuroco-img.app/v=1787327354/files/user/players/2026-27/serious/2627_11_400-500_serious.jpg",
+          "https://www.bleague.jp/roster_detail/?PlayerID=51000647"
+        ],
+        "observed_features": "短く密な黒い巻き毛と短い側頭部、幅のある顔と顎、濃い眉、目鼻と厚めの唇、細い口ひげと短い顎ひげ、自然な褐色の肌、厚い肩まわりを公式写真と完成イラストで照合。",
+        "image_role": "白×紺の無地ユニフォームで両手のパス動作をするイメージ。氏名・所属名・背番号・成績・当日出場や活躍の断定は画像に一切記載しない。実際の試合場面の再現ではない。"
+      }
+    ],
+    "prompt": "初回生成に使用した原文:\nUse case: ads-marketing\nAsset type: バスケまとめ basketball article thumbnail, ONE finished PNG, wide 16:9 canvas, 1536×864 pixels or larger in exactly the same proportions.\nPrimary request: Create a bold Japanese editorial sports illustration thumbnail for a multiple-game results article dated 2027.01.01. Some official records are pending. The artwork is a conceptual illustration, never a depiction of an actual recorded play. Make the date and the words 試合結果 the two largest lines.\n\nReference art direction, already inspected: approved navy/full-color hand-inked sports artwork. Deep navy #12305A backdrop darkening into the distance, NOT black or white. Typography lime #CCF43B and white. Only two energetic dry-brush accent colors: lime and orange #F08A3C. Thick bold Japanese typography, natural full-color skin and hair, strong drawn ink contours and visible painterly hatching. Minimal elements, outstanding legibility at small thumbnail size. Not photorealistic.\n\nSubject: Exactly one real basketball player, Keyontae Johnson (キヨンテ・ジョンソン), chosen at random from the current roster of Alvark Tokyo, a team mentioned in the fixed manuscript. No imaginary player. His official club portrait was inspected solely as a likeness reference: https://www.alvark-tokyo.jp/player_lp/keyontae_johnson_base/ ; portrait https://alvark-tokyo.bl.kuroco-img.app/v=1787327354/files/user/players/2026-27/serious/2627_11_400-500_serious.jpg .\nLikeness: young adult male with warm medium-dark brown skin, powerful broad shoulders and athletic upper body, compact high rounded black tightly curled hair with shorter sides, broad angular oval face and strong jaw, straight dark eyebrows, alert almond-shaped dark eyes, broad nose, full lips, a fine moustache and small short goatee/chin patch. Keep his recognizable facial proportions, not a generic face. Natural dark abstract tattoo details may appear on his left arm but contain no legible writing. Do not reproduce or paste any official photograph.\n\nScene/composition: Use the right roughly 42 percent for a dynamic three-quarter-view pose of Johnson rotating his torso to make a two-handed basketball pass, knees bent, orange basketball in both hands near the outer right shoulder, with face fully visible and eyes looking toward the left. Both hands anatomically clear, natural wrists, five fingers per hand with physically plausible ball grip. Player wears a plain white basketball kit with deep navy edging; absolutely no jersey numbers, words, team crests, league marks, sponsor lettering, or apparel logos. A waist-to-upper-thigh crop is intentional, but keep all hair, face, elbows, hands and ball inside the canvas with generous margins. No hoop, other people, scoreboards or visual claims of a decisive shot. Dynamic lime/orange sweeping brush accents behind him. Left approximately 58 percent is a clean text region, isolated from the figure and ball.\n\nTypography and exact visible text: Render ONLY the following text, in these roles. Every Japanese character and number must be correct.\n1) Small lime category tag in the top left: \"試合結果\"\n2) Very large main line in lime: \"2027.01.01\"\n3) Very large main line in white: \"試合結果\"\n4) Smaller but clearly readable white qualifier below main heading: \"公式記録未確定を含む\"\n5) Small white timing line: \"16:56 JST 時点\"\n6) Clearly readable white footer at bottom left: \"イラスト（AI生成）｜イメージ\"\nMain headline is exactly TWO large lines. The small tag is noticeably smaller. Keep all text at least 5 percent inset from edges. The footer should have ample contrast and not be clipped.\n\nEditorial invariants: The date and time above are from the fixed source manuscript. Do not add the player's name, team name, performance, appearance claim, scores, statistics, jersey number, winner, or any other text anywhere. This is a multi-game article with pending records: NO score or winning team may appear. The player is an illustrative reference only and must not be described as having played or excelled on this date. Preserve the exact AI disclosure and イメージ label. No logos, photos, photorealism, watermarks, signatures or invented numbers. Deliver one polished composition only.\n\n1回の修正に使用した原文:\nEdit the provided basketball thumbnail. Make only one targeted composition correction: improve safe margins around the player and clarify the small category tag. Preserve the same 16:9 resolution or larger, navy background, colors, all wording, fonts for the two main lines, likeness of Keyontae Johnson, natural skin/hair coloring, hand-drawn ink style, uniform, basketball, expression, and passing pose.\n\nScale the ENTIRE player together with both hands and the basketball down by approximately 15%, then shift him slightly left if needed, so the top of his hair and the rightmost edge of the orange ball AND all fingertips have at least 5% of the canvas dimension of clean inset margin. Do not clip any fingertip, hand, elbow, hair or basketball. Keep the intentional upper-thigh crop at the bottom if necessary. Keep a natural anatomically correct two-hand basketball grip; no extra fingers. Do not cover or move the main text, qualifier or bottom disclosure. Maintain a clear gap between the figure and the large date.\n\nChange only the top-left small category \"試合結果\" into a compact lime dry-brush rectangular label with dark navy Japanese lettering, visibly smaller than the main headline. This tag must remain entirely inside the safe margins.\n\nAll visible text must still be exactly:\nsmall tag: 試合結果\nlarge line 1: 2027.01.01\nlarge line 2: 試合結果\nqualifier: 公式記録未確定を含む\ntiming: 16:56 JST 時点\nfooter: イラスト（AI生成）｜イメージ\n\nNo player name, team name, jersey number, score, statistics, logo, sponsors, photographs, new objects or extra text. Do not alter the face or create a different person. Keep the illustration explicitly conceptual, not an actual match moment. Produce exactly one corrected final thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "corrections": 1,
+      "final_image": "generated.png",
+      "size": {
+        "width": 1672,
+        "height": 941
+      },
+      "selected_generated_file": "/Users/genjo/.codex/generated_images/01a2d041-5073-7ce0-ac12-854f704853c4/exec-471438ed-18d9-4ac8-853c-0cc86bcdebde.png",
+      "visual_review": "初稿の右端でボールと指先が見切れたため1回修正。修正版と保存後PNGを実見し、文字・日付・時刻・原稿の未確定留保・公式写真に基づく容姿・手とボール・余白・AI表記を確認。",
+      "qa_evidence": {
+        "text_and_numbers": "札と大見出しの試合結果、2027.01.01、16:56 JST 時点を読める状態で確認。スコア、勝者名、選手名、背番号、外部成績の記載なし。",
+        "source_qualifiers": "公式記録未確定を含む、16:56 JST 時点、イメージを確認。複数試合のすべてが確定したとは表示していない。",
+        "likeness_or_no_named_person": "実在のキヨンテ・ジョンソンの公式写真を参照。巻き毛、眉、顔の輪郭、目鼻、唇、口ひげと顎ひげ、体格を完成図で照合。",
+        "layout": "左上に小さな種類札、大見出し2行、紺背景とライム・白文字、ライム・オレンジの筆線、フルカラー人物を確認。文字、頭、両手、ボールの見切れなし。手指の接続とボールの保持は自然。下端の太腿は意図した構図の切り取り。",
+        "ai_label": "下端のイラスト（AI生成）｜イメージを目視で確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T08:01:28.467562+00:00",
+  "publication_approved": false
+}
