@@ -1,0 +1,81 @@
+{
+  "id": "d28c1faabdf679866866",
+  "article_path": "article-results-one-next-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "aa592d2273b73aa152d8f8d1846eb1fb1ae5ddda",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a307521b5d44737374001f4d5f669478baa505a61dcdaea08c482a8b1c13b109",
+  "last_observed_blob_sha": "aa592d2273b73aa152d8f8d1846eb1fb1ae5ddda",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d28c1faabdf679866866/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d28c1faabdf679866866/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T11:09:31.982584+00:00",
+  "creation_event_id": "64c6f0c88f475c1cd0ef",
+  "event_blob_sha": "aa592d2273b73aa152d8f8d1846eb1fb1ae5ddda",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/d28c1faabdf679866866/thumbnail.png",
+  "image_sha256": "1f5373aa00e1d5f3246dd755ec4ca6c65f30784f1e054abdf621d1603140f979",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aa592d2273b73aa152d8f8d1846eb1fb1ae5ddda",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d28c1faabdf679866866/source.html",
+        "role": "固定原稿・本文根拠",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html",
+        "verified": "固定HTMLのGit blob形式SHA-1が指定値と一致。gitコマンドは使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d28c1faabdf679866866/source.txt",
+        "role": "固定原稿・本文根拠",
+        "evidence": "試合日 2027.01.01。3試合の結果を掲載しているため、スコアと勝者名を画像に載せず「試合結果」と日付のみを大見出しにした。個人成績、順位、最高の手札の数値は表示していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順。今回の本人指定を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。旧見出し・旧人物・数値は引き継いでいない。"
+      },
+      {
+        "url": "https://kawasaki-bravethunders.com/team/players/detail/id%3D25688?PlayerID=51000710",
+        "image_url": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1791163279/files/user/_/team/players/2026-2027/55.jpg",
+        "role": "容姿の確認だけに使用した公式資料。記事内容や成績の根拠には使用していない。公式写真は完成PNGへ貼り込まずイラスト化。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "モハメド-アリ・アブドゥル-ラフマン",
+        "selection": "ランダム",
+        "selection_reason": "記事は複数試合の結果と複数選手の一覧で、単一の主役に絞られていない。",
+        "selection_method": "source.txtの当日EFF表に掲載された異なる実在選手13名から、Python secrets.choiceで1名を等確率選出。抽選記録はselection.json。",
+        "source": "https://kawasaki-bravethunders.com/team/players/detail/id%3D25688?PlayerID=51000710",
+        "reference_image": "https://kawasaki-bravethunders.bl.kuroco-img.app/v=1791163279/files/user/_/team/players/2026-2027/55.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/d28c1faabdf679866866/references/abdur-rahkman-official.jpg",
+        "viewed": true,
+        "appearance": "公式写真と完成画像を実見。短く刈った黒髪、楕円形の輪郭、濃い眉、目鼻と唇、薄い口ひげと顎下の濃いひげ、自然な褐色の肌を確認。",
+        "portrayal": "白と紺の無地ユニフォームでボールを両手に保持するプレー姿のイメージ。実際の試合場面の再現ではない。画像に選手名・個人成績・出場・活躍・背番号を表示していない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / illustrated editorial basketball thumbnail.\nTask: Adapt the supplied approved thumbnail template into ONE finished thumbnail for a different article. Preserve its visual identity but replace its text, person, and pose completely. Final landscape PNG exactly 1536 x 864 pixels (16:9), opaque.\nInput 1 is the approved visual style/template only. Do not inherit any of its old words, date, player, or statistics.\nInput 2 is an official portrait of Muhammad-Ali Abdur-Rahkman (モハメド-アリ・アブドゥル-ラフマン), solely a facial likeness reference. Do not paste or reproduce the photograph, uniform logos, text, or jersey number.\n\nCONTENT: This is a roundup of multiple basketball game results on 2027.01.01. The randomly selected real player is an illustrative image, not a claim about any particular game, performance, score, winner, or decisive play. No player name, team name, score, player statistics, or jersey number anywhere.\n\nDESIGN: Deep navy background #12305A fading darker into the distance. Thick confident hand-painted ink and dry-brush illustration, natural full-color skin and hair, orange basketball, white and navy unbranded uniform. Limited energetic sweeping brush accents in lime #CCF43B and orange #F08A3C only. Bold heavy Japanese editorial typography, generous clear space, clean thumbnail readability, no photorealism. No white or black overall background.\nComposition: Main typography on left approximately 57% of width. On the right, one real player Muhammad-Ali Abdur-Rahkman in a dynamic three-quarter low basketball drive, torso leaning diagonally and turning toward the left, knees flexed, both hands naturally gathering the orange ball at his right hip while scanning the court. Show head, face, shoulders, both arms and hands, ball and enough of bent legs to convey forward motion. Keep face and ball unobscured, anatomy plausible, no extra or fused fingers. His face must clearly resemble input 2: very short close-cropped black hair with clean even hairline and tapered sides; warm medium brown skin; long oval facial structure, high forehead, prominent cheekbones; dark eyebrows and focused dark eyes; straight medium-wide nose, full lips; thin trimmed moustache and distinctive fuller pointed black goatee under the chin, short fine beard line along jaw. Natural athletic guard build. White jersey with navy piping and white shorts with navy trim; no visible text, numbers, brands, sponsorship or league/team logos. Energetic brushwork, not a copied photographic pose.\nTEXT EXACTLY, with no other words or digits:\n1. Small top-left lime brush rectangle tag with dark navy text: 「試合結果」\n2. First large headline line in lime: 「2027.01.01」\n3. Second large headline line in white, visually dominant: 「試合結果」\n4. Bottom-left small but clearly readable white text: 「イラスト（AI生成）」\n5. Directly under it, small white text: 「イメージ」\nThe large headline is exactly TWO lines, generous margins, no clipping, no overlap with player or ball. Leave at least 5% edge padding around every text element. The AI disclosure must remain highly legible. Do not add subtitles or data. This is an imagined basketball illustration, never presented as a real moment from the article's games.",
+    "generator": "内蔵 image_gen.imagegen / imagegenスキル。生成1回、修正0回。API・CLIの画像生成・新課金は使用していない。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T11:29:53.494751+00:00",
+  "publication_approved": false
+}
