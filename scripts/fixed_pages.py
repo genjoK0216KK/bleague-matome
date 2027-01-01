@@ -110,7 +110,7 @@ def table_html(group):
 def standings_body(standings, calendar, today, done=()):
     updated = standings.get('updated') or '未確認'
     body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-data.html">順位・日程</a> ／ 順位表</div>'
-            '<h1>Bリーグ 順位表 2026-27（B.PREMIER）</h1>'
+            '<h1><span>Bリーグ 順位表 2026-27</span><span>（B.PREMIER）</span></h1>'
             '<p class="source">最終更新：' + escape(updated) + ' ／ 出典：' + _src(STANDINGS_URL, 'B.LEAGUE公式 順位表') + '</p>'
             '<p>B.PREMIER の東地区・西地区の順位です。公式の順位表を毎日読み込んで作り直しています。'
             '勝ち・負け・勝率・ゲーム差・得点・失点・得失点差は公式の数字のままです。</p>')
@@ -136,6 +136,14 @@ def standings_body(standings, calendar, today, done=()):
     return body
 
 
+def _page(title, desc, name, body):
+    html = stats.page(title, desc, name, body, article_class='stats-article match-article fixed-page')
+    canon = '<link rel="canonical" href="' + stats.SITE_URL + name + '">'
+    if 'rel="canonical"' not in html:
+        html = html.replace('</title>', '</title>\n' + canon, 1)
+    return html.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">', 1)
+
+
 def standings_page(root, now=None):
     now = now or datetime.now(preview_data.JST)
     standings = _load(root, 'data/standings.json', {})
@@ -147,7 +155,7 @@ def standings_page(root, now=None):
     body = standings_body(standings, calendar, today, done)
     desc = ('Bリーグ（B.PREMIER）2026-27の順位表。東地区・西地区の勝敗・勝率・ゲーム差・得失点差を'
             '公式の順位表から毎日更新。首位を争うクラブの次の試合日程も載せています。')
-    return _finish(stats.page('Bリーグ 順位表 2026-27（東地区・西地区）', desc, 'standings.html', body), 'standings.html')
+    return _page('Bリーグ 順位表 2026-27（東地区・西地区）', desc, 'standings.html', body)
 
 
 # ------------------------------------------------------------------ B.ONE・B.NEXT 順位表
@@ -211,7 +219,7 @@ def lower_page(root, now=None):
     body = lower_body(_load(root, 'data/standings-lower.json', {}))
     desc = ('Bワン（B.ONE）とBネクスト（B.NEXT）の2026-27順位表。北・東・中・西・南の5地区とB.NEXTの勝敗・勝率・ゲーム差を'
             '公式の順位表から毎日更新。昨季B2のクラブの行き先と、昇格のしくみも載せています。')
-    return _finish(stats.page('Bワン・Bネクスト 順位表 2026-27（B2・B3に代わる新リーグ）', desc, 'standings-one-next.html', body), 'standings-one-next.html')
+    return _page('Bワン・Bネクスト 順位表 2026-27（B2・B3に代わる新リーグ）', desc, 'standings-one-next.html', body)
 
 
 # ------------------------------------------------------------------ 試合結果 速報
@@ -225,7 +233,7 @@ def _counts(row):
 def results_body(rows, now, checked=None):
     checked = checked or {}
     body = ('<div class="breadcrumb"><a href="index.html">ホーム</a> ／ <a href="cat-kekka.html">試合結果</a> ／ 試合結果 速報</div>'
-            '<h1>Bリーグ 試合結果 速報</h1>'
+            '<h1>Bリーグ <span>試合結果 速報</span></h1>'
             '<p class="source">出典：' + _src(SCHEDULE_URL, 'B.LEAGUE公式 日程・結果') + '</p>'
             '<p>B.PREMIER・B.ONE・B.NEXT の最新の試合のスコアです。試合が終わったあと、公式サイトの結果を確かめてから「終了」として載せます。'
             '試合中のスコアは載せていません。</p>')
@@ -246,7 +254,7 @@ def results_body(rows, now, checked=None):
         body += ('<h2 id="d' + str(i) + '">' + label + '　' + _md(row['date']) + '</h2>'
                  '<p class="result-count">' + str(total) + '試合のうち ' + str(done) + '試合が終了'
                  + ('（公式の確認：' + escape(checked[row['date']]) + '）' if checked.get(row['date']) else '') + '</p>'
-                 '<div class="date-panel">' + browse_ui.day_body(row, now=now) + '</div>'
+                 '<div class="date-panel">' + browse_ui.day_body(row, now=now, featured=True) + '</div>'
                  '<p><a class="day-detail" href="article-games-' + row['date'].replace('-', '') + '.html">'
                  + _md(row['date']) + 'の結果と選手ランキング ›</a></p>')
     if not latest:
@@ -272,26 +280,7 @@ def results_page(root, now=None):
     body = results_body(browse_ui.summaries(root, now), now, checked)
     desc = ('Bリーグの試合結果を速報。B.PREMIER・B.ONE・B.NEXT の今日と直近の試合のスコアを、'
             '試合後に公式の結果を確かめて載せます。勝ったクラブと、その日の試合記事へのリンクもまとめています。')
-    return _finish(stats.page('Bリーグ 試合結果 速報（今日のスコア一覧）', desc, 'results.html', body), 'results.html')
-
-
-PAGE_STYLE = ('<style>.fixed-page .page-jump{margin:.6em 0 1.2em;line-height:1.9}'
-              '.fixed-page .page-jump a,.fixed-page .page-links a{text-decoration:underline;text-underline-offset:3px;font-weight:600}'
-              '.fixed-page .page-jump a{white-space:nowrap}'
-              '.fixed-page h1,.fixed-page h2,.fixed-page h3{text-wrap:balance}'
-              '.fixed-page .stdtbl th[scope=row]{min-width:9.5em;text-align:left;white-space:normal}'
-              '.fixed-page .match-row small::after{content:"記事を見る \\203A";margin-left:.7em;text-decoration:underline;text-underline-offset:3px}'
-              '.fixed-page .race-game{margin:.3em 0}.fixed-page .nb{display:inline-block}.fixed-page .license-tbl{min-width:0}.fixed-page .license-tbl th[scope=row]{min-width:0}.fixed-page .license-tbl tbody td{text-align:center;font-weight:400}</style>')
-
-
-def _finish(html, name):
-    html = html.replace('</head>', PAGE_STYLE + '\n</head>', 1)
-    canon = '<link rel="canonical" href="' + stats.SITE_URL + name + '">'
-    if 'rel="canonical"' not in html:
-        html = html.replace('</title>', '</title>\n' + canon, 1)
-    # 固定ページなので og:type は website。読み物の幅・表の見た目は試合記事と同じ class を使う
-    html = html.replace('<meta property="og:type" content="article">', '<meta property="og:type" content="website">', 1)
-    return html.replace('<article class="article stats-article">', '<article class="article stats-article match-article fixed-page">', 1)
+    return _page('Bリーグ 試合結果 速報（今日のスコア一覧）', desc, 'results.html', body)
 
 
 def write(root, now=None):

@@ -1,8 +1,13 @@
-"""Shared head assets for full builds and standalone stats saves."""
+"""Shared navigation and head assets for full and partial builds."""
 import html
 import re
 from collections import namedtuple
 from html.parser import HTMLParser
+
+if __package__:
+    from . import site_header
+else:
+    import site_header
 
 
 def ga_snippet(ga_id):
@@ -151,25 +156,76 @@ def ensure_default_og(text):
     return text[:end] + metas + text[end:]
 
 
-# 12/15 木村さん「A 試合の夜」（チャッピー設計）：ほかの CSS より後に読む全体の見た目
-# 12/17 木村さん「色を足して」（チャッピー設計）：color.css を night.css の後に読む
-THEME_CSS = ('<link rel="stylesheet" href="night.css?v=20261215-3">\n'
-             '<link rel="stylesheet" href="color.css?v=20261217-1">')
-_THEME_RE = re.compile(r'[ \t]*<link\b[^>]*href="(?:night|color)\.css[^"]*"[^>]*>\n?')
+ASSET_VERSION = "20270102-3"
+THEME_CSS = f'<link rel="stylesheet" href="site.css?v={ASSET_VERSION}">'
+SITE_JS = f'<script defer src="site.js?v={ASSET_VERSION}"></script>'
+CALENDAR = ('<link rel="stylesheet" href="schedule-calendar.css?v=2">\n'
+            '<script defer src="schedule-calendar.js?v=1"></script>')
+
+
+class _Assets(HTMLParser):
+    """Record exact source spans. Never reserialize an article or inline script."""
+    def __init__(self):
+        super().__init__()
+        self.remove = []
+        self.calendar = False
+        self.article = 0
+        self.script = None
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "article":
+            self.article += 1
+        if self.article:
+            return
+        if "schedule-calendar" in (a.get("class") or "").split():
+            self.calendar = True
+        if tag == "link" and "stylesheet" in (a.get("rel") or "").lower().split():
+            self.remove.append((*self.getpos(), len(self.get_starttag_text())))
+        if tag == "script" and re.search(r"(?:^|/)(?:site-nav|game-browser|site|schedule-calendar)\.js(?:[?#]|$)",
+                                         a.get("src") or ""):
+            self.script = self.getpos()
+
+    def handle_endtag(self, tag):
+        if tag == "article":
+            self.article = max(0, self.article - 1)
+        if tag == "script" and self.script:
+            self.remove.append((*self.script, None))
+            self.script = None
 
 
 def ensure_theme_css(text):
-    """night.css と color.css を head の最後（ほかの CSS より後ろ）に1つずつ置く。何度呼んでも同じ結果になる。"""
+    """Collect legacy links, including the old calendar link after its section."""
+    parser = _Assets()
+    parser.feed(text)
+    lines = [0] + [m.end() for m in re.finditer("\n", text)]
+    for line, col, length in reversed(parser.remove):
+        start = lines[line - 1] + col
+        if length is None:
+            length = re.search(r"</script\s*>", text[start:], re.I).end()
+        end = start + length
+        if text[end:end+1] == "\n":
+            end += 1
+        text = text[:start] + text[end:]
     end = head_end(text)
     if end < 0:
         return text
-    head = _THEME_RE.sub("", text[:end])
-    return head + THEME_CSS + "\n" + text[end:]
+    assets = [THEME_CSS, SITE_JS]
+    if parser.calendar:
+        assets.append(CALENDAR)
+    return text[:end] + "\n".join(assets) + "\n" + text[end:]
+
+
+def prepare(text, filename, cfg):
+    """The same page shell on all publishing paths, including standalone saves."""
+    text = site_header.enhance(text, filename, bool((cfg.get("x_list_url") or "").strip()))
+    text = ensure(text, (cfg.get("ga4_id") or "").strip())
+    if filename.startswith("article-"):
+        text = ensure_next_dest(text)
+    return text
 
 
 def ensure(text, ga_id):
-    if 'href="design-system.css?v=1"' not in text:
-        text = text.replace('</head>', '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
     return ensure_theme_css(ensure_clarity(ensure_default_og(ensure_ga(text, ga_id))))
 
 

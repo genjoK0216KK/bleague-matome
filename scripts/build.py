@@ -390,20 +390,6 @@ STANDINGS_BLOCK = """  <div class="sec-h"><span class="bar"></span><h2>B.PREMIER
 """
 
 
-CSS_VER = 4
-CSS_LINK = f'<link rel="stylesheet" href="auto.css?v={CSS_VER}">'
-
-
-def ensure_css(text):
-    """自動更新エリア用のCSSを読み込ませる。未挿入なら <head> に追加し、
-    既に入っていればバージョン番号を最新へ更新してキャッシュを確実に切り替える。"""
-    if "</head>" not in text:
-        return text
-    if "auto.css" in text:
-        return re.sub(r"auto\.css\?v=\d+", f"auto.css?v={CSS_VER}", text)
-    return text.replace("</head>", CSS_LINK + "\n</head>", 1)
-
-
 def ensure_markers(text, with_standings=False):
     """マーカーが無いページには、<main> 直後に自動更新エリアを一度だけ差し込む。"""
     if "<!-- AUTO:FEED:START -->" in text:
@@ -427,7 +413,7 @@ def update_file(filename, regions, with_standings=False, article_heading=None,
         log(f"!! {filename} が存在しません（スキップ）")
         return False
 
-    text = ensure_css(original)
+    text = original
     if index_page:
         text = ensure_matome_section(text)
         text = ensure_popular_marker(text)
@@ -650,6 +636,7 @@ def remove_stale_pages(base, total):
 
 
 def write_if_changed(filename, content):
+    content = page_assets.prepare(content, filename, site_config())
     path = os.path.join(ROOT, filename)
     old = ""
     if os.path.exists(path):
@@ -691,8 +678,6 @@ LIST_PAGE = """<!DOCTYPE html>
 <meta name="description" content="{desc}">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="{site}{file}">
-<link rel="stylesheet" href="style.css?v=5">
-<link rel="stylesheet" href="auto.css?v={ver}">
 </head>
 <body>
 {header}
@@ -721,7 +706,7 @@ def write_list_pages(base, rows, render, title, desc, heading, note, updated, pe
         fn = page_file(base, n)
         t = title if n == 1 else f"{title}（{n}ページ目）"
         content = LIST_PAGE.format(
-            title=esc(t), desc=esc(desc), site=SITE_URL, file=fn, ver=CSS_VER,
+            title=esc(t), desc=esc(desc), site=SITE_URL, file=fn,
             header=HEADER_HTML, heading=esc(heading), note=note, feed=render(part),
             pager=render_pager(base, n, len(pages)), updated=esc(updated),
         )
@@ -800,19 +785,25 @@ def update_category(cat, page, news, articles, standings, updated):
     changed = False
     for n, part in enumerate(parts, 1):
         lead = ''
-        if n == 1 and cat == 'kekka':
-            # 日付の結果と記事の一覧の間に見出しを置く（選んだ日の結果と最新記事を見分けるため。チャッピー画面検品 12/15）
-            lead = ('<p class="page-lead"><a href="results.html">今日・直近の試合のスコアは「Bリーグ 試合結果 速報」へ ›</a></p>'
-                    + browse_ui.results(ROOT) + '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>')
+        if cat == 'kekka':
+            if n == 1:
+                now = datetime.now(JST)
+                days = browse_ui.summaries(ROOT, now)
+                lead = home_sections.fetch_alert(ROOT, now, days) + browse_ui.results(ROOT, now, days)
+            lead += '<h2 class="feed-heading">試合結果の記事（新しい順）</h2>'
         if n == 1 and cat == 'data':
             lead = ('<p class="page-lead"><a href="standings.html">東地区・西地区の順位と首位争いの次の試合は「Bリーグ 順位表」へ ›</a></p>'
                     '<p class="page-lead"><a href="standings-one-next.html">B.ONE・B.NEXTの順位は「Bワン・Bネクスト 順位表」へ ›</a></p>'
                     + schedule_calendar.render(ROOT) + render_standings_table(standings))
         content = LIST_PAGE.format(title=esc(CATEGORY_LABEL[cat]), desc=esc(CATEGORY_LABEL[cat]),
-            site=SITE_URL, file=page_file(base,n), ver=CSS_VER, header=HEADER_HTML,
+            site=SITE_URL, file=page_file(base,n), header=HEADER_HTML,
             heading=esc(CATEGORY_LABEL[cat]), note='', feed=lead+render_articles(part),
             pager=render_pager(base,n,len(parts)), updated=esc(updated))
         content = content.replace('  <p class="note"></p>\n','')
+        if cat == 'kekka':
+            content = content.replace('<div class="sec-h"><span class="bar"></span><h2>試合結果</h2></div>',
+                                      '<div class="section-head"><h1>試合結果</h1>'
+                                      '<a class="more" href="results.html">試合結果 速報</a></div>')
         changed |= write_if_changed(page_file(base,n),content)
     remove_stale_pages(base,len(parts))
     return changed
@@ -822,11 +813,7 @@ def update_category(cat, page, news, articles, standings, updated):
 
 def ensure_nav(text, x_enabled, filename=''):
     """Keep every generated and existing page on the same accessible header."""
-    text = site_header.enhance(text, filename, x_enabled)
-    if filename == 'index.html' or filename.startswith(('cat-', 'news', 'articles', 'matome')):
-        if 'href="compact.css?v=1"' not in text:
-            text = text.replace('</head>', '<link rel="stylesheet" href="compact.css?v=1">\n</head>', 1)
-    return text
+    return site_header.enhance(text, filename, x_enabled)
 
 
 def ga_snippet(ga_id):
@@ -934,7 +921,7 @@ def write_x_page(url, updated):
             log("削除: x.html（リストURL未設定）")
         return False
     content = LIST_PAGE.format(
-        title="クラブ公式Xの最新ポスト", site=SITE_URL, file="x.html", ver=CSS_VER,
+        title="クラブ公式Xの最新ポスト", site=SITE_URL, file="x.html",
         desc="B.PREMIER全クラブ公式と注目選手のXの最新ポストをまとめて表示。",
         header=HEADER_HTML, heading="クラブ公式Xの最新ポスト", note="", feed="", pager="",
         updated=esc(updated))
@@ -963,7 +950,7 @@ def render_x_side(url):
 def site_pages():
     """公開ページ（Search Console の確認用ファイルなどは除く）。"""
     return sorted(f for f in os.listdir(ROOT)
-                  if f.endswith(".html") and not f.startswith("google"))
+                  if f.endswith(".html") and not f.startswith(("google", "proto-")))
 
 
 def write_sitemap():
@@ -991,10 +978,8 @@ def finalize_pages(cfg, pv):
         path = os.path.join(ROOT, fn)
         with open(path, encoding="utf-8") as f:
             original = f.read()
-        text = ensure_nav(original, bool(cfg["x_list_url"]), fn)
-        text = page_assets.ensure(text, cfg["ga4_id"])
+        text = page_assets.prepare(original, fn, cfg)
         if fn.startswith("article-"):
-            text = page_assets.ensure_next_dest(text)
             text = page_assets.ensure_article_meta(text, fn)
             text = ensure_pv(text, pv_of(pv["total"], fn) if pv_valid(pv) and ("/"+fn in pv["total"] or fn in pv["total"]) else None, pv_note(pv))
         if text != original:
@@ -1005,6 +990,29 @@ def finalize_pages(cfg, pv):
 
 
 # --------------------------------------------------------------------- main
+
+def write_home(articles, news, matome, standings, cfg, pv, updated):
+    with open(os.path.join(ROOT, 'index.html'), encoding='utf-8') as f:
+        original = f.read()
+    # W杯欄は手書き。初回は旧サイドバーから、それ以降は同じ区間を引き継ぐ。
+    manual = re.search(r'<!-- FIBA:START -->(.*?)<!-- FIBA:END -->', original, re.S)
+    if manual:
+        fiba = manual[1]
+    else:
+        from bs4 import BeautifulSoup
+        heading = BeautifulSoup(original, 'html.parser').find('h4', string='W杯予選パワーランキング')
+        fiba = ('<details><summary>' + heading.get_text() + '</summary>'
+                + ''.join(map(str, heading.next_siblings)) + '</details>') if heading else ''
+    popular = render_popular(articles, pv['week'], metadata=pv)
+    popular = popular.replace('<h4>', '<summary>', 1).replace('</h4>', '</summary>', 1)
+    extras = ('<!-- FIBA:START -->' + fiba + '<!-- FIBA:END -->'
+              '<details><!-- AUTO:POPULAR:START -->' + popular + '<!-- AUTO:POPULAR:END --></details>')
+    content = home_sections.home(ROOT, articles, news, matome, cfg['x_list_url'],
+                                 standings=standings, extras=extras, updated=updated,
+                                 affiliate=render_affiliate())
+    text = re.sub(r'(<main\b[^>]*>).*?</main>', lambda m: m[1] + content + '</main>', original, count=1, flags=re.S)
+    return write_if_changed('index.html', text)
+
 
 def main():
     news = load("news.json", [])
@@ -1034,59 +1042,7 @@ def main():
 
     changed = False
 
-    # トップページ
-    index_regions = {
-        "TICKER": render_ticker(news),
-        "FEED": render_feed(news, limit=5),
-        "MATOME": render_matome(matome, limit=TOP_MATOME),
-        "HERO": render_hero(articles),
-        "VIDEO": render_video(),
-        "ARTICLES": render_articles(articles[:TOP_ARTICLES]),
-        "PICKS": render_picks(articles),
-        "STANDINGS": render_standings_card(standings),
-        "AFFILIATE": render_affiliate(),
-        "XSIDE": render_x_side(cfg["x_list_url"]),
-        "UPDATED": esc(updated),
-    }
-    popular = render_popular(articles, pv["week"], metadata=pv)
-    if popular:
-        index_regions["POPULAR"] = popular
-    changed |= update_file("index.html", index_regions,
-                           article_heading="編集部まとめ記事",
-                           extra_markers=[{"mode": "after", "anchor": '<aside class="side">',
-                                           "name": "AFFILIATE"},
-                                          {"mode": "before", "anchor": '      <div class="card">\n        <h4>カテゴリ</h4>',
-                                           "name": "XSIDE"}],
-                           index_page=True, manage_feed=False)
-
-    # Replace the homepage main column deterministically; keep the shared sidebar.
-    from bs4 import BeautifulSoup
-    home_path = os.path.join(ROOT, 'index.html')
-    with open(home_path, encoding='utf-8') as f:
-        soup = BeautifulSoup(f.read(), 'html.parser')
-    layout = soup.select_one('main > .layout')
-    if layout:
-        for sibling in list(layout.previous_siblings):
-            sibling.extract()
-    column = soup.select_one('div.main')
-    if column:
-        column.clear()
-        # 10/21 本人承認の並び：ランキング → 独自記事 → 公式・外部の更新 → 試合（補助）
-        body = home_sections.home(ROOT, articles, news, matome, cfg["x_list_url"])
-        # 12/15 Astra 意見 b2：スマホでは順位表を「公式・外部の更新」より前に（HTMLの順＝読み上げ・Tab の順もそろう）
-        body = home_sections.with_mobile_standings(body, render_standings_card(standings))
-        column.append(BeautifulSoup(body,'html.parser'))
-    # 広告の仮枠をサイドバー先頭（ランキングの真横）に置かない。位置だけ順位表の下へ移す
-    side = soup.select_one('aside.side')
-    if side:
-        first = side.find(True, recursive=False)
-        if first is not None and 'adbox' in (first.get('class') or []):
-            anchor = next((c for c in side.find_all('div', class_='card', recursive=False)), None)
-            if anchor is not None:
-                anchor.insert_after(first.extract())
-    for ticker in soup.select('.ticker'):
-        ticker.decompose()
-    changed |= write_if_changed('index.html',str(soup))
+    changed |= write_home(articles, news, matome, standings, cfg, pv, updated)
 
     # カテゴリページ（記事は20本ずつページ分け）
     for cat, page in CATEGORY_PAGE.items():

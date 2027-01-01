@@ -32,7 +32,7 @@ def match_row(game, date, now=None, fetch_failed=False):
     win = ''
     if preview_data.is_verified_final(game):
         value = f"{game['home_score']} – {game['away_score']}"
-        state = '終了'
+        state = final_state(game)
         hs, as_ = game.get('home_score'), game.get('away_score')
         if isinstance(hs, int) and isinstance(as_, int) and hs != as_:
             win = 'home' if hs > as_ else 'away'  # 確定した試合だけ、勝ったチームに印（見た目の強調用）
@@ -41,9 +41,16 @@ def match_row(game, date, now=None, fetch_failed=False):
         state = result_status.game_state(game, now, preview_data.is_verified_final)
         if fetch_failed and game.get('status') not in ('cancelled', 'postponed'):
             state += '・取得失敗'
-    return ('<a class="match-row" href="article-games-'+date.replace('-','')+'.html">'
-            + team_cell(game.get('home'), win == 'home') + '<strong>'+escape(value)+'</strong>'
-            + team_cell(game.get('away'), win == 'away') + '<small>'+escape(state)+'</small></a>')
+    cls = 'match-row pending' if value == '—' else 'match-row'
+    score = '<strong>' + escape(value) + '</strong>'
+    label = escape(state)
+    if ' 試合前' in state:
+        clock, status = state.split(' ', 1)
+        label = '<time>' + escape(clock) + '</time> ' + escape(status) + ' ' + score
+        score = ''
+    return ('<a class="'+cls+'" href="article-games-'+date.replace('-','')+'.html">'
+            + team_cell(game.get('home'), win == 'home') + score
+            + team_cell(game.get('away'), win == 'away') + '<small>'+label+'</small></a>')
 
 
 def team_cell(name, won):
@@ -61,39 +68,118 @@ def fetch_note(row):
             + escape(fetch.get('failing_since') or '時刻不明') + ' から）。' + result_status.times_text(fetch) + '</p>')
 
 
-def day_body(row, limit=None, now=None):
+BOARD_LIMIT = 3
+
+
+def final_state(game):
+    # 公式の選手別合計。5人×40分、延長ごとに5人×5分。秒の丸め以外の不一致は表示しない。
+    periods = game.get('overtime') or game.get('ot')
+    if not periods and game.get('competition') in official_data.LEAGUES:
+        totals = {}
+        for player in game.get('players') or ():
+            if player.get('Category') != 1 or player.get('PeriodCategory') != 18:
+                continue
+            clock = player.get('PlayTime')
+            if not clock:
+                continue
+            try:
+                minutes, seconds = map(int, clock.split(':'))
+            except (AttributeError, ValueError):
+                return '終了'
+            team = str(player.get('TeamID'))
+            totals[team] = totals.get(team, 0) + minutes * 60 + seconds
+        if len(totals) == 2 and all(str(game.get(side+'_id')) in totals for side in ('home','away')):
+            count = round((min(totals.values()) - 12000) / 1500)
+            if count > 0 and all(abs(t - 12000 - count * 1500) <= 5 for t in totals.values()):
+                periods = count
+    if not periods:
+        return '終了'
+    return (str(periods) if type(periods) is int and periods > 1 else '') + '延長終了'
+
+
+def league_name(key):
+    return official_data.LEAGUES[key][3] if key in official_data.LEAGUES else (key or '大会未確認')
+
+
+def finals(row):
+    def start(game):
+        return datetime.fromisoformat(game['starts_at']).timestamp() if game.get('starts_at') else 0
+    return sorted((g for g in row['games'] if preview_data.is_verified_final(g)), key=start, reverse=True)
+
+
+def latest_result(rows, now):
+    return next((r for r in rows if r['date'] <= now.date().isoformat() and finals(r)), None)
+
+
+def scoreboard(games, date, show_league=False):
+    cards = []
+    for g in games:
+        if len(cards) == BOARD_LIMIT:
+            break
+        if not preview_data.is_verified_final(g):
+            continue
+        def side(team, other):
+            name = g.get(team) or '未確認'
+            score = g[team + '_score']
+            badge = '<b>勝利</b>' if score > g[other + '_score'] else ''
+            return (f'<span class="team"{club_attr(name)}><span>{escape(name)}</span>'
+                    f'<strong>{score}</strong>{badge}</span>')
+        league = escape(league_name(g.get('competition')))
+        label = f'<span class="competition">{league}</span>' if show_league else ''
+        state = final_state(g)
+        overtime = ' class="overtime"' if state != '終了' else ''
+        cards.append('<a class="match" href="article-games-' + date.replace('-', '') + '.html">'
+                     + side('home', 'away') + f'<small{overtime}>{state}</small>'
+                     + side('away', 'home') + label + '</a>')
+    return '<div class="scoreboard">' + ''.join(cards) + '</div>' if cards else ''
+
+
+def day_body(row, limit=None, now=None, featured=False):
     body = fetch_note(row)
     failed = bool(row.get('fetch_status'))
-    empty = []
-    for league, settings in official_data.LEAGUES.items():
-        games = [g for g in row['games'] if g['competition']==league]
-        if limit and not games:
-            empty.append(settings[3]+('：リーグ戦なし' if row.get('schedule_complete',{}).get(league) else '：日程未確認'))
-            continue
-        body += '<h3 class="league-heading">'+escape(settings[3])+(' <small>全'+str(len(games))+'試合</small>' if limit and len(games)>limit else '')+'</h3>'
-        body += ''.join(match_row(g,row['date'],now,failed) for g in games[:limit])
+    selected = finals(row)[:BOARD_LIMIT] if featured else []
+    leagues = dict.fromkeys([*official_data.LEAGUES, *(g.get('competition') for g in row['games'])])
+    for league in leagues:
+        games = [g for g in row['games'] if g.get('competition') == league]
+        name = escape(league_name(league))
+        count = f' <small>全{len(games)}試合</small>' if limit and len(games) > limit else ''
+        body += f'<h3 class="league-heading">{name}{count}</h3>'
         if not games:
-            body += '<p class="empty-games">'+('リーグ戦なし' if row.get('schedule_complete',{}).get(league) else '日程未確認')+'</p>'
-    if empty:
-        body += '<p class="empty-games">'+' ／ '.join(empty)+'</p>'
+            status = 'リーグ戦なし' if row.get('schedule_complete', {}).get(league) else '日程未確認'
+            body += f'<p class="empty-games">{status}</p>'
+            continue
+        body += scoreboard([g for g in selected if g.get('competition') == league], row['date'])
+        rest = [g for g in games[:limit] if g not in selected]
+        body += ''.join(match_row(g, row['date'], now, failed) for g in rest)
     return body
 
 
-def results(root, now=None):
-    rows = summaries(root, now)
+def results(root, now=None, rows=None):
+    now = now or datetime.now(preview_data.JST)
+    rows = summaries(root, now) if rows is None else rows
     if not rows:
         return '<p>試合情報は確認中です。</p>'
-    default = next((r['date'] for r in rows if any(preview_data.is_verified_final(g) for g in r['games'])), rows[0]['date'])
+    recent = latest_result(rows, now)
+    active = next((r for r in rows if r['date'] == now.date().isoformat() and any(
+        not preview_data.is_verified_final(g) and g.get('starts_at')
+        and datetime.fromisoformat(g['starts_at']) <= now
+        and g.get('status') not in ('cancelled', 'postponed') for g in r['games'])), None)
+    today = next((r for r in rows if r['date'] == now.date().isoformat()), None)
+    default = (active or recent or today or rows[0])['date']
     body = '<section class="date-browser" data-default="day-'+default+'"><nav class="date-chips" aria-label="試合日">'
-    chip = lambda r: '<a href="#day-'+r['date']+'">'+r['date'][5:].replace('-','/')+'</a>'
-    # 12/15 チャッピー検品：日付を全部並べず、直近7日だけ出して残りはたたむ（選んだ日は JS が開く）
+    def chip(r):
+        return '<a href="#day-'+r['date']+'">'+r['date'][5:].replace('-','/')+'</a>'
     body += ''.join(chip(r) for r in rows[:7])
     if len(rows) > 7:
-        body += '<details class="date-more"><summary>ほかの日付を選ぶ（' + str(len(rows) - 7) + '日）</summary><div class="date-more-list">' + ''.join(chip(r) for r in rows[7:]) + '</div></details>'
+        body += (f'<details class="date-more"><summary aria-label="ほかの日付を選ぶ（{len(rows)-7}日）">'
+                 '他の日付</summary><div class="date-more-list">' + ''.join(chip(r) for r in rows[7:]) + '</div></details>')
     body += '</nav>'
     for row in rows:
-        body += '<section class="date-panel" id="day-'+row['date']+'"><h2>'+row['date']+' の試合</h2>'+day_body(row,now=now)+'<a class="day-detail" href="article-games-'+row['date'].replace('-','')+'.html">この日の結果・選手ランキング ›</a></section>'
-    return body+'</section><script src="game-browser.js" defer></script>'
+        date = row['date']
+        body += (f'<section class="date-panel" id="day-{date}" tabindex="-1"><h2>{date} の試合</h2>'
+                 + day_body(row, now=now, featured=row is recent)
+                 + '<a class="day-detail" href="article-games-'+date.replace('-','')+'.html">この日の結果・選手ランキング ›</a></section>')
+    return body+'</section>'
 
 
 def home(root, now=None):
@@ -107,7 +193,7 @@ def home(root, now=None):
         body+='<p>'+escape(' ／ '.join(official_data.LEAGUES[k][3] for k in official_data.LEAGUES if any(g['competition']==k for g in preview['games'])))+'</p>'
     else: body+='<p>次の開催日・登録選手を確認中</p>'
     body+='<a class="primary-action" href="next-games.html">ベスト5・サブ5を見る →</a></section>'
-    return body+'<script src="next-preview.js" defer></script>'+home_games(root, now, rows)
+    return body+'<script src="next-preview.js?v=20270102-3" defer></script>'+home_games(root, now, rows)
 
 
 PENDING_DAYS = 3  # same window as the results refresh (update_results.LOOKBACK_DAYS)

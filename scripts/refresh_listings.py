@@ -91,18 +91,14 @@ def refresh_list(root, base, rows, keep_stamp, regenerate):
         if not keep_stamp:
             text = STAMP.sub(lambda m: m.group(1) + now_stamp + m.group(3), text, count=1)
         _write(root, fn, text)
+        finalize_one(root, fn, build.site_config())
 
 
 def finalize_one(root, fn, cfg):
     """build.finalize_pages の1ページ版（作り直したページだけに使う）。"""
     original = _read(root, fn)
-    text = build.ensure_nav(original, bool(cfg["x_list_url"]), fn)
-    text = build.ensure_ga(text, cfg["ga4_id"])
-    if 'href="design-system.css?v=1"' not in text:
-        text = text.replace("</head>", '<link rel="stylesheet" href="design-system.css?v=1">\n</head>', 1)
-    text = build.page_assets.ensure_theme_css(text)
+    text = build.page_assets.prepare(original, fn, cfg)
     if fn.startswith("article-"):
-        text = build.page_assets.ensure_next_dest(text)
         text = build.page_assets.ensure_article_meta(text, fn)
     if text != original:
         _write(root, fn, text)
@@ -121,6 +117,13 @@ def refresh_index(root, articles, now=None):
     """トップの記事欄だけを作り直す。ランキング・公式更新・試合・サイドバーの文字列は変えない。"""
     now = now or datetime.now(build.JST)
     original = _read(root, "index.html")
+    if 'class="front"' in original:
+        text = re.sub(r'<section id="own-articles">.*?</section>',
+                      lambda _: home_sections.featured(articles), original, count=1, flags=re.S)
+        if text != original:
+            _write(root, "index.html", text)
+            finalize_one(root, "index.html", build.site_config())
+        return
     soup = BeautifulSoup(original, "html.parser")
     targets = [("section#own-articles", lambda node: _own_section(articles, node, now))]
     if hasattr(home_sections, "lead_article"):      # 案Cの先頭記事欄（あれば）

@@ -80,8 +80,13 @@ def render(state, now, *, failed=False, offline=False):
         same = lambda r: r['team'] == row['team'] and r['name'] == row['name']
         history = any(same(r) and not r['active'] for r in records)
         badge = 'IL登録中（取得時点・抹消履歴あり）' if history else 'IL登録中（取得時点）'
-        body += '<section class="il-card" data-name="' + esc(row['name']) + '" data-team="' + esc(row['team']) + '"' + club_attr(row['team']) + '><span class="il-badge">' + badge + '</span><h3>' + esc(row['name']) + '</h3><p>' + esc(row['team']) + ' ／ ' + esc(row['league']) + '</p>'
-        body += '<dl><dt>リスト登録日</dt><dd>' + esc(row['registered_date']) + '</dd><dt>公示日</dt><dd>' + esc(row['announced_date']) + '</dd><dt>抹消日</dt><dd>公示なし</dd><dt>再登録不可期日（復帰予定日ではありません）</dt><dd>' + esc(row['unavailable_until']) + '</dd></dl></section>'
+        body += (f'<section class="il-card" data-name="{esc(row["name"])}" data-team="{esc(row["team"])}"{club_attr(row["team"])}>'
+                 f'<h3>{esc(row["name"])}</h3><p>{esc(row["team"])} ／ {esc(row["league"])}</p>'
+                 f'<dl><dt>リスト登録日</dt><dd>{esc(row["registered_date"])}</dd>'
+                 '<dt>再登録不可期日<small>（復帰予定日ではありません）</small></dt>'
+                 f'<dd>{esc(row["unavailable_until"])}</dd></dl>'
+                 f'<details><summary>{badge}</summary><dl><dt>公示日</dt><dd>{esc(row["announced_date"])}</dd>'
+                 '<dt>抹消日</dt><dd>公示なし</dd></dl></details></section>')
     body += '</div><details><summary>IL・抹消情報の見方</summary><p>IL登録は当日の欠場発表とは別の公示です。IL抹消は実戦復帰・次戦出場の確定ではありません。再登録不可期日を過ぎても、抹消公示がない選手は登録中です。傷病の詳細・診断の推定は掲載しません。</p></details><h2 id="il-removed">抹消・再登録の確認</h2><p>公式掲載順の抹消履歴から5件。日付に年の表記がないため、当年・今季の復帰とは断定しません。IL抹消後の選手登録日・実戦復帰はこの公示だけでは確認できません。</p><div class="il-grid">'
     for row in removed:
         registered_again = any(r['active'] and r['name'] == row['name'] and r['team'] == row['team'] for r in records)
@@ -92,10 +97,11 @@ def render(state, now, *, failed=False, offline=False):
     body += '</div><p class="source">出典：' + articles.link(URL, 'B.LEAGUE公式インジュアリーリスト') + '。クラブ・リーグ・月日は公示時点の原表記です。</p>'
     body += '''<script>(function(){var q=document.getElementById('il-q'),s=document.getElementById('il-team'),hit=document.getElementById('il-hit');if(!q||!s)return;q.form.hidden=false;var cards=[].slice.call(document.querySelectorAll('#il-active .il-card'));function norm(v){return (v||'').normalize('NFKC').toLowerCase().replace(/[\\u3041-\\u3096]/g,function(c){return String.fromCharCode(c.charCodeAt(0)+96);}).replace(/[\\s・･.]/g,'');}function run(){var w=norm(q.value),t=s.value,n=0;cards.forEach(function(c){var ok=(!w||norm(c.dataset.name).indexOf(w)>=0)&&(!t||c.dataset.team===t);c.hidden=!ok;if(ok)n++;});hit.textContent=(w||t)?n+'人が当てはまります':'';}q.addEventListener('input',run);s.addEventListener('change',run);})();</script>'''
     body += '''<script>(function(){var el=document.getElementById('il-freshness');function check(){var t=Date.parse(el.dataset.retrieved);if(!Number.isFinite(t)||Date.now()-t>12*3600000){el.hidden=false;if(!el.textContent.includes('12時間'))el.textContent+=' 最終取得から12時間超、または取得時刻未確認です。公式ページをご確認ください。';}}check();setInterval(check,60000);})();</script>'''
-    html = stats.page('インジュアリーリスト・復帰情報', '公式IL登録・抹消の公示と取得時刻を確認。', 'injury.html', body)
+    html = stats.page('インジュアリーリスト・復帰情報', '公式IL登録・抹消の公示と取得時刻を確認。', 'injury.html', body,
+                      article_class='stats-article match-article injury-list')
     if offline:
         html = html.replace('</head>', '<meta name="robots" content="noindex,nofollow"></head>')
-    return html.replace('<article class="article">', '<article class="article match-article">')
+    return html
 
 
 def generate(client, output, state_path, now=None, capture=None):

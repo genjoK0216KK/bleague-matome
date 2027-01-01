@@ -352,7 +352,10 @@ def body_sections(s):
     <div class="note"><p style="margin:0"><strong>Q. 貢献度（EFF）とは？</strong><br>A. 得点・リバウンド・アシスト・スティール・ブロック・被ファウルを足し、外したシュート（フィールドゴール・フリースロー）・ターンオーバー・被ブロック・ファウルを引いた指標です。B.LEAGUE公式記録の値をそのまま載せています。詳しくは<a href="https://www.bleague.jp/glossary/" rel="noopener nofollow">公式用語集</a>を見てください。</p></div>"""
 
 
-def page(title, desc, url, body):
+def page(title, desc, url, body, *, article_class='stats-article', preview_until=None, preview_start=None):
+    deadline = f' data-preview-valid-until="{esc(preview_until.isoformat())}"' if preview_until else ""
+    if preview_start:
+        deadline += f' data-preview-start="{esc(preview_start.isoformat())}"'
     result = f"""<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -363,13 +366,11 @@ def page(title, desc, url, body):
 {FAVICON}
 <meta property="og:type" content="article">
 <meta property="og:url" content="{SITE_URL}{url}">
-<link rel="stylesheet" href="style.css?v=4">
-<link rel="stylesheet" href="auto.css?v=2">
 </head>
 <body>
 {HEADER}
 <main class="wrap">
-  <article class="article stats-article">
+  <article class="article {esc(article_class)}"{deadline}>
 {body}
   <!-- AUTO:AFFILIATE:START -->
 
@@ -382,8 +383,7 @@ def page(title, desc, url, body):
 """
 
     cfg = load_json(os.path.join(ROOT, "data", "site_config.json"), {}) or {}
-    result = site_header.enhance(result, url, bool((cfg.get("x_list_url") or "").strip()))
-    return page_assets.ensure(result, (cfg.get("ga4_id") or "").strip())
+    return page_assets.prepare(result, url, cfg)
 
 
 def article_title(s):
