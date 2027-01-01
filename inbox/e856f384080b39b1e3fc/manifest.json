@@ -1,0 +1,86 @@
+{
+  "id": "e856f384080b39b1e3fc",
+  "article_path": "article-analysis-nagoya-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-nagoya-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "e9adc15c69165fb67baf90187de021bab87f675c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "e8123cb2f4bb606619ddc8ad57036d0a67d625a24211a9c8d017b3439edc4247",
+  "last_observed_blob_sha": "e9adc15c69165fb67baf90187de021bab87f675c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e856f384080b39b1e3fc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e856f384080b39b1e3fc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T03:52:46.143908+00:00",
+  "creation_event_id": "44c98ea25ded48b2aa93",
+  "event_blob_sha": "e9adc15c69165fb67baf90187de021bab87f675c",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/e856f384080b39b1e3fc/thumbnail.png",
+  "image_sha256": "f127e35e5e95017dd5675ac2f84b1e5c4ce97fdbcef8edf04ceed1f6f584a103",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e9adc15c69165fb67baf90187de021bab87f675c",
+    "text_lines": [
+      "名古屋D",
+      "直近5試合",
+      "5戦全勝",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e856f384080b39b1e3fc/source.html",
+        "role": "固定版の本文根拠",
+        "article_url": "https://basuke-matome.jp/article-analysis-nagoya-20270101.html",
+        "facts_used": [
+          "記事の主題は名古屋ダイヤモンドドルフィンズのチーム分析",
+          "本文の表記「名古屋D」",
+          "直近5試合を5戦全勝で終えた"
+        ],
+        "qualifiers": "直近5試合という対象範囲を画像にも表示。チーム分析のため種類の札なし。単一試合のスコア・勝者表示、順位、個人成績、日付は載せていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/e856f384080b39b1e3fc/source.txt",
+        "role": "固定版の文章照合",
+        "facts_used": [
+          "名古屋ダイヤモンドドルフィンズは、直近5試合を5戦全勝で終えました。"
+        ],
+        "qualifiers": "齋藤拓実選手は12月30日の島根戦に出場していないため、特定試合の再現や個人の5試合出場・活躍を示す表現を避け、イメージと明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。本文根拠には使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "齋藤拓実",
+        "selection": "ランダム",
+        "selection_reason": "記事の主題はチーム分析。本文に登場する選手5人からランダムに1人選出。",
+        "selection_method": "Python secrets.choiceによる1回の抽選",
+        "candidate_pool": [
+          "アーロン・ヘンリー",
+          "スコット・エサトン",
+          "ライアン・ルーサー",
+          "今村佳太",
+          "齋藤拓実"
+        ],
+        "source": "名古屋ダイヤモンドドルフィンズ公式プロフィール",
+        "url": "https://nagoya-dolphins.jp/team/players/detail/id=14611?PlayerID=14301",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026123120/files/user/roster/729/2026-27/14301_01.jpg",
+        "appearance_reference_reviewed": true,
+        "appearance_notes": "公式肖像を実見。黒いストレートの前髪、丸みのある髪型、細めの目、ひげのない若々しい卵形の輪郭、すっきりした顎、細身の体格を参照し、生成画像でも確認。",
+        "usage": "容姿参照のみ。公式写真の貼り付けなし。白と紺の無地ユニフォームでパス動作のイラスト。選手名・背番号・個人成績・出場を示す文字なし。ロゴ・スポンサー文字なし。実際の試合場面ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536 x 864 pixels or larger in the same ratio, opaque PNG. This is a new thumbnail, not a photo edit.\n\nArticle content source: supplied fixed article only. Topic is team analysis of Nagoya Diamond Dolphins winning all of their last five games. It is not a single match result and not a player analysis. No category badge. Do not add any score, date, ranking, personal statistics or player name.\n\nApproved visual direction: the navy/full-color thumbnail reference already viewed in this conversation. Deep navy #12305A background becoming darker into depth, NOT black or white. Hand-drawn ink and painterly brush sports editorial style; natural full-color skin and hair, orange basketball, white basketball uniform with navy piping. Exactly two accent stroke colors, lime #CCF43B and orange #F08A3C. Strong thick Japanese lettering in lime and white, few elements, outstanding clarity at thumbnail size. No copying names, dates, statistics, or the player from the style example.\n\nSubject: exactly one REAL player, Takumi Saito (齋藤拓実), selected randomly from players named in the fixed article. Use the official profile portrait that was visually examined as his appearance reference, not the face from the style reference. He has straight black hair with a rounded silhouette and a neat long fringe partly covering the eyebrows, clean-shaven face, youthful oval slightly narrow face tapering into a small chin, relatively straight brows, narrow dark almond eyes, straight compact nose, restrained thin lips, light natural Japanese skin, compact lean athletic guard build. Preserve these recognizable facial features. This is a hand-painted illustrated likeness, not a generic invented athlete, not photorealistic. Do not paste or reuse any photographic pixels.\n\nComposition: athlete on the right 44% of the canvas in a dynamic three-quarter jumping pass preparation, torso turning slightly toward the viewer-left, knees bent, an orange basketball securely held in both hands in front of the chest, face clearly visible above it. Anatomically credible two arms, two hands with naturally wrapped fingers, two legs. Keep entire head, both hands and basketball well inside the canvas. Cropping below knees at the lower edge is acceptable. White and navy generic unbranded uniform, NO logos, NO sponsor text, NO jersey number, NO letters. One restrained diagonal lime and orange brush flourish behind his figure conveys motion. This is a purely illustrative imagined basketball movement, not a reconstruction of any match or moment. No opponent, hoop, scoreboard, arena brand or trophies.\n\nText: left 56% of canvas, left aligned, exactly THREE large stacked headline lines, with generous clear space and at least 5% margins. Typeset every character exactly:\nLine 1: 「名古屋D」 in bold white, large.\nLine 2: 「直近5試合」 in bold white, large.\nLine 3: 「5戦全勝」 in vivid lime #CCF43B, the largest headline.\nThis text refers only to the team's five games, never to this randomly selected player's participation or performance. Do not add the player's name.\nSmall but legible bottom-left disclosure in white, exactly:\n「イラスト（AI生成）｜イメージ」\nQuotation corner marks shown here delimit the strings; do not print the corner marks.\nAll text must stay clear of the figure and brush strokes, no clipped glyphs, no outlines resembling logos, no extra captions. Keep the face and hands carefully drawn and readable. Finished polished editorial thumbnail consistent with the approved navy, lime, orange and full-color illustration style.",
+    "generator": "内蔵 image_gen.imagegen。生成1回、修正0回。PNG 1672×941、約16:9。画像を実見し、保存後のファイルが生成元とバイト単位で一致することも確認。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T03:55:26.983298+00:00",
+  "publication_approved": false
+}
