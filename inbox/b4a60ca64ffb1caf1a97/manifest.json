@@ -1,0 +1,83 @@
+{
+  "id": "b4a60ca64ffb1caf1a97",
+  "article_path": "article-games-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "26453a1f6a800649eda6ba7687b0842ac96f1b8e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a307521b5d44737374001f4d5f669478baa505a61dcdaea08c482a8b1c13b109",
+  "last_observed_blob_sha": "26453a1f6a800649eda6ba7687b0842ac96f1b8e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b4a60ca64ffb1caf1a97/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b4a60ca64ffb1caf1a97/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T11:09:31.408038+00:00",
+  "creation_event_id": "72ea1900f236b024bad2",
+  "event_blob_sha": "26453a1f6a800649eda6ba7687b0842ac96f1b8e",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/b4a60ca64ffb1caf1a97/thumbnail.png",
+  "image_sha256": "71c7a6e7fe3199be79cdd76f3a27597394bb59b1c03fd404771d995f3458f5cd",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "26453a1f6a800649eda6ba7687b0842ac96f1b8e",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "当日のEFF",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b4a60ca64ffb1caf1a97/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+        "use": "本文根拠。3試合を扱う試合結果記事。試合日2027.01.01。複数試合のためスコア・勝者名は不掲載。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b4a60ca64ffb1caf1a97/source.txt",
+        "use": "本文根拠。文字・日付・記事区分・登場選手の確認。公式EFFを優先する注記やカード点の留保があるため、個人成績・カード点を画像に載せない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルール。今回の本人指定を優先。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの人物。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "use": "容姿だけを参照。記事の日付・結果・成績の根拠には使用せず、公式写真を成果物に貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "ランダム",
+        "selection_method": "本文に名前が出る16人からPython random.SystemRandom().choiceで1人を無作為抽出。選出結果はselection.jsonに保存。",
+        "selection_reason": "複数試合と複数ポジションを並列に扱い、記事全体の主役を1人に絞れないため。",
+        "official_profile_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "official_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "reference_local_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/b4a60ca64ffb1caf1a97/references/stanley-johnson-official.jpg",
+        "appearance_checked": "公式プロフィール画像をview_imageで実見。短い黒いアフロ、太い眉、目鼻、厚めの唇、短い口ひげと顎ひげ、輪郭、褐色の肌、厚い肩をイラストと照合。",
+        "depiction": "両手で頭上のボールを確保するプレー姿のイメージ。実際の試合場面の再現ではない。選手名・背番号・チーム名・個人成績・出場や活躍を示す文言は不掲載。"
+      }
+    ],
+    "prompt": "【初回の実使用プロンプト】\nUse case: ads-marketing\nAsset type: 「バスケまとめ」記事一覧用サムネイル。1枚の完成した日本語スポーツ編集イラスト。\nPrimary request: 横長16:9、1920×1080pxのPNGを1枚。2027年1月1日の複数試合の結果をまとめる記事のサムネイル。\n\nScene/backdrop: 深い紺 #12305A、奥へ暗くなる紺の背景。白地や黒一色の背景にしない。ライム #CCF43B とオレンジ #F08A3C の太く勢いのある手描きブラシ線を少数、人物の後方に配する。承認済み参考のような、太いインク線と自然な色の絵の具によるフルカラーの手描きスポーツイラスト。\nSubject: 実在するバスケットボール選手 Stanley Johnson（スタンリー・ジョンソン）を1人だけ描く。人物の選定は本文登場者からのランダム。会話で確認した群馬クレインサンダーズ公式プロフィール写真を容姿の参考とする。写真そのものを貼らず、人物だけを新しいプレー姿の手描きイラストで描く。暗いブラウンの自然な肌、密な黒い短めのアフロ、両側を短くした髪、太い黒眉、やや横長の目、幅広い鼻、厚めの唇、短い口ひげと顎からフェイスラインのひげ、輪郭は広い顎と頬、太い首と厚い肩のがっしりした体型。架空の一般的な選手に置き換えない。\nAction/composition: 画面右側に、ジャンプして両手でオレンジのボールを頭上に確保したリバウンド動作のイメージ。体を少し斜めにして動きを出し、顔は3/4正面で明瞭に見せる。頭・ボール・両手を画面内へ余白を持って収める。手首・肘のつながり、自然な5本指とボールへの接触を整える。白を基調に紺の縁取りの無地ユニフォーム。ユニフォームにもボールにも文字・背番号・ブランド・ロゴは一切入れない。実際の試合場面や決定的瞬間の再現ではない。\nTypography/layout: 左側約56%に読みやすい太い日本語ゴシック文字。文字と人物を重ねない。左上に小さなライムの種類札、その下に2行の非常に大きい主見出し。ライムの日付と白の「試合結果」を最も強く見せる。小さく表示しても一目で判別できるサイズ。全テキストは十分なセーフマージンを取る。\nText (verbatim, only these strings):\n左上の小さい種類札「試合結果」\n大見出し1行目「2027.01.01」\n大見出し2行目「試合結果」\nその下に控えめな補足「当日のEFF」\n左下の読みやすい白い注記「イラスト（AI生成）｜イメージ」\n\nConstraints: 大見出しは2行。本文は3試合を並列に扱うため、いかなる試合スコア・勝者名・チーム名・選手名・選手成績も画像には書かない。日付以外の数字や背番号も加えない。日付と文言を完全に正しくする。選手の活躍・出場・勝利などを文字で示唆しない。公式資料から参考にするのは容姿だけ。公式写真・ロゴ・スポンサー文字を使わない。写真風・3D・漫画のデフォルメではなく、承認済み参考のような緻密で躍動感のある手描きイラスト。余計な人物・観客・スコアボード・吹き出し・透かし・装飾文言なし。\n\n【修正1回目・採用画像の実使用プロンプト】\nUse case: precise-object-edit\n添付の生成済みサムネイルを1回だけ修正してください。完成品は横長の約16:9で、現在と同じ1672×941px以上のPNGを1枚。\n\n変更するのは右側人物とボールの構図・見切れだけです。現在、オレンジのボールと両手の一部が上端で切れています。右側のスタンリー・ジョンソン選手のイラスト全体（ボール、両手、腕、頭、胴）を同じ比率で約12〜15%縮小して、少し下へ移動させてください。ボール全体、左右の手の全ての指先、頭が画面内に完全に入り、最上部の指先またはボールから上端まで最低40px程度の紺の余白を確保してください。右の手・腕にも右端まで余白を確保します。両手で頭上のボールをつかむ自然なリバウンド動作のイメージ、正常な手指、顔が明瞭に見える構図を維持してください。胴の下端で自然に切れるのは構いません。\n\nその他はすべて維持：実在のスタンリー・ジョンソン選手の顔・短いアフロ・口ひげ・短い顎ひげ・肌の色・がっしりした体格、白×紺の無地ユニフォーム、フルカラーの手描きの絵の具とインクの質感、紺背景 #12305A、ライム #CCF43B とオレンジ #F08A3C のブラシ線。\n左側の文字は内容・配置・書体・サイズを変えず、完全に保持してください：\n小さな種類札「試合結果」\n大見出し1行目「2027.01.01」\n大見出し2行目「試合結果」\n補足「当日のEFF」\n左下の注記「イラスト（AI生成）｜イメージ」\n文字・数字・名前・成績・チーム名・ロゴ・背番号・スポンサー文字を追加しない。公式写真を貼り付けず写真風にしない。実際の試合場面の再現にはしない。",
+    "generator": "内蔵画像生成 image_gen.imagegen。初回1回＋見切れ修正1回。採用PNG 1672×941px。API・CLI生成は未使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T11:37:11.141678+00:00",
+  "publication_approved": false
+}
