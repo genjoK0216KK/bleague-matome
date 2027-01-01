@@ -1,7 +1,5 @@
 {
- "pending": {
-  "506730": "2027-01-01"
- },
+ "pending": {},
  "published": [
   "2026-10-12",
   "2026-10-17",
@@ -41,7 +39,8 @@
   "2026-12-25",
   "2026-12-26",
   "2026-12-27",
-  "2026-12-30"
+  "2026-12-30",
+  "2027-01-01"
  ],
  "days": {
   "2026-12-25": {
@@ -111,26 +110,17 @@
    "players": null,
    "holds": [],
    "excluded": [],
-   "content_as_of": "2027-01-01 19:45 JST",
+   "content_as_of": "2027-01-01 20:01 JST",
    "source": "data/match_articles/article-games-20261231.json"
   },
   "2027-01-01": {
-   "state": "held",
+   "state": "ready",
    "games_total": 3,
-   "games_ready": 2,
-   "players": null,
-   "holds": [
-    {
-     "key": "506730",
-     "home": "A東京",
-     "away": "群馬",
-     "status": "unconfirmed",
-     "record_note": null,
-     "reason": "record_not_fixed"
-    }
-   ],
+   "games_ready": 3,
+   "players": 60,
+   "holds": [],
    "excluded": [],
-   "content_as_of": "2027-01-01 19:45 JST",
+   "content_as_of": "2027-01-01 20:01 JST",
    "source": "data/match_articles/article-games-20270101.json"
   }
  },
