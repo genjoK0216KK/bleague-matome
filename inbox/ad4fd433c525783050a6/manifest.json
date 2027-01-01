@@ -1,0 +1,91 @@
+{
+  "id": "ad4fd433c525783050a6",
+  "article_path": "article-results-one-next-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "b554b4e6f9be8cb81a069acdac5d16532a2da4c7",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6b5e3c54c339ea1106a95e3be3b78383f3402b66e1489e7bc35fb3b9a4d8b17f",
+  "last_observed_blob_sha": "b554b4e6f9be8cb81a069acdac5d16532a2da4c7",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T18:57:29.972321+00:00",
+  "creation_event_id": "a3556fd30e03080982c4",
+  "event_blob_sha": "b554b4e6f9be8cb81a069acdac5d16532a2da4c7",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/ad4fd433c525783050a6/thumbnail.png",
+  "image_sha256": "c62811d8a622d062135585d57275948aa4d94e7863c80deed010ad81bb33246c",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "b554b4e6f9be8cb81a069acdac5d16532a2da4c7",
+    "text_lines": [
+      "01/02 登録選手の",
+      "今季平均EFF",
+      "ベスト5",
+      "出場確定を示す選出ではありません",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/source.html",
+        "role": "記事内容・日付・見出し・留保の根拠。指定blob SHAと一致を確認。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/source.txt",
+        "role": "記事内容の照合。主題は登録選手の今季平均EFFベスト5。当日公式記録は確定待ち。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "view_imageで実見。深い紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。"
+      },
+      {
+        "type": "official_person_profile",
+        "url": "https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122810/files/user/roster/721/2026-27/51000216_01.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/references/kofi-cockburn-official.jpg",
+        "role": "容姿参照のみ。公式プロフィールの写真を取得してview_imageで実見。外部ページの数値・成績は本文や画像の根拠に使用していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "コフィ・コーバーン",
+        "selection": "ランダム",
+        "selection_method": "固定原稿のベスト5・サブ5に名前が出る10選手から、Python random.SystemRandom().choiceで1人を選択。",
+        "selection_record": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/selection.json",
+        "reference_source": "広島ドラゴンフライズ公式プロフィール",
+        "reference_url": "https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122810/files/user/roster/721/2026-27/51000216_01.jpg",
+        "observed_appearance": "短い黒い縮れ毛と短いサイド、高い額、幅のある輪郭・鼻、厚い唇、顎の短いひげ、自然な濃い褐色の肌、幅広い肩と太い腕を参照。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手で保持し、身体をひねるプレー姿のイラスト。特定の試合場面の再現ではない。",
+        "on_image_identity": "氏名・背番号・個人成績・活躍・当日の出場を示す文字なし。公式写真の貼付けなし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, opaque PNG. This is a NEW illustration, not a photographic composite.\n\nReference roles: The approved navy sports thumbnail already shown in this conversation is STYLE ONLY: bold Japanese lettering, hand-inked full-color player, deep navy background with lime and orange brush strokes. Do not copy its text, date, player or composition. The official portrait already shown is APPEARANCE REFERENCE ONLY for real player Kofi Cockburn (コフィ・コーバーン), https://hiroshimadragonflies.com/team/players/detail/id=20907?PlayerID=51000216 . Draw that real player recognizably from the portrait; never paste the photograph.\n\nSubject: one real basketball player, Kofi Cockburn, on the right 43% of the canvas, energetic rebound-gather / pivot pose, both hands holding an orange basketball near his upper chest/right shoulder, strong diagonal torso, head turned slightly toward viewer. Use his observed dark brown natural skin, short tightly curled black hair with tapered sides, high forehead, broad rectangular face, strong cheekbones and jaw, broad nose, full lips, very short subtle facial hair with close chin goatee. Powerful broad heavy muscular build, thick arms and shoulders. Clearly painted comic/editorial ink-and-brush illustration with angular color shapes, not photorealistic, not a generic invented athlete. White uniform with navy trim, completely blank with no name, number, logo or sponsor. Keep face, basketball and both hands fully in frame with normal believable fingers and joints. Lower body may end naturally at lower edge around mid-thigh. The scene is a generic illustration, not a recreation of any match, score, appearance, or achievement.\n\nComposition: strong uncluttered left typography, player on right, lots of legibility at small article-card size. No category badge and no label box. Spacious edge padding. Dark deep navy #12305A background darkening into the distance, never pure black or white. Lime #CCF43B and white lettering, only lime and orange #F08A3C gestural brush streaks behind the athlete. Natural full-color skin and black hair, orange ball. Avoid a bright border. Do not reproduce the reference's dribbling pose.\n\nText, render VERBATIM in Japanese, no added words:\nMain line 1: 「01/02」 in bold lime, with smaller white 「登録選手の」 alongside on the SAME line.\nMain line 2: 「今季平均EFF」 in large bold white.\nMain line 3: 「ベスト5」 in the largest bold lime.\nKeep the main display to these three lines, all safely within the left area, no overlap with athlete.\nAt bottom left in smaller but easily readable white, exactly two footnote lines:\n「出場確定を示す選出ではありません」\n「イラスト（AI生成）｜イメージ」\n\nAll text should be crisp heavy Japanese gothic / brush-adjacent display, clean and accurate. Do NOT put Kofi's name, personal statistics, jersey number, team names, scores, claims of performance, a winner, or any other numbers on the artwork. The 5 is the article's list size, not a personal stat. Article is a list based on season-average EFF, NOT completed game results. Do not add 日程・順位, 試合結果, 選手分析, 試合前予想, or any category badge. No league logo, team logo, watermark, signature, sponsors, crowd or additional people.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "generation_count": 1,
+      "correction_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "generated_source_path": "/Users/genjo/.codex/generated_images/01a2d29d-3e9b-7f11-950c-02ef7561b017/exec-ec38c380-a51b-408a-9fe5-2e51c7866146.png",
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/ad4fd433c525783050a6/generated.png",
+      "inspection": "内蔵ツールの生成結果と保存元PNGのview_image表示を実見。文字と日付・一覧数、今季平均と出場非確定の注記、公式容姿との対応、両手と指、文字・顔・ボールの見切れ、配色、AI表記を確認。",
+      "article_presentation": "選手一覧を主題とするため種類の札は付けず、大見出しは3行。スコア・勝者は表示していない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T18:59:53.608553+00:00",
+  "publication_approved": false
+}
