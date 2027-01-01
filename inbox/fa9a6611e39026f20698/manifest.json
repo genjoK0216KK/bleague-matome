@@ -1,0 +1,117 @@
+{
+  "id": "fa9a6611e39026f20698",
+  "article_path": "article-daily-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "c58483083488655f11f8fd358df6d8af6b366681",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "55e11f79368baa0e827f66b59462010c485c716af203846c08cf41d49a0491e3",
+  "last_observed_blob_sha": "c58483083488655f11f8fd358df6d8af6b366681",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T03:37:46.040129+00:00",
+  "creation_event_id": "cd68039782476faf7347",
+  "event_blob_sha": "c58483083488655f11f8fd358df6d8af6b366681",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/fa9a6611e39026f20698/thumbnail.png",
+  "image_sha256": "62c684d9d70c63e318acd43c51fe5a29dde4b359a9a9392f1c39a0aef7002056",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "c58483083488655f11f8fd358df6d8af6b366681",
+    "text_lines": [
+      "試合前予想",
+      "A東京",
+      "vs 群馬",
+      "1月1日",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "role": "本文の根拠・固定HTML",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20270101.html"
+      },
+      {
+        "role": "本文の根拠・固定文章",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/source.txt",
+        "basis": "試合前予測。本文冒頭のアルバルク東京と群馬クレインサンダーズの1月1日の対戦を表示。A東京は本文の表記を使用。",
+        "qualifiers": "過去の100-86、直近の他カードのスコア、順位、選手成績、予測の点差は表示しない。試合前予想の札とイメージ表記により試合結果・実際の場面の再現を示さない。"
+      },
+      {
+        "role": "承認済みスタイル参照・view_image確認済み",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png"
+      },
+      {
+        "role": "容姿参照のみ・公式選手紹介",
+        "url": "https://www.alvark-tokyo.jp/player_lp/ryan_rossiter/"
+      },
+      {
+        "role": "容姿参照のみ・公式選手紹介",
+        "url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ライアン・ロシター",
+        "article_name": "ロシター",
+        "team_in_article": "A東京",
+        "selection": "ランダム",
+        "selection_method": "チーム対戦の展望で単独の主役を絞れないため、本文に登場するA東京の4選手からPython random.SystemRandom().choiceで1人を選択。",
+        "selection_pool": [
+          "キヨンテ・ジョンソン",
+          "ディー・ジェイ・ホグ",
+          "オルブリッチ",
+          "ロシター"
+        ],
+        "official_source": "https://www.alvark-tokyo.jp/player_lp/ryan_rossiter/",
+        "official_image": "https://alvark-tokyo.bl.kuroco-img.app/v=1789441642/files/user/_/player_lp/2026-27/ryan_rossiter/images/bg_section_01_pc.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/references/rossiter-official.jpg",
+        "visual_check": "公式画像をview_imageで確認。茶色の波打つ髪、長めの輪郭、鼻筋、目、短い口ひげと顎ひげを手描きイラストと比較。",
+        "usage": "容姿の参照のみ。公式写真の貼り込みなし。選手名・背番号・成績を画像に記載せず、架空の実戦イメージとして描写。"
+      },
+      {
+        "name": "スタンリー・ジョンソン",
+        "article_name": "スタンリー・ジョンソン",
+        "team_in_article": "群馬",
+        "selection": "ランダム",
+        "selection_method": "本文に登場する群馬の選手のうち、本文でIL登録中とされるトレイ・ジョーンズを除く3選手からPython random.SystemRandom().choiceで1人を選択。出場を断定するものではない。",
+        "selection_pool": [
+          "スタンリー・ジョンソン",
+          "ケリー・ブラックシアー・ジュニア",
+          "ジェームズ・ベル"
+        ],
+        "official_source": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "official_image": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "local_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/references/johnson-official.jpg",
+        "visual_check": "公式画像をview_imageで確認。黒い短いアフロヘア、太い眉、幅広い鼻、唇、短い口ひげと顎ひげ、肩幅を手描きイラストと比較。",
+        "usage": "容姿の参照のみ。公式写真の貼り込みなし。選手名・背番号・成績を画像に記載せず、架空の実戦イメージとして描写。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION PROMPT\nUse case: ads-marketing / illustration-story.\nCreate ONE finished Japanese basketball editorial thumbnail, landscape 16:9, ideally 1600x900 pixels, PNG. This is a pregame preview, not a game result. It must be beautifully hand-drawn, full-color ink and expressive dry-brush editorial illustration, unmistakably illustrated, never photorealistic.\n\nApproved visual style: deep navy background #12305A shading into darker navy depth; huge bold Japanese headline lettering in white and lime #CCF43B; a few sweeping lime and orange #F08A3C brush strokes, matching the approved navy full-color sample shown earlier. Natural skin and hair colors, orange basketball, white and navy basketball clothing. Do not copy the sample's player, date, names, numbers, or text.\n\nComposition: left 46 percent for extremely readable text with generous margins, right 54 percent for TWO real basketball players in an energetic imagined one-on-one encounter. Faces and all hands stay comfortably inside the canvas; intentional mid-thigh crop at lower border is fine. Avoid clutter. Players are strong focal subjects, no hoop or court-only composition.\nPlayer 1: Ryan Rossiter, specifically the real player seen in the official Alvark Tokyo reference displayed earlier: fair skin, tousled medium-short wavy dark brown hair falling slightly across the forehead, long oval face, prominent straight nose, wide attentive eyes, short brown beard along jaw and chin plus mustache, very tall lean muscular build. Wear a plain white sleeveless jersey with navy edging and white/navy shorts, entirely unbranded and without numbers. Front-center of the right area in a dynamic low pivot/lateral attacking stance, orange basketball firmly held by his anatomically correct hands near waist/chest, face visible in three-quarter view.\nPlayer 2: Stanley Johnson, specifically the real player seen in the official Gunma reference displayed earlier: dark brown skin, short natural textured black afro with rounded upright silhouette, broad strong jaw, thick eyebrows, broad nose, full lips, short black mustache and closely trimmed beard/goatee; powerful broad shoulders and athletic build. Wear plain navy basketball jersey with white edging and plain navy shorts, no logos or numbers. At the far right in a dynamic defensive stance angled toward Rossiter, one arm raised diagonally and the other arm lower, clear separate arm contours, face visible. Do not copy the reference photographs or any of their pixels, clothing marks, poses or backgrounds. Redraw identifiable likenesses by hand. Do not replace either with generic or imaginary players.\n\nThis action is a generic imagined basketball scene only, not a reconstruction of any actual play, not a prediction of either player's appearance or performance. No winning pose, no trophy, no scoreboard.\n\nExact visible text ONLY, with impeccable Japanese:\nSmall upper-left lime brush badge with dark navy lettering: 「試合前予想」\nThree very large lines beneath, these are the largest elements:\n「A東京」\n「vs 群馬」\n「1月1日」\nMake A東京 and 群馬 bold white and date bright lime; 'vs' can be smaller within its line. No additional main headline lines.\nBottom-left smaller but clearly readable white disclosure, on one or two neat lines:\n「イラスト（AI生成）」\n「イメージ」\n\nText constraints: print exactly those strings; no quotation marks. No player names, player numbers, statistics, scores, rankings, injury claims, venue, times, year, secondary captions, signatures or watermarks. No team, league, sportswear, ball-maker or sponsor logos or lettering anywhere. Do not carry over any numbers from the source images. Keep all text legible and fully inside canvas. Natural convincing hands and distinct limbs, no fused fingers, no extra limbs. One polished image only. Opaque deep navy background.\n\nONE ALLOWED REVISION PROMPT\nEdit this existing Japanese basketball thumbnail with ONE specific correction: Stanley Johnson's raised hand is clipped at the top border. Repose ONLY his raised defensive arm and hand so the entire hand and all five fingers are visible, comfortably below the top border with at least 45 pixels of navy background margin above the highest fingertip. Lower his raised elbow/hand as necessary, retaining anatomically correct shoulder, upper arm, forearm, wrist, thumb and four fingers, with an expressive defensive posture. Do not simply shrink the entire image. Preserve everything else: both real players' faces and identities, Rossiter holding the orange ball, all other hands and limbs, full-color hand-drawn ink/brush illustration, navy/white uniforms without any lettering, deep navy background and lime/orange brush marks. Preserve exact existing text, text positioning and lettering: 「試合前予想」「A東京」「vs 群馬」「1月1日」「イラスト（AI生成）」「イメージ」. No names, numbers, statistics, logos, watermarks or new text. Keep landscape 16:9 and resolution at least 1000 pixels wide. The output is one finished PNG thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "revisions": 1,
+      "revision_reason": "初回の上げた手の指先の見切れを修正。修正版で全指と上余白を目視確認。",
+      "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/fa9a6611e39026f20698/generated.png",
+      "image_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "62c684d9d70c63e318acd43c51fe5a29dde4b359a9a9392f1c39a0aef7002056",
+      "final_artifact": "/Users/genjo/.codex/generated_images/01a2cf53-3428-7280-bc86-c9ee5e71c8a6/exec-04d0abce-fb60-4293-880f-b1925ce7b271.png",
+      "visual_qa": "保存後のgenerated.pngをview_imageで確認。本文にある対戦名と日付、試合前予想の札、実在2選手の特徴、両選手の手・指・顔の見切れなし、紺×ライムとオレンジの配色、AI生成とイメージ表記を確認。ロゴ・スポンサー文字・成績表示なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T03:40:54.990316+00:00",
+  "publication_approved": false
+}
