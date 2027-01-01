@@ -11679,13 +11679,6 @@
  },
  "log": [
   {
-   "article": "article-daily-20261229.html",
-   "at": "2026-12-29T10:21:22.621882+00:00",
-   "event": "imported",
-   "id": "1cdd0960025b8904abb7",
-   "image": "6e350a846a1e"
-  },
-  {
    "article": "article-osaka-evessa-license-20261229.html",
    "at": "2026-12-29T10:52:20.759832+00:00",
    "event": "imported",
@@ -12237,6 +12230,13 @@
    "event": "imported",
    "id": "e52710aea5624c81e78e",
    "image": "5dbbac0e11b7"
+  },
+  {
+   "at": "2027-01-01T08:02:42.553498+00:00",
+   "detail": "id が記事パスと本文指紋（または元HTML）から再計算した値と違う",
+   "event": "rejected",
+   "id": "e160bd84b897d2a0d842",
+   "reason": "manifest_invalid"
   }
  ],
  "seen": {
@@ -12861,6 +12861,7 @@
   "dfbdc23641029c7993d6": "imported",
   "e03043ccc84437ba6da0": "imported",
   "e14e6c250ec50d6ec03c": "imported",
+  "e160bd84b897d2a0d842": "rejected:manifest_invalid",
   "e270709fb1aa70f03eaf": "superseded:5b9d534e1962778a709e",
   "e28e3e81d16a0ef5b21d": "imported",
   "e29bfaee2159ebc3c269": "imported",
