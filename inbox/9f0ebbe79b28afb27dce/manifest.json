@@ -1,0 +1,102 @@
+{
+  "id": "9f0ebbe79b28afb27dce",
+  "article_path": "article-interhigh-2026.html",
+  "article_url": "https://basuke-matome.jp/article-interhigh-2026.html",
+  "source_commit": "",
+  "source_blob_sha": "43f081e70a2241766088421c5e737f6ab153acd6",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "d185674d10c4760f8b465a0216a57cd496025d992e3bc62a85a8b3ccad2a776b",
+  "last_observed_blob_sha": "43f081e70a2241766088421c5e737f6ab153acd6",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9f0ebbe79b28afb27dce/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9f0ebbe79b28afb27dce/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T17:16:55.023239+00:00",
+  "creation_event_id": "7839019445baed386417",
+  "event_blob_sha": "b7532db1201725fe4e768eefd19dabc600b43819",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/9f0ebbe79b28afb27dce/thumbnail.png",
+  "image_sha256": "1a6a1ea628f5b4fd3e646a09a1b577f68d99619a7a1543e6095c56f78630e29d",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "43f081e70a2241766088421c5e737f6ab153acd6",
+    "text_lines": [
+      "試合結果",
+      "インターハイ2026",
+      "試合結果",
+      "2026.08.03",
+      "報道をもとに整理",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9f0ebbe79b28afb27dce/source.html",
+        "article_url": "https://basuke-matome.jp/article-interhigh-2026.html",
+        "evidence": "試合結果カテゴリ、記事日付2026.08.03、インターハイ2026。男女の複数試合を扱うためスコア・勝利チーム名は掲載しない。記事日付を表示し、試合開催日とは断定しない。"
+      },
+      {
+        "role": "article_content_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/9f0ebbe79b28afb27dce/source.txt",
+        "evidence": "本文は男女両方の結果をまとめた記事。スコア・選手名・成績は報道をもとに整理し最新・正確な情報は公式発表を参照する留保があるため、画像には「報道をもとに整理」を表示。選手名・個人成績・優勝回数を画像に載せない。"
+      },
+      {
+        "role": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "evidence": "view_imageで確認。深い紺、ライムと白の文字、ライムとオレンジの筆線、フルカラーの手描き選手。元画像の文言・人物・数字は転用しない。"
+      },
+      {
+        "role": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "role": "official_appearance_only",
+        "publisher": "公益財団法人日本バスケットボール協会（JBA）／U18日清食品リーグ公式サイト",
+        "url": "https://u18league.japanbasketball.jp/special/article260803001/",
+        "images": [
+          "https://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet01.jpg",
+          "https://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet02.jpg"
+        ],
+        "evidence": "白ユニフォーム11番の櫻井照大選手をview_imageで確認。外部ページは容姿確認だけに使用し、記事内容の根拠にはしていない。写真・ロゴ・試合場面を成果物へ転載していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "櫻井照大",
+        "selection": "ランダム",
+        "selection_pool": "固定本文に名前がある選手を優先。白谷柱誠ジャック、本田蕗以、櫻井照大、谷彩南、ンガルラ リヤ、オディア リッツの6名。",
+        "selection_method": "Python random.Random('9f0ebbe79b28afb27dce').choice(pool)。男女複数試合のまとめで特定選手を主役に絞れないため、作業IDをシードに再現可能な無作為選択を1回実施。",
+        "official_sources": [
+          "https://u18league.japanbasketball.jp/special/article260803001/",
+          "https://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet01.jpg",
+          "https://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet02.jpg"
+        ],
+        "observed_appearance": "短い黒髪、丸いシルエットで眉付近にかかる前髪、若い丸みのある輪郭、細めの黒い目、短めでまっすぐな鼻、ひげなし、自然な肌色。公式写真と生成画像を実見して髪・輪郭・目鼻を照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持つパス姿のイラスト。1人のみ。実際の試合場面の再現ではなくイメージ。選手名・背番号・成績・出場や活躍の主張は画像内にない。"
+      }
+    ],
+    "prompt": "Create exactly ONE finished Japanese basketball article thumbnail, a new original hand-painted editorial illustration, not a photo. Use-case: illustration-story / editorial thumbnail. Output an opaque PNG, landscape 16:9, ideally 1536x864 (minimum width 1000 px).\n\nCONTENT AND LAYOUT:\nThis is a roundup covering multiple boys' and girls' high-school basketball results. The article metadata date is 2026.08.03. It is not a single match.\nDesign the left approximately 58% as a clean typographic column and the right approximately 42% as one large dynamic basketball player illustration. Keep a 4% safe margin. No text over the face or hands.\nTop left: a small lime brush label with navy bold Japanese text EXACTLY \"試合結果\".\nUnder it, medium-sized white subject line EXACTLY \"インターハイ2026\".\nMain headline, just two very large lines, readable at tiny thumbnail size:\n\"試合結果\"\n\"2026.08.03\"\nMake 試合結果 white and the date lime. Use bold condensed Japanese display typography, tasteful dry-brush edges but accurate glyphs. Date must be exactly 2026.08.03, never a score.\nAt bottom left, two smaller but clearly legible lines EXACTLY:\n\"報道をもとに整理\"\n\"イラスト（AI生成）｜イメージ\"\nRender only the six specified text blocks, no additional text. No player names, team names, scores, statistics, jersey numbers, championship counts, location, or claims about the pictured player's performance.\n\nREAL PERSON:\nDepict only the real basketball player 櫻井照大 (Tetta Sakurai), randomly selected from the supplied article's named players. His name is identity guidance only and MUST NOT appear in the artwork.\nThe official JBA U18 photo references inspected in this conversation are:\nhttps://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet01.jpg\nhttps://u18league.japanbasketball.jp/wp-content/uploads/2026/08/tet02.jpg\nIn these references he is the white-uniformed number 11 player. Use ONLY his appearance, not the opposing player or the scene. Preserve his youthful rounded oval face, full cheeks, modest rounded chin, straight black hair in a rounded bowl-shaped cut with a dense lightly irregular fringe just above the eyes and short sides exposing the ears, dark narrow almond eyes, soft straight eyebrows, a small straight nose, clean-shaven face, natural light warm skin, and slim athletic build. Do not give him the wavy parted hair, beard, or mature face of the approved style sample. Do not invent another player's identity.\nDepict him in an energetic three-quarter basketball passing stance, knees bent, torso rotating toward the left, holding an orange basketball securely in both hands near the right side of his waist while looking alertly left. Face fully visible with a good likeness; hair, head, ball and all fingers stay within the canvas. Show him from head to upper shins or knees, with a deliberate lower-body crop away from joints. Anatomically sound arms and hands, natural five-finger hands with plausible ball contact. Exactly one person. Plain white sleeveless basketball uniform with navy trim, no numbers, lettering, logos or sponsors. The ball has simple dark seams and no branding. This is a conceptual action illustration, NOT a recreation of a real game, decisive play, or photograph. No trophies, scoreboard, opponents or spectators.\n\nSTYLE:\nMatch the approved navy/full-color visual style viewed in this conversation (C-navy-fullcolor-20261218.png): deep navy background #12305A darkening in depth, lime #CCF43B and white text, two or three expressive diagonal brush strokes behind the athlete in lime and orange #F08A3C. The player is fully hand-painted with visible ink outlines, lively brush shading and natural full-color skin and black hair, orange ball, white/navy clothing. Rich illustrated volume, athletic energy, crisp silhouette, limited elements, restrained rough ink texture. Background remains unmistakably navy, not black or white. No photorealism, no photographic pixels or cutouts, no copied official photograph, no team/league/sponsor logos. Do not copy the sample's words, player, pose, dates or statistics. Deliver a polished, easy-to-read thumbnail.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_count": 1,
+      "revision_count": 0,
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output": "generated.png",
+      "output_sha256": "1a6a1ea628f5b4fd3e646a09a1b577f68d99619a7a1543e6095c56f78630e29d",
+      "inspection": "生成結果とローカルPNGを実際に表示し、正確な文字・日付、報道ベースの留保、人物の髪型と顔、両腕と手指・ボールの接触、文字と顔の非重複、紺の配色、ロゴなし、AI表記を確認。PNGヘッダ・全チャンクCRC・サイズ・保存内容一致・固定HTMLのblob SHAも確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T17:26:42.567588+00:00",
+  "publication_approved": false
+}

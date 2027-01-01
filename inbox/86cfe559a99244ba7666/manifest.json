@@ -1,0 +1,74 @@
+{
+  "id": "86cfe559a99244ba7666",
+  "article_path": "article-iseki-0625.html",
+  "article_url": "https://basuke-matome.jp/article-iseki-0625.html",
+  "source_commit": "",
+  "source_blob_sha": "4efaaf5b4b4e9d744b80229b0563bec055b5cf6e",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "8a27ede49db3b2e4a3a991bcec106b7075384f2c369088b1461aa84fd711e25d",
+  "last_observed_blob_sha": "4efaaf5b4b4e9d744b80229b0563bec055b5cf6e",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86cfe559a99244ba7666/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86cfe559a99244ba7666/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T17:16:55.846410+00:00",
+  "creation_event_id": "16d632bfc98d8f986883",
+  "event_blob_sha": "0c3aaeaf535ff32c435ddaca080715be00a704aa",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/86cfe559a99244ba7666/thumbnail.png",
+  "image_sha256": "1830240605b8cf417f266de41e06869b46196d2c64821edda125008a37de2f9e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "4efaaf5b4b4e9d744b80229b0563bec055b5cf6e",
+    "text_lines": [
+      "6月25日",
+      "移籍・契約",
+      "情報まとめ",
+      "報道・発表をもとに整理",
+      "正式情報は各クラブ公式で確認",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86cfe559a99244ba7666/source.html",
+        "article_url": "https://basuke-matome.jp/article-iseki-0625.html",
+        "use": "本文の根拠。6月25日の移籍・契約情報まとめ。報道・発表の整理であり正式情報は各クラブ公式確認という留保。HTMLのblob SHAを指定値と照合済み。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/86cfe559a99244ba7666/source.txt",
+        "use": "見出し・日付・留保を固定HTMLと照合。特定選手名は本文にない。4種類の札に当てはまらない移籍・契約情報まとめのため札なし。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺の背景、ライムと白の太字、ライムとオレンジの筆線、フルカラーの手描き選手。元の見出し・数字・人物は持ち越していない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "渡邉裕規",
+        "team": "宇都宮ブレックス",
+        "selection": "ランダム",
+        "selection_reason": "本文に選手名がなく主役を特定できないため、本文に登場する宇都宮の公式選手一覧18人からPython random.SystemRandomで等確率に1人を抽選。0始まりのindex=7、渡邉裕規を選出。",
+        "roster_url": "https://www.utsunomiyabrex.com/team/players/",
+        "official_profile_url": "https://www.utsunomiyabrex.com/player_lp/hironori_watanabe/",
+        "official_image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1789348976/files/user/lp/players/image/hironori_watanabe/kv_pc.jpg",
+        "appearance_reference": "公式プロフィールの写真を取得してview_imageで目視。中央で分かれた黒褐色の波打つ髪、額、輪郭、眉・目鼻、口ひげと短いあごひげを参照し生成画像と照合。",
+        "depiction": "白と紺の無地ユニフォームでシュートを構える手描きイラスト。写真の貼付、ロゴ、名前、背番号、成績はなし。移籍当事者・実際の試合場面という主張はなく『イメージ』と明示。公式ページは在籍・容姿確認のみで記事の本文根拠には用いていない。"
+      }
+    ],
+    "prompt": "Use case: style-transfer / editorial sports thumbnail.\nTransform the first reference thumbnail into ONE fresh Japanese basketball news thumbnail. The first reference is ONLY the approved visual style: deep navy, lime and white huge lettering, colorful ink-painted player, lime and orange brush strokes. Replace ALL original words, dates, figures, category badge and original athlete. The second reference is ONLY the official appearance reference of real basketball player Hironori Watanabe (渡邉裕規), whose face must be recognizable. Do not paste any photograph.\n\nOutput: one finished opaque PNG, landscape 16:9, 1536 x 864 or larger same ratio. The image should read immediately at small article-card size.\nBackground: deep navy #12305A fading into darker navy, subtle hand-painted grain. Not black or white. Sparse energetic brush strokes in lime #CCF43B and orange #F08A3C.\nComposition: 55% left text, 45% right athlete. Change the reference's dribbling pose to an original dynamic jump-shot preparation: a three-quarter view of Watanabe on the right, torso turned slightly left, gaze aimed up-left, holding an orange basketball just above his forehead in two anatomically natural shooting hands. Frame from upper thighs to above the ball, keeping full head, hands and ball inside with ample margins. Show movement through the bent knees, lifted elbows and sweeping brush marks. No other players, no crowd, no logos, no stadium signage, no scoreboard. It is an illustrative generic basketball pose, not a claimed actual game moment.\nAppearance: match the man in the second reference: Japanese male in his late thirties, athletic compact build; medium-length wavy black/dark-brown hair center-parted with curtain curls and visible forehead; oval face with defined cheekbones and a tapering jaw; straight dark eyebrows, alert almond-shaped brown eyes, straight nose, distinctive neat mustache, small patch below lower lip and short trimmed goatee around chin. Warm natural skin tones. Use expressive hand-drawn ink contours and visible colored brush shading, unmistakably illustration, not photoreal. Preserve his individual face rather than the first reference athlete's face.\nClothing: plain white basketball jersey and shorts with dark navy edges, unbranded, no team marks, no sponsor text, no number or name. Orange basketball has simple dark seams only, no branding.\nHeadline: exactly these THREE large lines, left aligned, bold heavy Japanese sans-serif with rough ink edges but fully legible and accurate.\nLine 1 white: 「6月25日」\nLine 2 lime #CCF43B, largest: 「移籍・契約」\nLine 3 white, similarly large: 「情報まとめ」\nDo NOT render the Japanese quotation brackets. No category badge or top-left label, because this is a transfer/contract roundup rather than game results, preview, player analysis, or schedule.\nBelow headline, two compact readable white qualifier lines:\n「報道・発表をもとに整理」\n「正式情報は各クラブ公式で確認」\nBottom-left clear white disclosure with generous contrast and spacing:\n「イラスト（AI生成）｜イメージ」\nThese are the ONLY words/numbers allowed anywhere. Never show the athlete's name, number, statistics, transfer status, performance or game appearance. Do not include scores, winners, new-signing arrows or contract documents. The selected athlete is only a randomly chosen visual illustration, not the subject of a transfer claim.\nKeep text fully on canvas, separated from the player and brush strokes. At least 4% outer safe margins. Ensure normal hand anatomy with five digits per hand, plausible finger overlap on the basketball, no extra limbs or duplicated features.",
+    "generator": "内蔵 image_gen.imagegen / image_gen__imagegen。初回生成1枚、修正0回。出力PNGを加工せずgenerated.pngへ複製。API・CLI生成・追加課金・git・公開・外部送信・thumbnail_queue.py readyは未実行。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T17:29:11.259626+00:00",
+  "publication_approved": false
+}

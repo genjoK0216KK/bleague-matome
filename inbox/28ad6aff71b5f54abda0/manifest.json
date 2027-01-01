@@ -1,0 +1,104 @@
+{
+  "id": "28ad6aff71b5f54abda0",
+  "article_path": "article-iseki-august.html",
+  "article_url": "https://basuke-matome.jp/article-iseki-august.html",
+  "source_commit": "",
+  "source_blob_sha": "6c7d3363da19d457176ca234495c2f05f2bae255",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "775a05abde4a6b2fe034b564ae0a5d778ab0796651db3f100b5abc74a8b61546",
+  "last_observed_blob_sha": "6c7d3363da19d457176ca234495c2f05f2bae255",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28ad6aff71b5f54abda0/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28ad6aff71b5f54abda0/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T17:16:56.685292+00:00",
+  "creation_event_id": "d2eab3efd55459759cef",
+  "event_blob_sha": "f3ac867a2e2fb2edd83f9ffb1a5a7a4625ec27e0",
+  "old": true,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/28ad6aff71b5f54abda0/thumbnail.png",
+  "image_sha256": "061772119e432ef8c71afa295f1f1fe19e5b2b61a1f03c38c6a8b5410b643fbc",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "6c7d3363da19d457176ca234495c2f05f2bae255",
+    "text_lines": [
+      "8月最新",
+      "B.PREMIER",
+      "移籍まとめ",
+      "2026.08.02",
+      "報道・公示をもとに整理",
+      "正式情報は各クラブ公式で",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28ad6aff71b5f54abda0/source.html",
+        "role": "固定HTML。記事の主題・日付・本文の留保の根拠。Gitコマンドを使わずblob SHAを照合済み。",
+        "blob_sha": "6c7d3363da19d457176ca234495c2f05f2bae255"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28ad6aff71b5f54abda0/source.txt",
+        "role": "固定文章。本文の選手名と移籍一覧を確認。本文内容の根拠は固定HTMLとこの文章のみ。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール。記事内容の根拠には使用していない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。色・画風のみ参照し、選手や文字は引き継いでいない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "佐藤誠人",
+        "selection": "ランダム",
+        "selection_method": "本文に名前が出る14選手からSystemRandomで1名抽選",
+        "selection_pool": [
+          "ウィリアムス・ニカ",
+          "DJ・ホグ",
+          "キヨンテ・ジョンソン",
+          "市岡ショーン",
+          "ヴィック・ロー",
+          "鶴巻啓太",
+          "小松亮太",
+          "セルジオ・エル・ダーウィッチ",
+          "小阪彰久",
+          "松井啓十郎",
+          "佐藤誠人",
+          "平凌輝",
+          "小川大新",
+          "高橋耕陽"
+        ],
+        "selection_reason": "複数クラブ・複数選手の移籍一覧で単独の主役に絞れないため。",
+        "official_source": "群馬クレインサンダーズ公式「佐藤誠人 選手 2025-26シーズン 選手契約(新規)合意のお知らせ」",
+        "official_url": "https://g-crane-thunders.jp/news/detail/id=18315",
+        "official_image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1750823676/files/user/14_010%E9%81%B8%E6%89%8B.jpg",
+        "reference_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/28ad6aff71b5f54abda0/reference-sato-official.jpg",
+        "appearance_checked": "公式写真をview_imageで実見。短く整えた側頭部、黒髪の立ち上げた分け目、縦長の輪郭、細めの顎、目元、鼻、厚めの唇、ひげなしを確認。修正版と照合。",
+        "usage": "容姿だけを参照して手描き風に描画。公式写真の貼付なし。ロゴ・背番号・選手名・成績は画像に入れず、白と紺の無地ユニフォーム。実際の試合を再現したものではない。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail, landscape 16:9, 1536x864 or larger, PNG, opaque. This is a newly drawn illustration, not a photograph. Deliver one single image with no alternatives.\n\nContent basis: a fixed article titled 【8月最新】B.PREMIER移籍まとめ. It is a multi-player transfer roundup dated 2026.08.02, NOT a match result, prediction, player analysis, or schedule/ranking report. Do not put any category badge. Do not add scores, player names, team names, statistics, claims about a pictured player's success, or transfer arrows between clubs.\n\nVisual references already viewed in this conversation:\n- Approved navy/full-color thumbnail: use only its hand-drawn ink-and-brush art direction, natural skin tones and excellent bold Japanese thumbnail typography. Do NOT carry over its text, player face, pose, date, or statistics.\n- Official club profile photograph of Makoto Sato / 佐藤誠人: use ONLY as a likeness reference. He is the real basketball player randomly selected from the fixed article. Short black hair closely trimmed at sides, voluminous slightly swept-up side-parted top; long oval face with a softly angular jaw and narrow chin, dark fairly straight brows, almond-shaped dark eyes, straight medium nose, full pink lips, clean-shaven, light warm natural skin; long lean athletic limbs and shoulders. Preserve his identifiable features. Do not paste any photographic pixels, sponsor markings, or jersey logos from the official photo.\n\nComposition: fresh dynamic layout with the player on the LEFT approximately 44% and headline on the RIGHT approximately 54%. Makoto Sato is in an energetic attacking step, body three-quarter front view, holding an orange basketball firmly with both hands near his left hip before a possible pass; one knee driving forward, torso rotating, looking toward the right. Face unobstructed and large enough to recognize. Show natural, clearly separated hands and fingers gripping the ball; exactly two arms. Keep the entire head, ball, arms and hands inside the canvas. The lower legs may be cropped at the bottom. Plain white basketball uniform with navy edging, no numerals, lettering, logos or sponsor marks. This is a symbolic basketball playing illustration, not a recreation of a recorded game. No hoop, no crowd, no other players.\n\nPalette and finish: deep navy #12305A background, darker navy in the distance but not a flat black background. Full-color hand-painted illustration with visible ink contours and brush shading, natural hair and skin, orange ball. Two broad restrained energetic diagonal brush accents behind the athlete, one lime #CCF43B and one orange #F08A3C. Few elements, strong negative space, crisp silhouette, premium Japanese sports editorial thumbnail. No photorealism, no 3D, no flat cartoon mascot.\n\nExact text on the RIGHT, all fully inside safe margins and never overlapping the athlete:\nThree large lines only, with the following exact strings:\n1. \"8月最新\" — bold lime.\n2. \"B.PREMIER\" — bold white, ordinary typeset text, NOT the league logo.\n3. \"移籍まとめ\" — the largest and boldest line, lime, heavy readable Japanese sports brush/gothic lettering.\nThe 3 lines form a compact coherent headline and must remain immediately readable at thumbnail size.\nUnder headline in smaller white type: \"2026.08.02\"\nAt lower right in small but clearly legible white type, preserve the source qualifiers:\n\"報道・公示をもとに整理\"\n\"正式情報は各クラブ公式で\"\nAt the very bottom right, a clearly readable white disclosure:\n\"イラスト（AI生成）｜イメージ\"\n\nText must be rendered verbatim with accurate Japanese glyphs. No other words anywhere. No category badge, no labels on the uniform. No team logos, league logo, sponsor logos, watermarks, or actual photos. Never imply the illustration depicts a real match. Keep minimum 4% outer safe margins for all text.\n\n\nONE CORRECTION\nEdit the first provided image, the already generated Japanese basketball thumbnail. This is the single final correction. The second image is the official appearance reference for the real player Makoto Sato (佐藤誠人); use that photo ONLY to guide his face and hair in the hand-painted illustration. Never paste photo pixels into the thumbnail, and never copy the reference's logos, sponsor text, jersey number or blue uniform.\n\nCorrect the subject likeness and safe framing while preserving the finished art direction, wording, date, palette and basic left-player/right-title layout.\n1. Scale down and reposition the athlete and ball slightly within the left area so his entire hair, head, both arms, both hands and ball are comfortably inside the image. Leave visible navy clearance above the hair and to the left of the fingertips: at least 3% of image width. The lower thigh may still exit the bottom edge.\n2. Faithfully redraw Makoto Sato's likeness from the SECOND reference: longer, narrower oval face with a slim jaw and chin, natural relatively straight not overly thick eyebrows, almond-shaped slightly hooded eyes, straight nose, fairly full lips; no beard; short black sides with a swept-up, side-parted voluminous black top. Keep face recognizable in the three-quarter front playing pose, with light warm natural skin. Preserve the lean athletic build and both hands securely gripping the orange basketball near his hip.\n3. Give the headline at least 3% right-edge margin; reduce the whole title group slightly if needed. Keep all lines readable and avoid cutting characters. Do not add any new text.\n\nExact text unchanged:\n8月最新\nB.PREMIER\n移籍まとめ\n2026.08.02\n報道・公示をもとに整理\n正式情報は各クラブ公式で\nイラスト（AI生成）｜イメージ\n\nOnly the first three lines are very large. No category badge, player name, team name, statistics, scores, jersey number or any logo. B.PREMIER is ordinary text, never a graphical logo. Keep the deep navy #12305A background, lime #CCF43B and orange #F08A3C brush accents, lime/white text and full-color hand-inked painted rendering with obvious illustration texture. White unmarked uniform with navy trim. No photographic look. Not a reconstruction of a real match. Exactly one landscape PNG, about 16:9 and at least 1536 pixels wide.\n",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "内蔵画像生成",
+      "initial_generations": 1,
+      "corrections": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2d24c-64d0-7791-9d34-14ed6f517a45/exec-b8518fcc-6a09-4099-95a0-a99962ab5ced.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "061772119e432ef8c71afa295f1f1fe19e5b2b61a1f03c38c6a8b5410b643fbc",
+      "visual_inspection": "修正版を実見。見出し3行・日付・留保・AI注記を固定原稿と照合。佐藤誠人の容姿を公式写真と比較。頭・両手・ボールの見切れなし、両手の形状、顔と文字の非重複、紺背景とライム・オレンジの筆線を確認。種類札なし。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T17:33:09.941782+00:00",
+  "publication_approved": false
+}

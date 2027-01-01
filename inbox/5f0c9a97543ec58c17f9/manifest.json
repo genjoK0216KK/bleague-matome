@@ -1,0 +1,94 @@
+{
+  "id": "5f0c9a97543ec58c17f9",
+  "article_path": "article-games-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "7d90ca6c3d74397f00b9d4b9e73d2001dc6547a2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "b053a8359359f88a075a1f1bdd53df9e733b2896dd92a125fb4feb54d4b62ecb",
+  "last_observed_blob_sha": "7d90ca6c3d74397f00b9d4b9e73d2001dc6547a2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f0c9a97543ec58c17f9/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f0c9a97543ec58c17f9/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T17:16:52.983223+00:00",
+  "creation_event_id": "c60a6ed7dd63cea19db5",
+  "event_blob_sha": "7d90ca6c3d74397f00b9d4b9e73d2001dc6547a2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/5f0c9a97543ec58c17f9/thumbnail.png",
+  "image_sha256": "658fe56a6293b92c625935751847cb3e6e7c7e3edfdccb61911e00a3f51db0af",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7d90ca6c3d74397f00b9d4b9e73d2001dc6547a2",
+    "text_lines": [
+      "日程・順位",
+      "2027.01.02",
+      "試合予定",
+      "全試合の公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f0c9a97543ec58c17f9/source.html",
+        "role": "固定本文の根拠",
+        "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+        "verified_blob_sha": "7d90ca6c3d74397f00b9d4b9e73d2001dc6547a2",
+        "content_basis": "記事内分類は順位・日程、試合日2027.01.02、試合予定欄は全カード試合前。資料時点2027-01-02 02:15 JST。当日EFF・最高の手札は全試合の公式記録確定待ち。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/5f0c9a97543ec58c17f9/source.txt",
+        "role": "固定本文の文章照合",
+        "content_basis": "日付、試合予定、全試合の公式記録確定待ちを照合。タイトルの今季平均EFFベスト5に対応する選手名や数字は本文に掲載されていないため、サムネに選手分析・成績・順位の断定を加えていない。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "画像生成・検品ルール"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで確認。文字・人物・数字は引き継がない。"
+      },
+      {
+        "url": "https://b-corsairs.com/team/players/",
+        "role": "本文掲載チームの現役選手一覧。記事内容の根拠には使用せず、ランダム選出にのみ使用。"
+      },
+      {
+        "url": "https://b-corsairs.com/team/players/detail/id=23655?PlayerID=51000668",
+        "role": "現在の横浜BC公式選手プロフィール。所属選手であることを確認。掲載画像はクラブロゴのため容姿資料には使用していない。"
+      },
+      {
+        "url": "https://www.fukuiblowinds.com/team/players/detail/id=51546?PlayerID=51000668",
+        "role": "同一選手の旧所属クラブ公式プロフィール。容姿確認にのみ使用。"
+      },
+      {
+        "url": "https://www.fukuiblowinds.com/v=1790296847/files/user/common/41_WilliamsTawatari_2026-27_HP.jpg",
+        "role": "公式プロフィール写真を取得しview_imageで容姿を実見。写真・ロゴを完成画像に貼り付けず、特徴を手描き風イラストに反映。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デヴィン・ウィリアムズ",
+        "romanized_name": "Devin Williams",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に選手名なし。本文に掲載された20チームからPython random.SystemRandomで横浜BCを抽選し、同クラブ公式選手一覧の13人から同方法で抽選。",
+        "team": "横浜ビー・コルセアーズ（原稿内表記：横浜BC）",
+        "official_roster": "https://b-corsairs.com/team/players/",
+        "official_profile": "https://b-corsairs.com/team/players/detail/id=23655?PlayerID=51000668",
+        "appearance_profile": "https://www.fukuiblowinds.com/team/players/detail/id=51546?PlayerID=51000668",
+        "appearance_photo": "https://www.fukuiblowinds.com/v=1790296847/files/user/common/41_WilliamsTawatari_2026-27_HP.jpg",
+        "observed_features": "短い黒髪のウェーブと整った生え際、太い眉、奥まった目、幅のある鼻、厚みのある唇、口ひげから顎につながる短く整えたひげ、幅のある輪郭と力強い肩。公式写真と完成イラストを実見照合。",
+        "depiction": "白×紺の無地ユニフォームで、ボールを両手で確保し上体をひねるイメージ。実際の試合の再現ではない。画像に選手名・背番号・成績・出場や活躍の断定なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail, landscape 16:9, requested 1536×864 pixels or higher, opaque PNG. This is a new illustration for a schedule article, not a photo and not a depiction of a real match.\n\nVisual references already inspected in this conversation: the approved navy/full-color thumbnail is a STYLE reference only (do not carry over its text, date, athlete or statistics); the official Fukui Blowinds portrait of Devin Williams is an APPEARANCE reference only. Re-draw from scratch, never paste the official photograph.\n\nSubject: exactly one REAL professional player, Devin Williams (デヴィン・ウィリアムズ), based on the official portrait. Natural dark brown skin, very short black neatly waved hair with a sharp squared hairline and close sides, strong eyebrows, deep-set dark eyes, broad nose, full lips, a neatly trimmed connected moustache and beard around the jaw and chin, broad strong facial shape, thick neck and powerful muscular shoulders. Keep these recognizable individual features. No invented generic substitute. He wears a completely plain WHITE basketball jersey and shorts with NAVY edging, without logos, sponsors, letters, numbers or badges.\n\nComposition: dynamic medium-to-three-quarter action figure on the right half, twisting torso and bent knees, securing a single orange basketball firmly with both hands near the right side of his chest after an imaginary rebound. Face in an expressive three-quarter view, visible and unobscured, focused eyes looking slightly upward-left. Both arms and both hands anatomically coherent, clear fingers gripping the ball, no extra limbs. Ball, head and hands fully within frame with comfortable margins. This is only a generic illustrative action, not a claim about his appearance, performance, score, or participation on the article date. No other people, no literal arena photograph, no scoreboard.\n\nStyle: premium hand-painted sports editorial ink illustration, confident dark ink contours, visible expressive brush texture, full-color skin and hair, shaded white/navy clothing, orange basketball. Strong silhouettes and simplified sculptural painted shading. Clearly illustrated, NOT photorealistic. Deep navy background #12305A fading darker into depth but remaining recognizably navy, never solid black or white. Two restrained diagonal dry-brush energy strokes behind the player in lime #CCF43B and orange #F08A3C. Minimal graphic elements, dramatic movement, polished editorial finish matching the approved reference palette.\n\nTypography and layout: left half is calm, clean, high-contrast space. Large bold Japanese gothic sports headline, excellent readability even as a small article-list thumbnail. All text below must be rendered precisely. Keep generous safe margins, no letters touching the player or cut off at edges. Do not include any other text.\n1. Small lime rectangular dry-brush category tag at upper left with navy text: 「日程・順位」\n2. Main headline, exactly two large lines, the largest elements of the design:\n「2027.01.02」 in lime\n「試合予定」 in white\n3. Below the main headline, a much smaller but clearly readable white qualifier: 「全試合の公式記録確定待ち」\n4. Bottom left, clearly readable white attribution: 「イラスト（AI生成）｜イメージ」\n\nContent constraints: every main textual claim comes only from the supplied frozen article: date 2027.01.02, section 試合予定, and all official game records pending. There are no final scores or confirmed player results. Do not display scores, win/loss claims, team names, player names, jersey numbers, EFF values, rankings, TOP3, best-five claims, awards or performance claims. Do not copy text from the reference images. Absolutely no team logos, league logos, brand logos, watermarks, photographic inserts or photo collage.",
+    "generator": "OpenAI built-in image_gen.imagegen; 1 generation, 0 revisions; opaque PNG 1672x941; no API or CLI generation",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T17:20:00.098395+00:00",
+  "publication_approved": false
+}
