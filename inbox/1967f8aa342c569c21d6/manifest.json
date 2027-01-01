@@ -1,0 +1,91 @@
+{
+  "id": "1967f8aa342c569c21d6",
+  "article_path": "article-games-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "f3f80e794df526e6488d490f1a54eff79d158bda",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "43c5373e63b9a5e598352d0d01c343b61609f7f2578dace4f0c7b8fbbb5f231c",
+  "last_observed_blob_sha": "f3f80e794df526e6488d490f1a54eff79d158bda",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1967f8aa342c569c21d6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1967f8aa342c569c21d6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T05:22:46.703872+00:00",
+  "creation_event_id": "9e58be315e9c037454ef",
+  "event_blob_sha": "f3f80e794df526e6488d490f1a54eff79d158bda",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/1967f8aa342c569c21d6/thumbnail.png",
+  "image_sha256": "c7d0053ce5e1fd1488f605c2b0d6d8463879994f4ddceb2ef20cb3ee85dd44c0",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "f3f80e794df526e6488d490f1a54eff79d158bda",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "公式記録の確定待ち",
+      "14:20 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1967f8aa342c569c21d6/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20270101.html",
+        "used_for": "記事本文の根拠。複数試合を扱う試合結果記事。2027.01.01、14:20 JST 時点、公式記録の確定待ち。最終スコアと勝者は掲載しない。"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/1967f8aa342c569c21d6/source.txt",
+        "used_for": "固定HTMLとの内容照合。本文の根拠はこのTXTと固定HTMLのみ。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "view_imageで実見。深い紺背景、ライムと白の文字、ライムとオレンジの筆線、自然色の人物。参照画像の人物・文字は引き継がない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "スタンリー・ジョンソン",
+        "selection": "ランダム",
+        "selection_method": "source.htmlのpnameに記載された10選手を母集団に、Python secrets.choiceで1回無作為抽出。",
+        "candidate_pool": [
+          "マーク・スミス",
+          "キーボン・ハリス",
+          "スタンリー・ジョンソン",
+          "ケリー・ブラックシアー・ジュニア",
+          "ファーダウス・アイマク",
+          "寺園 脩斗",
+          "ケーシー・プレイサー",
+          "キヨンテ・ジョンソン",
+          "ヨーリ・チャイルズ",
+          "アレックス・カーク"
+        ],
+        "source": "群馬クレインサンダーズ公式プロフィール",
+        "source_url": "https://g-crane-thunders.jp/roster/players/detail/stanley-johnson",
+        "image_url": "https://g-crane-thunders.bl.kuroco-img.app/v=1789375626/files/user/images/roster/players/detail_2027/stanley-johnson/fv.jpg",
+        "reference_viewed": true,
+        "use": "公式写真は容姿確認だけに使用。写真の貼り付けは行わず、内蔵画像生成による手描きイラスト。",
+        "observed_features": "短く密な黒い縮毛、太い眉、幅のある鼻、厚めの唇、短い口ひげと顎ひげ、濃い褐色の肌、肩幅の広い体格を公式写真と生成画像で確認。",
+        "depiction": "白と紺の無地ユニフォームで両手にオレンジのボールを持つリバウンド動作のイメージ。実際の試合場面の再現・当日出場・活躍を示すものではない。画像内に選手名、成績、チーム名、背番号、ロゴは載せていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball editorial thumbnail as a new original hand-drawn illustration, PNG, landscape 16:9, preferably 1600 x 900 or 1536 x 864, at least 1000px wide.\n\nVisual references already viewed in this conversation: the approved navy sports thumbnail is STYLE ONLY (do not copy its person or its text). The official Gunma Crane Thunders portrait is LIKENESS ONLY for real basketball player Stanley Johnson, スタンリー・ジョンソン. Do not paste or reproduce any photograph. Create a completely drawn image.\n\nArticle context supplied from the fixed manuscript: 2027.01.01 is a multi-game results article, all official game records are pending as of 14:20 JST. Therefore the main title must ONLY be the date and 試合結果; no score, winner, team name, player name, statistics, jersey number, appearance claim, or achievement claim.\n\nPalette and medium: rich deep navy #12305A background shading to darker NAVY, never a black or white background. Thick confident ink outlines and visible hand-painted brush textures, natural full-color dark brown skin and black hair, plain white basketball jersey and shorts with navy trim, orange basketball. Graphic energetic brush strokes in lime #CCF43B and orange #F08A3C. Use few elements, generous clear space, polished Japanese sports editorial design. Not photorealistic, not a photo collage.\n\nComposition: left 58 percent is clean text space; on the right is a very prominent recognizable illustrated Stanley Johnson in a dynamic leaping rebound pose, torso twisting slightly toward the viewer, with both hands naturally gripping ONE orange basketball high to the upper right of his head. Show his face clearly and unobstructed, both forearms, anatomically correct hands and fingers. Keep the entire ball, head, and hands inside the frame with comfortable margins. Crop the lower body deliberately near the thigh if useful; no severed hands. Preserve likeness from the official portrait: powerful athletic broad-shouldered build, natural dark brown complexion, short dense textured afro with tapered sides, high thick eyebrows, broad nose, full lips, small moustache and neat short goatee/chin beard with light jaw stubble. No headband. This is a generic conceptual play illustration, not a reconstruction of a real game or a decisive play. No other person, no hoop or scoreboard, no jewelry, no brand marks, no sponsors, no team or league logos, no visible uniform lettering or numerals.\n\nExact text, and no other text:\n1. Small top-left category badge: \"試合結果\" in navy on a lime brushstroke panel.\n2. First HUGE headline line on the left: \"2027.01.01\" in lime.\n3. Second HUGE headline line on the left: \"試合結果\" in white.\n4. Under the headline, a clearly legible medium-size white line: \"公式記録の確定待ち\"\n5. Smaller white supporting line: \"14:20 JST 時点\"\n6. Bottom-left disclosure, readable and fully inside the frame: \"イラスト（AI生成）｜イメージ\"\n\nTypography: heavy condensed Japanese sports headline lettering, a slightly rough ink edge but perfectly legible. The date and main 試合結果 must be the dominant, largest elements, exactly two large headline lines. Keep all Japanese characters, date punctuation, and disclosure verbatim; no replacement words. Leave at least 4 percent safety margins, avoid collisions between text and the player, and make the disclosure clearly readable against navy. Do not inherit the style-reference date, all-star text, player, name, statistics or venue.",
+    "generator": "OpenAI built-in image_gen.imagegen（内蔵画像生成）。初回生成1回、修正0回。PNG 1672x941、約16:9。出力PNGをview_imageで実見して検品。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T05:25:03.995556+00:00",
+  "publication_approved": false
+}

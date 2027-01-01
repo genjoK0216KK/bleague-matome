@@ -1,0 +1,90 @@
+{
+  "id": "973bd9b64a412c5de364",
+  "article_path": "article-results-one-next-20270101.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html",
+  "source_commit": "",
+  "source_blob_sha": "1d44eefdcb5cac0daa68ac43cc34993afa0093f1",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "43c5373e63b9a5e598352d0d01c343b61609f7f2578dace4f0c7b8fbbb5f231c",
+  "last_observed_blob_sha": "1d44eefdcb5cac0daa68ac43cc34993afa0093f1",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/973bd9b64a412c5de364/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/973bd9b64a412c5de364/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-01T05:22:47.267002+00:00",
+  "creation_event_id": "f01956ef81d4c41277e4",
+  "event_blob_sha": "1d44eefdcb5cac0daa68ac43cc34993afa0093f1",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/973bd9b64a412c5de364/thumbnail.png",
+  "image_sha256": "908f93b77e07651897bd4ee7d1a6f10017e2e5a969cedeb3699e4c0d2e002524",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "1d44eefdcb5cac0daa68ac43cc34993afa0093f1",
+    "text_lines": [
+      "試合結果",
+      "2027.01.01",
+      "試合結果",
+      "公式記録の確定待ち",
+      "14:20 JST時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/973bd9b64a412c5de364/source.html",
+        "role": "記事本文の固定版HTML。見出し、試合日、複数試合、公式記録確定待ち、14:20 JST時点の留保を確認。",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270101.html"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/973bd9b64a412c5de364/source.txt",
+        "role": "記事本文の固定版テキスト。HTMLと内容を照合。本文の根拠はこの2ファイルのみ。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ファーダウス・アイマク",
+        "selection": "ランダム",
+        "selection_method": "本文で各選手が一覧として扱われ、主役を1人に絞れないため、本文に名前のある10選手からrandom.SystemRandom().choiceで1回抽選。",
+        "selection_candidates": [
+          "マーク・スミス",
+          "キーボン・ハリス",
+          "スタンリー・ジョンソン",
+          "ケリー・ブラックシアー・ジュニア",
+          "ファーダウス・アイマク",
+          "寺園 脩斗",
+          "ケーシー・プレイサー",
+          "キヨンテ・ジョンソン",
+          "ヨーリ・チャイルズ",
+          "アレックス・カーク"
+        ],
+        "reference_source": "神戸ストークス公式プロフィール",
+        "reference_url": "https://www.storks.jp/player_lp/fardaws_aimaq/",
+        "photo_url": "https://storks.bl.kuroco-img.app/v=1794538834/files/user/_/player_26-27/image/260911kbs_player_lp0750x1000_00.jpg",
+        "photo_inspected": true,
+        "reference_use": "容姿確認のみ。公式写真は完成画像に貼り付けていない。",
+        "observed_features": "黒髪を後ろへ流した髪型、短い側頭部、太い眉、縦長の輪郭、黒い口ひげと顎ひげ、自然な明るいオリーブ系の肌色。",
+        "depiction": "白と紺の無地ユニフォームでボールを確保するイメージ。実際の試合場面・当日の出場・活躍を示さない。選手名・成績・チーム名・背番号の文字は入れていない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, 1536x864 pixels or larger. This is a hand-drawn editorial illustration, never a photograph.\n\nArticle facts and all displayed copy come only from the supplied fixed article: January 1, 2027; a multi-game results roundup; all official game records remain unconfirmed as of 14:20 JST. No final score or winner is available.\n\nDesign: Match the approved navy/full-color basketball illustration aesthetic already shown. Deep navy #12305A background, darker toward the back; lime #CCF43B and white lettering; energetic dry-brush strokes in lime and orange #F08A3C. High-contrast thick Japanese display typography, rich hand-inked and painted textures, a few simple elements, ample margins. Full-color natural skin and hair; orange basketball; plain white uniform with navy trim. Never use a white or black background.\n\nLayout: text occupies the left 57%; one large illustrated real athlete occupies the right 43%, clearly separated from the text. Small lime category tab at upper left. Below the tab, use TWO very large headline lines: the date in lime, then the Japanese headline in white. Under them a conspicuous medium-size white qualifier, with a small orange brush underline. Beneath it a smaller timestamp. Put the AI and image disclaimer in the bottom-left safe area, clear and readable, with comfortable edge padding. The headline must remain readable at article-card scale.\n\nSubject: one real basketball player, Fardaws Aimaq (ファーダウス・アイマク), randomly selected from the ten players named in the article. His actual official Kobe Storks portrait was checked only for likeness. Depict him in a dynamic rebound-gather motion, torso turning, one knee slightly lifted, both hands securely holding an orange basketball high near his right shoulder. Show the face clearly in three-quarter view. Keep his full head, both hands, ball, and elbows inside the frame; lower legs may extend naturally below the lower edge. He is a very tall, strong-built adult man with warm light-olive skin, thick jet-black hair swept back with volume on top, closely cropped sides and slightly longer hair at the nape, thick dark eyebrows, deep-set brown eyes, a long straight nose, an elongated oval face and defined jaw. Distinct thick black mustache and a dark pointed chin goatee with light cheek stubble, not a full thick beard. Preserve these observed identifying features in a natural full-color ink-and-brush illustration. His jersey must be entirely unbranded: no letters, no number, no insignia. This is a generic imagined basketball movement, not a depiction of any actual January 1 play, result, participation, or achievement.\n\nRender ONLY these exact visible text strings, verbatim:\nsmall upper-left tag: 「試合結果」\nlarge line 1: 「2027.01.01」\nlarge line 2: 「試合結果」\nmedium qualifier: 「公式記録の確定待ち」\nsmall timestamp: 「14:20 JST時点」\nbottom-left label: 「イラスト（AI生成）｜イメージ」\n\nNo other text. Do not display a player name, team name, score, performance statistic, jersey number, or victory claim. Do not carry over any text, date, face, or statistics from the approved style reference. No team or league logos, no sponsors, no photographs or photorealism. One person only; do not invent an opponent. Anatomically coherent arms and hands, five fingers per hand where visible, no fused or extra fingers, plausible contact with the ball. All text and the AI label must be uncut and legible.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "generated_file": "/Users/genjo/.codex/generated_images/01a2cfb5-6fbe-7d60-9901-942bce56c348/exec-718166f5-2a2b-42e3-8bc2-8fa496af9668.png",
+      "style_reference": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+      "style_reference_inspected": true,
+      "qa_method": "生成画像を実際に表示して目視確認。文字・日付・留保、参照写真との顔の特徴、手・腕・ボールの形、見切れ、ロゴなし、AI生成とイメージの注記を確認。",
+      "ready_executed": false,
+      "published": false
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-01T05:27:17.480100+00:00",
+  "publication_approved": false
+}
