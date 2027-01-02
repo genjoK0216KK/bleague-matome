@@ -1,0 +1,98 @@
+{
+  "id": "f2a64105cecee1574acc",
+  "article_path": "article-daily-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "7dccab107063e6ca3f2b27e69ac0cbd3c1d8b7b8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "01aa1872fea29ae96d54719418d98736b1890c2a2defdb81d43e1862b455581e",
+  "last_observed_blob_sha": "7dccab107063e6ca3f2b27e69ac0cbd3c1d8b7b8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f2a64105cecee1574acc/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/f2a64105cecee1574acc/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T10:40:10.928100+00:00",
+  "creation_event_id": "3f29af9845149367ed9e",
+  "event_blob_sha": "7dccab107063e6ca3f2b27e69ac0cbd3c1d8b7b8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/f2a64105cecee1574acc/thumbnail.png",
+  "image_sha256": "a729b0bc70c332893c270cbf71518d8c79716c832cc6b8ec93ab36964c89ddfa",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "7dccab107063e6ca3f2b27e69ac0cbd3c1d8b7b8",
+    "text_lines": [
+      "試合結果",
+      "琉球 勝利",
+      "92-81",
+      "千葉J戦｜2027.01.02",
+      "勝敗は的中／点差は外れ",
+      "イラスト（AI生成）",
+      "イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_body",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20270102.html",
+        "used_for": "固定本文の試合区分、琉球の勝利、92-81、2027.01.02、勝敗は的中・点差は外れを確認。外部記事本文は根拠に不使用。"
+      },
+      {
+        "type": "article_body",
+        "path": "source.txt",
+        "used_for": "固定文章で本文内容と主役選定を照合。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "used_for": "承認済みの紺背景・ライムと白の文字・フルカラー選手・ライムとオレンジの筆線。"
+      },
+      {
+        "type": "appearance_only",
+        "url": "https://goldenkings.jp/team/players/detail/id=26066?PlayerID=51000416",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010218/files/user/roster/701/2026-27/51000416_01.jpg",
+        "used_for": "琉球公式プロフィールの本人写真を実見し、容姿だけを参照。写真を成果物に貼り付けない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "デイビッド・ヌワバ",
+        "selection": "本文の主役",
+        "selection_basis": "固定原稿で勝負を決めた場面とフリースローによる勝因の分析に具体的に取り上げられている選手として選定。ランダム選定ではない。",
+        "source_name": "琉球ゴールデンキングス公式 選手プロフィール",
+        "source_url": "https://goldenkings.jp/team/players/detail/id=26066?PlayerID=51000416",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010218/files/user/roster/701/2026-27/51000416_01.jpg",
+        "reference_image_viewed": true,
+        "appearance": "短い黒い巻き毛と側頭部の刈り上げ、幅のある輪郭、濃い口ひげと顎ひげ、眉・目・鼻・唇の特徴、自然な褐色の肌と筋肉質な体格を公式写真と照合。",
+        "depiction": "白と紺の無地ユニフォーム、右腕の黒いスリーブ。オーバーヘッドパスを構える動きのある手描きイラスト。実際の試合場面の再現ではなくイメージ。公式写真の貼付、ロゴ、スポンサー文字、背番号なし。"
+      }
+    ],
+    "prompt": "Use case: illustration-story.\nEdit the supplied approved thumbnail design reference into ONE new Japanese basketball editorial thumbnail. Output a single finished PNG, landscape exactly 16:9, preferably 1536 x 864 pixels (minimum width 1280). This is an illustrated editorial image, never a photograph.\n\nInput images:\n1. C-navy-fullcolor-20261218.png is the approved STYLE AND COLOR template only. Preserve its dark navy field, bold Japanese typography, full-color hand-painted athlete, and energetic lime/orange ink strokes. Replace all its text and its person; carry over no name, date, statistic, or venue from it.\n2. basuke-f2a64105-nwaba-reference.jpg is the official portrait reference of the sole real player DAVID NWABA (デイビッド・ヌワバ). Use it only to redraw his likeness: deep warm brown skin, very short tightly curled black hair with faded sides, broad face and jaw, thick full shaped black beard joined to moustache, strong brow, dark eyes, broad nose and full lips, muscular shoulders. Match this face, not the player in reference 1. Do NOT paste the photograph or reproduce its logos or sponsor lettering.\n\nComposition:\nText dominates the LEFT 58%, player on the RIGHT 42%. Huge clear two-line result headline. Make both the winning team and score immediately legible at small article-card size. Upper-left small lime brush label. Leave clean breathing room; no overlap of player and text. All lettering at least 45px inside canvas edges.\nDavid Nwaba in a dynamic three-quarter basketball stance, torso twisting toward the left as he raises an orange basketball above his shoulder with both hands preparing an overhead pass. His face remains clearly visible. Strong bent-knee forward momentum, visible upper legs. Keep whole head, ball, both arms and anatomically correct hands inside the frame. One person only. Plain white jersey and shorts with navy trim, no numbers, no emblems, no sponsor marks, no team lettering. Black compression sleeve on his right arm, natural skin/hair colors. Render with visible ink contours and painted brush texture, clearly hand-drawn and not photorealistic.\nThis pose is an illustrative imagined basketball motion, NOT a reconstruction of the January 2 game, not a decisive shot or documented play. No real arena, scoreboard, trophy, or crowd.\n\nColor and finish:\nDeep navy #12305A background fading to darker navy with depth (not black). Lime #CCF43B and white typography. Restrained diagonal lime and orange #F08A3C brush streaks behind the athlete. Orange basketball. Bold confident sports editorial brush lettering, professional sharp Japanese glyphs, few elements.\n\nText: Render ONLY the following exact text, with the hierarchy below. No player name and no jersey number.\nSmall upper-left type label: 「試合結果」\nLargest headline line 1, bold white: 「琉球 勝利」\nLargest headline line 2, even larger lime digits: 「92-81」\nSmaller supporting line below the headline, white: 「千葉J戦｜2027.01.02」\nSmaller supporting line, white: 「勝敗は的中／点差は外れ」\nBottom-left small but fully legible disclosure, white: 「イラスト（AI生成）」\nDirectly below the disclosure, white: 「イメージ」\nThe two headline lines must dominate. Supporting text must be substantially smaller. Do not repeat text elsewhere.\n\nContent provenance: The frozen source.html and source.txt establish the single completed game, Ryukyu defeating Chiba Jets 92-81 on January 2, 2027, and the article's qualification that only the predicted winner was correct while the predicted margin was wrong. The headline is not about the January 3 forecast. Use no other game scores or statistics.\nAvoid: photo collage, photographs, logos, league marks, sponsors, fabricated players, extra people, monochrome skin, lime-tinted skin, additional text, misspelled Japanese, distorted or extra fingers, cropped face/ball/hands, copying previous thumbnail facts.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "generated_count": 1,
+      "revision_count": 0,
+      "output": "generated.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "a729b0bc70c332893c270cbf71518d8c79716c832cc6b8ec93ab36964c89ddfa",
+      "inspected_file": "generated.png",
+      "qa_evidence": {
+        "text_and_numbers": "保存PNGを実見。琉球 勝利、92-81、千葉J戦、2027.01.02、試合結果を固定HTML/TXTと照合。大見出しは2行。",
+        "source_qualifiers": "勝敗は的中／点差は外れを画像上で確認。1月3日の予測や他試合の数値を混同していない。イメージ表記あり。",
+        "likeness_or_no_named_person": "実在するデイビッド・ヌワバ1人のイラスト。公式写真と顔立ち・短髪・ひげ・肌色を実見照合。架空人物なし。",
+        "layout": "紺背景、ライムと白の文字、ライムとオレンジの筆線、自然なフルカラー人物。文字・顔・ボール・両手の見切れと重大な手指破綻なし。ロゴ・スポンサー文字なし。1672×941pxで約16:9。",
+        "ai_label": "左下のイラスト（AI生成）とイメージが読み取れることを実見確認。"
+      }
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T10:42:36.342745+00:00",
+  "publication_approved": false
+}
