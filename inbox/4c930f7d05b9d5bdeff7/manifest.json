@@ -1,0 +1,107 @@
+{
+  "id": "4c930f7d05b9d5bdeff7",
+  "article_path": "article-daily-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-daily-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "e37bdd9fb4d4bb24cd2ddb70d60a7dce098675cb",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "6cb9d9d0fe276f4737a321061e798c4293b95191ed1ade8aec27c3a0bcebf6a6",
+  "last_observed_blob_sha": "e37bdd9fb4d4bb24cd2ddb70d60a7dce098675cb",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c930f7d05b9d5bdeff7/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c930f7d05b9d5bdeff7/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T03:28:36.886969+00:00",
+  "creation_event_id": "4992da4d851e110cb37a",
+  "event_blob_sha": "e37bdd9fb4d4bb24cd2ddb70d60a7dce098675cb",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/4c930f7d05b9d5bdeff7/thumbnail.png",
+  "image_sha256": "46b91281d8d4d1b824a7f2ab00aa58c12eafc4a7a3d71ab41634c89c772e5b40",
+  "width": 1671,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "e37bdd9fb4d4bb24cd2ddb70d60a7dce098675cb",
+    "text_lines": [
+      "試合前予想",
+      "琉球 vs 千葉J",
+      "1月2日",
+      "失点の差が鍵",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c930f7d05b9d5bdeff7/source.html",
+        "article_url": "https://basuke-matome.jp/article-daily-20270102.html",
+        "scope": "本文の根拠。タイトル、試合前予測の区分、琉球と千葉Jの対戦、1月2日、失点の差が鍵。関連記事の内容は使用していない。"
+      },
+      {
+        "type": "fixed_manuscript",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/4c930f7d05b9d5bdeff7/source.txt",
+        "scope": "本文の根拠。HTMLと文章を照合。試合前予想として扱い、最終スコア・勝者・出場確定を表示していない。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "scope": "画像生成・検品ルール。主役の選択と表示ルールは今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "scope": "view_imageで目視。紺、ライム、オレンジの筆線、自然な色の選手イラストのみ参照。参照内の日付・選手・成績は転用していない。"
+      },
+      {
+        "type": "official_likeness_only",
+        "url": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010122/files/user/roster/701/2026-27/26914_01.jpg",
+        "scope": "ジャック・クーリーの公式プロフィール写真を目視。容姿のみ参照。写真・ロゴは画像へ貼り付けていない。"
+      },
+      {
+        "type": "official_likeness_only",
+        "url": "https://chibajets.jp/team/players/detail/id=26996?PlayerID=51000642",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010208/files/user/roster/704/2026-27/51000642_01.jpg",
+        "scope": "マット・コステロの公式プロフィール写真を目視。容姿のみ参照。写真・ロゴは画像へ貼り付けていない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ジャック・クーリー",
+        "team_in_manuscript": "琉球",
+        "selection": "ランダム",
+        "selection_details": "チーム対戦の展望記事で特定の1選手が主役ではないため、本文で欠場・出場未確認とされていない登場選手から両チーム1人ずつ選出。Python random.Random('4c930f7d05b9d5bdeff7')を使用。琉球の候補はコービー・マキューエン、ジャック・クーリー、ヌワバ、大浦颯太。",
+        "source": "https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2027010122/files/user/roster/701/2026-27/26914_01.jpg",
+        "reference_viewed": true,
+        "features_checked": "短く横に流した濃茶の髪、長方形の輪郭、広い顎、まっすぐな鼻、淡い目、短い無精ひげ、がっしりした体格。",
+        "depiction": "前景、白と紺の無地ユニフォームでボールを保持するイメージ。選手名・背番号・成績は表示しない。"
+      },
+      {
+        "name": "マット・コステロ",
+        "team_in_manuscript": "千葉J",
+        "selection": "ランダム",
+        "selection_details": "同じ乱数生成器による2回目の選択。千葉Jの候補は渡邊雄太、マット・コステロ、瀬川琉久、富樫勇樹。本文に欠場・出場未確認の記載がある人物は候補から除外した。出場を確認したという意味ではない。",
+        "source": "https://chibajets.jp/team/players/detail/id=26996?PlayerID=51000642",
+        "official_image": "https://bleague.bl.kuroco-img.app/v=2027010208/files/user/roster/704/2026-27/51000642_01.jpg",
+        "reference_viewed": true,
+        "features_checked": "短い薄茶の髪、高い額とやや後退した生え際、淡い目、縦長の輪郭、目立つ耳、赤茶色の口ひげと豊かな顎ひげ。",
+        "depiction": "後景、紺と白の無地ユニフォームで守備するイメージ。選手名・背番号・成績は表示しない。"
+      }
+    ],
+    "prompt": "[初回生成に実際に使用したプロンプト]\nUse case: ads-marketing.\nCreate ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, target 1600×900 pixels (at least 1000 pixels wide).\n\nArticle context (only this fixed manuscript is the basis): a pregame preview of 琉球 vs 千葉J on 1月2日. The article headline says 失点の差が鍵. This is a preview, NOT a result. No scores, winner declarations, statistics, or player names may appear. The illustration is an imagined basketball action, NOT a reconstruction of an actual game or confirmation of anyone's participation.\n\nVisual style: match the approved navy-and-full-color illustrated sports thumbnail shown in the conversation. Deep navy #12305A background with a darker navy recession, NOT black or white. Oversized bold condensed Japanese sports typography, slight brush edges but extremely legible. Lime #CCF43B and white lettering. Only lime and orange #F08A3C directional ink/brush strokes behind the players. Rich full-color hand-drawn ink and painted athletes: natural skin and hair colors, orange basketball, clean white/navy basketball kits. Strong editorial illustration, not photographs, not photorealistic, not 3D.\n\nLayout: left 55–58% is a calm typography area. Top-left small lime category tag. The matchup and date dominate at thumbnail size, stacked in two very large lines. A third smaller supporting headline underneath. Keep all text unoccluded and well inside safe margins. On the right, TWO real players in a dynamic low-post pivot/defensive contest, cropped around mid-thigh with both faces large, clear, and visibly distinct. Jack Cooley in the foreground in a plain white jersey with navy trim is turning his torso while securely holding an orange ball with two anatomically plausible hands at chest/waist height. Matt Costello behind/right in a plain navy jersey with white trim is contesting, with one hand raised and the other arm visibly separate. No extra people or floating ball. Keep their heads and hands comfortably within the canvas; no accidental hand/face cropping. Balanced energetic diagonal orange and lime brush accents without obscuring text or faces.\n\nReal-person likeness requirements, checked against official team profile photos:\n1. JACK COOLEY (ジャック・クーリー), official Ryukyu portrait: https://goldenkings.jp/team/players/detail/id=14102?PlayerID=26914&Year=2026 . Fair natural skin, broad strong athletic upper body, dark brown short hair with a side part and top swept to the side/up, short sides, long rectangular face, broad jaw, straight prominent nose, light eyes, light brown stubble along jaw and upper lip (NOT a full beard). Focused serious expression. Match the official reference face, not a generic athlete.\n2. MATT COSTELLO (マット・コステロ), official Chiba portrait: https://chibajets.jp/team/players/detail/id=26996?PlayerID=51000642 . Fair natural skin, tall strong athletic upper body, very short light brown hair and a slightly receding hairline, high forehead, light eyes, longer face, pronounced ears, full reddish-brown beard and moustache with a rounded neat lower edge. Focused expression. Distinguish his full beard from Cooley's light stubble.\nBoth athletes were randomly selected from players named in this manuscript. Do not display either player's name, number, statistics, availability, or achievements. Their clothing is simplified and invented only to remove branding; the PEOPLE must resemble those real athletes. Do not paste or reproduce official photos. No team or league logos, brand marks, sponsors, emblems, jersey numbers or lettering.\n\nRender ONLY the following exact visible text, with these roles:\nSmall top-left category tag: 「試合前予想」\nLargest main matchup, one line: 「琉球 vs 千葉J」\nEqually prominent large date, next line: 「1月2日」\nSmaller supporting line: 「失点の差が鍵」\nReadable small footer, bottom-left: 「イラスト（AI生成）｜イメージ」\nDo not render the corner quotation brackets. Preserve exact Japanese characters and capitalization. The category tag is smaller than the matchup/date. Three headline lines maximum. No other text anywhere. The footer must be clearly legible, not cut off.\n\nA polished, lively, minimal editorial sports cover, unmistakably navy, lime and orange with fully colored natural-looking illustrated skin. Faces, hands, lettering and spacing require exceptional care.\n\n[1回の修正に実際に使用したプロンプト]\nEdit this existing basketball thumbnail. Change ONLY the category label in the upper-left. Replace the current large lime text 「試合前予想」 with a SMALL COMPACT LIME BRUSH-RECTANGLE TAG containing the exact text 「試合前予想」 in bold deep navy lettering. Position the tag at x about 45, y about 35, maximum width about 355 pixels and height about 75 pixels on this 1672×941 canvas. The tag must look like a distinct category badge. Preserve the exact main text 「琉球 vs 千葉J」, 「1月2日」, 「失点の差が鍵」 and footer 「イラスト（AI生成）｜イメージ」, all other text sizes and positions, both real-player likenesses (Jack Cooley foreground with light stubble and Matt Costello behind with full reddish brown beard), faces, poses, hands, ball, plain logo-free uniforms, navy background and lime/orange brush strokes. No additional text, logos, numbers or people. Do not change the rest of the image. Return one landscape PNG at the same aspect ratio and resolution.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "initial_generations": 1,
+      "revisions": 1,
+      "selected_output": "/Users/genjo/.codex/generated_images/01a2d471-2ee2-7751-89bc-25c84c1e331b/exec-e10db263-9564-44c1-b551-cf540bb44f72.png",
+      "qa_method": "生成画像を実際に見て、文字・数字・原稿の留保、公式写真に対する両選手の顔の特徴、手の形・見切れ・配置、AI生成注記を確認。左上の札を1回修正後、全5項目を再確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T03:32:36.034795+00:00",
+  "publication_approved": false
+}
