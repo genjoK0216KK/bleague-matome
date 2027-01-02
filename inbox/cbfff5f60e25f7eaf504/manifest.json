@@ -1,0 +1,89 @@
+{
+  "id": "cbfff5f60e25f7eaf504",
+  "article_path": "article-analysis-yokohama-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-analysis-yokohama-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "aaa52e95875efc9f4811382c8e68f3b8a771baed",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "64f6d86afb7758e252d24eb0cfe9bddfcdd57d8cd78c6370c1e13fb8b22836f4",
+  "last_observed_blob_sha": "aaa52e95875efc9f4811382c8e68f3b8a771baed",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cbfff5f60e25f7eaf504/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cbfff5f60e25f7eaf504/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T04:06:31.372516+00:00",
+  "creation_event_id": "794b8768cffcc0b6257c",
+  "event_blob_sha": "aaa52e95875efc9f4811382c8e68f3b8a771baed",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/cbfff5f60e25f7eaf504/thumbnail.png",
+  "image_sha256": "338a592cdd0bf6dc20ee0e3657806d0ae938206ed254382bd75e09c04d873a94",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "aaa52e95875efc9f4811382c8e68f3b8a771baed",
+    "text_lines": [
+      "直近5試合を分析",
+      "横浜BC",
+      "3Pと",
+      "フリースローに差",
+      "対象：12/16〜12/27",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cbfff5f60e25f7eaf504/source.html",
+        "article_url": "https://basuke-matome.jp/article-analysis-yokohama-20270102.html",
+        "use": "固定原稿。見出し・本文・analysis-team・チーム分析 / 独自分析の表記を確認。本文の根拠はこのHTMLと同梱TXTのみ。HTMLのblob SHAをgitコマンドなしで照合済み。"
+      },
+      {
+        "type": "article_content",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/cbfff5f60e25f7eaf504/source.txt",
+        "use": "直近5試合、12月16日〜12月27日、3Pとフリースローで大きく離されたという主題を確認。チーム分析として種類札なし。単一試合のスコア・勝者や選手個人成績は表示しない。順位・比較数値を表示しないため、相手の強さや日程差を未調整という留保から離れた比較断定も行っていない。対象期間とイメージ表記を画像で確認。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "use": "画像生成・検品ルールを参照。実在選手必須、ランダム選択時の個人情報表記禁止、ready実行禁止については今回の本人指示を優先。"
+      },
+      {
+        "type": "style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認。紺背景、ライムと白の文字、ライムとオレンジのブラシ、フルカラーの手描き選手という承認スタイルのみ参照。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "並里成",
+        "selection": "ランダム",
+        "selection_reason": "チームを主題とする分析記事のため、本文に名前が出ている8選手を候補としてランダム選択。選手名・個人成績・背番号は画像に載せない。",
+        "selection_method": "Python random.Random('cbfff5f60e25f7eaf504').choice(candidates)",
+        "candidates": [
+          "マイク・コッツァー",
+          "新井楽人",
+          "並里成",
+          "ジェームズ・ベル",
+          "須藤昂矢",
+          "キャメロン・マクガスティ",
+          "アイザイア・リバース",
+          "デヴィン・ウィリアムズ"
+        ],
+        "source": "横浜ビー・コルセアーズ公式 選手プロフィール",
+        "url": "https://b-corsairs.com/team/players/detail/id=22894?PlayerID=9489",
+        "official_image_url": "https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/33_NAMIZATO.jpg",
+        "reference_viewed": true,
+        "appearance": "公式プロフィール写真をview_imageで目視。短く波打つ黒髪と明るい毛先、短いサイド、濃い眉、細めの目、輪郭、口ひげと顎ひげを参照。完成イラストでも特徴を目視照合。",
+        "usage": "公式写真は容姿参照のみ。成果PNGには貼り付けず、新規の手描き風イラストにした。白と紺の無地ユニフォーム、ロゴ・スポンサー・番号なし。ボールを持って踏み込む一般的なイメージであり、特定の試合の場面や本人の活躍の再現ではない。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing.\nCreate exactly one finished Japanese basketball editorial thumbnail as a PNG, landscape 16:9, ideally 1536x864 or 1600x900, minimum width 1000 pixels. This is a new illustration, not a photo collage.\n\nReference roles: The approved thumbnail previously shown is a STYLE REFERENCE only: deep navy background, lime and white heavyweight Japanese typography, full-color expressive hand-painted athlete, lime and orange brush streaks. Do not copy any text, dates, person, pose, names or statistics from it. The official portrait previously shown from https://b-corsairs.bl.kuroco-img.app/v=1788768680/files/user/team/2026-27/33_NAMIZATO.jpg is APPEARANCE REFERENCE ONLY for the real player Narito Namizato (並里成). Never paste, trace photographically, or reproduce the photo, its pose, jersey words, logos or number.\n\nTopic: team analysis of Yokohama B-Corsairs' five games from December 16 to December 27. The article examines the team's points gap in three-pointers and free throws. This is not a single game result, not a player-statistics article, not a preview. There must be NO category badge, NO score, NO winner label, NO personal statistics and NO player's name or jersey number anywhere. Narito Namizato is randomly selected from the article's named players only as an illustrative visual; the illustration does not depict a confirmed event or imply his individual responsibility or performance.\n\nVisual: LEFT 43%: a recognizable hand-drawn, full-color illustration of the real Narito Namizato, in a dynamic forward step with bent knees and torso turning slightly toward the headline; gathering one orange basketball in both hands around waist/chest height, about to pass. Keep his face clearly visible and natural. Preserve the official portrait's short wavy dark hair with subtle brown tips, shorter sides, softly square angular cheek/jaw contours, narrow dark eyes, strong dark brows, slim moustache and distinct small chin goatee (not a full beard), natural warm skin tone, compact athletic build. Concentrated sports expression, not an exaggerated caricature. Both hands have believable fingers and contact with the ball. White basketball uniform with navy edging, fully blank fabric: no numbers, logos, insignia, sponsor words, or names. Show from head to below the knees, clean deliberate framing; keep entire face, both hands, and ball inside the canvas. No extra people. Do not resemble the athlete in the style reference.\n\nRIGHT 54%: huge, highly legible Japanese headline, aligned in a clean stack with generous separation from athlete:\nSmall unboxed line above the headline, white:\n「直近5試合を分析」\nThen EXACTLY these three large headline lines:\n「横浜BC」\n「3Pと」\n「フリースローに差」\nThe first headline is lime #CCF43B. The second and third are white. Use thick confident Japanese gothic/brush lettering with mostly solid clean glyphs and subtly distressed edges. The final line must fit entirely; do not split it. Let the headline fill the available area without touching the border. Use typographic scale to balance the three lines; all remain very easy to read at thumbnail size.\nSmaller text below headline, white:\n「対象：12/16〜12/27」\nBottom-right footer in a clearly readable white font, fully inside safe margins:\n「イラスト（AI生成）｜イメージ」\nRender all quoted text exactly, WITHOUT quotation marks. No other lettering or numerals.\n\nPalette/style: deep navy #12305A background, darker in the distance, never pure black or white background. Energetic sparse brush strokes in lime #CCF43B and orange #F08A3C behind the player, not behind text. Natural skin/hair colors, orange ball, white/navy uniform. Bold ink contours, visible painterly hatching and brush marks, editorial sports illustration, not photorealistic, not 3D. Clean negative space behind the text. Sparse elements, no charts, no badges, no scoreboard, no logos, no watermark. Keep every line and the AI label comfortably inside 5% outer safe margins.",
+    "generator": "内蔵 image_gen（image_gen__imagegen）。初回生成1枚、修正0回。PNG 1672×941px。API・CLI画像生成は不使用。",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T04:08:45.924362+00:00",
+  "publication_approved": false
+}
