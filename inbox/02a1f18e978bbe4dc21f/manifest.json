@@ -1,0 +1,97 @@
+{
+  "id": "02a1f18e978bbe4dc21f",
+  "article_path": "article-games-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "006b001390b05b66ec671a20a067587ac4ab2bb2",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "4f633466673d07b1b6e0bb84360c6781664a12916b24738c9879b3f9ed673d7c",
+  "last_observed_blob_sha": "006b001390b05b66ec671a20a067587ac4ab2bb2",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/02a1f18e978bbe4dc21f/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/02a1f18e978bbe4dc21f/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T07:27:59.214375+00:00",
+  "creation_event_id": "c88fe508f9dd6e415edf",
+  "event_blob_sha": "006b001390b05b66ec671a20a067587ac4ab2bb2",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/02a1f18e978bbe4dc21f/thumbnail.png",
+  "image_sha256": "4b5586fd84743872012fa6e3393f68fb2b55cf60df6aee26e35170b7c914dc79",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "006b001390b05b66ec671a20a067587ac4ab2bb2",
+    "text_lines": [
+      "試合結果",
+      "2027.01.02",
+      "試合結果",
+      "当日のEFF：確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/02a1f18e978bbe4dc21f/source.html",
+        "role": "本文の根拠（固定HTML）",
+        "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+        "verified_blob_sha": "006b001390b05b66ec671a20a067587ac4ab2bb2",
+        "evidence": [
+          "試合日 2027.01.02",
+          "複数試合の結果を掲載。終了した試合と公式記録未確定の試合が混在。",
+          "当日のEFF・ポジション別TOP3：全試合の公式記録確定待ち。確定後に掲載します。"
+        ],
+        "decision": "複数試合かつ未確定を含むため、スコアと勝利チーム名は非表示。試合結果と日付を大きくし、当日のEFFの確定待ちを明記。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/02a1f18e978bbe4dc21f/source.txt",
+        "role": "本文の根拠（固定文章）",
+        "sha256": "4f633466673d07b1b6e0bb84360c6781664a12916b24738c9879b3f9ed673d7c"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "role": "制作・検品手順。今回の本人指示による人物選出とready実行禁止を優先。"
+      },
+      {
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "role": "承認済みスタイル参照。view_imageで実見。旧記事の文字・人物・ポーズは継承しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "西部 秀馬",
+        "name_en": "Shuma Nishibe",
+        "team": "京都ハンナリーズ",
+        "selection": "ランダム",
+        "selection_reason": "固定本文に選手名なし。本文に出てくるチームの現役選手から選出。",
+        "selection_method": "Python random.Random('02a1f18e978bbe4dc21f')。本文掲載順の20チームから京都を抽選し、公式選手一覧の背番号順12人から西部秀馬を抽選。",
+        "roster_url": "https://hannaryz.jp/team/players/",
+        "official_profile_url": "https://hannaryz.jp/team/players/detail/id=21954?PlayerID=51000585",
+        "official_photo_url": "https://bleague.bl.kuroco-img.app/v=2027010114/files/user/roster/699/2026-27/51000585_01.jpg",
+        "reference_checked": "公式一覧・プロフィールで現役所属を確認し、公式プロフィール写真をview_imageで実見。外部資料は所属と容姿だけに使用。本文の試合内容・成績の根拠には使用しない。",
+        "observed_features": "ボリュームのある黒い波状・巻き毛、額にかかる前髪、濃い眉、切れ長の目、縦長の卵形の輪郭、丸みのある顎、ひげなし。",
+        "illustration_review": "生成画像を目視し、髪型・輪郭・目鼻・ひげなしの特徴を照合。自然な肌色、白と紺の無地ユニフォーム、シュート準備姿勢のイラスト。氏名・背番号・成績・出場・活躍の文字なし。",
+        "scene": "イメージ。特定の実際の試合場面の再現ではない。公式写真の貼り付け・ロゴ使用なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nRework the approved thumbnail reference into exactly ONE finished Japanese basketball article thumbnail for a different article. Output one landscape PNG, 1536x864 or another true 16:9 canvas with width >= 1000 pixels. Opaque background.\n\nINPUT ROLES:\n1. /Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png = approved visual style base only. Preserve its dark-navy background, highly readable brush headline, full-color illustrated player aesthetic, lime-and-orange brush energy. Completely replace its old words, date, player and pose.\n2. /private/tmp/02a1f18e978bbe4dc21f-nishibe-reference.jpg = official identity reference for real player 西部秀馬 (Shuma Nishibe), Kyoto Hannaryz. Use facial likeness only; do not paste or reproduce this photograph. The final player must be a hand-painted illustration.\n\nARTICLE CONTENT:\nThis is a multi-game results article for 2027.01.02 with several official game records still unconfirmed. Daily EFF rankings are waiting for official records. This player was randomly selected from a team mentioned in the fixed article, and is not being portrayed as a star of that day's games. Do not imply his participation, result, statistics, or a historical actual play. No score, winner, team name or player name in the image.\n\nEXACT VISIBLE TEXT (nothing else):\nUpper-left small category badge: 「試合結果」\nMain headline line 1, very large bold lime: 「2027.01.02」\nMain headline line 2, very large bold white: 「試合結果」\nSmaller white qualifier beneath the headline: 「当日のEFF：確定待ち」\nBottom-left small but clearly legible white disclosure: 「イラスト（AI生成）｜イメージ」\nThe Japanese brackets 「」 are delimiters, not printed text. Preserve exact punctuation and all characters. No other words or numbers anywhere.\n\nCOMPOSITION:\nKeep text on the left roughly 60% of the canvas. Big headline takes two lines only; excellent readability as a tiny article card. Give a strong clean hierarchy with generous margins and no overlaps. On the right, show Shuma Nishibe from head to mid-thigh performing an athletic jump-shot preparation, rising with both arms up and an orange basketball above and slightly forward of his forehead, three-quarter face visible looking toward an implied target off-frame. Use a dynamic diagonal body line. Both hands visibly and naturally support the ball; anatomically believable fingers and two arms. Keep the whole head, both hands and ball fully inside the canvas. Intentional lower-thigh crop is acceptable. The shot is a generic conceptual illustration, no hoop or opposing player or actual arena needed.\n\nLIKENESS FROM OFFICIAL PORTRAIT:\nYoung Japanese adult man, thick and slightly tousled curly/wavy black hair with a rounded voluminous top, fringe falling over the upper forehead, short sides, straight dark eyebrows, dark almond-shaped eyes, a relatively long oval face with tapered jaw and rounded chin, straight nose, natural medium-full lips, clean-shaven with no mustache or beard. Light warm skin. Lean athletic shoulders and build, not exaggerated muscular bulk. Preserve his distinctive hair and facial proportions. Change only expression/pose to focused play. No tattoos unless present in the reference.\n\nSTYLE AND COLOR:\nClearly hand-drawn full-color ink and brush illustration with visible illustrative strokes and graphic shading; not photographic, not a 3D render. Skin and hair in natural colors, ball orange, plain white basketball uniform with navy trim, no jersey numbers or letters. Deep navy #12305A background falling into deeper navy, never pure black or white background. Headlines lime #CCF43B and white. Energetic brush slashes behind player limited to lime #CCF43B and orange #F08A3C. Minimal elements, confident sports editorial finish, coherent with approved base.\n\nAVOID:\nAll original reference text (including old dates and old article subject), all logos, team emblems, league marks, sponsors, watermarks, jersey text or numbers; official photo compositing; imaginary player identity; scoreboard; victory language; random-player name, achievement or stats; actual-match reenactment claim. Do not add any invented factual copy.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "api_or_cli_used": false,
+      "generation_calls": 1,
+      "correction_calls": 0,
+      "width": 1672,
+      "height": 941,
+      "format": "PNG",
+      "image_sha256": "4b5586fd84743872012fa6e3393f68fb2b55cf60df6aee26e35170b7c914dc79",
+      "output_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/02a1f18e978bbe4dc21f/generated.png",
+      "visual_inspection": "生成結果を実際に表示して検品。日付・大見出し・留保・人物の容姿・手の形・顔/手/ボールの収まり・AI生成表記を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T07:30:21.878332+00:00",
+  "publication_approved": false
+}
