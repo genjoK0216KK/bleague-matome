@@ -1,0 +1,90 @@
+{
+  "id": "37d78613333d6a748716",
+  "article_path": "article-results-one-next-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "a3535ec397582a4fbe8e3173c90b8d1225f925e3",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2a10e14a2a5437a4d000163805c057d9d1115015ecdbfed179e8cc27581921eb",
+  "last_observed_blob_sha": "a3535ec397582a4fbe8e3173c90b8d1225f925e3",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37d78613333d6a748716/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37d78613333d6a748716/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T08:50:51.423476+00:00",
+  "creation_event_id": "07657141564a92cdc5f1",
+  "event_blob_sha": "a3535ec397582a4fbe8e3173c90b8d1225f925e3",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/37d78613333d6a748716/thumbnail.png",
+  "image_sha256": "cfe4d3db756841b5f04928dbe7cb30c8a54f12e37c01d305eb6e4043dc384809",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "a3535ec397582a4fbe8e3173c90b8d1225f925e3",
+    "text_lines": [
+      "試合結果",
+      "01/02",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "kind": "article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37d78613333d6a748716/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+        "use": "本文・日付・記事分類の根拠。固定版のみを使用。複数試合の結果記事のため単一スコアと勝者名は表示しない。"
+      },
+      {
+        "kind": "article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/37d78613333d6a748716/source.txt",
+        "use": "本文・日付・選手候補の照合。本文に主役を1人に絞れる扱いがないためランダム選出。"
+      },
+      {
+        "kind": "official_appearance_only",
+        "url": "https://chibajets.jp/team/players/detail/id%3D9633",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010217/files/user/roster/704/2026-27/9055_01.jpg",
+        "use": "富樫勇樹選手の容姿のみを参照。外部の試合結果・成績は記事本文の根拠に使わない。公式写真そのものはサムネに使用しない。"
+      },
+      {
+        "kind": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "紺背景・ライムと白の文字・ライムとオレンジの筆線・フルカラーの手描き選手。文字と人物は転用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "富樫 勇樹",
+        "selection": "ランダム",
+        "selection_method": "本文の当日ポジション別TOP3に登場する重複除去済み選手12人からSystemRandom.choiceで1人を選択",
+        "candidate_names": [
+          "佐々木 隆成",
+          "富樫 勇樹",
+          "黒川 虎徹",
+          "ジャレット・カルバー",
+          "ジェイムズ・パルマージュニア",
+          "デイビッド・ヌワバ",
+          "アンジェロ・カロイアロ",
+          "渡邊 雄太",
+          "ナシール・リトル",
+          "スコット・エサトン",
+          "ザック・オーガスト",
+          "ジョン・ハーラー"
+        ],
+        "source": "千葉ジェッツ公式プロフィール",
+        "url": "https://chibajets.jp/team/players/detail/id%3D9633",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010217/files/user/roster/704/2026-27/9055_01.jpg",
+        "appearance_checked": "黒髪のセンターパート、短めの側頭部、輪郭、眉と目鼻、あごの短いひげを公式プロフィール写真で目視確認。完成画像との照合済み。",
+        "depiction": "ジャンプシュート動作のイメージ。実際の試合場面の再現ではない。画像内に選手名・成績・出場・活躍の文言なし。チーム名・ロゴ・スポンサー・背番号なし。"
+      }
+    ],
+    "prompt": "INITIAL GENERATION\nUse case: ads-marketing / hand-painted sports editorial illustration.\nCreate exactly ONE finished Japanese basketball news thumbnail, landscape 16:9, ideally 2048 x 1152 pixels (minimum width 1000), opaque PNG. It is for an article summarizing multiple games dated 01/02. This is an illustrative image, not a depiction of a documented game moment.\n\nVisual reference already inspected: approved navy full-color editorial style: deep navy #12305A shading darker into the distance, bold lime #CCF43B and white typography, coarse hand-painted ink and brush edges, a few energetic lime and orange #F08A3C strokes, realistic natural skin and hair colors rendered as unmistakable drawn illustration. Do not copy any words, numbers or character identity from the style sample.\n\nSubject: exactly one REAL basketball player, Yuki Togashi (富樫勇樹), based on the official Chiba Jets profile photograph inspected in this conversation (official page https://chibajets.jp/team/players/detail/id=9633 ; portrait https://bleague.bl.kuroco-img.app/v=2027010217/files/user/roster/704/2026-27/9055_01.jpg). Appearance to preserve: adult Japanese man, compact athletic build, black slightly wavy center-parted hair swept back at the sides, short sides, oval face tapering to chin, dark straight eyebrows, almond eyes, moderate straight nose, defined lips, small short chin goatee and subtle facial stubble. Keep him recognizably Togashi, not an invented generic athlete, not the man from the style sample. Natural warm skin colors. Draw anew, never paste the photograph; no photorealism.\nClothing: simple unbranded white basketball jersey and shorts with deep navy trim. No jersey numbers, player name, sponsors, team or league logo. White/navy shoes if visible.\nPose/composition: right 45% of image, dynamic three-quarter-view jump-shot preparation, knees bent and lifted, compact natural proportions, face visible turned slightly toward the left, orange basketball held above and slightly forward of forehead by two anatomically correct hands, shooting hand under ball and guide hand at side. Show both arms clearly. Keep whole ball, head, hands and elbows comfortably inside canvas. Torso and knees visible; feet may be excluded intentionally below frame. No opponent, no anonymous people. Sparse abstract brush motion behind player, no real arena or scoreboard. Do not claim a buzzer-beater, win, stat, or actual game recreation.\n\nTypography/composition: left 53% as spacious editorial text block, strongly legible at small thumbnail size. Top-left small lime rectangular brush-edged category badge with navy lettering exactly \"試合結果\". Below it just TWO huge lines: first \"01/02\" in lime, second \"試合結果\" in white. These must be the largest visual text, bold heavy Japanese gothic with lively ink texture but crisp readable character forms. Reserve generous safe margins and keep the athlete from overlapping text.\nBottom-left a smaller but plainly readable white caption on a clean navy area, exact text \"イラスト（AI生成）｜イメージ\".\nAll allowed text, verbatim:\nsmall category badge: 試合結果\nlarge headline line 1: 01/02\nlarge headline line 2: 試合結果\ncaption: イラスト（AI生成）｜イメージ\nNo other writing. Especially no player name, team name, league name, numbers besides 01/02, score, statistics, rank, watermark or borrowed sample text.\nMake a polished powerful thumbnail using few elements, deep navy backdrop, full-color hand-drawn player, lime/orange brushwork, accurate hands and face, crisp Japanese text.\n\nONE ALLOWED REVISION\nUse case: precise-object-edit.\nEdit this existing finished Japanese basketball thumbnail. Make exactly ONE targeted layout correction: reduce the player-and-basketball illustration group slightly (about 8 percent) and shift it down enough that the ENTIRE orange basketball has a clear navy margin of at least 4 percent of canvas height above it. The ball currently touches the top edge. Both hands, all fingers, head and elbows must also remain fully inside the canvas. Keep the athletic jump-shot pose and recognizable Yuki Togashi likeness. Preserve his center-parted dark hair, face, small chin goatee, natural skin, white/navy unbranded uniform, and anatomically coherent arms and hands. It is okay for the legs below the knees to extend beyond the bottom edge.\nKeep EVERYTHING else visually unchanged: same landscape approx.16:9 canvas at least 1000 pixels wide, deep navy background, lime and orange brush strokes, original layout, typography, colors and exact text. Do not add any text or logos.\nExact text to preserve: small upper-left badge \"試合結果\"; very large lime \"01/02\"; very large white \"試合結果\"; bottom-left caption \"イラスト（AI生成）｜イメージ\". No names, teams, score, additional numbers, logos or sponsors. Full-color hand-painted illustration, never photorealistic. Return one finished PNG.\n",
+    "generator": "OpenAI built-in image_gen.imagegen only. One initial generation and one layout correction (upper ball margin). Final PNG 1672x941.",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T08:57:06.622052+00:00",
+  "publication_approved": false
+}

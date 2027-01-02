@@ -1,0 +1,96 @@
+{
+  "id": "8f33b14540cd41723c62",
+  "article_path": "article-games-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "38314d59679fc0315bc81840ee753cc986436bb8",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "2a10e14a2a5437a4d000163805c057d9d1115015ecdbfed179e8cc27581921eb",
+  "last_observed_blob_sha": "38314d59679fc0315bc81840ee753cc986436bb8",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8f33b14540cd41723c62/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/8f33b14540cd41723c62/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T08:50:50.504385+00:00",
+  "creation_event_id": "96088bb49822128fac8d",
+  "event_blob_sha": "38314d59679fc0315bc81840ee753cc986436bb8",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/8f33b14540cd41723c62/thumbnail.png",
+  "image_sha256": "16ed10d669897f02f4b86c525fedd2e10f6bafd94bf3bec8760a5ef8ae65024e",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "38314d59679fc0315bc81840ee753cc986436bb8",
+    "text_lines": [
+      "試合結果",
+      "2027.01.02",
+      "試合結果",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "kind": "article_content_only",
+        "path": "source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+        "note": "固定HTMLのみ。複数試合の結果記事。記事URLにはアクセスしていない。"
+      },
+      {
+        "kind": "article_content_only",
+        "path": "source.txt",
+        "note": "固定本文のみ。日付2027.01.02。複数試合のためスコアと勝利チーム名は表示しない。個人成績・順位やカード点の留保に触れる文字は採用しない。"
+      },
+      {
+        "kind": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "section": "画像生成・検品ルール"
+      },
+      {
+        "kind": "approved_style_only",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "note": "view_imageで実見。色・手描き画風のみ参照。"
+      },
+      {
+        "kind": "official_likeness_reference_only",
+        "url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "local_reference": "references/kotetsu-kurokawa-official.jpg",
+        "note": "公式写真は容姿確認にのみ使用。成果画像へ貼付しない。外部ページの内容を記事本文の根拠にはしない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "黒川 虎徹",
+        "selection": "ランダム",
+        "selection_record": "selection.json",
+        "selection_reason": "複数試合・複数選手を扱い単独主役が絞れないため、固定原稿の表に実名がある12選手から空白を正規化・重複除去して等確率で1人抽選。",
+        "reference_source": "アルティーリ千葉 公式プロフィール",
+        "reference_url": "https://altiri.jp/club/roster-coaches/3_kotetsu-kurokawa",
+        "reference_image_url": "https://altiri.bl.kuroco-img.app/v=1788860835/files/user/images/player/26-27/3_kotetsu-kurokawa.jpg",
+        "observed_appearance": "黒いセンター分けの短めカーテンヘア、厚めの直線的眉、切れ長の目、真っすぐな鼻、厚めの唇、卵形から角形の輪郭、ひげなし。",
+        "portrayal": "動きのあるパス姿のフルカラー手描きイラスト。実際の試合場面の再現ではない。氏名・成績・出場・活躍を示す文字は入れない。",
+        "visual_qa": "公式写真と生成画像を実見し、黒いセンター分けの髪・眉・目鼻・輪郭・ひげなしの特徴を照合。手描きのパス姿、無地の白紺ユニフォーム、ロゴとスポンサー文字なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing\nAsset type: One Japanese basketball news thumbnail, landscape 16:9, 1536 x 864 or greater width. Produce exactly ONE finished image, not a sheet of alternatives.\nPrimary request: A bold hand-drawn editorial basketball illustration for a multiple-game results roundup dated 2027.01.02. Only the exact copy below may appear.\nReference guidance: The approved navy/full-color thumbnail viewed earlier is a STYLE REFERENCE ONLY: deep navy, bold Japanese typography, hand-inked full-color player, lime and orange brush swashes. Do not reuse that reference's person, headline, numbers or content. The separately viewed official Altiri Chiba portrait is the IDENTITY REFERENCE for the sole athlete: real basketball player Kotetsu Kurokawa (黒川虎徹). Use its facial structure and hair, never paste the photo into the artwork, never use its uniform marks.\nSubject: Exactly one recognizable illustrated Kotetsu Kurokawa. Young Japanese male adult, compact athletic guard build. Match the official portrait: black medium-short center-parted curtain hair with softly wavy volume and trimmed sides, broad forehead, straight thick dark eyebrows, dark wide-set almond eyes, straight medium nose with rounded tip, full lips, oval-to-squared jaw, clean-shaven, no mustache or beard. Natural warm skin color and black hair, fully colored hand-painted illustration. White sleeveless basketball uniform and white shorts with plain navy side panels and trim, absolutely blank jersey: no name, number, insignia, sponsor, team or league branding. Plain orange basketball with black seams, no branding.\nAction/composition: Vivid dynamic fictional basketball gesture: Kurokawa on the right 45 percent of the frame, in a small airborne pivot about to deliver a two-handed chest pass toward the left, torso twisting left, bent knees showing movement, looking toward his pass target. His face is clearly readable in a nearly frontal three-quarter angle. One anatomically plausible basketball at chest height in his two natural hands. Show head, ball, both hands and knees safely inside the frame; lower legs can end below the canvas. Avoid extra fingers, fused fingers, extra limbs or distorted wrists. No other people, no silhouettes of invented players. This is a conceptual sports illustration, not a reconstruction of any actual match or scoring moment.\nBackdrop/style: Deep navy #12305A fading to deeper navy, never a flat black or white background. Bold expressive hand-drawn ink outlines, opaque paint shading and textured dry-brush strokes; NOT photorealistic, NOT photographic, not glossy 3D. Minimal clean composition. Two sweeping energetic brush marks behind the player in lime #CCF43B and orange #F08A3C. Natural skin/hair colors; orange ball; white/navy kit.\nTypography/layout: Strong editorial hierarchy, instant readability at thumbnail size. Left 55 percent reserved for typography with ample clear space and 6 percent safe margins. Top-left small lime rectangular brush badge with exact navy Japanese text: \"試合結果\". Below the badge TWO large headline lines only: first line \"2027.01.02\" in extremely bold condensed lime numerals, second line \"試合結果\" in extremely bold white Japanese characters, both similarly prominent, sharp and readable. Bottom-left smaller but clearly legible white attribution on a quiet navy area, exactly \"イラスト（AI生成）｜イメージ\". Keep all copy uncut and away from player and ball.\nExact rendered copy, and no other text:\nbadge: 試合結果\nheadline line 1: 2027.01.02\nheadline line 2: 試合結果\nfooter: イラスト（AI生成）｜イメージ\nEditorial constraints: This article reports many games, so show NO scores, winners, team names, player names, player performance, statistics, jersey numbers, leagues, rankings, TOP3 or EFF numbers. The randomly selected player's presence is illustrative only. No claims that he won, played on this date or performed this action. No official photos, logos, watermarks or sponsor words. Preserve full-color player treatment and the navy/lime/orange approved style.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "attempts": 1,
+      "corrections": 0,
+      "output": "generated.png",
+      "original_output": "/Users/genjo/.codex/generated_images/01a2d598-3644-7393-97d8-452c40b27862/exec-52bf1038-5ca7-4ce5-9bd0-01730e66b3d5.png",
+      "format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "sha256": "16ed10d669897f02f4b86c525fedd2e10f6bafd94bf3bec8760a5ef8ae65024e",
+      "inspection": "生成結果と保存元PNGを実際に表示して目視検品。独立検品ではなく制作担当の自己検品。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T08:53:17.913713+00:00",
+  "publication_approved": false
+}
