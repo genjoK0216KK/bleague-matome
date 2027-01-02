@@ -1,0 +1,78 @@
+{
+  "id": "95d2cda04f1cd3ac9fc6",
+  "article_path": "article-games-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "5fc92cf548e33579c975672d209b7f09a20aaaaf",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "cfa254b0d33c67ba576b2855b56b27d745a850324f06c95f38bcb2f9c33ccccc",
+  "last_observed_blob_sha": "5fc92cf548e33579c975672d209b7f09a20aaaaf",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95d2cda04f1cd3ac9fc6/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95d2cda04f1cd3ac9fc6/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T05:24:46.871205+00:00",
+  "creation_event_id": "e01c497dfed1b0031f95",
+  "event_blob_sha": "5fc92cf548e33579c975672d209b7f09a20aaaaf",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/95d2cda04f1cd3ac9fc6/thumbnail.png",
+  "image_sha256": "cf7b7dd5b210d97b01e7979045933096878311f42403ec8e323e7b47f860ca0f",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "5fc92cf548e33579c975672d209b7f09a20aaaaf",
+    "text_lines": [
+      "試合結果",
+      "2027.01.02",
+      "試合結果",
+      "公式記録の確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "frozen_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95d2cda04f1cd3ac9fc6/source.html",
+        "article_url": "https://basuke-matome.jp/article-games-20270102.html",
+        "use": "本文根拠。複数試合の試合結果記事、試合日2027.01.02、公式記録の確定待ち。本文のblob SHAを指定値と照合済み。"
+      },
+      {
+        "type": "frozen_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/95d2cda04f1cd3ac9fc6/source.txt",
+        "use": "本文根拠。2027-01-02 14:20 JST時点で全試合の公式記録確定待ち。今季平均EFFは当日実績でも出場確定でもないため画像に使わない。"
+      },
+      {
+        "type": "official_appearance_reference",
+        "url": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010113/files/user/roster/699/2026-27/51000269_01.jpg",
+        "use": "京都ハンナリーズ公式プロフィール写真を実際に表示し、容姿のみ確認。外部の試合結果・成績は本文根拠にしない。公式写真の貼付け・ロゴ流用はしない。"
+      },
+      {
+        "type": "approved_style_reference",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "use": "view_imageで確認済み。紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描き選手。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "アンジェロ・カロイアロ",
+        "selection": "ランダム",
+        "selection_method": "本文に名前がある10選手からPython secrets.choiceで1人を抽選。全員からの一度の抽選で選出。",
+        "source": "京都ハンナリーズ公式プロフィール",
+        "url": "https://hannaryz.jp/team/players/detail/id=20796?PlayerID=51000269",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2027010113/files/user/roster/699/2026-27/51000269_01.jpg",
+        "visual_observation": "短い暗褐色の巻き毛、短い側頭部と少し白髪の混ざるこめかみ、縦長で角ばった輪郭、太い眉、まっすぐ目立つ鼻、短い口ひげとあご・あご周りのひげ、自然な褐色寄りの肌、長い腕と広い肩。",
+        "depiction": "白と紺の無地ユニフォームでオーバーヘッドパスをするイメージ。選手名・背番号・チーム名・成績・出場・勝利は画像に記載しない。実際の試合場面の再現ではない。",
+        "final_visual_check": "生成PNGを実際に表示して、短い巻き毛、輪郭、眉・目鼻、短いひげ、自然な肌色を公式写真と照合。顔・ボール・両腕・手に見切れなし。ユニフォームは白と紺の無地で、ロゴ・名前・背番号なし。"
+      }
+    ],
+    "prompt": "Use case: ads-marketing / editorial sports illustration.\nCreate ONE finished Japanese basketball article thumbnail as a PNG, landscape 16:9, target 1536x864 (width at least 1000 pixels). This is a new illustration, not a photograph or a photo collage.\n\nReference roles: The navy/lime basketball thumbnail already shown is a STYLE reference only: preserve its deep navy, lime and white editorial typography, natural full-color painted athlete, expressive ink/brush treatment, sparse elements, lime-and-orange motion strokes. Do NOT copy any of that example's headline, date, player identity, or stats. The official portrait already shown is a LIKENESS reference only for the real player Angelo Caloiaro (アンジェロ・カロイアロ). Never paste the portrait, copy its jersey logos or sponsors, or reproduce its photo pose.\n\nArticle content, strictly from the supplied frozen manuscript: multiple games on 2027.01.02; all official results remain unconfirmed at the article snapshot. This is a match-results article pending confirmation, NOT a single-game final result. The athlete was randomly selected from names in the manuscript; the image must NOT claim his participation, statistics, victory, or a real game moment. Do not print his name or any team name.\n\nScene and subject: One clearly recognizable hand-painted Angelo Caloiaro in dynamic basketball motion on the RIGHT half, three-quarter view from mid-thigh upward, twisting his torso to make an overhead two-handed pass with an orange basketball just above and to one side of his head. Both arms, hands, face and the entire ball must be visible with comfortable margins. Keep his face unobscured, eyes focused toward the left. This is an imagined basketball action, not the recreation of an actual game.\nLikeness from the viewed official portrait: natural light olive/tan skin, short dark-brown tightly curly hair with closely trimmed sides and subtly greying temples, slightly long angular oval face, prominent straight nose, strong dark eyebrows, brown eyes, close-trimmed moustache and beard/stubble around jaw and chin, mature athletic build, broad shoulders and long arms. Preserve those recognizable traits rather than a generic invented athlete.\nUniform: plain WHITE basketball jersey and shorts with NAVY trim only. No lettering, no numbers, no logos, no sponsor graphics or badges. Natural skin and hair colors; orange basketball. All parts visibly drawn with textured ink and paint, not photorealistic.\n\nComposition: Strong LEFT text block occupying about 56% width and the athlete on the RIGHT. Small category tag at top-left. Main headline in only TWO large lines: date above, article type below. Under it, a clearly legible medium-size pending-status line. Bottom-left visible AI disclosure. Keep text clear of all limbs and brushes. At least 5% safe margin around every text line and all important anatomy. Give the figure a new energetic pose rather than copying the style sample's low dribble.\nBackground: deep navy #12305A with darker navy depth, not black and not white. A few bold diagonal LIME #CCF43B and ORANGE #F08A3C dry-brush strokes behind the athlete only. No arena crowd, no extra people, no scoreboard, no court diagram.\n\nText to render VERBATIM, in Japanese, with no additional text:\nSmall top-left lime brush tag, navy letters: \"試合結果\"\nMain headline line 1, extremely large bold condensed lime: \"2027.01.02\"\nMain headline line 2, extremely large bold white Japanese: \"試合結果\"\nStatus below headline, medium-size clearly readable white: \"公式記録の確定待ち\"\nBottom-left disclosure, smaller but clearly legible white: \"イラスト（AI生成）｜イメージ\"\n\nTypography: powerful, clean, heavy Japanese sports headline lettering with light brush texture at the edges, high contrast, precisely spelled, easily readable in a small article grid. Only the date and \"試合結果\" are the largest text; status remains prominent enough not to be missed.\nAvoid: any score, any winner, player name, team name, individual achievement, stat, claim of confirmed participation; any additional digits; team/league logos; official photos; photorealism; invented extra players; extra limbs or fingers; hidden/damaged hands; clipped ball or head; carrying over text from the style reference.",
+    "generator": "内蔵 image_gen.imagegen（初回生成1回、修正0回）",
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T05:27:12.510391+00:00",
+  "publication_approved": false
+}

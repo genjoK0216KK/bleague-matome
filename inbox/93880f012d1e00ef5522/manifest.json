@@ -1,0 +1,106 @@
+{
+  "id": "93880f012d1e00ef5522",
+  "article_path": "article-results-one-next-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "be0f972989f6659cce7298752df24fa91511bb94",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "cfa254b0d33c67ba576b2855b56b27d745a850324f06c95f38bcb2f9c33ccccc",
+  "last_observed_blob_sha": "be0f972989f6659cce7298752df24fa91511bb94",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93880f012d1e00ef5522/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93880f012d1e00ef5522/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T05:24:47.434567+00:00",
+  "creation_event_id": "fdde5a77b5b75d1ca69d",
+  "event_blob_sha": "be0f972989f6659cce7298752df24fa91511bb94",
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/93880f012d1e00ef5522/thumbnail.png",
+  "image_sha256": "dd5808a059fcf5d72a5424fb982d71b798b22c3ec53d614cb47872d03ba12ba2",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "be0f972989f6659cce7298752df24fa91511bb94",
+    "text_lines": [
+      "試合結果",
+      "01/02",
+      "試合結果",
+      "公式記録の確定待ち",
+      "2027-01-02 14:20 JST 時点",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93880f012d1e00ef5522/source.html",
+        "usage": "本文の唯一の根拠（source.txtと併用）。複数試合を扱う試合結果記事。全試合の公式記録確定待ち。試合日2027.01.02、状態は2027-01-02 14:20 JST時点。スコア・勝者・選手実績の表示なし。",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/93880f012d1e00ef5522/source.txt",
+        "usage": "本文の唯一の根拠（source.htmlと併用）。ランダム抽選対象は本文に実名のある10選手。"
+      },
+      {
+        "type": "operations",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/OPERATIONS.txt",
+        "usage": "画像生成・検品ルール。人物選出・記事種別の表示は今回の本人指示を優先。"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "紺背景、ライムと白の文字、ライムとオレンジの筆線、フルカラー手描きイラストの参照のみ。元画像の選手・数値・記事内容は使用しない。"
+      },
+      {
+        "type": "official_person_reference",
+        "url": "https://grouses.jp/team/players/detail/id=24443",
+        "image_url": "https://bleague.bl.kuroco-img.app/v=2026122212/files/user/roster/696/2026-27/51000682_01.jpg",
+        "usage": "容姿確認のみ。外部ページの試合・成績情報は本文や画像文字の根拠に使用しない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "ブライアン・アンゴラ",
+        "selection": "ランダム",
+        "selection_method": "固定原稿に実名がある10選手からPython secrets.choiceで均等に1名選出。",
+        "candidate_pool": [
+          "デジョン・ジャロウ",
+          "ジャレット・カルバー",
+          "ドウェイン・エバンス",
+          "ニック・ケイ",
+          "コフィ・コーバーン",
+          "岡田 侑大",
+          "ブライアン・アンゴラ",
+          "ナシール・リトル",
+          "アンジェロ・カロイアロ",
+          "ジャック・クーリー"
+        ],
+        "reference_source": "富山グラウジーズ公式プロフィール",
+        "reference_url": "https://grouses.jp/team/players/detail/id=24443",
+        "reference_image_url": "https://bleague.bl.kuroco-img.app/v=2026122212/files/user/roster/696/2026-27/51000682_01.jpg",
+        "reference_viewed": true,
+        "appearance_checked": "自然な褐色の肌、縦長の輪郭、額と目鼻、頭に沿う後方への編み髪と耳の後ろに垂れる編み髪、口ひげにつながる黒い顎ひげ、左腕のタトゥーを公式写真と目視照合。",
+        "depiction": "白・紺の無地ユニフォームでボールを両手に持つ動きのあるイメージ。公式写真は貼り付けず、全体を手描き風に生成。実際の試合場面・出場・活躍の再現ではない。選手名、背番号、成績、チーム名は画像に入れない。",
+        "qa_observation": "生成画像を実際に見て、顔・髪・ひげの特徴、両手の自然さ、ロゴやスポンサー表記がないことを確認。"
+      }
+    ],
+    "prompt": "Use case: style-transfer / identity-preserve.\nAsset type: One finished Japanese basketball editorial thumbnail, landscape 16:9, preferably 1536x864 or 1920x1080, width above 1000px, PNG.\nPrimary request: Rework the approved thumbnail in reference image 1 into a NEW thumbnail for a multi-game results article whose official records are still pending. Preserve the approved hand-painted visual style and color palette, while replacing ALL old text, the old person, and the old dribbling composition.\n\nReference roles:\n1. C-navy-fullcolor-20261218.png is the approved STYLE/TEMPLATE reference only. Do not reuse its date, headlines, venue, statistics, player identity, or pose.\n2. basuke-93880f012d1e00ef5522-angola-official.jpg is the official portrait identity reference for the real basketball player Braian Angola (ブライアン・アンゴラ). Use it ONLY to establish his face, hair, skin tone, build and visible tattoos. Do not paste/collage the photo, do not recreate the red jersey or its markings. Render him entirely as a full-color hand-painted illustration.\n\nScene and composition:\nDark navy background #12305A, deeper navy in the distance, not black and not white. Bold sparse lime #CCF43B and orange #F08A3C diagonal ink brush strokes behind the figure. About 55% left area reserved for very legible editorial typography; the right side is one dynamic illustrated Braian Angola. Show an energetic airborne rebound-gather pose, torso twisting gently left, both hands naturally gripping one orange basketball just above and to the right of his head. Face clearly visible, head and ball entirely inside the canvas with safe margins. One person only, no crowd or other figures. Show upper body down through bent knees as composition allows, not a portrait pose. This is a generic imagined basketball action, NOT a depiction of a real game, decisive shot or actual participation.\n\nLikeness:\nFollow official portrait: warm medium-dark brown skin, narrow oval face, high forehead, dark eyes with calm concentrated expression, straight moderately wide nose, full lips, black cornrows/braids laid close to the scalp and pulled backward, several thin braids/locs hanging behind the ears to the neck, neatly full black beard around the jaw/chin joined to a moustache. Athletic lean long-limbed physique. Dark tattoos on his anatomical left upper arm. No hairband. White uniform with plain navy trim; no name, number, team crest, sponsor text or sports brand. Anatomically sound shoulders, elbows, wrists and five-finger hands, plausible contact with the ball.\n\nStyle:\nFull-color editorial ink and brush illustration with visible painterly strokes, natural skin and hair colors, hand-drawn expressive contour lines. Match the approved reference's contrast and graphic energy. Do not make this photorealistic. Do not apply a lime tint to skin. Keep background elements minimal.\n\nText, verbatim, Japanese:\nSmall upper-left category badge: 「試合結果」\nLarge headline line 1: 「01/02」\nLarge headline line 2: 「試合結果」\nBelow headline, medium readable qualifier: 「公式記録の確定待ち」\nSmall lower-left timestamp: 「2027-01-02 14:20 JST 時点」\nBottom-left disclosure: 「イラスト（AI生成）｜イメージ」\n\nTypography:\nThe date and second-line 試合結果 must be the largest elements, only TWO major headline lines. Huge bold condensed date in lime, huge bold Japanese 試合結果 in white. Small category tab in lime with navy letters. Pending qualifier clear in white, not hidden or microscopic. Timestamp and disclosure white and fully legible. Safe margins at least 4% on each edge; no overlaps between person and text. No text except the six exact blocks above.\n\nEditorial constraints:\nThe fixed article covers multiple games, all official results pending at 2027-01-02 14:20 JST. Therefore no score, winning team, player name, team name, ranking, numerical player statistic, victory implication, appearance claim or achievement claim. Braian Angola was selected randomly among ten players named in the fixed manuscript, solely as an illustrative subject. Do not carry ANY text or facts from the style-reference article. No logos, official-photo fragments, watermark, extra numbers, or branding. Keep 「イラスト（AI生成）」 and 「イメージ」 exactly visible.",
+    "generator": {
+      "tool": "image_gen.imagegen",
+      "mode": "built-in",
+      "built_in_only": true,
+      "calls": 1,
+      "correction_calls": 0,
+      "generated_original": "/Users/genjo/.codex/generated_images/01a2d4dd-c1d2-7ff3-b420-dde85dfc62b1/exec-775f135e-e512-4e8c-a535-1be2b5d11ec2.png",
+      "output": "generated.png",
+      "review": "生成画像を目視検品。大見出しは01/02と試合結果の2行。小さな試合結果札、確定待ちの注記、原稿時刻、AI生成とイメージ表記を確認。顔・ボール・両手・文字に見切れなし。脚は構図による下端トリミング。スコア・勝者名・選手名・成績なし。自己検品であり、独立検品ではない。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T05:29:32.652911+00:00",
+  "publication_approved": false
+}
