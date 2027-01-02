@@ -1,0 +1,98 @@
+{
+  "id": "92cdccd334ca096aeba8",
+  "article_path": "article-results-one-next-20270102.html",
+  "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+  "source_commit": "",
+  "source_blob_sha": "61cf80c59eeb2afe9a23858083edd86ef802467c",
+  "style": "ink-lime-portrait-v5",
+  "editorial_fingerprint": "a0ff026c199a328ee1e8114fe7f36d6dc5acc6d128f1d4dbae02ac6e44423944",
+  "last_observed_blob_sha": "61cf80c59eeb2afe9a23858083edd86ef802467c",
+  "source_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/source.html",
+  "text_file": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/source.txt",
+  "status": "ready_unpublished",
+  "created_at": "2027-01-02T07:27:59.897149+00:00",
+  "creation_event_id": "8651ba849a5bc60a1459",
+  "event_blob_sha": "84312fdff8c9b5f9a00dc633601d5a4c16642825",
+  "repinned_at": "2027-01-02T07:33:22.610186+00:00",
+  "repins": 1,
+  "image_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnail-automation/ready/92cdccd334ca096aeba8/thumbnail.png",
+  "image_sha256": "db473ee9eafa09a760671aca3c7964060fbd2694051f1894fd2ebdc5b77c5a2b",
+  "width": 1672,
+  "height": 941,
+  "brief": {
+    "source_blob_sha": "61cf80c59eeb2afe9a23858083edd86ef802467c",
+    "text_lines": [
+      "試合結果",
+      "試合結果",
+      "2027.01.02",
+      "全試合の公式記録確定待ち",
+      "イラスト（AI生成）｜イメージ"
+    ],
+    "sources": [
+      {
+        "type": "fixed_article_html",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/source.html",
+        "article_url": "https://basuke-matome.jp/article-results-one-next-20270102.html",
+        "usage": "本文の根拠。複数試合を扱う試合結果記事。試合日2027.01.02、各試合の状態は2027-01-02 16:31 JST時点。全試合の公式記録確定待ち。スコア・勝者はサムネに掲載しない。",
+        "verified_blob_sha1": "61cf80c59eeb2afe9a23858083edd86ef802467c"
+      },
+      {
+        "type": "fixed_article_text",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/source.txt",
+        "usage": "HTMLと併読し、見出し・日付・未確定の留保を照合。本文に選手名なし。",
+        "sha256": "a0ff026c199a328ee1e8114fe7f36d6dc5acc6d128f1d4dbae02ac6e44423944"
+      },
+      {
+        "type": "approved_style",
+        "path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/outputs/basketball-thumbnails-20261025/C-navy-fullcolor-20261218.png",
+        "usage": "紺背景、白とライムの文字、ライムとオレンジの筆線、フルカラー手描きのスタイルのみ参照。旧画像の文字・日付・人物を流用しない。"
+      },
+      {
+        "type": "official_roster",
+        "url": "https://www.utsunomiyabrex.com/team/players/",
+        "usage": "本文登場チームの現役選手を選ぶための所属確認のみ。記事の内容・結果の根拠には使用しない。"
+      },
+      {
+        "type": "official_player_profile",
+        "url": "https://www.utsunomiyabrex.com/contract/2026-27_44/",
+        "image_url": "https://utsunomiyabrex.bl.kuroco-img.app/v=1798099674/files/user/images/players/2026-27/welcome/44_OdsPpMBr.jpg",
+        "usage": "所属と容姿の参照のみ。写真を成果画像に貼り付けず、ロゴ・スポンサー・名前・背番号を使わない。"
+      }
+    ],
+    "person_reference": [
+      {
+        "name": "イアン・ミラー",
+        "team": "宇都宮ブレックス",
+        "selection": "ランダム",
+        "selection_method": "本文に選手名がないため、本文記載の20チームからPython random.SystemRandomで宇都宮を抽選。公式選手一覧・契約情報で確認した17選手（期限付移籍中の石川裕大を除く）から再度SystemRandomで選び、イアン・ミラーとなった。",
+        "reference_source": "宇都宮ブレックス公式の選手紹介を含む新規契約告知",
+        "reference_url": "https://www.utsunomiyabrex.com/contract/2026-27_44/",
+        "reference_image": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/reference/ian-miller-official.jpg",
+        "observed_features": "短く刈った黒髪、面長で顎に向かって細くなる輪郭、細い口ひげ、下唇下の小さなひげ、顎ひげ、やや大きい耳、首と肩のタトゥー。生成画像と目視照合。",
+        "depiction": "白と紺の無地ユニフォームでボールを両手に持つ動きのあるイラスト。実際の試合や出場・活躍を示すものではない。選手名・背番号・成績は掲載しない。"
+      }
+    ],
+    "prompt": "Use case: style-transfer / ads-marketing.\nEdit reference image 1 (approved basketball thumbnail) into the ONE final thumbnail for a different article. Keep its deep navy background, full-color ink-painted athlete, bold Japanese brush headline aesthetic, restrained lime and orange slashes, and landscape aspect ratio. Replace ALL existing text and replace the athlete completely. Reference image 2 is ONLY a likeness reference for real basketball player Ian Miller; do not paste the photograph or copy any logos, uniform lettering, its graphic layout, yellow frame, or number. Output one PNG at 1536x864 or larger exact 16:9, fully opaque.\n\nSubject: only ONE real athlete, Ian Miller, matching reference 2: medium-dark natural brown skin, very close-cropped black hair with gently rounded hairline, long oval face tapering to defined chin, fairly prominent ears, dark almond eyes, straight medium-width nose, neat thin mustache, small separated patch below lip and compact pointed black goatee, visible subdued neck and shoulder tattoos. Athletic muscular guard physique. Fully hand-painted colored ink/brush illustration, clearly NOT photographic. Preserve recognizable facial structure. Plain WHITE basketball jersey and shorts with NAVY trim; no logos, sponsors, letters, names or jersey numbers. Natural skin and hair colors, orange basketball.\n\nComposition: retain clear dominant typography on left 57%, athlete dynamically placed on right 43% with full head, both arms, both hands and orange ball safely inside frame. Change the reference's dribbling pose to a dynamic airborne two-handed overhead pass preparation: torso twisted slightly toward viewer, face clearly visible looking left, ball held with two anatomically correct hands above and slightly to the right of head, bent knees visible in lower right; no rim, defender, spectator or extra people. Lower legs may deliberately exit lower edge but don't crop hands, ball, head or text. This is a conceptual sports illustration, NOT a reconstruction of an actual game, shot or result.\n\nBackground: deep NAVY #12305A shading darker into depth, not black or white. Sparse vigorous diagonal LIME #CCF43B and ORANGE #F08A3C brush strokes behind athlete, keep text area clean. Athlete full color, natural skin. Plenty of breathing room and at least 48 px safe margins for all text.\n\nRender ONLY the following exact Japanese text, no other visible text:\n- Small lime brush category badge at UPPER LEFT, navy lettering: 「試合結果」\n- Largest headline on left, only TWO large lines:\n「試合結果」 in WHITE, extremely bold crisp Japanese brush typography\n「2027.01.02」 in LIME, equally dominant bold condensed numerals, all in one line.\n- Beneath main headline, smaller WHITE qualifier, comfortably readable but clearly subordinate: 「全試合の公式記録確定待ち」\n- Bottom left small but clearly legible WHITE disclosure on one line: 「イラスト（AI生成）｜イメージ」\n\nEditorial constraints: the fixed manuscript covers MULTIPLE games, with several official records unconfirmed, and gives the game date 2027.01.02. Thus no score, winner, team name, player name, player statistics, ranking, MVP, or claim this player participated. Do not reuse ANY original reference headline/date/stat/name. No added numerical text beyond the date. No league or team logos or watermarks. Four allowed text zones only. Crisp accurate Japanese, clear hierarchy legible at small thumbnail size.",
+    "generator": {
+      "name": "image_gen.imagegen",
+      "mode": "built-in",
+      "calls": 1,
+      "revision_calls": 0,
+      "output_format": "PNG",
+      "width": 1672,
+      "height": 941,
+      "output_path": "/Users/genjo/Library/Application Support/basuke-thumb-hook/automation/work/basketball-thumbnail-automation/requests/92cdccd334ca096aeba8/generated.png",
+      "sha256": "db473ee9eafa09a760671aca3c7964060fbd2694051f1894fd2ebdc5b77c5a2b",
+      "inspection": "内蔵ツールの生成実画像を目視確認。文字・日付・留保・容姿・手・見切れ・AI表記・ロゴ不使用を確認。保存元PNGと表示済み生成画像のバイト一致、寸法、PNG形式を確認。"
+    },
+    "qa": {
+      "text_and_numbers": true,
+      "source_qualifiers": true,
+      "likeness_or_no_named_person": true,
+      "layout": true,
+      "ai_label": true
+    }
+  },
+  "prepared_at": "2027-01-02T07:37:15.410775+00:00",
+  "publication_approved": false
+}
